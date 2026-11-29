@@ -50,11 +50,20 @@ Friday, December 11, 2009 - 2:30pm
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_GiftsGiven_2560x1600.jpg?itok=B0Dm8k8Y)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_GiftsGiven_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/ed/69/ed691881b10de6056e5d6661b18f8393d25930ef3644a31960cff5b4f30b222a.jpg"><img src="https://i.ormos.uk/ed/69/ed691881b10de6056e5d6661b18f8393d25930ef3644a31960cff5b4f30b222a.jpg" alt="Gifts Given wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_GiftsGiven_1280x960.jpg?itok=i5FpKmm6)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_GiftsGiven_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/ec/0a/ec0a62d2728a03f7ca84ff0ed0ca75d3aec36e39405479693aa413f652f08801.jpg"><img src="https://i.ormos.uk/ec/0a/ec0a62d2728a03f7ca84ff0ed0ca75d3aec36e39405479693aa413f652f08801.jpg" alt="Gifts Given wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_GiftsGiven_320x480.jpg?itok=jMwNfzFQ)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_GiftsGiven_320x480.jpg)
+<figure>
+  <a href="https://i.ormos.uk/be/e1/bee1261331ee90f3c5dc06b9744c9c0ec944d6ace646ac43efdacf35acae9bfd.jpg"><img src="https://i.ormos.uk/be/e1/bee1261331ee90f3c5dc06b9744c9c0ec944d6ace646ac43efdacf35acae9bfd.jpg" alt="Gifts Given wallpaper, 320 × 480" width="320" height="480"></a>
+  <figcaption>320 × 480</figcaption>
+</figure>
 
 Expansion: 
 

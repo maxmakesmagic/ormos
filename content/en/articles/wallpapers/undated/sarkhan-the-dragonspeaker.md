@@ -58,7 +58,10 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Sarkhan_the_Dragonspeaker_PW_2560x1600_Wallpaper.jpg?itok=IG2fcH5e)](https://i.ormos.uk/93/15/93151fe552fb96d06d7885d44d2746819a563de17799c799f0d69d9a22371d9b.jpg)
+<figure>
+  <a href="https://i.ormos.uk/93/15/93151fe552fb96d06d7885d44d2746819a563de17799c799f0d69d9a22371d9b.jpg"><img src="https://i.ormos.uk/9c/f1/9cf11d8f490c3452fc5abd85d7e3f286c396bab61713300e57f17bebe3e70e28.jpg" alt="Sarkhan, the Dragonspeaker wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Sarkhan_the_Dragonspeaker_PW_1920x1080_Wallpaper.jpg?itok=cAFPjsPN)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Sarkhan_the_Dragonspeaker_PW_1920x1080_Wallpaper.jpg)
 

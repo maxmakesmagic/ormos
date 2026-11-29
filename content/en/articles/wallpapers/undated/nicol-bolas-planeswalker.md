@@ -46,11 +46,20 @@ Friday, April 10, 2009 - 2:45am
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_NicolBolasPlaneswalker_2560x1600.jpg?itok=Fhd6bP8A)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_NicolBolasPlaneswalker_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/a1/4a/a14ab614116dadea820cd94ea68b62ad5bc47eecd85c013f70250a32719c42c9.jpg"><img src="https://i.ormos.uk/a1/4a/a14ab614116dadea820cd94ea68b62ad5bc47eecd85c013f70250a32719c42c9.jpg" alt="Nicol Bolas, Planeswalker wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_NicolBolasPlaneswalker_1280x960.jpg?itok=URdDrC5N)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_NicolBolasPlaneswalker_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/40/9e/409efefd5471df076c150705b73fbad2118966efbc54ed22d9fce1142be65291.jpg"><img src="https://i.ormos.uk/40/9e/409efefd5471df076c150705b73fbad2118966efbc54ed22d9fce1142be65291.jpg" alt="Nicol Bolas, Planeswalker wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_NicolBolasPlaneswalker_320x480.jpg?itok=Vlmc8-I8)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_NicolBolasPlaneswalker_320x480.jpg)
+<figure>
+  <a href="https://i.ormos.uk/e9/c9/e9c9a897304d9a4a85a2c646dede30d670d6c2a77c45aed061192de939169de2.jpg"><img src="https://i.ormos.uk/e9/c9/e9c9a897304d9a4a85a2c646dede30d670d6c2a77c45aed061192de939169de2.jpg" alt="Nicol Bolas, Planeswalker wallpaper, 320 × 480" width="320" height="480"></a>
+  <figcaption>320 × 480</figcaption>
+</figure>
 
 Expansion: 
 

@@ -58,11 +58,17 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Look-at-Me%2C-I%27m-the-DCI_MR_2560x1600_Wallpaper.jpg?itok=st66arar)](https://i.ormos.uk/84/62/84626e4a928bd2b51ef23a75866675549059c60258691481f94db11921d827dc.jpg)
+<figure>
+  <a href="https://i.ormos.uk/84/62/84626e4a928bd2b51ef23a75866675549059c60258691481f94db11921d827dc.jpg"><img src="https://i.ormos.uk/84/62/84626e4a928bd2b51ef23a75866675549059c60258691481f94db11921d827dc.jpg" alt="Look at Me, I&#x27;m the DCI wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Look-at-Me%2C-I%27m-the-DCI_MR_1920x1080_Wallpaper.jpg?itok=jhzr_-FK)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Look-at-Me%2C-I%27m-the-DCI_MR_1920x1080_Wallpaper.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Look-at-Me%2C-I%27m-the-DCI_MR_1280x960_Wallpaper.jpg?itok=WXm1JASX)](https://i.ormos.uk/65/83/6583e76176bed676beaff9477bc9bba84e6ce46f0ef8088603131286de3d09c4.jpg)
+<figure>
+  <a href="https://i.ormos.uk/65/83/6583e76176bed676beaff9477bc9bba84e6ce46f0ef8088603131286de3d09c4.jpg"><img src="https://i.ormos.uk/65/83/6583e76176bed676beaff9477bc9bba84e6ce46f0ef8088603131286de3d09c4.jpg" alt="Look at Me, I&#x27;m the DCI wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Look-at-Me%2C-I%27m-the-DCI_MR_iPhone_Wallpaper.jpg?itok=fLOjy6y_)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Look-at-Me%2C-I%27m-the-DCI_MR_iPhone_Wallpaper.jpg)
 

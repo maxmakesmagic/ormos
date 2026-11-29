@@ -50,11 +50,20 @@ Friday, December 18, 2009 - 8:15pm
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_JacetheMindSculptor_2560x1600.jpg?itok=ylirXB1l)](https://i.ormos.uk/3e/03/3e0338e8cea9f9979db33a5cca7cdac11c660beac0307dc92b46017df5c49b2e.jpg)
+<figure>
+  <a href="https://i.ormos.uk/3e/03/3e0338e8cea9f9979db33a5cca7cdac11c660beac0307dc92b46017df5c49b2e.jpg"><img src="https://i.ormos.uk/3e/03/3e0338e8cea9f9979db33a5cca7cdac11c660beac0307dc92b46017df5c49b2e.jpg" alt="Jace, the Mind Sculptor wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_JacetheMindSculptor_1280x960.jpg?itok=hZmddHSN)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_JacetheMindSculptor_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/77/27/77271942b4f28e1a2b5362c90026b3643463c906138f3c9ec70c7b0eca607e4e.jpg"><img src="https://i.ormos.uk/77/27/77271942b4f28e1a2b5362c90026b3643463c906138f3c9ec70c7b0eca607e4e.jpg" alt="Jace, the Mind Sculptor wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_JacetheMindSculptor_320x480.jpg?itok=ZHdSQHD0)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_JacetheMindSculptor_320x480.jpg)
+<figure>
+  <a href="https://i.ormos.uk/f2/00/f2004cefd501c604bb734dfc10d26a296df1102c4a3b681a14d4a2cfe5b47ddf.jpg"><img src="https://i.ormos.uk/f2/00/f2004cefd501c604bb734dfc10d26a296df1102c4a3b681a14d4a2cfe5b47ddf.jpg" alt="Jace, the Mind Sculptor wallpaper, 320 × 480" width="320" height="480"></a>
+  <figcaption>320 × 480</figcaption>
+</figure>
 
 Expansion: 
 

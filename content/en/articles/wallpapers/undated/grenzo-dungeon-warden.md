@@ -56,11 +56,20 @@ Wallpaper Images: 
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Grenzo_VMA_1280x960_Wallpaper_0.jpg?itok=h0G9Isl7)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Grenzo_VMA_1280x960_Wallpaper_0.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Grenzo_VMA_iPhone_Wallpaper.jpg?itok=owXyu65W)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Grenzo_VMA_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/d4/a5/d4a521eec2e1dee92ffcd75512d0453b162ec336e9bdf5f8de728c31727142bb.jpg"><img src="https://i.ormos.uk/d4/a5/d4a521eec2e1dee92ffcd75512d0453b162ec336e9bdf5f8de728c31727142bb.jpg" alt="Grenzo, Dungeon Warden wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Grenzo_VMA_iPad_Wallpaper.jpg?itok=7kx8NXNZ)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Grenzo_VMA_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/3f/ae/3fae2da1ee38da2143d91cf7d82558ae085d522e8814d1d624c387a92d1531d8.jpg"><img src="https://i.ormos.uk/3f/ae/3fae2da1ee38da2143d91cf7d82558ae085d522e8814d1d624c387a92d1531d8.jpg" alt="Grenzo, Dungeon Warden wallpaper, iPad (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>iPad (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Grenzo_VMA_Facebook_Wallpaper.jpg?itok=veK9n6Us)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Grenzo_VMA_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/08/06/0806189e7685174be18136d3883beebbf0ac6ea7d4b2be3eaa37f5d768ec5664.jpg"><img src="https://i.ormos.uk/08/06/0806189e7685174be18136d3883beebbf0ac6ea7d4b2be3eaa37f5d768ec5664.jpg" alt="Grenzo, Dungeon Warden wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

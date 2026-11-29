@@ -58,7 +58,10 @@ Wallpaper Images: 
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/AleshaWhoSmilesatDeath_FRF_1920x1080_Wallpaper.jpg?itok=x1Dv_-yl)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/AleshaWhoSmilesatDeath_FRF_1920x1080_Wallpaper.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/AleshaWhoSmilesatDeath_FRF_1280x960_Wallpaper.jpg?itok=Ls9aiADz)](https://i.ormos.uk/c5/08/c508b1b4d47d4394a11b66de1b8cd863af487ed01a67903c424a0173b5f66e45.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c5/08/c508b1b4d47d4394a11b66de1b8cd863af487ed01a67903c424a0173b5f66e45.jpg"><img src="https://i.ormos.uk/c5/08/c508b1b4d47d4394a11b66de1b8cd863af487ed01a67903c424a0173b5f66e45.jpg" alt="Alesha, Who Smiles at Death wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/AleshaWhoSmilesatDeath_FRF_iPhone_Wallpaper.jpg?itok=LGVBZbr5)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/AleshaWhoSmilesatDeath_FRF_iPhone_Wallpaper.jpg)
 

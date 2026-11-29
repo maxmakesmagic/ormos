@@ -58,11 +58,17 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper2560x1600_KTK_KEY_Chan_0.jpg?itok=7G7nx4hJ)](https://i.ormos.uk/dc/ec/dcec39546b57d5f225c2b587866d6f09a2c5b85444fe137d7f65b67bdfd9466f.jpg)
+<figure>
+  <a href="https://i.ormos.uk/dc/ec/dcec39546b57d5f225c2b587866d6f09a2c5b85444fe137d7f65b67bdfd9466f.jpg"><img src="https://i.ormos.uk/d8/92/d892c8f0ff7edb2b1d292ac7b4b40547d36f5db579fb69acceb84fa977390331.jpg" alt="Khans of Tarkir Key Art wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper1920x1080_KTK_KEY_Chan_0.jpg?itok=Krl0UYaX)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper1920x1080_KTK_KEY_Chan_0.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper1280x960_KTK_KEY_Chan_0.jpg?itok=o8YKXGkZ)](https://i.ormos.uk/8c/fd/8cfd694cdd71c6925d6c1fd258f5e7076b6a4cb66e70e5ade2bf3770dc1e7ffd.jpg)
+<figure>
+  <a href="https://i.ormos.uk/8c/fd/8cfd694cdd71c6925d6c1fd258f5e7076b6a4cb66e70e5ade2bf3770dc1e7ffd.jpg"><img src="https://i.ormos.uk/8c/fd/8cfd694cdd71c6925d6c1fd258f5e7076b6a4cb66e70e5ade2bf3770dc1e7ffd.jpg" alt="Khans of Tarkir Key Art wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WallpaperMobile_KTK_KEY_Chan_0.jpg?itok=56TSe8rJ)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WallpaperMobile_KTK_KEY_Chan_0.jpg)
 

@@ -58,14 +58,29 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/TasigurtheGoldenFang_FRF_2560x1600_Wallpaper.jpg?itok=xo_zFb5F)](https://i.ormos.uk/22/b0/22b0f83b9d237cb6e76555579acfb1efec4b7fa6bd105a95031ac504981e29a2.jpg)
+<figure>
+  <a href="https://i.ormos.uk/22/b0/22b0f83b9d237cb6e76555579acfb1efec4b7fa6bd105a95031ac504981e29a2.jpg"><img src="https://i.ormos.uk/22/b0/22b0f83b9d237cb6e76555579acfb1efec4b7fa6bd105a95031ac504981e29a2.jpg" alt="Tasigur, the Golden Fang wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/TasigurtheGoldenFang_FRF_1920x1080_Wallpaper.jpg?itok=RtZGLUkA)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/TasigurtheGoldenFang_FRF_1920x1080_Wallpaper.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/TasigurtheGoldenFang_FRF_1280x960_Wallpaper.jpg?itok=tCQSMKrI)](https://i.ormos.uk/67/e5/67e5f99a62c921f1916aa9a3dab1e2b63b1eeb98d591587e277a6a7e63456cbf.jpg)
+<figure>
+  <a href="https://i.ormos.uk/67/e5/67e5f99a62c921f1916aa9a3dab1e2b63b1eeb98d591587e277a6a7e63456cbf.jpg"><img src="https://i.ormos.uk/67/e5/67e5f99a62c921f1916aa9a3dab1e2b63b1eeb98d591587e277a6a7e63456cbf.jpg" alt="Tasigur, the Golden Fang wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/TasigurtheGoldenFang_FRF_iPhone_Wallpaper.jpg?itok=5dlksKun)](https://i.ormos.uk/8a/60/8a605f9243de11ae4b1d7b5e45c864b767bb12b6446e9a2af960bc113bf04892.jpg)
+<figure>
+  <a href="https://i.ormos.uk/8a/60/8a605f9243de11ae4b1d7b5e45c864b767bb12b6446e9a2af960bc113bf04892.jpg"><img src="https://i.ormos.uk/8a/60/8a605f9243de11ae4b1d7b5e45c864b767bb12b6446e9a2af960bc113bf04892.jpg" alt="Tasigur, the Golden Fang wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/TasigurtheGoldenFang_FRF_Tablet_Wallpaper.jpg?itok=e34Eh6rt)](https://i.ormos.uk/1c/45/1c45470432ea0099837f3818edf9f0c69d92d0a3e4d83f1cb5ff2df61c35184e.jpg)
+<figure>
+  <a href="https://i.ormos.uk/1c/45/1c45470432ea0099837f3818edf9f0c69d92d0a3e4d83f1cb5ff2df61c35184e.jpg"><img src="https://i.ormos.uk/1c/45/1c45470432ea0099837f3818edf9f0c69d92d0a3e4d83f1cb5ff2df61c35184e.jpg" alt="Tasigur, the Golden Fang wallpaper, Tablet (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>Tablet (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/TasigurtheGoldenFang_FRF_Facebook_Wallpaper.jpg?itok=NmLJEtxx)](https://i.ormos.uk/28/ac/28acbf9733c4fd4f1b4da70dbd3164c23fd749b248e8e199331dee2c617d0079.jpg)
+<figure>
+  <a href="https://i.ormos.uk/28/ac/28acbf9733c4fd4f1b4da70dbd3164c23fd749b248e8e199331dee2c617d0079.jpg"><img src="https://i.ormos.uk/28/ac/28acbf9733c4fd4f1b4da70dbd3164c23fd749b248e8e199331dee2c617d0079.jpg" alt="Tasigur, the Golden Fang wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>

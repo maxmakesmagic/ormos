@@ -58,7 +58,10 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Chandra-Flamecaller_OGW_2560x1600_Wallpaper.jpg?itok=xxhdM4xx)](https://i.ormos.uk/b8/a2/b8a2f72c575505c0d987c37f0012d86ed1641a8acbb59ee2466b86e119a439be.jpg)
+<figure>
+  <a href="https://i.ormos.uk/b8/a2/b8a2f72c575505c0d987c37f0012d86ed1641a8acbb59ee2466b86e119a439be.jpg"><img src="https://i.ormos.uk/b8/a2/b8a2f72c575505c0d987c37f0012d86ed1641a8acbb59ee2466b86e119a439be.jpg" alt="Chandra, Flamecaller wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Chandra-Flamecaller_OGW_1920x1080_Wallpaper.jpg?itok=wvoAeQ3J)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Chandra-Flamecaller_OGW_1920x1080_Wallpaper.jpg)
 

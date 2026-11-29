@@ -58,11 +58,20 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_nphfatpack_2560x1600.jpg?itok=ljtDDuSt)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_nphfatpack_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/5f/57/5f57228c01d128effaa7e08ab78427086c9b2624a9b0dbe6a557b0439c9610dd.jpg"><img src="https://i.ormos.uk/5f/57/5f57228c01d128effaa7e08ab78427086c9b2624a9b0dbe6a557b0439c9610dd.jpg" alt="New Phyrexia Fat Pack wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_nphfatpack_1280x960.jpg?itok=AT3AGQCI)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_nphfatpack_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/08/8b/088ba5e40371e508c2cad1a25209c192717ee531b518595bd87a151726ec944b.jpg"><img src="https://i.ormos.uk/08/8b/088ba5e40371e508c2cad1a25209c192717ee531b518595bd87a151726ec944b.jpg" alt="New Phyrexia Fat Pack wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_nphfatpack_640x960.jpg?itok=V-oBXYpG)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_nphfatpack_640x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/d1/ba/d1ba29c6ff8996275efc1189144024a249d0181afe5b66e47704b3696665280a.jpg"><img src="https://i.ormos.uk/d1/ba/d1ba29c6ff8996275efc1189144024a249d0181afe5b66e47704b3696665280a.jpg" alt="New Phyrexia Fat Pack wallpaper, 640 × 960" width="320" height="480"></a>
+  <figcaption>640 × 960</figcaption>
+</figure>
 
 Expansion: 
 

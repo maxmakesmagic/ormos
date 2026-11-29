@@ -50,11 +50,20 @@ Friday, September 17, 2010 (All day)
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_ancienthellkite_2560x1600.jpg?itok=tam-Hmh_)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_ancienthellkite_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/91/1f/911f0f848d21e8edd4f887570c76c5b98b522330312bfcb4c799eb0026ae2c4f.jpg"><img src="https://i.ormos.uk/91/1f/911f0f848d21e8edd4f887570c76c5b98b522330312bfcb4c799eb0026ae2c4f.jpg" alt="Ancient Hellkite wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_ancienthellkite_1280x960.jpg?itok=gwDq6lYf)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_ancienthellkite_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/b3/7c/b37c1d4ba8af5055271a5ce096b97f17d17772bf9d0e2244cffae37cd3da0b73.jpg"><img src="https://i.ormos.uk/b3/7c/b37c1d4ba8af5055271a5ce096b97f17d17772bf9d0e2244cffae37cd3da0b73.jpg" alt="Ancient Hellkite wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_ancienthellkite_320x480.jpg?itok=44m4Ghdk)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_ancienthellkite_320x480.jpg)
+<figure>
+  <a href="https://i.ormos.uk/54/3c/543c95f70bbd7ebe0402418678d464b44da1f70c4bd06cbadf641c594b2b300e.jpg"><img src="https://i.ormos.uk/54/3c/543c95f70bbd7ebe0402418678d464b44da1f70c4bd06cbadf641c594b2b300e.jpg" alt="Ancient Hellkite wallpaper, 320 × 480" width="320" height="480"></a>
+  <figcaption>320 × 480</figcaption>
+</figure>
 
 Expansion: 
 

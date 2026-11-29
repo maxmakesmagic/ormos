@@ -62,7 +62,10 @@ Wallpaper Images: 
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/NissaVastwoodSeer_ORI_1920x1080_Wallpaper.jpg?itok=SqKXxaR3)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/NissaVastwoodSeer_ORI_1920x1080_Wallpaper.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/NissaVastwoodSeer_ORI_1280x960_Wallpaper.jpg?itok=ejndoPQn)](https://i.ormos.uk/75/27/7527643ce117f718e4b4d5dad3b9c3c11785a2ffda41cf6e54682d5b3753ec3f.jpg)
+<figure>
+  <a href="https://i.ormos.uk/75/27/7527643ce117f718e4b4d5dad3b9c3c11785a2ffda41cf6e54682d5b3753ec3f.jpg"><img src="https://i.ormos.uk/75/27/7527643ce117f718e4b4d5dad3b9c3c11785a2ffda41cf6e54682d5b3753ec3f.jpg" alt="Nissa, Vastwood Seer wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/NissaVastwoodSeer_ORi_iPhone_Wallpaper.jpg?itok=jPCDw2BW)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/NissaVastwoodSeer_ORi_iPhone_Wallpaper.jpg)
 

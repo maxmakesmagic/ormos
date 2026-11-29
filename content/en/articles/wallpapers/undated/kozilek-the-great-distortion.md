@@ -58,7 +58,10 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Kozilek-the-Great-Distortion_OGW_2560x1600_Wallpaper.jpg?itok=0J1VspEk)](https://i.ormos.uk/d6/06/d60649395466e57e0d65999e5e50eba95fde2b01a02ca19e9f12afc16bd72b4e.jpg)
+<figure>
+  <a href="https://i.ormos.uk/d6/06/d60649395466e57e0d65999e5e50eba95fde2b01a02ca19e9f12afc16bd72b4e.jpg"><img src="https://i.ormos.uk/d6/06/d60649395466e57e0d65999e5e50eba95fde2b01a02ca19e9f12afc16bd72b4e.jpg" alt="Kozilek, the Great Distortion wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Kozilek-the-Great-Distortion_OGW_1920x1080_Wallpaper.jpg?itok=Bs9VqIRF)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Kozilek-the-Great-Distortion_OGW_1920x1080_Wallpaper.jpg)
 

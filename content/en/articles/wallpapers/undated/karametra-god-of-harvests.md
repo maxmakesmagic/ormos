@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Karametra%2C-God-of-Harvests_BNG_2560x1600_Wallpaper.jpg?itok=rFxSokgI)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Karametra%2C-God-of-Harvests_BNG_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/78/da/78dad227a89143580cadc91f942aa12dbac6f3e354afdfb9f2cbfbba78634321.jpg"><img src="https://i.ormos.uk/2d/54/2d54d072e723b2a7da8d4405baacce424e9c6d88c4c7092d68393aa1e2e8a66d.jpg" alt="Karametra, God of Harvests wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Karametra%2C-God-of-Harvests_BNG_1920x1080_WallpaperT.jpg?itok=5zLSvY6q)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Karametra%2C-God-of-Harvests_BNG_1920x1080_WallpaperT.jpg)
+<figure>
+  <a href="https://i.ormos.uk/1a/c1/1ac14ec028a7645a38cafba3300eec5c086e59ea9a81141846755d8771e111bf.jpg"><img src="https://i.ormos.uk/1a/c1/1ac14ec028a7645a38cafba3300eec5c086e59ea9a81141846755d8771e111bf.jpg" alt="Karametra, God of Harvests wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Karametra%2C-God-of-Harvests_BNG_1280x960_Wallpaper.jpg?itok=s2efE5rQ)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Karametra%2C-God-of-Harvests_BNG_1280x960_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/56/72/56724da163dd24f1b1a2c73845230a2ceb3a547fb21fe96956d50b12dcc55790.jpg"><img src="https://i.ormos.uk/56/72/56724da163dd24f1b1a2c73845230a2ceb3a547fb21fe96956d50b12dcc55790.jpg" alt="Karametra, God of Harvests wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Karametra%2C-God-of-Harvests_BNG_iPhone_Wallpaper.jpg?itok=zYnvx2WL)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Karametra%2C-God-of-Harvests_BNG_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/34/57/345713087c6b06f257aafced0a18fc8795ea5d0384afda6db93383a0682cd0da.jpg"><img src="https://i.ormos.uk/34/57/345713087c6b06f257aafced0a18fc8795ea5d0384afda6db93383a0682cd0da.jpg" alt="Karametra, God of Harvests wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Karametra%2C-God-of-Harvests-_BNG_iPad_Wallpaper.jpg?itok=jqSDgQik)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Karametra%2C-God-of-Harvests-_BNG_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/97/71/97713f60ee2f2797ae00fa03a8def2e3021175349fe8e8c93374057e6bf6859c.jpg"><img src="https://i.ormos.uk/97/71/97713f60ee2f2797ae00fa03a8def2e3021175349fe8e8c93374057e6bf6859c.jpg" alt="Karametra, God of Harvests wallpaper, iPad (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>iPad (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Karametra%2C-God-of-Harvests-_BNG_Facebook_Wallpaper.jpg?itok=LqruLIkh)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Karametra%2C-God-of-Harvests-_BNG_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/0b/7b/0b7b99f5e11e124f2951dd96574c9ad7d5cc9491829fd5f5695d5658a8fe7da8.jpg"><img src="https://i.ormos.uk/0b/7b/0b7b99f5e11e124f2951dd96574c9ad7d5cc9491829fd5f5695d5658a8fe7da8.jpg" alt="Karametra, God of Harvests wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

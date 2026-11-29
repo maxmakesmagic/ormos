@@ -58,7 +58,10 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ChandraFireofKaladesh_ORI_2560x1600_Wallpaper_0.jpg?itok=IU93VoVl)](https://i.ormos.uk/75/7b/757b5530f1038d04ddfc7775cfbe0f1d33e9b2277a8500507a50427fec84a4c0.jpg)
+<figure>
+  <a href="https://i.ormos.uk/75/7b/757b5530f1038d04ddfc7775cfbe0f1d33e9b2277a8500507a50427fec84a4c0.jpg"><img src="https://i.ormos.uk/75/7b/757b5530f1038d04ddfc7775cfbe0f1d33e9b2277a8500507a50427fec84a4c0.jpg" alt="Chandra, Fire of Kaladesh wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ChandraFireofKaladesh_ORI_1920x1080_Wallpaper_0.jpg?itok=mOUdSaL9)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/ChandraFireofKaladesh_ORI_1920x1080_Wallpaper_0.jpg)
 

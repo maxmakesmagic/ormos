@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Library_of_Alexandria_MTGOweek_2560x1600_Wallpaper.jpg?itok=jSsnP-nV)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Library_of_Alexandria_MTGOweek_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/a1/ae/a1ae6bfbdff25fa8f478d3e86b93398c5e563b172bbb7fb6ff7819182c978aa9.jpg"><img src="https://i.ormos.uk/a1/ae/a1ae6bfbdff25fa8f478d3e86b93398c5e563b172bbb7fb6ff7819182c978aa9.jpg" alt="Library of Alexandria wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Library_of_Alexandria_MTGOweek_1920x1080_Wallpaper.jpg?itok=93iix3lY)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Library_of_Alexandria_MTGOweek_1920x1080_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/42/d8/42d835e28c86e594bc9620fdcdba79e24b39c0e809b9ac3c6f08ca3a7fef85f4.jpg"><img src="https://i.ormos.uk/42/d8/42d835e28c86e594bc9620fdcdba79e24b39c0e809b9ac3c6f08ca3a7fef85f4.jpg" alt="Library of Alexandria wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Library_of_Alexandria_MTGOweek_1280x960_WallpaperTemplate.jpg?itok=O1IkK0Ji)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Library_of_Alexandria_MTGOweek_1280x960_WallpaperTemplate.jpg)
+<figure>
+  <a href="https://i.ormos.uk/fa/44/fa44f00c7a96e9511a4b3c42e17c51addafb064c55bbd82d923c69da8df72f39.jpg"><img src="https://i.ormos.uk/fa/44/fa44f00c7a96e9511a4b3c42e17c51addafb064c55bbd82d923c69da8df72f39.jpg" alt="Library of Alexandria wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Library_of_Alexandria_MTGOweek_iPhone_Wallpaper.jpg?itok=bkZyD0SW)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Library_of_Alexandria_MTGOweek_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/a2/fc/a2fc51854bf426040c2b75022ff75051cf196d4ba8517bc8fccbd6d1c418b6eb.jpg"><img src="https://i.ormos.uk/a2/fc/a2fc51854bf426040c2b75022ff75051cf196d4ba8517bc8fccbd6d1c418b6eb.jpg" alt="Library of Alexandria wallpaper, iPhone (640 × 960)" width="320" height="480"></a>
+  <figcaption>iPhone (640 × 960)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Library_of_Alexandria_MTGOweek_iPad_Wallpaper.jpg?itok=_s6A9hYb)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Library_of_Alexandria_MTGOweek_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/f3/97/f3978828535584468817ca6467ad7cfb337f42a0ef5a56eee82bddf16052b9f6.jpg"><img src="https://i.ormos.uk/f3/97/f3978828535584468817ca6467ad7cfb337f42a0ef5a56eee82bddf16052b9f6.jpg" alt="Library of Alexandria wallpaper, iPad (2048 × 2048)" width="480" height="480"></a>
+  <figcaption>iPad (2048 × 2048)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Library_of_Alexandria_MTGOweek_Facebook_Wallpaper.jpg?itok=iEM-b2y1)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Library_of_Alexandria_MTGOweek_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/b8/6a/b86a291f34f72a943a044158aaece7b333b6fc7ca0a7180d2afda911769c6ee9.jpg"><img src="https://i.ormos.uk/b8/6a/b86a291f34f72a943a044158aaece7b333b6fc7ca0a7180d2afda911769c6ee9.jpg" alt="Library of Alexandria wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

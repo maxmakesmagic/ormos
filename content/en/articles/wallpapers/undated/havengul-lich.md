@@ -58,17 +58,35 @@ Wallpaper
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/HavengulLich_DKA_2560x1600_Wallpaper.jpg?itok=90obM2id)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/HavengulLich_DKA_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/79/19/7919582ac8c80529686b46400b403c47fc9cc0fd066e8a233c1f067c269538dc.jpg"><img src="https://i.ormos.uk/79/19/7919582ac8c80529686b46400b403c47fc9cc0fd066e8a233c1f067c269538dc.jpg" alt="Havengul Lich wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/HavengulLich_DKA_1920x1080_Wallpaper.jpg?itok=EwQc_weY)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/HavengulLich_DKA_1920x1080_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/15/ac/15acdbd36bbc608470e1d42f436733aae4434ab48db9582c0d862dc9bb8cad28.jpg"><img src="https://i.ormos.uk/15/ac/15acdbd36bbc608470e1d42f436733aae4434ab48db9582c0d862dc9bb8cad28.jpg" alt="Havengul Lich wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/HavengulLich_DKA_1280x960_Wallpaper.jpg?itok=hpSumFER)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/HavengulLich_DKA_1280x960_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/1d/d4/1dd42d679d724feb98eaf8f02da63915845425f942d466f96cb366976acb97ba.jpg"><img src="https://i.ormos.uk/1d/d4/1dd42d679d724feb98eaf8f02da63915845425f942d466f96cb366976acb97ba.jpg" alt="Havengul Lich wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/HavengulLich_DKA_iPhone_Wallpaper.jpg?itok=ZlkxZpJ4)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/HavengulLich_DKA_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c8/4d/c84d6670a3e68b4cc345543444892c602c6ac768c19f6ff0a52db9f8efaf2b54.jpg"><img src="https://i.ormos.uk/c8/4d/c84d6670a3e68b4cc345543444892c602c6ac768c19f6ff0a52db9f8efaf2b54.jpg" alt="Havengul Lich wallpaper, iPhone (640 × 960)" width="320" height="480"></a>
+  <figcaption>iPhone (640 × 960)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/HavengulLich_DKA_iPad_Wallpaper.jpg?itok=95MRK2xU)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/HavengulLich_DKA_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/92/7b/927bb716e52455ecea222ffe39b60516792cbef058c17d8ea584b035bdf10fc8.jpg"><img src="https://i.ormos.uk/92/7b/927bb716e52455ecea222ffe39b60516792cbef058c17d8ea584b035bdf10fc8.jpg" alt="Havengul Lich wallpaper, iPad (1024 × 1024)" width="480" height="480"></a>
+  <figcaption>iPad (1024 × 1024)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/HavengulLich_DKA_Facebook_Wallpaper.jpg?itok=PwpTdhmF)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/HavengulLich_DKA_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/06/7f/067f2376dee9f8ccf181d51fe4c861f5db3d4459dec3945fa504e0725794c5ae.jpg"><img src="https://i.ormos.uk/06/7f/067f2376dee9f8ccf181d51fe4c861f5db3d4459dec3945fa504e0725794c5ae.jpg" alt="Havengul Lich wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

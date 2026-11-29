@@ -58,11 +58,17 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper2560x1600_KTK_PW2_Sheppard.jpg?itok=U7XWP7E-)](https://i.ormos.uk/c5/9d/c59dac7d261afac9bc4cd8989d95e634aa5b12f6f0397fb397a3317d1c7974dd.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c5/9d/c59dac7d261afac9bc4cd8989d95e634aa5b12f6f0397fb397a3317d1c7974dd.jpg"><img src="https://i.ormos.uk/a5/98/a59861c115066b966da3acfd953e144826399f54f3b25dd614877dfaa6190b36.jpg" alt="Sorin, Solemn Visitor wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper1920x1080_KTK_PW2_Sheppard.jpg?itok=dBTLXtKN)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper1920x1080_KTK_PW2_Sheppard.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper1280x960_KTK_PW2_Sheppard.jpg?itok=lP9pBFpS)](https://i.ormos.uk/24/e9/24e99b537b7eb620eb87248e9c41611663a0e2cb3e7f80a3c56b22401cdda514.jpg)
+<figure>
+  <a href="https://i.ormos.uk/24/e9/24e99b537b7eb620eb87248e9c41611663a0e2cb3e7f80a3c56b22401cdda514.jpg"><img src="https://i.ormos.uk/24/e9/24e99b537b7eb620eb87248e9c41611663a0e2cb3e7f80a3c56b22401cdda514.jpg" alt="Sorin, Solemn Visitor wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WallpaperMobile_KTK_PW2_Sheppard.jpg?itok=bhTNdSQO)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WallpaperMobile_KTK_PW2_Sheppard.jpg)
 

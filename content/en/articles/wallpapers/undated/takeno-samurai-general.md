@@ -50,7 +50,10 @@ Friday, August 27, 2004 - 6:45pm
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_TakenoMasterSamurai_1280x960.jpg?itok=0j43muuP)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_TakenoMasterSamurai_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/fe/5c/fe5c70a769139cca0c8a3400f7a314efa438ea9ad9e61bde3d42976dae1c5b5b.jpg"><img src="https://i.ormos.uk/fe/5c/fe5c70a769139cca0c8a3400f7a314efa438ea9ad9e61bde3d42976dae1c5b5b.jpg" alt="Takeno, Samurai General wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 Expansion: 
 

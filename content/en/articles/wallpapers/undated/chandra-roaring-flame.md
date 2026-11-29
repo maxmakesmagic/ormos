@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ChandraRoaringFlame_ORI_2560x1600_Wallpaper.jpg?itok=jPnJFANe)](https://i.ormos.uk/21/ad/21ada3441113fbcad07fdc4e3de392702c8830fd74a6564529b6646713091691.jpg)
+<figure>
+  <a href="https://i.ormos.uk/21/ad/21ada3441113fbcad07fdc4e3de392702c8830fd74a6564529b6646713091691.jpg"><img src="https://i.ormos.uk/21/ad/21ada3441113fbcad07fdc4e3de392702c8830fd74a6564529b6646713091691.jpg" alt="Chandra, Roaring Flame wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ChandraRoaringFlame_ORI_1920x1080_Wallpaper.jpg?itok=xr8o-BFP)](https://i.ormos.uk/7b/13/7b13570274ca9ddc71b390222601c702e182c56c0e2303c8d596253ef57147ce.jpg)
+<figure>
+  <a href="https://i.ormos.uk/7b/13/7b13570274ca9ddc71b390222601c702e182c56c0e2303c8d596253ef57147ce.jpg"><img src="https://i.ormos.uk/7b/13/7b13570274ca9ddc71b390222601c702e182c56c0e2303c8d596253ef57147ce.jpg" alt="Chandra, Roaring Flame wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ChandraRoaringFlame_ORI_1280x960_Wallpaper.jpg?itok=NB9uyTfg)](https://i.ormos.uk/67/67/6767195f35ac337c77faa8dac48651e90a5c60eec44dec33db2d5070e778358d.jpg)
+<figure>
+  <a href="https://i.ormos.uk/67/67/6767195f35ac337c77faa8dac48651e90a5c60eec44dec33db2d5070e778358d.jpg"><img src="https://i.ormos.uk/67/67/6767195f35ac337c77faa8dac48651e90a5c60eec44dec33db2d5070e778358d.jpg" alt="Chandra, Roaring Flame wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ChandraRoaringFlame_ORi_iPhone_Wallpaper.jpg?itok=EbX_mN5N)](https://i.ormos.uk/26/e3/26e35c77c32bb89bd4b9ed8d5d2c4a8d30c1279729ee37c3351da72835985ebe.jpg)
+<figure>
+  <a href="https://i.ormos.uk/26/e3/26e35c77c32bb89bd4b9ed8d5d2c4a8d30c1279729ee37c3351da72835985ebe.jpg"><img src="https://i.ormos.uk/26/e3/26e35c77c32bb89bd4b9ed8d5d2c4a8d30c1279729ee37c3351da72835985ebe.jpg" alt="Chandra, Roaring Flame wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ChandraRoaringFlame_ORI_Tablet_Wallpaper.jpg?itok=PICcLNiS)](https://i.ormos.uk/35/bd/35bdc902181ec86bdeeb78ef6803e381d35e9641ecd1024f4e4936adc8ab5c1b.jpg)
+<figure>
+  <a href="https://i.ormos.uk/35/bd/35bdc902181ec86bdeeb78ef6803e381d35e9641ecd1024f4e4936adc8ab5c1b.jpg"><img src="https://i.ormos.uk/35/bd/35bdc902181ec86bdeeb78ef6803e381d35e9641ecd1024f4e4936adc8ab5c1b.jpg" alt="Chandra, Roaring Flame wallpaper, Tablet (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>Tablet (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ChandraRoaringFlame_ORI_Facebook_Wallpaper.jpg?itok=gqyncBX1)](https://i.ormos.uk/fb/65/fb652f8ea32a691cc036e18b0d814eebee356a13c13e0ffd26a8c2cf4d4c84a6.jpg)
+<figure>
+  <a href="https://i.ormos.uk/fb/65/fb652f8ea32a691cc036e18b0d814eebee356a13c13e0ffd26a8c2cf4d4c84a6.jpg"><img src="https://i.ormos.uk/fb/65/fb652f8ea32a691cc036e18b0d814eebee356a13c13e0ffd26a8c2cf4d4c84a6.jpg" alt="Chandra, Roaring Flame wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

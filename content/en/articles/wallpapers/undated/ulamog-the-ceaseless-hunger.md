@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Ulamog-the-Ceaseless-Hunger_BFZ_2560x1600_Wallpaper.jpg?itok=iUVQncgE)](https://i.ormos.uk/47/50/47509fb68d5b74e07f0ec3db7e9c4e587e38ded5ee0943b159feb5503a54a90b.jpg)
+<figure>
+  <a href="https://i.ormos.uk/47/50/47509fb68d5b74e07f0ec3db7e9c4e587e38ded5ee0943b159feb5503a54a90b.jpg"><img src="https://i.ormos.uk/47/50/47509fb68d5b74e07f0ec3db7e9c4e587e38ded5ee0943b159feb5503a54a90b.jpg" alt="Ulamog, the Ceaseless Hunger wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Ulamog-the-Ceaseless-Hunger_BFZ_1920x1080_Wallpaper.jpg?itok=wQ0o6wHc)](https://i.ormos.uk/11/8d/118debb9f00a9e18a18a98bddf04b8655063f8d8876cedd765c734b75ceafafc.jpg)
+<figure>
+  <a href="https://i.ormos.uk/11/8d/118debb9f00a9e18a18a98bddf04b8655063f8d8876cedd765c734b75ceafafc.jpg"><img src="https://i.ormos.uk/11/8d/118debb9f00a9e18a18a98bddf04b8655063f8d8876cedd765c734b75ceafafc.jpg" alt="Ulamog, the Ceaseless Hunger wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Ulamog-the-Ceaseless-Hunger_BFZ_1280x960_Wallpaper.jpg?itok=Xt4gk6lL)](https://i.ormos.uk/77/b4/77b4cdc020434c9b67f11ecebaf32022fb26fb673baa988f74651dd2e87be64a.jpg)
+<figure>
+  <a href="https://i.ormos.uk/77/b4/77b4cdc020434c9b67f11ecebaf32022fb26fb673baa988f74651dd2e87be64a.jpg"><img src="https://i.ormos.uk/77/b4/77b4cdc020434c9b67f11ecebaf32022fb26fb673baa988f74651dd2e87be64a.jpg" alt="Ulamog, the Ceaseless Hunger wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Ulamog-the-Ceaseless-Hunger_BFZ_iPhone_Wallpaper.jpg?itok=qV9c-QO0)](https://i.ormos.uk/ae/f4/aef4cb97d3d4ec75bfc2acc3cd7a99642d4f521c47a28e8543ca7aa751c9393d.jpg)
+<figure>
+  <a href="https://i.ormos.uk/ae/f4/aef4cb97d3d4ec75bfc2acc3cd7a99642d4f521c47a28e8543ca7aa751c9393d.jpg"><img src="https://i.ormos.uk/ae/f4/aef4cb97d3d4ec75bfc2acc3cd7a99642d4f521c47a28e8543ca7aa751c9393d.jpg" alt="Ulamog, the Ceaseless Hunger wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Ulamog-the-Ceaseless-Hunger_BFZ_Tablet_Wallpaper.jpg?itok=qAambVw0)](https://i.ormos.uk/13/3c/133c8a9607d89de7ad83b67419cf7438e9a96679bca08972c6a8463ba5766b7d.jpg)
+<figure>
+  <a href="https://i.ormos.uk/13/3c/133c8a9607d89de7ad83b67419cf7438e9a96679bca08972c6a8463ba5766b7d.jpg"><img src="https://i.ormos.uk/13/3c/133c8a9607d89de7ad83b67419cf7438e9a96679bca08972c6a8463ba5766b7d.jpg" alt="Ulamog, the Ceaseless Hunger wallpaper, Tablet (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>Tablet (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Ulamog-the-Ceaseless-Hunger_BFZ_Facebook_Wallpaper.jpg?itok=cSszZ92k)](https://i.ormos.uk/62/5d/625dfb74bdd5a84c21645011e14632e0677d69a70c780987ceed1a4348bce4d0.jpg)
+<figure>
+  <a href="https://i.ormos.uk/62/5d/625dfb74bdd5a84c21645011e14632e0677d69a70c780987ceed1a4348bce4d0.jpg"><img src="https://i.ormos.uk/62/5d/625dfb74bdd5a84c21645011e14632e0677d69a70c780987ceed1a4348bce4d0.jpg" alt="Ulamog, the Ceaseless Hunger wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

@@ -58,11 +58,17 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/CruxofFate_FRF_2560x1600_Wallpaper.jpg?itok=t-k89oo_)](https://i.ormos.uk/c6/76/c67644e4e11c48366915f1d01a03a93b4bdd66010f5045b6f59cefe0b976072c.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c6/76/c67644e4e11c48366915f1d01a03a93b4bdd66010f5045b6f59cefe0b976072c.jpg"><img src="https://i.ormos.uk/c6/76/c67644e4e11c48366915f1d01a03a93b4bdd66010f5045b6f59cefe0b976072c.jpg" alt="Crux of Fate wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/CruxofFate_FRF_1920x1080_Wallpaper.jpg?itok=VnMDmdZb)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/CruxofFate_FRF_1920x1080_Wallpaper.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/CruxofFate_FRF_1280x960_Wallpaper.jpg?itok=ULrBbRkD)](https://i.ormos.uk/89/89/89899115108436e645c671dc54c577d358c91173289143d1a69f3b5c36f9fa76.jpg)
+<figure>
+  <a href="https://i.ormos.uk/89/89/89899115108436e645c671dc54c577d358c91173289143d1a69f3b5c36f9fa76.jpg"><img src="https://i.ormos.uk/89/89/89899115108436e645c671dc54c577d358c91173289143d1a69f3b5c36f9fa76.jpg" alt="Crux of Fate wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/CruxofFate_FRF_iPhone_Wallpaper.jpg?itok=q3lRrdjE)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/CruxofFate_FRF_iPhone_Wallpaper.jpg)
 

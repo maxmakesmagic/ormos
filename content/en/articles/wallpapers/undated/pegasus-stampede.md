@@ -50,7 +50,10 @@ Friday, December 3, 2004 - 10:45pm
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_PegasusStampede_1280x960.jpg?itok=ga6Q84wJ)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_PegasusStampede_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/f6/8a/f68ad81cf61111180eb9f4a2c8e7a22639b4f694381627ba0728025ab36f1efc.jpg"><img src="https://i.ormos.uk/f6/8a/f68ad81cf61111180eb9f4a2c8e7a22639b4f694381627ba0728025ab36f1efc.jpg" alt="Pegasus Stampede wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 Expansion: 
 

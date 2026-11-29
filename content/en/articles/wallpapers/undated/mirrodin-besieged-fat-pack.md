@@ -58,11 +58,20 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_mbsfatpack_2560x1600.jpg?itok=zBKRcnvo)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_mbsfatpack_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/fb/16/fb163860408581187d47e1646409a8a873df22bf4528f456795496cb1ae5684f.jpg"><img src="https://i.ormos.uk/fb/16/fb163860408581187d47e1646409a8a873df22bf4528f456795496cb1ae5684f.jpg" alt="Mirrodin Besieged Fat Pack wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_mbsfatpack_1280x960.jpg?itok=EIE4hgSB)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_mbsfatpack_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/e5/24/e52442494c259be790184d349500ac2985eba629d80d3250d3d5410178e3b1f3.jpg"><img src="https://i.ormos.uk/e5/24/e52442494c259be790184d349500ac2985eba629d80d3250d3d5410178e3b1f3.jpg" alt="Mirrodin Besieged Fat Pack wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_mbsfatpack_320x480.jpg?itok=4LAawXmw)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_mbsfatpack_320x480.jpg)
+<figure>
+  <a href="https://i.ormos.uk/85/78/8578ffb19610bbbd67d36ee94e6f62dc82a3bc74285755b08739a0eae5d000c8.jpg"><img src="https://i.ormos.uk/85/78/8578ffb19610bbbd67d36ee94e6f62dc82a3bc74285755b08739a0eae5d000c8.jpg" alt="Mirrodin Besieged Fat Pack wallpaper, 320 × 480" width="320" height="480"></a>
+  <figcaption>320 × 480</figcaption>
+</figure>
 
 Expansion: 
 

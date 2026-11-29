@@ -54,7 +54,10 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Nissa-Voice-of-Zendikar_OGW_2560x1600_Wallpaper.jpg?itok=_7RHg2OF)](https://i.ormos.uk/a1/68/a168c234f47438c51768bd629fe48a9565ed07d23f3958d28d1025ff4598afd8.jpg)
+<figure>
+  <a href="https://i.ormos.uk/a1/68/a168c234f47438c51768bd629fe48a9565ed07d23f3958d28d1025ff4598afd8.jpg"><img src="https://i.ormos.uk/a1/68/a168c234f47438c51768bd629fe48a9565ed07d23f3958d28d1025ff4598afd8.jpg" alt="Nissa, Voice of Zendikar wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Nissa-Voice-of-Zendikar_OGW_1920x1080_Wallpaper.jpg?itok=lIh9Agpu)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Nissa-Voice-of-Zendikar_OGW_1920x1080_Wallpaper.jpg)
 

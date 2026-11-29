@@ -50,7 +50,10 @@ Friday, December 12, 2008 - 12:30am
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_nkxg0fw4_1280X960.jpg?itok=QZ4nrOP3)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_nkxg0fw4_1280X960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/b0/ad/b0ad4dc7bc9e7fc2bd8c05b3f7169e9fc4ccddd69e46c350ee0f6fdec23bc995.jpg"><img src="https://i.ormos.uk/b0/ad/b0ad4dc7bc9e7fc2bd8c05b3f7169e9fc4ccddd69e46c350ee0f6fdec23bc995.jpg" alt="Conflux Fat Pack Mural wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 Expansion: 
 

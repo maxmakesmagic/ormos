@@ -58,7 +58,10 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Linvala-the-Preserver_OGW_2560x1600_Wallpaper.jpg?itok=WO8FO29h)](https://i.ormos.uk/c9/de/c9de5088e76bd3ccdfa875c8938a014d7e666e0ffd6ffbfc55955ef868704563.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c9/de/c9de5088e76bd3ccdfa875c8938a014d7e666e0ffd6ffbfc55955ef868704563.jpg"><img src="https://i.ormos.uk/c9/de/c9de5088e76bd3ccdfa875c8938a014d7e666e0ffd6ffbfc55955ef868704563.jpg" alt="Linvala, the Preserver wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Linvala-the-Preserver_OGW_1920x1080_Wallpaper.jpg?itok=5B5Dutsi)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Linvala-the-Preserver_OGW_1920x1080_Wallpaper.jpg)
 

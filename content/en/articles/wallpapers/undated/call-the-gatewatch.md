@@ -54,7 +54,10 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Call-the-Gatewatch_OGW_2560x1600_Wallpaper.jpg?itok=30Ofd2VF)](https://i.ormos.uk/66/51/66512ea786952da49687c474af976e14cadb73a09e43349d70f07c8eaad271cd.jpg)
+<figure>
+  <a href="https://i.ormos.uk/66/51/66512ea786952da49687c474af976e14cadb73a09e43349d70f07c8eaad271cd.jpg"><img src="https://i.ormos.uk/66/51/66512ea786952da49687c474af976e14cadb73a09e43349d70f07c8eaad271cd.jpg" alt="Call the Gatewatch wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Call-the-Gatewatch_OGW_1920x1080_Wallpaper.jpg?itok=-CZ6frlB)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Call-the-Gatewatch_OGW_1920x1080_Wallpaper.jpg)
 

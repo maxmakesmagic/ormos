@@ -58,19 +58,40 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_2560x1600.jpg?itok=4V6qXrn3)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/b8/b0/b8b005d00473acbcb0dfdcabd135e2297ec75ab1eb0a44645efc067fea929a9d.jpg"><img src="https://i.ormos.uk/94/22/942267a8231044a92f92ef8a081e7c87832c797f2a5412df556478230ad3ea55.jpg" alt="Nykthos, Shrine to Nyx wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_1920x1080.jpg?itok=AO3ouyOC)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_1920x1080.jpg)
+<figure>
+  <a href="https://i.ormos.uk/e7/7d/e77dfe2ad635c7e406b8631b7e5cee77c917a02e212ee44b67959e4552023481.jpg"><img src="https://i.ormos.uk/e7/7d/e77dfe2ad635c7e406b8631b7e5cee77c917a02e212ee44b67959e4552023481.jpg" alt="Nykthos, Shrine to Nyx wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_1280x960.jpg?itok=mTwB2akh)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/8e/ae/8eae875487a9b821a0dc3bb016415bb723012245666d920c02f2fdac3434c186.jpg"><img src="https://i.ormos.uk/8e/ae/8eae875487a9b821a0dc3bb016415bb723012245666d920c02f2fdac3434c186.jpg" alt="Nykthos, Shrine to Nyx wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_iPhone.jpg?itok=oZRrpR5u)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_iPhone.jpg)
+<figure>
+  <a href="https://i.ormos.uk/76/85/768588fa7f8146a195fb3e0d6dce16a0e5f83ac3c237a328ba53f362a070fc4b.jpg"><img src="https://i.ormos.uk/76/85/768588fa7f8146a195fb3e0d6dce16a0e5f83ac3c237a328ba53f362a070fc4b.jpg" alt="Nykthos, Shrine to Nyx wallpaper, iPhone (640 × 960)" width="320" height="480"></a>
+  <figcaption>iPhone (640 × 960)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_iPad.jpg?itok=UZDd3hw3)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_iPad.jpg)
+<figure>
+  <a href="https://i.ormos.uk/eb/a7/eba7fc747805a58e8f2dfac6a45deb303617721599ee558df44392bcdb2f7b7b.jpg"><img src="https://i.ormos.uk/eb/a7/eba7fc747805a58e8f2dfac6a45deb303617721599ee558df44392bcdb2f7b7b.jpg" alt="Nykthos, Shrine to Nyx wallpaper, iPad (2048 × 2048)" width="480" height="480"></a>
+  <figcaption>iPad (2048 × 2048)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_Facebook.jpg?itok=avdmWNZ5)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_Facebook.jpg)
+<figure>
+  <a href="https://i.ormos.uk/90/d4/90d461781ad09cb34d7fe3007c5e75ce62a9161b1bfc1e2f45716555cf34ed08.jpg"><img src="https://i.ormos.uk/90/d4/90d461781ad09cb34d7fe3007c5e75ce62a9161b1bfc1e2f45716555cf34ed08.jpg" alt="Nykthos, Shrine to Nyx wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_TwitterHeader.jpg?itok=9Vgdg99s)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Wallpaper_Nykthos_Shrine_to_Nyx_TwitterHeader.jpg)
+<figure>
+  <a href="https://i.ormos.uk/be/97/be979f652edddaa96e9921dee6e52df96fa5f789ff49895fdd57382f4a174572.jpg"><img src="https://i.ormos.uk/be/97/be979f652edddaa96e9921dee6e52df96fa5f789ff49895fdd57382f4a174572.jpg" alt="Nykthos, Shrine to Nyx wallpaper, Twitter header (520 × 260)" width="480" height="240"></a>
+  <figcaption>Twitter header (520 × 260)</figcaption>
+</figure>
 
 Expansion: 
 

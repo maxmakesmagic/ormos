@@ -58,17 +58,35 @@ WALLPAPERS
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/StairstoInfinity_Planechase2012_2560x1600_Wallpaper.jpg?itok=imZR341g)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/StairstoInfinity_Planechase2012_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c5/af/c5af0b9c71cbd65b2bf0c267c0652802466a19274a5ed1f9bac724b2a12ecca9.jpg"><img src="https://i.ormos.uk/c5/af/c5af0b9c71cbd65b2bf0c267c0652802466a19274a5ed1f9bac724b2a12ecca9.jpg" alt="Stairs to Infinity wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/StairstoInfinity_Planechase2012_1920x1080_Wallpaper.jpg?itok=yPiR4tJb)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/StairstoInfinity_Planechase2012_1920x1080_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/11/88/1188513034fb638f620107128c3996d41deb92604fe809e927fd8a3cd099b962.jpg"><img src="https://i.ormos.uk/11/88/1188513034fb638f620107128c3996d41deb92604fe809e927fd8a3cd099b962.jpg" alt="Stairs to Infinity wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/StairstoInfinity_Planechase2012_1280x960_Wallpaper.jpg?itok=u_JFX3jo)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/StairstoInfinity_Planechase2012_1280x960_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/cd/8b/cd8bc2736e4a029ee2fb9c07028052a88fe045af467ca756d168ae9fa6863a4a.jpg"><img src="https://i.ormos.uk/cd/8b/cd8bc2736e4a029ee2fb9c07028052a88fe045af467ca756d168ae9fa6863a4a.jpg" alt="Stairs to Infinity wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/StairstoInfinity_Planechase2012_iPhone_Wallpaper.jpg?itok=c0wC00Ys)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/StairstoInfinity_Planechase2012_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/f7/45/f7456e62afdb9f3f2f775ec9d23f455ac1892ed733fd344dd42099c2c1f9bc97.jpg"><img src="https://i.ormos.uk/f7/45/f7456e62afdb9f3f2f775ec9d23f455ac1892ed733fd344dd42099c2c1f9bc97.jpg" alt="Stairs to Infinity wallpaper, iPhone (640 × 960)" width="320" height="480"></a>
+  <figcaption>iPhone (640 × 960)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/StairstoInfinity_Planechase2012_iPad_Wallpaper.jpg?itok=08ynAQon)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/StairstoInfinity_Planechase2012_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c1/85/c18511a552f8ebad0259453ca9f90fad4a78bf7a956f70cf18efa9ece93e793d.jpg"><img src="https://i.ormos.uk/c1/85/c18511a552f8ebad0259453ca9f90fad4a78bf7a956f70cf18efa9ece93e793d.jpg" alt="Stairs to Infinity wallpaper, iPad (2048 × 2048)" width="480" height="480"></a>
+  <figcaption>iPad (2048 × 2048)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/StairstoInfinity_Planechase2012_Facebook_Wallpaper.jpg?itok=1Bpkkn2B)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/StairstoInfinity_Planechase2012_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/76/a0/76a0a651fe3ad97046740c6a7b2a290c3094456c939ca5db640848a2d9018ffa.jpg"><img src="https://i.ormos.uk/76/a0/76a0a651fe3ad97046740c6a7b2a290c3094456c939ca5db640848a2d9018ffa.jpg" alt="Stairs to Infinity wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

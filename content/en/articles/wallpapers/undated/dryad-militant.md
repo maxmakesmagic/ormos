@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Dryad_Militant_RTR_2560x1600_Wallpaper.jpg?itok=iN7Z5jsR)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Dryad_Militant_RTR_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/cc/16/cc16aee0543d9ebd4308a2e0a2a0ece7c255fbe4afa07ad3cbd58b22ffc0a080.jpg"><img src="https://i.ormos.uk/cc/16/cc16aee0543d9ebd4308a2e0a2a0ece7c255fbe4afa07ad3cbd58b22ffc0a080.jpg" alt="Dryad Militant wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Dryad_Militant_RTR_1920x1080_Wallpaper.jpg?itok=Se2TBnbp)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Dryad_Militant_RTR_1920x1080_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/4d/ba/4dbaf6756af3eecf485e1210ee6d18b7cdfabec37865fdc2b06a453b653fd29a.jpg"><img src="https://i.ormos.uk/4d/ba/4dbaf6756af3eecf485e1210ee6d18b7cdfabec37865fdc2b06a453b653fd29a.jpg" alt="Dryad Militant wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Dryad_Militant_RTR_1280x960_Wallpaper.jpg?itok=RmNxN_p_)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Dryad_Militant_RTR_1280x960_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/ef/61/ef612581b7d4b3d69103679868914a0631b4e32f3c195339abbf2afae9e67738.jpg"><img src="https://i.ormos.uk/ef/61/ef612581b7d4b3d69103679868914a0631b4e32f3c195339abbf2afae9e67738.jpg" alt="Dryad Militant wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Dryad_Militant_RTR_iPhone_Wallpaper.jpg?itok=5ce_jo_8)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Dryad_Militant_RTR_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/53/ab/53ab2ae57bd46cdc9b5c2f17d3b2d1331fb6b012787f73d07a509e4e34491e35.jpg"><img src="https://i.ormos.uk/53/ab/53ab2ae57bd46cdc9b5c2f17d3b2d1331fb6b012787f73d07a509e4e34491e35.jpg" alt="Dryad Militant wallpaper, iPhone (640 × 960)" width="320" height="480"></a>
+  <figcaption>iPhone (640 × 960)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Dryad_Militant_RTR_iPad_Wallpaper.jpg?itok=k6LE73DN)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Dryad_Militant_RTR_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/27/e4/27e4c8793a4bf324bb9cb0d7c31de112983314c32706cf6d3a9be5b92d6a28cd.jpg"><img src="https://i.ormos.uk/27/e4/27e4c8793a4bf324bb9cb0d7c31de112983314c32706cf6d3a9be5b92d6a28cd.jpg" alt="Dryad Militant wallpaper, iPad (2048 × 2048)" width="480" height="480"></a>
+  <figcaption>iPad (2048 × 2048)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Dryad_Militant_RTR_Facebook_Wallpaper.jpg?itok=8NrelLoJ)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Dryad_Militant_RTR_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/87/16/8716649dc68fde675bb3aefd252360d0b6b10f1ff2dc6802d783b936bb5a63c5.jpg"><img src="https://i.ormos.uk/87/16/8716649dc68fde675bb3aefd252360d0b6b10f1ff2dc6802d783b936bb5a63c5.jpg" alt="Dryad Militant wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

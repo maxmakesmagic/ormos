@@ -62,7 +62,10 @@ Wallpaper Images: 
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/JaceVrynsProdigy_ORI_1920x1080_Wallpaper.jpg?itok=8lE5x88o)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/JaceVrynsProdigy_ORI_1920x1080_Wallpaper.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/JaceVrynsProdigy_ORI_1280x960_Wallpaper.jpg?itok=BBXUZ9U7)](https://i.ormos.uk/6c/ff/6cffd61aa3a9fdc3feab0e93644b5bec4c6f9c8341392d767df27291e57e8b69.jpg)
+<figure>
+  <a href="https://i.ormos.uk/6c/ff/6cffd61aa3a9fdc3feab0e93644b5bec4c6f9c8341392d767df27291e57e8b69.jpg"><img src="https://i.ormos.uk/6c/ff/6cffd61aa3a9fdc3feab0e93644b5bec4c6f9c8341392d767df27291e57e8b69.jpg" alt="Jace, Vryn&#x27;s Prodigy wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/JaceVrynsProdigy_ORI_iPhone_Wallpaper.jpg?itok=X1_28FEk)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/JaceVrynsProdigy_ORI_iPhone_Wallpaper.jpg)
 

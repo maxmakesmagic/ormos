@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/DrowninSorrow_BNG_2560x1600_Wallpaper.jpg?itok=iWrzSzap)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/DrowninSorrow_BNG_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c6/46/c6460362e2cd7d6382a48aa2280dd50e27de44b8046a8f0d243327f2e5e8b889.jpg"><img src="https://i.ormos.uk/8a/2a/8a2aa3cf58628dc493bf68fa03f2fea7cdea2cc4491c739017af1fbf159cac46.jpg" alt="Drown in Sorrow wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/DrowninSorrow_BNG_1920x1080_Wallpaper.jpg?itok=yCVseMXm)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/DrowninSorrow_BNG_1920x1080_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/1c/63/1c6384256ba8d85efd35d6fe5ec8727007969417f7533621c574a989c50c0983.jpg"><img src="https://i.ormos.uk/1c/63/1c6384256ba8d85efd35d6fe5ec8727007969417f7533621c574a989c50c0983.jpg" alt="Drown in Sorrow wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/DrowninSorrow_BNG_1280x960_Wallpaper.jpg?itok=KaThvssu)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/DrowninSorrow_BNG_1280x960_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/dd/cc/ddcce015a588a40c9ef739dc997f1caa141f10e86d733753ee6515d5f58e2947.jpg"><img src="https://i.ormos.uk/dd/cc/ddcce015a588a40c9ef739dc997f1caa141f10e86d733753ee6515d5f58e2947.jpg" alt="Drown in Sorrow wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/DrowninSorrow_BNG_iPhone_Wallpaper.jpg?itok=vYsNKhjy)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/DrowninSorrow_BNG_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/cd/fb/cdfb5080c013d9d11141387e449e33c796e6e0582c4fda03708eadd0e20c2a84.jpg"><img src="https://i.ormos.uk/cd/fb/cdfb5080c013d9d11141387e449e33c796e6e0582c4fda03708eadd0e20c2a84.jpg" alt="Drown in Sorrow wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/DrowninSorrow_BNG_iPad_Wallpaper.jpg?itok=41Ua1a3R)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/DrowninSorrow_BNG_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/2e/5f/2e5f8ac72c222b43d750715282156cdb0ff008687860d7ec23ef8ff6f4dfa613.jpg"><img src="https://i.ormos.uk/2e/5f/2e5f8ac72c222b43d750715282156cdb0ff008687860d7ec23ef8ff6f4dfa613.jpg" alt="Drown in Sorrow wallpaper, iPad (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>iPad (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/DrowninSorrow_BNG_Facebook_Wallpaper.jpg?itok=-Hdsh3Ds)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/DrowninSorrow_BNG_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/4e/f7/4ef797c0d50240c9675fdecec065fbd0b0e41f64e05ffe82d07f2e30e0ae4bb9.jpg"><img src="https://i.ormos.uk/4e/f7/4ef797c0d50240c9675fdecec065fbd0b0e41f64e05ffe82d07f2e30e0ae4bb9.jpg" alt="Drown in Sorrow wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

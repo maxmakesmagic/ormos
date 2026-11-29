@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WeightoftheUnderworld_BNG_2560x1600_Wallpaper.jpg?itok=8FECn-68)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WeightoftheUnderworld_BNG_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/bd/22/bd2216d44988b87c79c3090e6fdf6122415960950af11b5c11115056c64f6340.jpg"><img src="https://i.ormos.uk/76/61/76615872d52d4889039769ea035cbc554aeb7fc841c091cb14df31c017413958.jpg" alt="Weight of the Underworld wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WeightoftheUnderworld_BNG_1920x1080_Wallpaper.jpg?itok=8X9CUruL)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WeightoftheUnderworld_BNG_1920x1080_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/9d/97/9d970e35370eff7ee1807450a91a0b1c9da6a23dfd2b839f064bb2e654f26517.jpg"><img src="https://i.ormos.uk/9d/97/9d970e35370eff7ee1807450a91a0b1c9da6a23dfd2b839f064bb2e654f26517.jpg" alt="Weight of the Underworld wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WeightoftheUnderworld_BNG_1280x960_Wallpaper.jpg?itok=BbndnX4v)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WeightoftheUnderworld_BNG_1280x960_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/7b/5a/7b5aa6fa15fdc9a487c3975ff76ec449bee7d63ea9855761253b37b85485d11d.jpg"><img src="https://i.ormos.uk/7b/5a/7b5aa6fa15fdc9a487c3975ff76ec449bee7d63ea9855761253b37b85485d11d.jpg" alt="Weight of the Underworld wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WeightoftheUnderworld_BNG_iPhone_Wallpaper.jpg?itok=pKxV8MX5)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WeightoftheUnderworld_BNG_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/1c/df/1cdfc315f11f84cce593bbe20335b311c9ec77d884efd4403ad58f8d2795cdc7.jpg"><img src="https://i.ormos.uk/1c/df/1cdfc315f11f84cce593bbe20335b311c9ec77d884efd4403ad58f8d2795cdc7.jpg" alt="Weight of the Underworld wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WeightoftheUnderworld_BNG_iPad_Wallpaper.jpg?itok=_z9fF9V7)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WeightoftheUnderworld_BNG_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/b2/b3/b2b365e3917114990c0983dc011198aec149ef8a98703c25bd1f29042c22f83a.jpg"><img src="https://i.ormos.uk/b2/b3/b2b365e3917114990c0983dc011198aec149ef8a98703c25bd1f29042c22f83a.jpg" alt="Weight of the Underworld wallpaper, iPad (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>iPad (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WeightoftheUnderworld_BNG_Facebook_Wallpaper.jpg?itok=V1-QoZlx)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WeightoftheUnderworld_BNG_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/53/ad/53adde9b946e9be29d0f16480404889cb4e4e6be5c02aae812b577684c8cc5b1.jpg"><img src="https://i.ormos.uk/53/ad/53adde9b946e9be29d0f16480404889cb4e4e6be5c02aae812b577684c8cc5b1.jpg" alt="Weight of the Underworld wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

@@ -58,7 +58,10 @@ Wallpaper
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Oblivion-Sower_BFZ_2560x1600_Wallpaper.jpg?itok=YIDJhDAh)](https://i.ormos.uk/53/a1/53a1096a4637215010e4c6a8bc0c91e90bf75dc86a39b85b1c4d9c10441817fd.jpg)
+<figure>
+  <a href="https://i.ormos.uk/53/a1/53a1096a4637215010e4c6a8bc0c91e90bf75dc86a39b85b1c4d9c10441817fd.jpg"><img src="https://i.ormos.uk/53/a1/53a1096a4637215010e4c6a8bc0c91e90bf75dc86a39b85b1c4d9c10441817fd.jpg" alt="Duel Decks Oblivion Sower wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Oblivion-Sower_BFZ_1920x1080_Wallpaper.jpg?itok=4Ec4_ZDQ)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Oblivion-Sower_BFZ_1920x1080_Wallpaper.jpg)
 

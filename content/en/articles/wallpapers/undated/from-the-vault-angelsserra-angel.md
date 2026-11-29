@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Serra-Angel_V15_2560x1600_Wallpaper.jpg?itok=OLmeJ1dX)](https://i.ormos.uk/25/4d/254d05d89d4e7b6f83c9a8ebdb07c9b3340026669e740df82c945e3e2c857dc9.jpg)
+<figure>
+  <a href="https://i.ormos.uk/25/4d/254d05d89d4e7b6f83c9a8ebdb07c9b3340026669e740df82c945e3e2c857dc9.jpg"><img src="https://i.ormos.uk/25/4d/254d05d89d4e7b6f83c9a8ebdb07c9b3340026669e740df82c945e3e2c857dc9.jpg" alt="From the Vault: Angels—Serra Angel wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Serra-Angel_V15_1920x1080_Wallpaper.jpg?itok=s8x-tt84)](https://i.ormos.uk/95/ae/95ae28fd35374206f566f8775990b5d046d45574150d7d894c81e1824e257ba1.jpg)
+<figure>
+  <a href="https://i.ormos.uk/95/ae/95ae28fd35374206f566f8775990b5d046d45574150d7d894c81e1824e257ba1.jpg"><img src="https://i.ormos.uk/95/ae/95ae28fd35374206f566f8775990b5d046d45574150d7d894c81e1824e257ba1.jpg" alt="From the Vault: Angels—Serra Angel wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Serra-Angel_V15_1280x960_Wallpaper.jpg?itok=wf_xH4e5)](https://i.ormos.uk/50/ef/50ef4b4c666860bc28fb8066d57c144f483664478bcba5f13d07056b47e7fd29.jpg)
+<figure>
+  <a href="https://i.ormos.uk/50/ef/50ef4b4c666860bc28fb8066d57c144f483664478bcba5f13d07056b47e7fd29.jpg"><img src="https://i.ormos.uk/50/ef/50ef4b4c666860bc28fb8066d57c144f483664478bcba5f13d07056b47e7fd29.jpg" alt="From the Vault: Angels—Serra Angel wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Serra-Angel_V15_iPhone_Wallpaper.jpg?itok=W2rPExny)](https://i.ormos.uk/28/69/2869ed8106f68571eacb6c336fdda91222c6f0c94be67c685869446d457443f0.jpg)
+<figure>
+  <a href="https://i.ormos.uk/28/69/2869ed8106f68571eacb6c336fdda91222c6f0c94be67c685869446d457443f0.jpg"><img src="https://i.ormos.uk/28/69/2869ed8106f68571eacb6c336fdda91222c6f0c94be67c685869446d457443f0.jpg" alt="From the Vault: Angels—Serra Angel wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Serra-Angel_V15_Tablet_Wallpaper.jpg?itok=d1FfM58z)](https://i.ormos.uk/9b/79/9b7972706e68a123886fc9e95edb5d0595d396f2ad91e624e9d146dbef00e191.jpg)
+<figure>
+  <a href="https://i.ormos.uk/9b/79/9b7972706e68a123886fc9e95edb5d0595d396f2ad91e624e9d146dbef00e191.jpg"><img src="https://i.ormos.uk/9b/79/9b7972706e68a123886fc9e95edb5d0595d396f2ad91e624e9d146dbef00e191.jpg" alt="From the Vault: Angels—Serra Angel wallpaper, Tablet (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>Tablet (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Serra-Angel_V15_Facebook_Wallpaper.jpg?itok=2yc45AUF)](https://i.ormos.uk/95/77/9577734654033877843c068654d36374e28ea4e46616299a3af8926ab595c696.jpg)
+<figure>
+  <a href="https://i.ormos.uk/95/77/9577734654033877843c068654d36374e28ea4e46616299a3af8926ab595c696.jpg"><img src="https://i.ormos.uk/95/77/9577734654033877843c068654d36374e28ea4e46616299a3af8926ab595c696.jpg" alt="From the Vault: Angels—Serra Angel wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

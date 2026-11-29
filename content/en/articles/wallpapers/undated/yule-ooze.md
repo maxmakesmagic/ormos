@@ -58,11 +58,20 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_yuleooze_2560x1600.jpg?itok=iz_7ofsR)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_yuleooze_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/37/f3/37f3b6fe6bc8f7774c046e611d61d883a8946abeaa194ee9a20bf86b6e080e08.jpg"><img src="https://i.ormos.uk/37/f3/37f3b6fe6bc8f7774c046e611d61d883a8946abeaa194ee9a20bf86b6e080e08.jpg" alt="Yule Ooze wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_yuleooze_1280x960.jpg?itok=pcbtRAyH)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_yuleooze_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/76/80/768041cb6218384395abe39e384f7cebeffb27aa790ce5ada5b13a5a4882a9b1.jpg"><img src="https://i.ormos.uk/76/80/768041cb6218384395abe39e384f7cebeffb27aa790ce5ada5b13a5a4882a9b1.jpg" alt="Yule Ooze wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_yuleooze_640x960.jpg?itok=0H6q8xah)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_yuleooze_640x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/d5/7f/d57f894d24c7c14429fb1fc2f1a71f91c40522f60c46c0784f628253c61dd9dd.jpg"><img src="https://i.ormos.uk/d5/7f/d57f894d24c7c14429fb1fc2f1a71f91c40522f60c46c0784f628253c61dd9dd.jpg" alt="Yule Ooze wallpaper, 640 × 960" width="320" height="480"></a>
+  <figcaption>640 × 960</figcaption>
+</figure>
 
 Expansion: 
 

@@ -50,11 +50,20 @@ Friday, December 11, 2009 - 3:00pm
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_seasonsbeatings_2560x1600.jpg?itok=VepN0ahQ)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_seasonsbeatings_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/df/a5/dfa5a1c3f83278cd043c2f65cd208d37ffae4bed0d1bcd5cc7a6fbd910b01708.jpg"><img src="https://i.ormos.uk/df/a5/dfa5a1c3f83278cd043c2f65cd208d37ffae4bed0d1bcd5cc7a6fbd910b01708.jpg" alt="Season&#x27;s Beatings wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_seasonsbeatings_1280x960.jpg?itok=WBbJIpM1)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_seasonsbeatings_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/6c/51/6c51391706b6ea361efe432dd3663fa190e3415c24d8043b5f2727b4dea78d03.jpg"><img src="https://i.ormos.uk/6c/51/6c51391706b6ea361efe432dd3663fa190e3415c24d8043b5f2727b4dea78d03.jpg" alt="Season&#x27;s Beatings wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/WP_seasonsbeatings_320x480.jpg?itok=kHiGkcL6)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/WP_seasonsbeatings_320x480.jpg)
+<figure>
+  <a href="https://i.ormos.uk/12/e1/12e17497b51a6696b1a1112576df9568271acaf83405fae6d30154c6b7b0a603.jpg"><img src="https://i.ormos.uk/12/e1/12e17497b51a6696b1a1112576df9568271acaf83405fae6d30154c6b7b0a603.jpg" alt="Season&#x27;s Beatings wallpaper, 320 × 480" width="320" height="480"></a>
+  <figcaption>320 × 480</figcaption>
+</figure>
 
 Expansion: 
 

@@ -58,17 +58,35 @@ Wallpaper
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Thalia_DKA_2560x1600_Wallpaper.jpg?itok=Mk2N73a4)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Thalia_DKA_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/13/9a/139a8b4f8b93e9303389e25a536d5636b30987d9c3b8375d4cbf062d34f46c0e.jpg"><img src="https://i.ormos.uk/13/9a/139a8b4f8b93e9303389e25a536d5636b30987d9c3b8375d4cbf062d34f46c0e.jpg" alt="Thalia, Guardian of Thraben wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Thalia_DKA_1920x1080_Wallpaper.jpg?itok=3ALbaGBV)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Thalia_DKA_1920x1080_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/23/68/2368a1c21a4e4bc316125d73db406fa30f5bcbe73139727eb6ddbb3b2d2f3cb3.jpg"><img src="https://i.ormos.uk/23/68/2368a1c21a4e4bc316125d73db406fa30f5bcbe73139727eb6ddbb3b2d2f3cb3.jpg" alt="Thalia, Guardian of Thraben wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Thalia_DKA_1280x960_Wallpaper.jpg?itok=SiwIVYUp)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Thalia_DKA_1280x960_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c0/a9/c0a9755c605336a6ced00a659e99828635eae0a23930169ea9636cadf888d5be.jpg"><img src="https://i.ormos.uk/c0/a9/c0a9755c605336a6ced00a659e99828635eae0a23930169ea9636cadf888d5be.jpg" alt="Thalia, Guardian of Thraben wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Thalia_DKA_iPhone_Wallpaper.jpg?itok=13iMy9vc)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Thalia_DKA_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/36/4a/364a8be32ceab59700ee9ec1ff519490caefaeb9f26659d303e54be92c29764b.jpg"><img src="https://i.ormos.uk/36/4a/364a8be32ceab59700ee9ec1ff519490caefaeb9f26659d303e54be92c29764b.jpg" alt="Thalia, Guardian of Thraben wallpaper, iPhone (640 × 960)" width="320" height="480"></a>
+  <figcaption>iPhone (640 × 960)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Thalia_DKA_iPad_Wallpaper.jpg?itok=rp_XLGF0)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Thalia_DKA_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/54/4f/544fc67208c1610ad07dba57d77880b9d2fda41ceb750abbf629d0d933dc2950.jpg"><img src="https://i.ormos.uk/54/4f/544fc67208c1610ad07dba57d77880b9d2fda41ceb750abbf629d0d933dc2950.jpg" alt="Thalia, Guardian of Thraben wallpaper, iPad (1024 × 1024)" width="480" height="480"></a>
+  <figcaption>iPad (1024 × 1024)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Thalia_DKA_Facebook_Wallpaper.jpg?itok=v_jLt18n)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Thalia_DKA_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/9e/4d/9e4d3d3d6062d7fd4e8ffd0c6ff7259635f94147239cc264331dffebf550f315.jpg"><img src="https://i.ormos.uk/9e/4d/9e4d3d3d6062d7fd4e8ffd0c6ff7259635f94147239cc264331dffebf550f315.jpg" alt="Thalia, Guardian of Thraben wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

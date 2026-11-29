@@ -58,17 +58,32 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/YasovaDragonclaw_FRF_2560x1600_Wallpaper.jpg?itok=Y35_IEJn)](https://i.ormos.uk/bc/f5/bcf5c4a6a5760300bccbc581216534ef78da170ae28aca13d553715ff0bec994.jpg)
+<figure>
+  <a href="https://i.ormos.uk/bc/f5/bcf5c4a6a5760300bccbc581216534ef78da170ae28aca13d553715ff0bec994.jpg"><img src="https://i.ormos.uk/bc/f5/bcf5c4a6a5760300bccbc581216534ef78da170ae28aca13d553715ff0bec994.jpg" alt="Yasova Dragonclaw wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/YasovaDragonclaw_FRF_1920x1080_Wallpaper.jpg?itok=Z0WmzZ02)](https://i.ormos.uk/54/25/54255dc7b70c3aa4e839a9dda0eaa6900dba82239857e0118235bc5917f92d3e.jpg)
+<figure>
+  <a href="https://i.ormos.uk/54/25/54255dc7b70c3aa4e839a9dda0eaa6900dba82239857e0118235bc5917f92d3e.jpg"><img src="https://i.ormos.uk/54/25/54255dc7b70c3aa4e839a9dda0eaa6900dba82239857e0118235bc5917f92d3e.jpg" alt="Yasova Dragonclaw wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
 [![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/_YasovaDragonclaw_FRF_1280x960_Wallpaper.jpg?itok=f_K8kdBX)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/_YasovaDragonclaw_FRF_1280x960_Wallpaper.jpg)
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/YasovaDragonclaw_FRF_iPhone_Wallpaper.jpg?itok=oElMQWQ2)](https://i.ormos.uk/9e/c9/9ec92e56d8e0f6867551e3907615e381c97bdd5a72db419ca027a832219914a3.jpg)
+<figure>
+  <a href="https://i.ormos.uk/9e/c9/9ec92e56d8e0f6867551e3907615e381c97bdd5a72db419ca027a832219914a3.jpg"><img src="https://i.ormos.uk/9e/c9/9ec92e56d8e0f6867551e3907615e381c97bdd5a72db419ca027a832219914a3.jpg" alt="Yasova Dragonclaw wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/YasovaDragonclaw_FRF_Tablet_Wallpaper.jpg?itok=xH6ZMhSU)](https://i.ormos.uk/8b/bd/8bbd1eb8b57cd67ebe72d45e5424a2502dffab800497d49a730f7ca6e5b1fdd2.jpg)
+<figure>
+  <a href="https://i.ormos.uk/8b/bd/8bbd1eb8b57cd67ebe72d45e5424a2502dffab800497d49a730f7ca6e5b1fdd2.jpg"><img src="https://i.ormos.uk/8b/bd/8bbd1eb8b57cd67ebe72d45e5424a2502dffab800497d49a730f7ca6e5b1fdd2.jpg" alt="Yasova Dragonclaw wallpaper, Tablet (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>Tablet (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/YasovaDragonclaw_FRF_Facebook_Wallpaper.jpg?itok=B9fSb8u0)](https://i.ormos.uk/2a/c6/2ac64748138e439532f20068df861fdac334146eeccd03138cd917db5b17f10f.jpg)
+<figure>
+  <a href="https://i.ormos.uk/2a/c6/2ac64748138e439532f20068df861fdac334146eeccd03138cd917db5b17f10f.jpg"><img src="https://i.ormos.uk/2a/c6/2ac64748138e439532f20068df861fdac334146eeccd03138cd917db5b17f10f.jpg" alt="Yasova Dragonclaw wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 

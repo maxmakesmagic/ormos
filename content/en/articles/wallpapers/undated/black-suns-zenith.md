@@ -58,11 +58,20 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_blacksunszenith_2560x1600.jpg?itok=MqB3Rdpg)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_blacksunszenith_2560x1600.jpg)
+<figure>
+  <a href="https://i.ormos.uk/a9/69/a96967af1cc8a22204e72bb78e7d721f46bb6b36daee12269a8defda463a2ed7.jpg"><img src="https://i.ormos.uk/a9/69/a96967af1cc8a22204e72bb78e7d721f46bb6b36daee12269a8defda463a2ed7.jpg" alt="Black Sun&#x27;s Zenith wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_blacksunszenith_1280x960.jpg?itok=oZibEROw)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_blacksunszenith_1280x960.jpg)
+<figure>
+  <a href="https://i.ormos.uk/83/ba/83ba43d63a310d70678cfce09a5c33f060c77c0d182fe91e9cc2b3a96193e3ba.jpg"><img src="https://i.ormos.uk/83/ba/83ba43d63a310d70678cfce09a5c33f060c77c0d182fe91e9cc2b3a96193e3ba.jpg" alt="Black Sun&#x27;s Zenith wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/wp_blacksunszenith_320x480.jpg?itok=4xVeu1Ip)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/wp_blacksunszenith_320x480.jpg)
+<figure>
+  <a href="https://i.ormos.uk/27/e8/27e8107f32d09185b21f606bcafbf2e256ab8e82d46a9b0ae470e7028d370135.jpg"><img src="https://i.ormos.uk/27/e8/27e8107f32d09185b21f606bcafbf2e256ab8e82d46a9b0ae470e7028d370135.jpg" alt="Black Sun&#x27;s Zenith wallpaper, 320 × 480" width="320" height="480"></a>
+  <figcaption>320 × 480</figcaption>
+</figure>
 
 Expansion: 
 

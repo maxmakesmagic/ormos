@@ -58,17 +58,35 @@ WALLPAPER
 
 Wallpaper Images: 
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ArchetypeofFinality_BNG_2560x1600_Wallpaper.jpg?itok=ZdxH-1We)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/ArchetypeofFinality_BNG_2560x1600_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/c9/1a/c91a3ba5a3cbcf1aa719031d9655d72680245c5695f35c1161061b193aae7dde.jpg"><img src="https://i.ormos.uk/3d/09/3d091fc148c344e1640aabbe98516554e19203a4eb9d303c3179cbef939c870d.jpg" alt="Archetype of Finality wallpaper, 2560 × 1600" width="480" height="300"></a>
+  <figcaption>2560 × 1600</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/Archetypeoffinality_BNG_1920x1080_Wallpaper.jpg?itok=SYEzaMqp)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/Archetypeoffinality_BNG_1920x1080_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/7e/2a/7e2a3fa3aa2e28d77ed71b0e6bf1bcfadfa333516337ef163da0bad5f7fea565.jpg"><img src="https://i.ormos.uk/7e/2a/7e2a3fa3aa2e28d77ed71b0e6bf1bcfadfa333516337ef163da0bad5f7fea565.jpg" alt="Archetype of Finality wallpaper, 1920 × 1080" width="480" height="270"></a>
+  <figcaption>1920 × 1080</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ArchetypeofFinality_BNG_1280x960_Wallpaper.jpg?itok=MUvldtK3)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/ArchetypeofFinality_BNG_1280x960_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/d4/63/d46327441101ba2df004f70fe5f623ece0f790d53cbedcb007b51c2e8ab28a6b.jpg"><img src="https://i.ormos.uk/d4/63/d46327441101ba2df004f70fe5f623ece0f790d53cbedcb007b51c2e8ab28a6b.jpg" alt="Archetype of Finality wallpaper, 1280 × 960" width="480" height="360"></a>
+  <figcaption>1280 × 960</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ArchetypeofFinality_BNG_iPhone_Wallpaper.jpg?itok=LgTILDvP)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/ArchetypeofFinality_BNG_iPhone_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/8b/cc/8bccb6fad2d3242b8ad9e8f7d0b28b5c641bc86f34df1f4d3be159597904594c.jpg"><img src="https://i.ormos.uk/8b/cc/8bccb6fad2d3242b8ad9e8f7d0b28b5c641bc86f34df1f4d3be159597904594c.jpg" alt="Archetype of Finality wallpaper, iPhone (1040 × 1536)" width="325" height="480"></a>
+  <figcaption>iPhone (1040 × 1536)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ArchetypeofFinality_BNG_iPad_Wallpaper.jpg?itok=o5tulXf1)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/ArchetypeofFinality_BNG_iPad_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/fb/54/fb54fe261a527eb5f79ded9c8fd25b44f24e1d50f3dc0fb6d1ab1ed72b123d8e.jpg"><img src="https://i.ormos.uk/fb/54/fb54fe261a527eb5f79ded9c8fd25b44f24e1d50f3dc0fb6d1ab1ed72b123d8e.jpg" alt="Archetype of Finality wallpaper, iPad (2448 × 2448)" width="480" height="480"></a>
+  <figcaption>iPad (2448 × 2448)</figcaption>
+</figure>
 
-[![](http://magic.wizards.com/sites/mtg/files/styles/large/public/images/wallpaper/ArchetypeofFinality_BNG_Facebook_Wallpaper.jpg?itok=0WDaxhAT)](http://magic.wizards.com/sites/mtg/files/images/wallpaper/ArchetypeofFinality_BNG_Facebook_Wallpaper.jpg)
+<figure>
+  <a href="https://i.ormos.uk/74/98/749836b3141b28342862d3961b2c0a45c9399a67d110b443126cd70ba8b55bcf.jpg"><img src="https://i.ormos.uk/74/98/749836b3141b28342862d3961b2c0a45c9399a67d110b443126cd70ba8b55bcf.jpg" alt="Archetype of Finality wallpaper, Facebook (851 × 315)" width="480" height="178"></a>
+  <figcaption>Facebook (851 × 315)</figcaption>
+</figure>
 
 Expansion: 
 
