@@ -13,7 +13,7 @@
 {%- endmacro %}
 
 {% macro home_supporters() -%}
-<section aria-labelledby="supporters-heading"><h2 id="supporters-heading">Supporters</h2><p>{{ config.site.name | escape_html }} is only possible thanks to our Supporters. {{ link(config.footer.support_url, "Join them") }}</p><ul>
+<section aria-labelledby="supporters-heading"><h2 id="supporters-heading">Supporters</h2><p>{{ config.site.name | escape_html }} is only possible thanks to our Supporters. {{ link(config.footer.support_url, "Join them!") }}</p><ul>
 {%- for name in config.home.supporters -%}
 <li>{{ name | escape_html }}</li>
 {%- endfor -%}
