@@ -10,6 +10,7 @@ column: uncategorised
 authors:
 - slug: paulbarclay
   name: Paul Barclay
+  byline: "Paul Barclay, TCG Rules Manager"
 detected_lang: en
 metadata_evidence:
   title:

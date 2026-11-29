@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: kylemurray
   name: Kyle Murray
+  byline: "Kyle Murray, Magic Marketing Director"
 detected_lang: en
 metadata_evidence:
   title:

@@ -10,6 +10,7 @@ column: Serious Fun
 authors:
 - slug: theferrett
   name: The Ferrett
+  byline: "The Evil Ferrett"
 detected_lang: en
 metadata_evidence:
   title:

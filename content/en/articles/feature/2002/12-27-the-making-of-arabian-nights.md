@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: richardgarfield
   name: Richard Garfield
+  byline: "Richard Garfield, creator of Magic: The Gathering"
 detected_lang: en
 metadata_evidence:
   title:

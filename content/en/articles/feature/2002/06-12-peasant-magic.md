@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: robertbaranowski
   name: Robert Baranowski
+  byline: "Robert Baranowski, creator of Peasant Magic"
 detected_lang: en
 metadata_evidence:
   title:

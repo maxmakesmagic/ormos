@@ -10,6 +10,7 @@ column: Uncommon Knowledge
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
+  byline: "Ben Bleiweiss, Defender of White"
 detected_lang: en
 metadata_evidence:
   title:

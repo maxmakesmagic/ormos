@@ -25,7 +25,7 @@
 <header class="article-header">
 <h1 data-pagefind-meta="title">{{ title | escape_html }}</h1>
 {% if document.authors or day or document.column_slug or event_path %}<div class="byline">
-{%- if document.authors %}<span>By <span data-pagefind-meta="author">{{ author_links(document) }}</span></span>{% endif -%}
+{%- if document.authors %}<span>By <span data-pagefind-meta="author">{{ author_links(document, use_byline=true) }}</span></span>{% endif -%}
 {{ publication_time(day) }}
 {%- if document.column_slug -%}
 {{ link(document.column_route(), document.column, {"data-pagefind-meta": "column"}) }}

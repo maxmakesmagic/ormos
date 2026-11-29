@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: steveconard
   name: Steve Conard
+  byline: "Steve Conard, Director of TCG IP Development"
 detected_lang: en
 metadata_evidence:
   title:

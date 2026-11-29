@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: reinakazawa
   name: Rei Nakazawa
+  byline: "Rei Nakazawa, Magic creative text writer"
 detected_lang: en
 metadata_evidence:
   title:

@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: danielstahl
   name: Daniel Stahl
+  byline: "Daniel Stahl, Web Producer"
 detected_lang: en
 metadata_evidence:
   title:

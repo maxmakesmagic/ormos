@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: randybuehler
   name: Randy Buehler
+  byline: "Randy Buehler, Director of Magic R&D"
 detected_lang: en
 metadata_evidence:
   title:

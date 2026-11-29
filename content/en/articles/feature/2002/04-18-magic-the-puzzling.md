@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+  byline: "Mark Rosewater, puzzle guru"
 detected_lang: en
 metadata_evidence:
   title:

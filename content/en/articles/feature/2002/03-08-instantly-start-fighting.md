@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: elainechase
   name: Elaine Chase
+  byline: "Elaine Chase, Research & Development"
 detected_lang: en
 metadata_evidence:
   title:

@@ -169,6 +169,12 @@ class Person:
 
     slug: str
     name: str
+    byline: str = ""
+
+    @property
+    def credited_name(self) -> str:
+        """Return the archived credit when the article records one."""
+        return self.byline or self.name
 
 
 @dataclass(frozen=True, slots=True)
@@ -190,7 +196,11 @@ class Document:
     def read(cls, metadata: dict[str, Any]) -> Document:
         """Read page metadata from the article header."""
         authors = tuple(
-            Person(component(person["slug"]), str(person["name"]))
+            Person(
+                component(person["slug"]),
+                str(person["name"]),
+                str(person.get("byline") or ""),
+            )
             for person in metadata.get("authors") or ()
         )
         column_slug = metadata.get("column_slug")
@@ -288,7 +298,9 @@ class ArticleSource:
         )
         description = self.description
         if not description and document.authors:
-            description = "By " + ", ".join(person.name for person in document.authors)
+            description = "By " + ", ".join(
+                person.credited_name for person in document.authors
+            )
         if body is None:
             body = render_body(self.markdown)
         body, extra = _place_flash(body, embeds)

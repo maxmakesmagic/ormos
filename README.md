@@ -18,6 +18,8 @@ Open http://localhost:8000/. Choose a new output directory for each build.
 
 The builder reads redirects, Wizards URL mappings, the search shard list, and video transcripts from `data/`. The checkout contains these files.
 
+If the archived credit differs from the author name, add `byline` to the author entry in the article header. The article displays that credit. Author listings use `slug` and `name`.
+
 Each line in `data/event-names.jsonl` records an event code, a display name, and the archive path that supports the name.
 Use `Grand Prix <place> <year>` and `Pro Tour <name> <year>`. Put any edition qualifier before the year. Use the year when the event took place.
 

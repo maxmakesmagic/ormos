@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: jeremycranford
   name: Jeremy Cranford
+  byline: "Jeremy Cranford, Magic Art Director"
 detected_lang: en
 metadata_evidence:
   title:

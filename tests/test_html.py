@@ -36,6 +36,7 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
         authors:
           - slug: example-author
             name: Alice & Bob
+            byline: Alice & Bob, guest designers
         archive_source:
           wayback_url: https://example.org/capture?x=1&y=2
         ---
@@ -76,7 +77,7 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
     assert "<article data-pagefind-body>" in page
     assert '<h1 data-pagefind-meta="title">Teferi' in page
     assert (
-        'data-pagefind-meta="author"><a href="/fr/authors/example-author">Alice &amp; Bob</a>'
+        'data-pagefind-meta="author"><a href="/fr/authors/example-author">Alice &amp; Bob, guest designers</a>'
         in page
     )
     assert (

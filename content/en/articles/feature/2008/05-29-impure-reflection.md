@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: chrismillar
   name: Chris Millar
+  byline: "Evil Chris Millar"
 detected_lang: en
 metadata_evidence:
   title:
