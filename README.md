@@ -18,6 +18,9 @@ Open http://localhost:8000/. Choose a new output directory for each build.
 
 The builder reads redirects, Wizards URL mappings, the search shard list, and video transcripts from `data/`. The checkout contains these files.
 
+Each line in `data/event-names.jsonl` records an event code, a display name, and the archive path that supports the name.
+Use `Grand Prix <place> <year>` and `Pro Tour <name> <year>`. Put any edition qualifier before the year. Use the year when the event took place.
+
 Flash uses the pinned Ruffle package installed by `npm ci`. The Flash catalog in `data/flash.json` records the SHA-256 hashes for movies on `media.ormos.uk` and puzzle images on `i.ormos.uk`.
 To place a Flash player in an article, add `![Animation name](/flash/<catalog-id>)` as a separate paragraph.
 Add a `poster_url` to the catalog entry if readers open the embedded player from a preview image.

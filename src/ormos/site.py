@@ -3,7 +3,7 @@
 import json
 import re
 from collections import defaultdict
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import asdict, dataclass
 from datetime import date
 from pathlib import Path
@@ -204,9 +204,10 @@ class Redirect:
 class Site:
     """Track the pages and redirects written to one site directory."""
 
-    def __init__(self, output: Path):
+    def __init__(self, output: Path, event_names: Mapping[str, str] | None = None):
         """Start with an empty page registry for the output directory."""
         self.output = output
+        self.event_names = dict(event_names or {})
         self.entries: dict[str, Document] = {}
         self.paths: set[str] = set()
         self.redirects: dict[str, Redirect] = {}
@@ -239,6 +240,7 @@ class Site:
         table_column: Literal["author", "column"] | None = None,
         paginate: bool = True,
         formats: Sequence[CountedLink] = (),
+        event_labels: Mapping[str, str] | None = None,
     ) -> int:
         """Sort documents in place, write their pages, and return the page count."""
         # Stable path ordering breaks ties between documents with the same publication day.
@@ -265,6 +267,7 @@ class Site:
                     else "",
                     heading=title,
                     records=selected,
+                    event_labels=event_labels,
                     table_column=table_column,
                     formats=formats if index == 1 else (),
                     index=index,
@@ -389,13 +392,25 @@ class Site:
                 event_types[kind][format_slug].append(event)
 
         event_choices = []
+        event_labels = {}
         for group, records in sorted(
             event_groups.items(), key=lambda item: item[0].split("/")[3:], reverse=True
         ):
-            _, lang, _, year, code = group.split("/")
+            _, lang, _, _, code = group.split("/")
             kind, format_slug = classify_event(code, records)
             event_types[kind][format_slug].extend(records)
-            title = f"{code.replace('-', ' ')} ({year})"
+            title = self.event_names.get(code, code.replace("-", " "))
+            first = records[0]
+            if (
+                len(records) == 1
+                and code not in self.event_names
+                and (day := first.day)
+                and code == f"{first.path.rsplit('/', 1)[-1]}-{day}"
+            ):
+                # The listing already shows the name and date of this event.
+                title = f"{first.title} · {day}"
+            else:
+                event_labels[group] = title
             self.entries_page(group, title, records, lang=lang)
             label = title if lang == "en" else f"{title} · {lang}"
             event_choices.append((group, label, len(records)))
@@ -419,9 +434,16 @@ class Site:
                     )
                     format_path = f"{path}/{format_slug or 'unknown-format'}"
                     matches = buckets[format_slug]
-                    self.entries_page(format_path, f"{format_title} · {title}", matches)
+                    self.entries_page(
+                        format_path,
+                        f"{format_title} · {title}",
+                        matches,
+                        event_labels=event_labels,
+                    )
                     formats.append((format_path, format_title, len(matches)))
-            self.entries_page(path, title, records, formats=formats)
+            self.entries_page(
+                path, title, records, formats=formats, event_labels=event_labels
+            )
             sections.append((path, title, len(records), formats))
 
         links = [("/events/all", "All event documents")]
@@ -437,7 +459,9 @@ class Site:
                 "events.html", "Events", "/events", links=links, sections=sections
             ),
         )
-        pages = self.entries_page("/events/all", "All event documents", events)
+        pages = self.entries_page(
+            "/events/all", "All event documents", events, event_labels=event_labels
+        )
         for index in range(2, pages + 1):
             self.redirect(
                 f"/events/page/{index}",

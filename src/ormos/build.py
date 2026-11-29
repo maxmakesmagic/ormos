@@ -88,13 +88,19 @@ class ArchiveBuilder:
         flash = FlashLibrary.read(data)
         podcasts = PodcastLibrary.read(data)
         media_links = MediaLinks.read(data)
+        event_names_path = data / "event-names.jsonl"
+        event_names = (
+            {row["code"]: row["name"] for row in read_json_lines(event_names_path)}
+            if event_names_path.is_file()
+            else {}
+        )
         output.parent.mkdir(parents=True, exist_ok=True)
         with TemporaryDirectory(
             prefix=f".{output.name}-", dir=output.parent
         ) as staging_directory:
             media_search = MediaSearchIndex(Path(staging_directory))
             media_records = media_search.records(library, podcasts)
-            site = Site(Path(staging_directory))
+            site = Site(Path(staging_directory), event_names)
             self._copy_assets(site.output, library, flash, podcasts)
             self._render_documents(
                 site, files, flash.references() if flash.items else None, media_links
