@@ -372,6 +372,18 @@ class Site:
             ),
         )
 
+    @staticmethod
+    def _author_rows(records: list[Document]) -> list[Document]:
+        """Group associated pages under the introduction when it is listed."""
+        associated_paths = {
+            path for record in records for path in record.associated_pages
+        }
+        return [
+            record
+            for record in records
+            if record.associated_pages or record.path not in associated_paths
+        ]
+
     def event_navigation(
         self,
         events: list[Document],
@@ -523,7 +535,7 @@ class Site:
             self.entries_page(
                 f"/authors/{slug}",
                 author_names[slug],
-                authors[slug],
+                self._author_rows(authors[slug]),
                 table_column="column",
                 paginate=False,
             )
@@ -531,7 +543,7 @@ class Site:
             self.entries_page(
                 f"/{lang}/authors/{slug}",
                 author_names[slug],
-                records,
+                self._author_rows(records),
                 lang=lang,
                 table_column="column",
                 paginate=False,

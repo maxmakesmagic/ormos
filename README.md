@@ -20,6 +20,9 @@ The builder reads redirects, Wizards URL mappings, the search shard list, and vi
 
 If the archived credit differs from the author name, add `byline` to the author entry in the article header. The article displays that credit. Author listings use `slug` and `name`.
 
+To group related article pages, list their canonical paths under `associated_pages` in the introduction's header. Author listings group the pages under the introduction.
+To send readers to a random branch, add `data-random-branch` to the introduction's start link. Give the link an `href` to a starting branch so it also works without JavaScript.
+
 Each line in `data/event-names.jsonl` records an event code, a display name, and the archive path that supports the name.
 Use `Grand Prix <place> <year>` and `Pro Tour <name> <year>`. Put any edition qualifier before the year. Use the year when the event took place.
 

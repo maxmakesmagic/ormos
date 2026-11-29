@@ -10,7 +10,7 @@ from pathlib import Path
 from shutil import copyfile
 from tempfile import TemporaryDirectory
 
-from .content import Document, render_document
+from .content import ASSOCIATED_PAGES_SCRIPT, Document, render_document
 from .flash import FlashLibrary, FlashReferences
 from .html import FLASH_ROUTE, FLASH_SCRIPT, MEDIA_ROUTE, PODCAST_ROUTE, render_page
 from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLinks
@@ -23,7 +23,13 @@ from .sitemap import Sitemap
 from .videos import VIDEO_SCRIPT, VideoLibrary
 
 ASSETS = Path(__file__).with_name("assets")
-SITE_ASSETS = ("archive.css", "column-sort.js", "search.js", MEDIA_NOT_FOUND_SCRIPT)
+SITE_ASSETS = (
+    "archive.css",
+    "column-sort.js",
+    "search.js",
+    ASSOCIATED_PAGES_SCRIPT,
+    MEDIA_NOT_FOUND_SCRIPT,
+)
 URL_MAPS = ("wizards-urls.csv", "wizards-urls.jsonl")
 logger = logging.getLogger(__name__)
 _worker_flash: FlashReferences | None = None

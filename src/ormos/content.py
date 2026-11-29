@@ -33,6 +33,7 @@ _FLASH_MARKER = re.compile(
     r'([0-9a-f]{64})" alt="([^"]*)"(?: title="[^"]*")?></p>'
 )
 _FLASH_LINK = re.compile(r'<a\b[^>]*\bhref="([^"<>]*\.swf[^"<>]*)"', re.IGNORECASE)
+ASSOCIATED_PAGES_SCRIPT = "associated-pages.js"
 _BODY_CLEANER = nh3.Cleaner(
     tags={
         "a",
@@ -84,7 +85,7 @@ _BODY_CLEANER = nh3.Cleaner(
     clean_content_tags={"script", "style", "iframe", "object", "svg", "template"},
     attributes={
         "*": {"id", "lang"},
-        "a": {"href", "name", "title"},
+        "a": {"data-random-branch", "href", "name", "title"},
         "abbr": {"title"},
         "img": {"src", "alt", "title", "width", "height"},
         "ol": {"start"},
@@ -191,6 +192,7 @@ class Document:
     column: str
     authors: tuple[Person, ...]
     flash_ids: tuple[str, ...] = ()
+    associated_pages: tuple[str, ...] = ()
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -214,6 +216,9 @@ class Document:
             column_slug=component(column_slug) if column_slug else "",
             column=str(metadata.get("column") or column_slug or ""),
             authors=authors,
+            associated_pages=tuple(
+                route(path) for path in metadata.get("associated_pages") or ()
+            ),
         )
 
     @property
@@ -320,6 +325,9 @@ class ArticleSource:
             wayback_url=self.wayback_url if web_url(self.wayback_url) else "",
             description=description,
             image_url=self.image_url if web_url(self.image_url) else "",
+            script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}"
+            if document.associated_pages
+            else "",
         )
 
 

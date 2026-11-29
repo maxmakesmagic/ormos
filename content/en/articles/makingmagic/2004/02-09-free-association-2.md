@@ -10,6 +10,80 @@ column: Making Magic
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+associated_pages:
+- /en/articles/makingmagic/2004/02-09-free-association
+- /en/articles/makingmagic/2004/02-09-free-association-3
+- /en/articles/makingmagic/2004/02-05-free-association-51
+- /en/articles/makingmagic/2004/02-05-free-association-53
+- /en/articles/makingmagic/2004/02-05-free-association-52
+- /en/articles/makingmagic/2004/02-05-free-association-63
+- /en/articles/makingmagic/2004/02-05-free-association-3
+- /en/articles/makingmagic/2004/02-05-free-association-38
+- /en/articles/makingmagic/2004/02-05-free-association-25
+- /en/articles/makingmagic/2004/02-05-free-association-36
+- /en/articles/makingmagic/2004/02-05-free-association-41
+- /en/articles/makingmagic/2004/02-05-free-association-28
+- /en/articles/makingmagic/2004/02-05-free-association-4
+- /en/articles/makingmagic/2004/02-05-free-association-50
+- /en/articles/makingmagic/2004/02-05-free-association-27
+- /en/articles/makingmagic/2004/02-05-free-association-35
+- /en/articles/makingmagic/2004/02-05-free-association-12
+- /en/articles/makingmagic/2004/02-05-free-association-23
+- /en/articles/makingmagic/2004/02-05-free-association-7
+- /en/articles/makingmagic/2004/02-05-free-association-13
+- /en/articles/makingmagic/2004/02-05-free-association-55
+- /en/articles/makingmagic/2004/02-05-free-association-69
+- /en/articles/makingmagic/2004/02-05-free-association-32
+- /en/articles/makingmagic/2004/02-05-free-association-39
+- /en/articles/makingmagic/2004/02-05-free-association-17
+- /en/articles/makingmagic/2004/02-05-free-association-31
+- /en/articles/makingmagic/2004/02-05-free-association-9
+- /en/articles/makingmagic/2004/02-05-free-association-16
+- /en/articles/makingmagic/2004/02-05-free-association-11
+- /en/articles/makingmagic/2004/02-05-free-association-2
+- /en/articles/makingmagic/2004/02-05-free-association-48
+- /en/articles/makingmagic/2004/02-05-free-association-20
+- /en/articles/makingmagic/2004/02-05-free-association-6
+- /en/articles/makingmagic/2004/02-05-free-association-30
+- /en/articles/makingmagic/2004/02-05-free-association-66
+- /en/articles/makingmagic/2004/02-05-free-association-71
+- /en/articles/makingmagic/2004/02-05-free-association
+- /en/articles/makingmagic/2004/02-05-free-association-14
+- /en/articles/makingmagic/2004/02-05-free-association-29
+- /en/articles/makingmagic/2004/02-05-free-association-65
+- /en/articles/makingmagic/2004/02-05-free-association-70
+- /en/articles/makingmagic/2004/02-05-free-association-60
+- /en/articles/makingmagic/2004/02-05-free-association-47
+- /en/articles/makingmagic/2004/02-05-free-association-15
+- /en/articles/makingmagic/2004/02-05-free-association-19
+- /en/articles/makingmagic/2004/02-05-free-association-49
+- /en/articles/makingmagic/2004/02-05-free-association-8
+- /en/articles/makingmagic/2004/02-05-free-association-58
+- /en/articles/makingmagic/2004/02-05-free-association-33
+- /en/articles/makingmagic/2004/02-05-free-association-40
+- /en/articles/makingmagic/2004/02-05-free-association-26
+- /en/articles/makingmagic/2004/02-05-free-association-59
+- /en/articles/makingmagic/2004/02-05-free-association-72
+- /en/articles/makingmagic/2004/02-05-free-association-57
+- /en/articles/makingmagic/2004/02-05-free-association-21
+- /en/articles/makingmagic/2004/02-05-free-association-45
+- /en/articles/makingmagic/2004/02-05-free-association-37
+- /en/articles/makingmagic/2004/02-05-free-association-68
+- /en/articles/makingmagic/2004/02-05-free-association-56
+- /en/articles/makingmagic/2004/02-05-free-association-64
+- /en/articles/makingmagic/2004/02-05-free-association-44
+- /en/articles/makingmagic/2004/02-05-free-association-42
+- /en/articles/makingmagic/2004/02-05-free-association-22
+- /en/articles/makingmagic/2004/02-05-free-association-43
+- /en/articles/makingmagic/2004/02-05-free-association-10
+- /en/articles/makingmagic/2004/02-05-free-association-24
+- /en/articles/makingmagic/2004/02-05-free-association-18
+- /en/articles/makingmagic/2004/02-05-free-association-54
+- /en/articles/makingmagic/2004/02-05-free-association-67
+- /en/articles/makingmagic/2004/02-05-free-association-5
+- /en/articles/makingmagic/2004/02-05-free-association-34
+- /en/articles/makingmagic/2004/02-05-free-association-46
+- /en/articles/makingmagic/2004/02-05-free-association-61
 detected_lang: en
 metadata_evidence:
   title:
@@ -99,4 +173,4 @@ Finally, I'm hoping to use my column today to explain a question I'm often asked
 
 If you haven't quit yet, you're in for some fun. I can honestly say that this is something you won't soon forget. So kick back and enjoy the ride. When you're ready hit the link below. 
 
-[Let's get this column started](https://web.archive.org/web/20040209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/mr110.asp).
+<a href="/en/articles/makingmagic/2004/02-09-free-association" data-random-branch>Let's get this column started</a>.

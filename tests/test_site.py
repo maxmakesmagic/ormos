@@ -45,6 +45,42 @@ def _pagination(page: str) -> str:
     return page[start : page.index("</nav>", start)]
 
 
+def test_author_table_groups_associated_article_pages(tmp_path: Path) -> None:
+    """Keep the introduction in the author table and retain each branch page."""
+    author = Person("author", "Author")
+    branch = replace(_document("branch", "2004-02-05"), authors=(author,))
+    unrelated = replace(
+        _document("other", "2004-02-05"), title="Free Association", authors=(author,)
+    )
+    intro = Document.read(
+        {
+            "id": "intro",
+            "kind": "article",
+            "path": "/en/articles/intro",
+            "title": "Free Association",
+            "published": "2004-02-09",
+            "authors": [{"slug": author.slug, "name": author.name}],
+            "associated_pages": [branch.path],
+        }
+    )
+    _write_navigation(tmp_path, [branch, intro, unrelated])
+
+    for path in ("/authors/author", "/en/authors/author"):
+        listing = site_file(tmp_path, path).read_text(encoding="utf-8")
+        assert f'<td><a href="{intro.path}">Free Association</a></td>' in listing
+        assert f'href="{unrelated.path}"' in listing
+        assert f'href="{branch.path}"' not in listing
+
+    article = ArticleSource(
+        intro, f'<a href="{branch.path}" data-random-branch>Start</a>'
+    ).render()
+    assert f'data-associated-pages="[&#34;{branch.path}&#34;]"' in article
+    assert f'<a href="{branch.path}" data-random-branch="">Start</a>' in article
+    assert '<script type="module" src="/assets/associated-pages.js">' in article
+    branch_page = site_file(tmp_path, branch.path).read_text(encoding="utf-8")
+    assert "associated-pages.js" not in branch_page
+
+
 def test_event_listings_link_rounds_to_their_event(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
