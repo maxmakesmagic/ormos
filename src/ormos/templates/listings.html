@@ -1,12 +1,15 @@
 {% from "components.html" import author_links, link, publication_time %}
 
-{% macro records_list(title, records) -%}
+{% macro records_list(title, records, event_labels) -%}
 <ol class="records" aria-label="{{ title | escape_html }}">
 {%- for entry in records -%}
   {%- set day = entry.day -%}
+  {%- set group = entry.event_group() if event_labels else "" -%}
+  {%- set event_label = event_labels.get(group) if group else "" -%}
   <li>{{ link(entry.path, entry.title) }}
-    {%- if day or entry.column_slug -%}
+    {%- if day or entry.column_slug or event_label -%}
       <div class="record-meta">{{ publication_time(day) }}
+        {%- if event_label %}{{ link(group, event_label) }}{% endif -%}
         {%- if entry.column_slug %}{{ link("/columns/" ~ entry.column_slug, entry.column) }}{% endif -%}
       </div>
     {%- endif -%}

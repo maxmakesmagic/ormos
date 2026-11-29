@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: simon-gortzen-65ca6136
   name: Simon Görtzen
+  byline: "Simon Goertzen"
 detected_lang: en
 metadata_evidence:
   title:

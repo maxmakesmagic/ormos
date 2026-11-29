@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: billrose
   name: Bill Rose
+  byline: "Bill Rose, head of Research & Development"
 detected_lang: en
 metadata_evidence:
   title:

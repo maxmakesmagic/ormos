@@ -10,6 +10,7 @@ column: Building on a Budget
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
+  byline: "Evil Ben Bleiweiss"
 detected_lang: en
 metadata_evidence:
   title:

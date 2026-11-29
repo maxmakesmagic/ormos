@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: briantinsman
   name: Brian Tinsman
+  byline: "Brian Tinsman, R&D game designer"
 detected_lang: en
 metadata_evidence:
   title:

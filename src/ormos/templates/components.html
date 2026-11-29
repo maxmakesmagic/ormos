@@ -13,7 +13,7 @@
 {%- endmacro %}
 
 {% macro home_supporters() -%}
-<section aria-labelledby="supporters-heading"><h2 id="supporters-heading">Supporters</h2><p>{{ config.site.name | escape_html }} is only possible thanks to our Supporters. {{ link(config.footer.support_url, "Join them") }}</p><ul>
+<section aria-labelledby="supporters-heading"><h2 id="supporters-heading">Supporters</h2><p>{{ config.site.name | escape_html }} is only possible thanks to our Supporters. {{ link(config.footer.support_url, "Join them!") }}</p><ul>
 {%- for name in config.home.supporters -%}
 <li>{{ name | escape_html }}</li>
 {%- endfor -%}
@@ -24,8 +24,8 @@
 {% if day %}<time datetime="{{ day.isoformat() }}">{{ day.day }} {{ day.strftime("%B %Y") }}</time>{% endif %}
 {%- endmacro %}
 
-{% macro author_links(entry) -%}
+{% macro author_links(entry, use_byline=false) -%}
 {%- for person in entry.authors -%}
-{{ link("/" ~ entry.lang ~ "/authors/" ~ person.slug, person.name) }}{% if not loop.last %}, {% endif %}
+{{ link("/" ~ entry.lang ~ "/authors/" ~ person.slug, person.credited_name if use_byline else person.name) }}{% if not loop.last %}, {% endif %}
 {%- endfor -%}
 {%- endmacro %}

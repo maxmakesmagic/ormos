@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
+  byline: "Aaron Forsythe, Content Manager"
 detected_lang: en
 metadata_evidence:
   title:

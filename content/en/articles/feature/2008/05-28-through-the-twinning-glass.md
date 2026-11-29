@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: dougbeyer
   name: Doug Beyer
+  byline: "Evil Doug Beyer"
 detected_lang: en
 metadata_evidence:
   title:

@@ -24,8 +24,13 @@ def _document(slug: str, published: str, kind: str = "article") -> Document:
     )
 
 
-def _write_navigation(output: Path, documents: list[Document]) -> Site:
-    site = Site(output)
+def _write_navigation(
+    output: Path,
+    documents: list[Document],
+    *,
+    event_names: dict[str, str] | None = None,
+) -> Site:
+    site = Site(output, event_names)
     for document in documents:
         write_new(
             site_file(output, document.path), ArticleSource(document, "").render()
@@ -38,6 +43,103 @@ def _write_navigation(output: Path, documents: list[Document]) -> Site:
 def _pagination(page: str) -> str:
     start = page.index('<nav class="pagination"')
     return page[start : page.index("</nav>", start)]
+
+
+def test_author_table_groups_associated_article_pages(tmp_path: Path) -> None:
+    """Keep the introduction in the author table and retain each branch page."""
+    author = Person("author", "Author")
+    branch = replace(_document("branch", "2004-02-05"), authors=(author,))
+    unrelated = replace(
+        _document("other", "2004-02-05"), title="Free Association", authors=(author,)
+    )
+    intro = Document.read(
+        {
+            "id": "intro",
+            "kind": "article",
+            "path": "/en/articles/intro",
+            "title": "Free Association",
+            "published": "2004-02-09",
+            "authors": [{"slug": author.slug, "name": author.name}],
+            "associated_pages": [branch.path],
+        }
+    )
+    _write_navigation(tmp_path, [branch, intro, unrelated])
+
+    for path in ("/authors/author", "/en/authors/author"):
+        listing = site_file(tmp_path, path).read_text(encoding="utf-8")
+        assert f'<td><a href="{intro.path}">Free Association</a></td>' in listing
+        assert f'href="{unrelated.path}"' in listing
+        assert f'href="{branch.path}"' not in listing
+
+    article = ArticleSource(
+        intro, f'<a href="{branch.path}" data-random-branch>Start</a>'
+    ).render()
+    assert f'data-associated-pages="[&#34;{branch.path}&#34;]"' in article
+    assert f'<a href="{branch.path}" data-random-branch="">Start</a>' in article
+    assert '<script type="module" src="/assets/associated-pages.js">' in article
+    branch_page = site_file(tmp_path, branch.path).read_text(encoding="utf-8")
+    assert "associated-pages.js" not in branch_page
+
+
+def test_event_listings_link_rounds_to_their_event(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Show which tournament each round belongs to, even without a date."""
+    monkeypatch.setattr("ormos.site.PAGE_SIZE", 2)
+    toronto = "/en/events/2021/gptor19"
+    new_jersey = "/it/events/2019/gpnj19"
+    other = "/en/events/2020/gpother"
+    league = "/en/events/2022/vintage-league-2022-10-23"
+    event_names = {
+        "gptor19": "Grand Prix Toronto 2019",
+        "gpnj19": "Grand Prix New Jersey 2019",
+    }
+    documents = [
+        replace(
+            _document(identifier, published, "event"),
+            lang=group.split("/")[1],
+            path=f"{group}/{slug}",
+            title=title,
+        )
+        for identifier, group, slug, title, published in (
+            ("tor", toronto, "round-5", "Round 5 Results", "2019-02-07"),
+            ("nj", new_jersey, "round-5", "Round 5 Results", "2019-01-26"),
+            ("other", other, "round-5", "Round 5 Results", ""),
+            ("format", toronto, "overview", "Modern Grand Prix", "2019-02-08"),
+            ("league", league, "vintage-league", "Vintage League", "2022-10-23"),
+        )
+    ]
+    _write_navigation(tmp_path, documents, event_names=event_names)
+
+    for listing, group, slug, title in (
+        ("/events/all/page/2", toronto, "round-5", event_names["gptor19"]),
+        ("/events/all/page/2", new_jersey, "round-5", event_names["gpnj19"]),
+        ("/events/by-type/grand-prix", toronto, "round-5", event_names["gptor19"]),
+        (
+            "/events/by-type/grand-prix/page/2",
+            new_jersey,
+            "round-5",
+            event_names["gpnj19"],
+        ),
+        ("/events/by-type/grand-prix/page/2", other, "round-5", "gpother"),
+        (
+            "/events/by-type/grand-prix/modern",
+            toronto,
+            "round-5",
+            event_names["gptor19"],
+        ),
+    ):
+        page = site_file(tmp_path, listing).read_text(encoding="utf-8")
+        start = page.index(f'<li><a href="{group}/{slug}">Round 5 Results</a>')
+        row = page[start : page.index("</li>", start)]
+        assert f'<a href="{group}">{title}</a>' in row
+        assert f"<h1>{title}</h1>" in site_file(tmp_path, group).read_text(
+            encoding="utf-8"
+        )
+
+    all_events = site_file(tmp_path, "/events/all").read_text(encoding="utf-8")
+    assert f'<a href="{league}/vintage-league">Vintage League</a>' in all_events
+    assert f'href="{league}"' not in all_events
 
 
 def test_articles_landing_page(tmp_path: Path) -> None:

@@ -95,6 +95,15 @@ h3 { font-size: 1.33rem; }
 .article-body { font: 1.17rem/1.67 var(--serif); overflow-wrap: anywhere; }
 .article-body :where(figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
+.article-body .image-reveals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  width: fit-content;
+}
+.image-reveals summary { cursor: pointer; }
+.image-reveals summary img { vertical-align: middle; }
+.image-reveals p { margin-block: .4rem 0; }
 .article-body :where(figure, blockquote) { margin-inline: 0; }
 .article-body blockquote { margin-block: 1.5em; padding-inline-start: 1rem; border-left: .2rem solid var(--line); }
 .article-body pre { font-size: .8em; overflow: auto; padding: .75rem; background: #eee8dd; }

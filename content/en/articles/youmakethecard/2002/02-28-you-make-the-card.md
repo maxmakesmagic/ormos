@@ -10,6 +10,7 @@ column: You Make the Card
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+  byline: "Mark Rosewater, R&D Senior Designer"
 detected_lang: en
 metadata_evidence:
   title:

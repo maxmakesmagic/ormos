@@ -59,39 +59,27 @@ archive_source:
   captured_at: '2008-05-03 18:55:32+00'
   template: classic_asp
   sha256: 732226c557ac00af703fa0e2c1624738e7685466ee80e8fae8f7246819ee7865
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Trained_Pronghorn')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Lost_in_Thought')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Aven_Fogbringer')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Hunting_Grounds')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  occurrences: 1
+render_recovery: []
 ---
 * * *
 
 The design team for Judgment came up with some silly names for cards. Very few, if any, of the design names ended up on the cards, and most weren't even close. Below are four of the sillier ones, including a name that ended up being used on a completely different card in the set. Take a guess, then click on each one to see if you are correct.
 
-![Rhinestone Spirit](https://i.ormos.uk/8e/2b/8e2b53e425723e85b1b8c674f55a1ea00569c00166541baa94e333ac435168f9.jpg "Rhinestone Spirit")![Death Wish](https://i.ormos.uk/d1/9e/d19e731c421f69c25c5a753d752e1d835d95f97eed650a12990a7cf287d585e9.jpg "Death Wish")
-
-  
-  
-
-![Flying Man o' War](https://i.ormos.uk/49/4e/494e963686936c06e2ed4ada037cb1ed7e10dcdcdf8986a0c21caf53b3852fd1.jpg "Flying Man o' War")![Wumpus World](https://i.ormos.uk/39/06/3906dc5ad8eeadd0e20b16fc89cf46930a9252e162a3142fd0dc8ebfefd6250f.jpg "Wumpus World")
+<div class="image-reveals">
+  <details>
+    <summary><img src="https://i.ormos.uk/8e/2b/8e2b53e425723e85b1b8c674f55a1ea00569c00166541baa94e333ac435168f9.jpg" alt="Rhinestone Spirit" title="Rhinestone Spirit"></summary>
+    <p>Trained Pronghorn</p>
+  </details>
+  <details>
+    <summary><img src="https://i.ormos.uk/d1/9e/d19e731c421f69c25c5a753d752e1d835d95f97eed650a12990a7cf287d585e9.jpg" alt="Death Wish" title="Death Wish"></summary>
+    <p>Lost in Thought</p>
+  </details>
+  <details>
+    <summary><img src="https://i.ormos.uk/49/4e/494e963686936c06e2ed4ada037cb1ed7e10dcdcdf8986a0c21caf53b3852fd1.jpg" alt="Flying Man o' War" title="Flying Man o' War"></summary>
+    <p>Aven Fogbringer</p>
+  </details>
+  <details>
+    <summary><img src="https://i.ormos.uk/39/06/3906dc5ad8eeadd0e20b16fc89cf46930a9252e162a3142fd0dc8ebfefd6250f.jpg" alt="Wumpus World" title="Wumpus World"></summary>
+    <p>Hunting Grounds</p>
+  </details>
+</div>

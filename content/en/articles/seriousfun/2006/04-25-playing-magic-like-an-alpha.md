@@ -10,6 +10,7 @@ column: Serious Fun
 authors:
 - slug: anthonyalongi
   name: Anthony Alongi
+  byline: "Turquoise Alongi"
 detected_lang: en
 metadata_evidence:
   title:

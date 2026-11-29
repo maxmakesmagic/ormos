@@ -10,6 +10,7 @@ column: Latest Developments
 authors:
 - slug: brandonbozzi
   name: Brandon Bozzi
+  byline: "Brandon Bozzi, guest columnist"
 detected_lang: en
 metadata_evidence:
   title:

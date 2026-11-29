@@ -18,6 +18,14 @@ Open http://localhost:8000/. Choose a new output directory for each build.
 
 The builder reads redirects, Wizards URL mappings, the search shard list, and video transcripts from `data/`. The checkout contains these files.
 
+If the archived credit differs from the author name, add `byline` to the author entry in the article header. The article displays that credit. Author listings use `slug` and `name`.
+
+To group related article pages, list their canonical paths under `associated_pages` in the introduction's header. Author listings group the pages under the introduction.
+To send readers to a random branch, add `data-random-branch` to the introduction's start link. Give the link an `href` to a starting branch so it also works without JavaScript.
+
+Each line in `data/event-names.jsonl` records an event code, a display name, and the archive path that supports the name.
+Use `Grand Prix <place> <year>` and `Pro Tour <name> <year>`. Put any edition qualifier before the year. Use the year when the event took place.
+
 Flash uses the pinned Ruffle package installed by `npm ci`. The Flash catalog in `data/flash.json` records the SHA-256 hashes for movies on `media.ormos.uk` and puzzle images on `i.ormos.uk`.
 To place a Flash player in an article, add `![Animation name](/flash/<catalog-id>)` as a separate paragraph.
 Add a `poster_url` to the catalog entry if readers open the embedded player from a preview image.

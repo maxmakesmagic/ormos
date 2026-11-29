@@ -10,6 +10,7 @@ column: Making Magic
 authors:
 - slug: markrosewater
   name: Mark Rosewater
+  byline: "Evil Mark Rosewater"
 detected_lang: en
 metadata_evidence:
   title:

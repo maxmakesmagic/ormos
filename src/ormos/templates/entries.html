@@ -6,7 +6,7 @@
 <h1>{{ heading | escape_html }}</h1>
 {%- if formats %}{{ counted_links(formats, "event-formats", "Formats") }}{% endif -%}
 {%- if records -%}
-  {{ entries_table(heading, records, pages > 1, table_column) if table_column else records_list(heading, records) }}
+  {{ entries_table(heading, records, pages > 1, table_column) if table_column else records_list(heading, records, event_labels) }}
 {%- endif -%}
 {%- if pages > 1 -%}
   <nav class="pagination" aria-label="Pages">

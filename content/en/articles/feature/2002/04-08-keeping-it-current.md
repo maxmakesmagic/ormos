@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: dellaugel
   name: Del Laugel
+  byline: "Del Laugel, Magic technical editor"
 detected_lang: en
 metadata_evidence:
   title:

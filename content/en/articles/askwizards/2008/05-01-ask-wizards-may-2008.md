@@ -10,6 +10,7 @@ column: Ask Wizards
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
+  byline: "Ask Wizards"
 detected_lang: en
 metadata_evidence:
   title:

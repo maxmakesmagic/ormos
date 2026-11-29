@@ -10,6 +10,7 @@ column: Latest Developments
 authors:
 - slug: skaffelias
   name: Skaff Elias
+  byline: "Skaff Elias, guest columnist"
 detected_lang: en
 metadata_evidence:
   title:

@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: markgottlieb
   name: Mark Gottlieb
+  byline: "Mark Gottlieb, Magic technical editor"
 detected_lang: en
 metadata_evidence:
   title:

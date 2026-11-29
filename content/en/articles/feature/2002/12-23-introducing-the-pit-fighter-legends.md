@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: joshbennett
   name: Josh Bennett
+  byline: "Josh Bennett, One Man Crowd"
 detected_lang: en
 metadata_evidence:
   title:

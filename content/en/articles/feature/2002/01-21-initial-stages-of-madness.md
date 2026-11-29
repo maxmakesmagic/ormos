@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: mikeelliott
   name: Mike Elliott
+  byline: "Mike Elliott, R&D senior designer"
 detected_lang: en
 metadata_evidence:
   title:

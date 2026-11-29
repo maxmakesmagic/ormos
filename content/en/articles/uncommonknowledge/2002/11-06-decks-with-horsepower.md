@@ -10,6 +10,7 @@ column: Uncommon Knowledge
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
+  byline: "Aaron Forsythe, guest columnist"
 detected_lang: en
 metadata_evidence:
   title:

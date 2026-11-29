@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: dougbeyer
   name: Doug Beyer
+  byline: "Doug Beyer, Magic Web Developer"
 detected_lang: en
 metadata_evidence:
   title:

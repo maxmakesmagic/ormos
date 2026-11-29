@@ -10,6 +10,7 @@ column: Limited Information
 authors:
 - slug: stevesadin
   name: Steve Sadin
+  byline: "Evil Steve Sadin"
 detected_lang: en
 metadata_evidence:
   title:

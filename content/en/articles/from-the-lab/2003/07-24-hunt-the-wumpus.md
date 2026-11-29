@@ -10,6 +10,7 @@ column: From the Lab
 authors:
 - slug: markgottlieb
   name: Mark Gottlieb
+  byline: "Mark L. Gottlieb"
 detected_lang: en
 metadata_evidence:
   title:

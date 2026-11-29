@@ -61,7 +61,7 @@ archive_source:
   sha256: 942f860e581a81f777dc894cf28acd56b430304a810355cc8804e120464c818f
 render_recovery: []
 ---
-One of the aspects I enjoy most about “Making **Magic**” is that I have the ability as a writer to stretch [creatively](https://web.archive.org/web/20040205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr110-mind). Here is a rough collection of the different types of articles I write:
+One of the aspects I enjoy most about “Making **Magic**” is that I have the ability as a writer to stretch [creatively](/en/articles/makingmagic/2004/02-09-free-association-3). Here is a rough collection of the different types of articles I write:
 
 **Design Stories** – These are usually very straight-forward columns where I explain the genesis of some card, mechanic, set or theme. The tone of these is usually pretty light with a significant amount of [humor](https://web.archive.org/web/20040205000000/http://archive.wizards.com/magic/mr110.asp?origin=humor).
 

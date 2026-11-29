@@ -33,6 +33,7 @@ _FLASH_MARKER = re.compile(
     r'([0-9a-f]{64})" alt="([^"]*)"(?: title="[^"]*")?></p>'
 )
 _FLASH_LINK = re.compile(r'<a\b[^>]*\bhref="([^"<>]*\.swf[^"<>]*)"', re.IGNORECASE)
+ASSOCIATED_PAGES_SCRIPT = "associated-pages.js"
 _BODY_CLEANER = nh3.Cleaner(
     tags={
         "a",
@@ -44,6 +45,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "code",
         "dd",
         "del",
+        "details",
         "div",
         "dl",
         "dt",
@@ -68,6 +70,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "span",
         "strong",
         "sub",
+        "summary",
         "sup",
         "table",
         "tbody",
@@ -82,7 +85,7 @@ _BODY_CLEANER = nh3.Cleaner(
     clean_content_tags={"script", "style", "iframe", "object", "svg", "template"},
     attributes={
         "*": {"id", "lang"},
-        "a": {"href", "name", "title"},
+        "a": {"data-random-branch", "href", "name", "title"},
         "abbr": {"title"},
         "img": {"src", "alt", "title", "width", "height"},
         "ol": {"start"},
@@ -90,6 +93,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "th": {"align", "colspan", "rowspan", "scope"},
     },
     tag_attribute_values={
+        "div": {"class": {"image-reveals"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
     },
@@ -166,6 +170,12 @@ class Person:
 
     slug: str
     name: str
+    byline: str = ""
+
+    @property
+    def credited_name(self) -> str:
+        """Return the archived credit when the article records one."""
+        return self.byline or self.name
 
 
 @dataclass(frozen=True, slots=True)
@@ -182,12 +192,17 @@ class Document:
     column: str
     authors: tuple[Person, ...]
     flash_ids: tuple[str, ...] = ()
+    associated_pages: tuple[str, ...] = ()
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
         """Read page metadata from the article header."""
         authors = tuple(
-            Person(component(person["slug"]), str(person["name"]))
+            Person(
+                component(person["slug"]),
+                str(person["name"]),
+                str(person.get("byline") or ""),
+            )
             for person in metadata.get("authors") or ()
         )
         column_slug = metadata.get("column_slug")
@@ -201,6 +216,9 @@ class Document:
             column_slug=component(column_slug) if column_slug else "",
             column=str(metadata.get("column") or column_slug or ""),
             authors=authors,
+            associated_pages=tuple(
+                route(path) for path in metadata.get("associated_pages") or ()
+            ),
         )
 
     @property
@@ -285,7 +303,9 @@ class ArticleSource:
         )
         description = self.description
         if not description and document.authors:
-            description = "By " + ", ".join(person.name for person in document.authors)
+            description = "By " + ", ".join(
+                person.credited_name for person in document.authors
+            )
         if body is None:
             body = render_body(self.markdown)
         body, extra = _place_flash(body, embeds)
@@ -305,6 +325,9 @@ class ArticleSource:
             wayback_url=self.wayback_url if web_url(self.wayback_url) else "",
             description=description,
             image_url=self.image_url if web_url(self.image_url) else "",
+            script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}"
+            if document.associated_pages
+            else "",
         )
 
 

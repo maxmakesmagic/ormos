@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: michaeldove
   name: Michael Dove
+  byline: "Michael Dove, Midwest Regional champion"
 detected_lang: en
 metadata_evidence:
   title:

@@ -33,6 +33,11 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/holy-war-boros-legion-2005-12-07
     captured_at: '2022-05-26 04:11:54+00'
     rule: drupal.div_author
+  card_link_labels:
+    capture_id: 792345
+    url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mc16
+    captured_at: '2008-12-19 05:50:31+00'
+    wayback_url: https://web.archive.org/web/20081219055031id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mc16
 sources:
 - document_id: g0dh8ezp
   url: https://magic.wizards.com/en/articles/archive/holy-war-boros-legion-2005-12-07
@@ -82,7 +87,7 @@ They reside in a great aerial hall called the Parhelion. During times of crisis 
 
 **1\. Razia, the Heart of the Legion, Archangel and Parun of the Boros**
 
-Razia, Boros Archangel has been the heart and soul of the Boros guild since the signing of the guildpact. She is more like a demi-god to the army than a military leader, inspiring greatness and giving hope, meaning, and destiny to her Boros devout. Just to keep the black-hearted honest, she does, on occasion, rip the battlefield with holy fire.
+[Razia](https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Razia%2C+Boros+Archangel) has been the heart and soul of the Boros guild since the signing of the guildpact. She is more like a demi-god to the army than a military leader, inspiring greatness and giving hope, meaning, and destiny to her Boros devout. Just to keep the black-hearted honest, she does, on occasion, rip the battlefield with holy fire.
 
 *Her sword burns with such brightness that foes avert their eyes and arrows divert their paths.*
 
@@ -101,7 +106,7 @@ These are the soldiers of the Angelic Eschelon. They are strong and loyal and ma
 
 **5\. [Boros Guildmage](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Guildmage)**
 
-The highest power band among Boros mortals is that of the [Boros Guildmage](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGuildmage). The [Boros Guildmage](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGuildmage) is the only Boros rank that can initiate contact with the Angelic Eschelon. All others must wait to be contacted by angels. The [Boros Guildmage](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGuildmage) receives word from above and passes it along to the commanders of the Boros Army and the League of Wojek. (They are not otherwise involved in the affairs of the Wojek.) Guildmages have access to all Boros spells and equipment, though combat magic is their mainstay.
+The highest power band among Boros mortals is that of the [guildmage](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGuildmage). The [guildmage](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGuildmage) is the only Boros rank that can initiate contact with the Angelic Eschelon. All others must wait to be contacted by angels. The [guildmage](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BGuildmage) receives word from above and passes it along to the commanders of the Boros Army and the League of Wojek. (They are not otherwise involved in the affairs of the Wojek.) Guildmages have access to all Boros spells and equipment, though combat magic is their mainstay.
 
 ![](https://i.ormos.uk/86/39/863993fb12b0e32e0fad61f8af434042acecfc1a30e965c6fec67cac50055496.jpg)
 
@@ -153,7 +158,7 @@ Skyknight Captains are not only captains of their Skyknight legions, but also of
 
 **9. [Wojek Embermage](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wojek+Embermage)** 
 
-The [Wojek Embermage](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wojek%2BEmbermage) are the main magical muscle of the League of Wojek. Without the sorcerous firepower of the Guildmages at their disposal, the Wojek rely on Embermages to tip the scales their way when boiling blood and cold steel are not enough.
+The [Embermages](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wojek%2BEmbermage) are the main magical muscle of the League of Wojek. Without the sorcerous firepower of the Guildmages at their disposal, the Wojek rely on Embermages to tip the scales their way when boiling blood and cold steel are not enough.
 
 **1-9. Magical Ordnance**
 
@@ -186,7 +191,7 @@ Kos's partner, Bel Borca, is a Wojek Sergeant. They are the standard street patr
 
 **11\. [Sunhome Enforcer](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer)**
 
-The [Sunhome Enforcer](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer) s are distinguished soldiers who have proven themselves mighty enough for the prestigious and important post of [Sunhome, Fortress of the Legion](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunhome%252C%2BFortress%2Bof%2Bthe%2BLegion) guard.
+The [Sunhome Enforcer](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer) s are distinguished soldiers who have proven themselves mighty enough for the prestigious and important post of [Sunhome](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunhome%252C%2BFortress%2Bof%2Bthe%2BLegion) guard.
 
 **1-11. Magical Ordnance**
 
@@ -233,13 +238,13 @@ The Ordruun are a strong and sturdy race of Minotaurs on Ravnica. They fit the m
 
 **14\. [Thundersong Trumpeter](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundersong+Trumpeter)**
 
-The [Thundersong Trumpeter](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thundersong%2BTrumpeter) occupy a strange station in the Legion. They outrank the vast number of low level soldiers in the guild, but they receive little respect from them because they do not get down and dirty in the trenches. The [Thundersong Trumpeter](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thundersong%2BTrumpeter) are not skilled in combat, but they are an important part of the Boros intimidation scheme. When the Legion's enemies hear the Thundersong (A tune similar to Manowar's “Holy War” I am sure), they cower and lose heart.
+The [Trumpeters](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thundersong%2BTrumpeter) occupy a strange station in the Legion. They outrank the vast number of low level soldiers in the guild, but they receive little respect from them because they do not get down and dirty in the trenches. The [Trumpeters](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thundersong%2BTrumpeter) are not skilled in combat, but they are an important part of the Boros intimidation scheme. When the Legion's enemies hear the Thundersong (A tune similar to Manowar's “Holy War” I am sure), they cower and lose heart.
 
 **1-14. Magical Ordnance**
 
 [Incite Hysteria](https://web.archive.org/web/20051207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incite+Hysteria) 
 
-This magical tactic is rarely, if ever, used by the Wojek. It is counterproductive for those charged with keeping the peace to incite chaos. The Boros, however, find it useful on the battlefield, as a chaotic enemy is an ineffective one. It is quite common for the Boros to have the [Thundersong Trumpeter](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thundersong%2BTrumpeter) spread this spell via the Thundersong. A chaotic, heartless coward puts up little resistance.
+This magical tactic is rarely, if ever, used by the Wojek. It is counterproductive for those charged with keeping the peace to incite chaos. The Boros, however, find it useful on the battlefield, as a chaotic enemy is an ineffective one. It is quite common for the Boros to have the [Trumpeters](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thundersong%2BTrumpeter) spread this spell via the Thundersong. A chaotic, heartless coward puts up little resistance.
 
 ![](https://i.ormos.uk/7e/90/7e90edddada9fb034162c75f5d0730be2dc56e5cd54c1c60037cd68ab8c66491.jpg)
 
@@ -266,17 +271,17 @@ The Boros are a matter-of-fact bunch. They do not use many words that you would 
 In case you don't have access to “Holy War”, here are the lyrics, peppered with Boros goodness:
 
 > *Damnation, [Religion](https://web.archive.org/web/20051207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/taste/mc16_orzhovlogo.jpg)  
-> [Boros Signet](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BSignet), [Fire  
+> [Salvation](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BSignet), [Fire\
 >  And STEEL](http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/taste/mc16_raziasword.jpg)*
 > 
-> *I have [Brightflame](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brightflame)  
->  Of a [Razia's Purification](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razia%2527s%2BPurification)  
+> *I have [seen the fire](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brightflame)\
+>  Of a [thousand suns pass by](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razia%2527s%2BPurification)\
 >  While blasphemers spread their gospel  
 >  Bearing false witness  
->  Now [Incite Hysteria](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Incite%2BHysteria)  
+>  Now [we rise](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Incite%2BHysteria)\
 >  All ye children of the wild  
-> [Boros Signet](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BSignet)[Sunforger](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunforger)s fill the air  
->  Vast [Skyknight Legionnaire](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skyknight%2BLegionnaire) all immortal  
+> [Fists](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boros%2BSignet)[ like hammer](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunforger)s fill the air\
+>  Vast [legions](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skyknight%2BLegionnaire) all immortal\
 >  Smash the stillness everywhere*
 > 
 > *Holy, Holy War*
@@ -284,11 +289,11 @@ In case you don't have access to “Holy War”, here are the lyrics, peppered w
 > *Holy  
 >  We are fighting, figthing a Holy War  
 >  Holy War  
->  See us [Firemane Angel](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firemane%2BAngel)  
+>  See us [fly on winds of doom](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firemane%2BAngel)\
 >  Holy War  
-> [Sacred Foundry](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)  
+> [Baptized in fire and steel](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)\
 >  Holy War  
->  For [Razia's Purification](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razia%2527s%2BPurification) is soon  
+>  For [the end we bring](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razia%2527s%2BPurification) is soon\
 >  Holy War  
 >  Now we face the storm  
 >  A Holy War*
@@ -298,10 +303,10 @@ In case you don't have access to “Holy War”, here are the lyrics, peppered w
 >  Take it to the grave  
 >  Rulers of the earth  
 >  Our dawn of glory  
-> [Firemane Angel](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firemane%2BAngel).  
+> [All Reborn,we live again](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firemane%2BAngel).\
 >  Hold true, ye sacred army  
 >  Our last battle is at hand  
->  Sweep these dogs from [Sunhome, Fortress of the Legion](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunhome%252C%2BFortress%2Bof%2Bthe%2BLegion)  
+>  Sweep these dogs from [our kingdom](https://web.archive.org/web/20051207000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunhome%252C%2BFortress%2Bof%2Bthe%2BLegion)\
 >  Bless this ground, our holy land.*
 > 
 > *Holy, Holy War*

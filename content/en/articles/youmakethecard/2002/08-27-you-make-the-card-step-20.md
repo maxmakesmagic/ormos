@@ -10,6 +10,7 @@ column: You Make the Card
 authors:
 - slug: brianschneider
   name: Brian Schneider
+  byline: "Brian Schneider, Magic developer"
 detected_lang: en
 metadata_evidence:
   title:

@@ -10,6 +10,7 @@ column: Feature
 authors:
 - slug: jeffdonais
   name: Jeff Donais
+  byline: "Jeff Donais, DCI Manager"
 detected_lang: en
 metadata_evidence:
   title:
