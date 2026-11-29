@@ -44,6 +44,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "code",
         "dd",
         "del",
+        "details",
         "div",
         "dl",
         "dt",
@@ -68,6 +69,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "span",
         "strong",
         "sub",
+        "summary",
         "sup",
         "table",
         "tbody",
@@ -90,6 +92,7 @@ _BODY_CLEANER = nh3.Cleaner(
         "th": {"align", "colspan", "rowspan", "scope"},
     },
     tag_attribute_values={
+        "div": {"class": {"image-reveals"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
     },

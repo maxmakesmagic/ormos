@@ -43,7 +43,10 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
 
         <script>discard this block</script>
 
-        <img src="https://media.ormos.uk/example.jpg" alt="Card" data-unused="remove">
+        <div class="image-reveals">
+        <details><summary onclick="discard()"><img src="https://media.ormos.uk/example.jpg" alt="Card" data-unused="remove"></summary>
+        <p>Card name</p></details>
+        </div>
         """),
         encoding="utf-8",
     )
@@ -84,7 +87,10 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
         '<div class="article-body"><p>Some <strong>article text</strong>.</p>' in page
     )
     assert "<script>" not in page
-    assert '<img loading="lazy" decoding="async"' in page
+    assert '<div class="image-reveals">' in page
+    assert '<details><summary><img loading="lazy" decoding="async"' in page
+    assert "<p>Card name</p></details>" in page
+    assert "onclick" not in page
     assert "data-unused" not in page
     assert '<footer class="article-footer" data-pagefind-ignore>' in page
     assert '<a href="/id/example">Permanent link</a>' in page
