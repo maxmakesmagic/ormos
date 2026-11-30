@@ -4,7 +4,7 @@ import re
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
-from unicodedata import normalize
+from unicodedata import combining, normalize
 from urllib.parse import parse_qsl, urlencode, urlsplit
 
 from .paths import read_json_lines
@@ -15,6 +15,8 @@ _GATHERER_LOOKUP = "/gathererlookup.asp"
 _GATHERER_SEARCH = "/pages/search/default.aspx"
 _SEARCH_TERMS = re.compile(r"(?:\s*\[[^\[\]]+\])+\s*")
 _TERM = re.compile(r"\[([^\[\]]+)\]")
+_BRACKETED_AMPERSAND = re.compile(r"(%5b|\[)&(?=%5d|\])", re.IGNORECASE)
+_SPLIT_SEPARATOR = re.compile(r"\s*/{1,2}\s*")
 _AUTO_CARD = "/magic/autocard.asp"
 _PRINTING_FIELDS = {
     "multiverseid",
@@ -32,8 +34,18 @@ def name_key(name: str) -> str:
     return " ".join(normalize("NFC", name).split()).casefold()
 
 
+def _alias_key(name: str) -> str:
+    folded = "".join(
+        char for char in normalize("NFD", name_key(name)) if not combining(char)
+    )
+    folded = " ".join(
+        folded.replace("æ", "ae").replace("œ", "oe").replace("+", " ").split()
+    )
+    return _SPLIT_SEPARATOR.sub(" // ", folded)
+
+
 def _word_key(name: str) -> str:
-    words = re.sub(r"['’]s\b", "", name_key(name))
+    words = re.sub(r"['’]s\b", "", _alias_key(name))
     return " ".join(re.findall(r"[^\W_]+", words))
 
 
@@ -65,9 +77,11 @@ def _gatherer_name(url: str) -> GathererName | None:
         search = gatherer and path == _GATHERER_SEARCH
         if not (legacy or search or (gatherer and path == _GATHERER_DETAILS)):
             return None
+        query = parts.query
+        if search:
+            query = _BRACKETED_AMPERSAND.sub(r"\g<1>%26", query)
         fields = [
-            (key.lower(), value)
-            for key, value in parse_qsl(parts.query, errors="strict")
+            (key.lower(), value) for key, value in parse_qsl(query, errors="strict")
         ]
     except ValueError:
         return None
@@ -107,6 +121,7 @@ class CardLinks:
     """Look up card previews without requesting the Scryfall API during a build."""
 
     catalogue: dict[str, CardLink]
+    aliases: dict[str, CardLink | None]
     term_matches: dict[str, CardLink | None]
 
     @classmethod
@@ -128,11 +143,14 @@ class CardLinks:
                     msg = f"Invalid or duplicate Scryfall catalogue entry for {card.name!r}"
                     raise ValueError(msg)
                 catalogue[key] = card
+        aliases: dict[str, CardLink | None] = {}
         term_matches: dict[str, CardLink | None] = {}
         for card in catalogue.values():
+            alias = _alias_key(card.name)
+            aliases[alias] = card if alias not in aliases else None
             key = _word_key(card.name)
             term_matches[key] = card if key not in term_matches else None
-        return cls(catalogue, term_matches)
+        return cls(catalogue, aliases, term_matches)
 
     def destination(self, url: str) -> CardLink | None:
         """Resolve a named Gatherer address or link to an exact Scryfall search."""
@@ -140,6 +158,8 @@ class CardLinks:
         if named is None:
             return None
         if card := self.catalogue.get(name_key(named.name)):
+            return card
+        if card := self.aliases.get(_alias_key(named.name)):
             return card
         if named.terms:
             if card := self.term_matches.get(_word_key(named.name)):

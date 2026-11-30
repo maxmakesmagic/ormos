@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from ormos.build import ArchiveBuilder
+from ormos.card_links import CardLinks
 
 CITY = "https://scryfall.com/card/arn/60/city-in-a-bottle"
 IMAGE = "https://cards.scryfall.io/normal/front/a/b/city.jpg"
@@ -75,3 +76,46 @@ def test_archive_build_links_to_card_previews(tmp_path: Path) -> None:
     )
     assert '<script type="module" src="/assets/card-preview.js"></script>' in html
     assert (output / "assets/card-preview.js").is_file()
+
+
+def test_archived_card_names_resolve_to_unique_aliases(tmp_path: Path) -> None:
+    """Resolve historical accents, ligatures, and link punctuation."""
+    cases = (
+        (f"{DETAILS}?name=Ghazban+Ogre", "Ghazbán Ogre"),
+        (f"{DETAILS}?name=%C3%86therling", "Aetherling"),
+        (f"{DETAILS}?name=sengir%2Bvampire", "Sengir Vampire"),
+        (f"{DETAILS}?name=Fire%2FIce", "Fire // Ice"),
+        (f"{SEARCH}?name=+%5BWear%5D+%5B&%5D+%5BTear%5D", "Wear // Tear"),
+    )
+    (tmp_path / "scryfall-cards.jsonl").write_text(
+        "".join(
+            json.dumps({"name": name, "href": CITY, "image": IMAGE}) + "\n"
+            for _, name in cases
+        ),
+        encoding="utf-8",
+    )
+    cards = CardLinks.read(tmp_path)
+    for url, name in cases:
+        card = cards.destination(url)
+        assert card is not None
+        assert (card.name, card.href, card.image) == (name, CITY, IMAGE)
+    assert cards.destination(cases[-1][0] + "&set=DTD") is None
+
+
+def test_ambiguous_card_alias_stays_a_search(tmp_path: Path) -> None:
+    """Give an exact name priority and leave an ambiguous variant for search."""
+    (tmp_path / "scryfall-cards.jsonl").write_text(
+        "".join(
+            json.dumps({"name": name, "href": CITY, "image": IMAGE}) + "\n"
+            for name in ("Test Éfreet", "Test Èfreet")
+        ),
+        encoding="utf-8",
+    )
+    cards = CardLinks.read(tmp_path)
+    exact = cards.destination(f"{DETAILS}?name=Test+%C3%89freet")
+    assert exact is not None
+    assert exact.name == "Test Éfreet"
+    ambiguous = cards.destination(f"{DETAILS}?name=Test+Efreet")
+    assert ambiguous is not None
+    assert ambiguous.href == "https://scryfall.com/search?q=%21%22Test+Efreet%22"
+    assert not ambiguous.image
