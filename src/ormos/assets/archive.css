@@ -94,6 +94,13 @@ h3 { font-size: 1.33rem; }
 }
 .reprint-note { margin: .75rem 0 0; color: var(--muted); }
 .article-body { font: 1.17rem/1.67 var(--serif); overflow-wrap: anywhere; }
+@supports (-webkit-text-stroke: .02em currentColor) {
+  .article-body :where(b, strong) {
+    font-weight: 500;
+    /* Add weight when the system font has only regular and bold faces. */
+    -webkit-text-stroke: .02em currentColor;
+  }
+}
 .article-body :where(figure, img, video) { max-width: 100%; }
 .article-body img { height: auto; }
 .article-body .image-reveals {
