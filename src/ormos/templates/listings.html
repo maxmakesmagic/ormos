@@ -6,7 +6,7 @@
   {%- set day = entry.day -%}
   {%- set group = entry.event_group() if event_labels else "" -%}
   {%- set event_label = event_labels.get(group) if group else "" -%}
-  <li>{{ link(entry.path, entry.title) }}
+  <li>{{ link(entry.path, entry.rendered_title) }}
     {%- if day or entry.column_slug or event_label -%}
       <div class="record-meta">{{ publication_time(day) }}
         {%- if event_label %}{{ link(group, event_label) }}{% endif -%}
@@ -34,7 +34,7 @@
 {%- for entry in records -%}
   {%- set day = entry.day -%}
   <tr><td data-sort-value="{{ day.isoformat() if day else '' }}">{{ publication_time(day) if day else "Undated" }}</td>
-    <td>{{ link(entry.path, entry.title) }}</td>
+    <td>{{ link(entry.path, entry.rendered_title) }}</td>
     {%- if table_column == "column" %}
     <td{% if not entry.column_slug %} data-sort-value=""{% endif %}>{{ link("/columns/" ~ entry.column_slug, entry.column) if entry.column_slug else "—" }}</td>
     {%- else %}

@@ -23,7 +23,7 @@
 {% block content %}
 <article data-pagefind-body>
 <header class="article-header">
-<h1 data-pagefind-meta="title">{{ title | escape_html }}</h1>
+<h1 data-pagefind-meta="title">{{ document.rendered_title }}</h1>
 {% if document.authors or day or document.column_slug or event_path %}<div class="byline">
 {%- if document.authors %}<span>By <span data-pagefind-meta="author">{{ author_links(document, use_byline=true) }}</span></span>{% endif -%}
 {{ publication_time(day) }}

@@ -4,6 +4,7 @@ kind: article
 lang: en
 path: /en/articles/makingmagic/2002/08-05-it-happened-one-nights
 title: It Happened One Nights
+display_title: It Happened One <i>Nights</i>
 published: '2002-08-05'
 column_slug: makingmagic
 column: Making Magic

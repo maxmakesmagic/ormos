@@ -167,3 +167,58 @@ def test_reprint_links_to_original_and_keeps_its_publication_day() -> None:
         f'Originally published <a href="{original}">'
         '<time datetime="2014-06-16">16 June 2014</time></a>' in page
     )
+
+
+def test_italic_titles_keep_plain_page_metadata() -> None:
+    """Render publisher italics in the heading and keep the machine title plain."""
+    metadata = {
+        "id": "nights",
+        "kind": "article",
+        "path": "/en/articles/feature/2004/nights",
+        "title": "Nights of the Round Table",
+    }
+    for title_fields in (
+        {"display_title": "<i>Nights</i> of the Round Table"},
+        {"title": "<i>Nights</i> of the Round Table"},
+    ):
+        document = Document.read(metadata | title_fields)
+        page = ArticleSource(document, "Article text.").render()
+        assert document.title == "Nights of the Round Table"
+        assert (
+            '<h1 data-pagefind-meta="title"><i>Nights</i> of the Round Table</h1>'
+            in page
+        )
+        assert "<title>Nights of the Round Table · Ormos</title>" in page
+        assert 'property="og:title" content="Nights of the Round Table"' in page
+
+
+def test_italic_title_escapes_unrelated_markup() -> None:
+    """Limit the title markup to paired italic tags."""
+    document = Document.read(
+        {
+            "id": "example",
+            "kind": "article",
+            "path": "/en/articles/example",
+            "title": '<i>Nights & Day</i> <img src=x> <i onclick="run()">Other</i>',
+        }
+    )
+    html = ArticleSource(document, "").render()
+    assert (
+        '<h1 data-pagefind-meta="title"><i>Nights &amp; Day</i> '
+        "&lt;img src=x&gt; &lt;i onclick=&quot;run()&quot;&gt;Other&lt;/i&gt;</h1>"
+    ) in html
+
+
+def test_italic_title_with_a_line_break() -> None:
+    """Preserve the archived heading break and space the plain title."""
+    document = Document.read(
+        {
+            "id": "secretist",
+            "kind": "article",
+            "path": "/en/articles/example",
+            "title": "<i>Return to Ravnica: <br/>The Secretist</i>, Part One",
+        }
+    )
+    page = ArticleSource(document, "").render()
+    assert document.title == "Return to Ravnica: The Secretist, Part One"
+    assert "<i>Return to Ravnica: <br>The Secretist</i>, Part One</h1>" in page

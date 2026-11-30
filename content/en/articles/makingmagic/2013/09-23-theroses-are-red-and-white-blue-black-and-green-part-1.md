@@ -4,6 +4,7 @@ kind: article
 lang: en
 path: /en/articles/makingmagic/2013/09-23-theroses-are-red-and-white-blue-black-and-green-part-1
 title: Theroses Are Red (and White, Blue, Black, and Green), Part 1
+display_title: <i>Theros</i>es Are Red (and White, Blue, Black, and Green), Part 1
 published: '2013-09-23'
 column_slug: makingmagic
 column: Making Magic

@@ -10,7 +10,7 @@
 {% if articles %}
 <section aria-labelledby="flash-related-articles">
   <h2 id="flash-related-articles">Related articles</h2>
-  <ul>{% for article in articles %}<li>{{ link(article.path, article.title) }}</li>{% endfor %}</ul>
+  <ul>{% for article in articles %}<li>{{ link(article.path, article.rendered_title) }}</li>{% endfor %}</ul>
 </section>
 {% endif %}
 <details>

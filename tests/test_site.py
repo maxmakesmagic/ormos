@@ -144,6 +144,26 @@ def test_article_group_keeps_direct_links_and_collapses_listings(
     assert "associated-pages.js" not in html
 
 
+def test_article_tables_retain_title_italics(tmp_path: Path) -> None:
+    """Keep italic spans visible in both the column and author tables."""
+    document = Document.read(
+        {
+            "id": "planes",
+            "kind": "article",
+            "path": "/en/articles/flavor/2009/planes",
+            "title": "The Planes of Planechase",
+            "display_title": "The Planes of <i>Planechase</i>",
+            "column_slug": "flavor",
+            "column": "Flavor",
+            "authors": [{"slug": "author", "name": "Author"}],
+        }
+    )
+    _write_navigation(tmp_path, [document])
+    for path in ("/authors/author", "/columns/flavor"):
+        page = site_file(tmp_path, path).read_text(encoding="utf-8")
+        assert f'<a href="{document.path}">The Planes of <i>Planechase</i></a>' in page
+
+
 def test_event_listings_link_rounds_to_their_event(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:

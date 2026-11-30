@@ -1,7 +1,7 @@
 {% macro link(href, label, attributes={}) -%}
 <a href="{{ href | escape_html }}"
 {%- for name, value in attributes.items() %} {{ name }}="{{ value | escape_html }}"{% endfor -%}
->{{ label | escape_html }}</a>
+>{{ label if label is escaped else label | escape_html }}</a>
 {%- endmacro %}
 
 {% macro footer(report_url) -%}

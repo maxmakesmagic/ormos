@@ -26,6 +26,11 @@ _FRONT_MATTER_START = "---\n"
 _FRONT_MATTER_END = "\n---\n"
 _MARKDOWN_BASE_URL = "https://github.com/maxmakesmagic/ormos/blob/main/content"
 _YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+_TITLE_BREAK = re.compile(r"<br\s*/?>", re.IGNORECASE)
+_TITLE_ITALICS = re.compile(
+    rf"<(?P<tag>i|em)>(?P<text>(?:[^<>]|{_TITLE_BREAK.pattern})+)</(?P=tag)>",
+    re.IGNORECASE,
+)
 _UNKNOWN_PUBLICATION_DAYS = frozenset({date(1969, 12, 31), date(1970, 1, 1)})
 _RAW_TABLE = re.compile(r"<table\b[^>]*>.*?</table\s*>", re.IGNORECASE | re.DOTALL)
 _TABLE_INTERRUPTION = re.compile(r"\n[ \t]*\n")
@@ -102,6 +107,11 @@ _BODY_CLEANER = nh3.Cleaner(
     url_schemes={"https", "http", "mailto"},
     link_rel=None,
 )
+
+
+def _plain_title(value: str) -> str:
+    text = _TITLE_ITALICS.sub(lambda match: _TITLE_BREAK.sub(" ", match["text"]), value)
+    return " ".join(text.split()) if text != value else text
 
 
 def publication_day(value: str | None) -> date | None:
@@ -242,6 +252,7 @@ class Document:
     associated_pages: tuple[AssociatedPage, ...] = ()
     associated_aliases: tuple[str, ...] = ()
     reprint_of: Reprint | None = None
+    display_title: str = ""
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -256,12 +267,18 @@ class Document:
         )
         column_slug = metadata.get("column_slug")
         original_publication = metadata.get("reprint_of")
+        archived_title = str(metadata.get("title") or metadata["id"])
+        title = _plain_title(archived_title)
+        display_title = str(metadata.get("display_title") or archived_title)
+        if _plain_title(display_title) != title:
+            msg = f"Display title text differs from title for {metadata['id']}"
+            raise ValueError(msg)
         return cls(
             id=component(metadata["id"]),
             kind=component(metadata["kind"]),
             lang=component(str(metadata.get("lang") or "en")),
             path=route(metadata["path"]),
-            title=str(metadata.get("title") or metadata["id"]),
+            title=title,
             published=str(metadata.get("published") or ""),
             column_slug=component(column_slug) if column_slug else "",
             column=str(metadata.get("column") or column_slug or ""),
@@ -276,7 +293,24 @@ class Document:
             reprint_of=Reprint.read(original_publication)
             if original_publication
             else None,
+            display_title=display_title if display_title != title else "",
         )
+
+    @property
+    def rendered_title(self) -> Markup:
+        """Escape title text and retain italics and line breaks within italic spans."""
+        if not self.display_title:
+            return Markup(escape(self.title))
+        parts = []
+        start = 0
+        for match in _TITLE_ITALICS.finditer(self.display_title):
+            parts.append(escape(self.display_title[start : match.start()]))
+            tag = match["tag"].lower()
+            text = "<br>".join(map(escape, _TITLE_BREAK.split(match["text"])))
+            parts.append(f"<{tag}>{text}</{tag}>")
+            start = match.end()
+        parts.append(escape(self.display_title[start:]))
+        return Markup("".join(parts))
 
     @property
     def associated_paths(self) -> set[str]:

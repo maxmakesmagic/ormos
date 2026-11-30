@@ -4,6 +4,7 @@ kind: article
 lang: en
 path: /en/articles/savortheflavor/2009/12-30-the-planes-of-planechase
 title: The Planes of Planechase
+display_title: The Planes of <i>Planechase</i>
 published: '2009-12-30'
 column_slug: savortheflavor
 column: Savor the Flavor
