@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2003/06-20-standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2003-06-20'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: takayuki-nagaoka-6f491dc4
   name: Takayuki Nagaoka
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2528011
+    url: https://magic.wizards.com/en/node/794291
+    captured_at: '2017-10-30 10:47:07+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/794291
     lang_detected: en

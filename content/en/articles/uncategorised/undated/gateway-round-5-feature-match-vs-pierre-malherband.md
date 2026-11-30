@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/gateway-round-5-feature-match-vs-pierre-malherband
 title: 'Gateway Round 5 Feature Match: 中村聡 VS Pierre Malherband'
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-e355d544
   name: 森慶太
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2527079
+    url: https://magic.wizards.com/en/node/766986
+    captured_at: '2017-10-30 16:09:25+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/766986
     lang_detected: en

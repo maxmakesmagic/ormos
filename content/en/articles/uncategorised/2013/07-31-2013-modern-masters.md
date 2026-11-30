@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/07-31-2013-modern-masters
 title: マジック世界選手権2013 『Modern Masters』ドラフト全デッキリスト
 published: '2013-07-31'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2518389
+    url: https://magic.wizards.com/en/node/516436
+    captured_at: '2021-05-02 04:29:54+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/516436
     lang_detected: en

@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2015/09-02-sj0fajer
 title: 藤田剛史の秘策
 published: '2015-09-02'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: keita-mori-a4707b34
   name: Keita Mori
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522400
+    url: https://magic.wizards.com/en/node/591901
+    captured_at: '2021-08-21 08:32:47+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/591901
     lang_detected: en

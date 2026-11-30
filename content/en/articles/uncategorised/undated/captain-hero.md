@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/captain-hero
 title: Captain Hero!
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: polls
+column: Polls
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.publisher_url_section
+    capture_id: 669296
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/polls/3results
+    captured_at: '2008-11-06 20:07:49+00'
+    label: Polls
+    detail: Wizards x=mtg/daily/polls/ section
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/polls/3results
     lang_detected: en

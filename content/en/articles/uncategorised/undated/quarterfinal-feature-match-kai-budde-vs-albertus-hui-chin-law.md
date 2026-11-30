@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/quarterfinal-feature-match-kai-budde-vs-albertus-hui-chin-law
 title: 'Quarterfinal Feature Match: Kai Budde vs Albertus Hui Chin Law'
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-78e02220
   name: 中村聡
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2526909
+    url: https://magic.wizards.com/en/node/762161
+    captured_at: '2022-01-23 04:11:33+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/762161
     lang_detected: en

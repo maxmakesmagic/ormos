@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2014/02-22-attn1cxq
 title: プロツアー『神々の軍勢』 成績優秀者デッキリスト（モダン）
 published: '2014-02-22'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: eventcoveragestaff
   name: Event Coverage Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2517603
+    url: https://magic.wizards.com/en/node/502646
+    captured_at: '2022-05-23 02:15:43+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/502646
     lang_detected: en

@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/from-the-vault-annihilation-card-set-archive-products-game-info
 title: 'FROM THE VAULT: ANNIHILATION - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-set-archive
+column: Card Set Archive
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.card_set_heading
+    capture_id: 2500644
+    url: http://magic.wizards.com/en/node/253851
+    captured_at: '2016-07-15 10:15:37+00'
+    label: Card Set Archive
+    detail: Wizards Card Set Archive page heading
   title:
     page_key: magic.wizards.com/en/node/253851
     lang_detected: en

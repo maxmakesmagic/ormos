@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2002/05-02-nice-masters-decks
 title: Nice Masters Decks
 published: '2002-05-02'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: sideboard-staff-549040fa
   name: Sideboard Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2527913
+    url: https://magic.wizards.com/en/node/792096
+    captured_at: '2021-10-24 23:21:48+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/792096
     lang_detected: en

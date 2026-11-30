@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-06-top-5-moments
 title: Top 5 Moments
 published: '2016-06-06'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: marc-calderaro-9c70bf34
   name: Marc Calderaro
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477905
+    url: http://magic.wizards.com/en/node/1027631
+    captured_at: '2016-06-11 21:09:45+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1027631
     lang_detected: en

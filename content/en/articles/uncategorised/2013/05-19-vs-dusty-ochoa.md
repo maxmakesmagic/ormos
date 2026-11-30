@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/05-19-vs-dusty-ochoa
 title: 準決勝：打ち消された復帰 三原 槙仁(日本) vs. Dusty Ochoa(アメリカ)
 published: '2013-05-19'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: blake-rasmussen-d7ec22f7
   name: Blake Rasmussen
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2517625
+    url: https://magic.wizards.com/en/node/503356
+    captured_at: '2021-12-02 08:09:35+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/503356
     lang_detected: en

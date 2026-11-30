@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2014/11-21-viewing-guideottawa-and-richmond
 title: Viewing Guide—Ottawa and Richmond
 published: '2014-11-21'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: mike-rosenberg-59307b90
   name: Mike Rosenberg
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 1228415
+    url: https://magic.wizards.com/en/articles/archive/viewing-guide-ottawa-and-richmond-2014-11-21
+    captured_at: '2022-08-09 13:19:24+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/articles/archive/viewing-guide-ottawa-and-richmond-2014-11-21
     lang_detected: en

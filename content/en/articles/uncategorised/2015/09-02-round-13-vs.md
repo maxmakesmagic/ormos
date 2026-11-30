@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2015/09-02-round-13-vs
 title: 'Round 13: 石田格 vs. 深田崇聖'
 published: '2015-09-02'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-47707e34
   name: 丸山智寛
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522352
+    url: https://magic.wizards.com/en/node/591766
+    captured_at: '2017-10-30 19:14:03+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/591766
     lang_detected: en

@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/cards-as-movies
 title: Cards as Movies
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: polls
+column: Polls
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.publisher_url_section
+    capture_id: 239244
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/polls/6results&print=true
+    captured_at: '2008-10-12 22:34:38+00'
+    label: Polls
+    detail: Wizards x=mtg/daily/polls/ section
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/polls/6results
     lang_detected: en

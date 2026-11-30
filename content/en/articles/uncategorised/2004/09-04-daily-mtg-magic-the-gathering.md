@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/09-04-daily-mtg-magic-the-gathering
 title: 'Daily MTG : Magic: The Gathering'
 published: '2004-09-04'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522259
+    url: https://magic.wizards.com/en/node/588516
+    captured_at: '2021-12-08 01:26:07+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/588516
     lang_detected: en

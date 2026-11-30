@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/onslaught-card-set-archive-products-game-info
 title: ONSLAUGHT - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-set-archive
+column: Card Set Archive
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.card_set_heading
+    capture_id: 2487325
+    url: http://magic.wizards.com/en/node/115242
+    captured_at: '2016-07-19 04:48:08+00'
+    label: Card Set Archive
+    detail: Wizards Card Set Archive page heading
   title:
     page_key: magic.wizards.com/en/node/115242
     lang_detected: en

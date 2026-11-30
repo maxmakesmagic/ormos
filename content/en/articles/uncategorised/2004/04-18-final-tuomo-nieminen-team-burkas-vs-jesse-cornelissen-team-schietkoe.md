@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/04-18-final-tuomo-nieminen-team-burkas-vs-jesse-cornelissen-team-schietkoe
 title: 'Final: Tuomo Nieminen (Team Burkas) vs. Jesse Cornelissen (Team Schietkoe)'
 published: '2004-04-18'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: peer-kroger-89e2b907
   name: Peer Kröger
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2519671
+    url: https://magic.wizards.com/en/node/536041
+    captured_at: '2020-12-02 04:28:06+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/536041
     lang_detected: en

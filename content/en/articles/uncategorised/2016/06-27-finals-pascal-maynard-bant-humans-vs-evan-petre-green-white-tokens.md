@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-27-finals-pascal-maynard-bant-humans-vs-evan-petre-green-white-tokens
 title: 'Finals: Pascal Maynard (Bant Humans) vs. Evan Petre (Green-White Tokens)'
 published: '2016-06-27'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: corbin-hosler-64016cda
   name: Corbin Hosler
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478482
+    url: http://magic.wizards.com/en/node/1032151
+    captured_at: '2016-07-02 21:00:27+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1032151
     lang_detected: en

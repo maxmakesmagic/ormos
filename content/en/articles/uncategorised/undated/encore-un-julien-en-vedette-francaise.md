@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/encore-un-julien-en-vedette-francaise
 title: Encore un Julien en vedette française
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2526969
+    url: https://magic.wizards.com/en/node/762686
+    captured_at: '2022-01-25 21:28:50+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/762686
     lang_detected: en

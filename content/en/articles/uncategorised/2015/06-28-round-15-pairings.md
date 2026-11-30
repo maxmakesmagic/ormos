@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2015/06-28-round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-06-28'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2512209
+    url: http://magic.wizards.com/en/node/406516
+    captured_at: '2016-06-01 11:33:19+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/406516
     lang_detected: en

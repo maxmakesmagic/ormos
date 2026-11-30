@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/2009/03-09-draft-simulator-3-9-2009
 title: 'Draft Simulator: 3/9/2009'
 published: '2009-03-09'
-column_slug: uncategorised
-column: uncategorised
+column_slug: draft-simulator
+column: Draft Simulator
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.activity_title_and_body
+    capture_id: 321902
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/141
+    captured_at: '2010-01-15 02:20:57+00'
+    label: Draft Simulator
+    detail: Wizards Draft Simulator title and introduction
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/141
     lang_detected: en

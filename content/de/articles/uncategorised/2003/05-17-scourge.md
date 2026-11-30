@@ -5,14 +5,21 @@ lang: de
 path: /de/articles/uncategorised/2003/05-17-scourge
 title: Plagen
 published: '2003-05-17'
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-checklists
+column: Card Checklists
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 translation_of: f8vp9azk
 detected_lang: de
 metadata_evidence:
+  column_correction:
+    rule: archive.publisher_label_and_url
+    capture_id: 1807347
+    url: http://www.wizards.com/default.asp?x=magic/cardlist/scourge,,de
+    captured_at: '2004-10-26 21:35:50+00'
+    label: Card Checklists
+    detail: Wizards Cardlist label and x=magic/cardlist/ section
   title:
     page_key: wizards.com/default.asp?x=magic/cardlist/scourge
     lang_detected: de

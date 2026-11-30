@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2006/07-23-championnat-de-france-2006-day-1
 title: 'Championnat de France 2006: Day 1'
 published: '2006-07-23'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2519454
+    url: https://magic.wizards.com/en/node/531026
+    captured_at: '2017-10-31 01:06:01+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/531026
     lang_detected: en

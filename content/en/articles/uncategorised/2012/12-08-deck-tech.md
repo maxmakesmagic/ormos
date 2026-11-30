@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2012/12-08-deck-tech
 title: 【戦略記事】 Deck Tech:横沢 直哉のラクドスバーン
 published: '2012-12-08'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-38320218
   name: 伊藤 敦
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2514076
+    url: https://magic.wizards.com/en/node/452721
+    captured_at: '2021-05-03 04:18:19+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/452721
     lang_detected: en

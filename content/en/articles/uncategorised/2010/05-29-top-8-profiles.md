@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2010/05-29-top-8-profiles
 title: Top 8 Profiles
 published: '2010-05-29'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: eventcoveragestaff
   name: Event Coverage Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2509849
+    url: https://magic.wizards.com/en/node/355806/en/
+    captured_at: '2021-05-03 03:35:13+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/355806/en/
     lang_detected: en

@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2012/12-08-deck-tech-3
 title: 【戦略記事】 Deck Tech:佐藤 和真の赤単タッチ黒
 published: '2012-12-08'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-0d5b266c
   name: 高橋 純也
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2514077
+    url: https://magic.wizards.com/en/node/452726
+    captured_at: '2021-05-03 04:18:53+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/452726
     lang_detected: en

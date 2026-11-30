@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/09-17-ask-wizards
 title: Ask Wizards
 published: '2013-09-17'
-column_slug: uncategorised
-column: uncategorised
+column_slug: askwizards
+column: Ask Wizards
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.activity_title_and_body
+    capture_id: 321637
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1322
+    captured_at: '2013-09-18 11:26:40+00'
+    label: Ask Wizards
+    detail: Wizards Ask Wizards title and question or answer text
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1322
     lang_detected: en

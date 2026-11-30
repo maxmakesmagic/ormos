@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2006/09-12-2006-spain-nationals-top-8-decklists
 title: '2006 Spain Nationals: Top 8 Decklists'
 published: '2006-09-12'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522053
+    url: https://magic.wizards.com/en/node/585081
+    captured_at: '2021-06-18 05:27:20+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/585081
     lang_detected: en

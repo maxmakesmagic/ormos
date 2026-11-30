@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2003/10-25-sealed-deck-analysis
 title: Sealed Deck Analysis
 published: '2003-10-25'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: victor-van-den-broek-12d5be3e
   name: Victor van den Broek
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2527397
+    url: https://magic.wizards.com/en/node/778811
+    captured_at: '2017-10-29 02:11:30+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/778811
     lang_detected: en

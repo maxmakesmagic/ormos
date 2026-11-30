@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2014/11-07-fate-reforged-top-8-draft-decklists
 title: 'Fate Reforged: Top 8 Draft Decklists'
 published: '2014-11-07'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 599958
+    url: http://magic.wizards.com/en/articles/archive/fate-reforged-top-8-draft-decklists
+    captured_at: '2016-05-26 15:51:58+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/articles/archive/fate-reforged-top-8-draft-decklists
     lang_detected: en

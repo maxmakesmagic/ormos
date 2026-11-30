@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/05-29-top-8-decklists
 title: TOP 8 DECKLISTS
 published: '2016-05-29'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: melissa-detora-and-jacob-van-lunen-5c9a301b
   name: Melissa DeTora and Jacob Van Lunen
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477734
+    url: http://magic.wizards.com/en/node/1026011
+    captured_at: '2016-06-22 05:02:42+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1026011
     lang_detected: en

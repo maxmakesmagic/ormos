@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2005/01-27-komuro-finishes-the-rochester
 title: Komuro Finishes the Rochester
 published: '2005-01-27'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2520304
+    url: https://magic.wizards.com/en/node/545866
+    captured_at: '2022-05-23 03:13:04+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/545866
     lang_detected: en

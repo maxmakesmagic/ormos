@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2003/08-13-2003-world-championships-webcast-archive-index
 title: 2003 World Championships Webcast Archive Index
 published: '2003-08-13'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: sideboard-staff-549040fa
   name: Sideboard Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2528387
+    url: http://magic.wizards.com/en/node/805396
+    captured_at: '2016-07-10 14:28:50+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/805396
     lang_detected: en

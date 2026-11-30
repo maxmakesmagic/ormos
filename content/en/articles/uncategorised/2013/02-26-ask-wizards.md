@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/2013/02-26-ask-wizards
 title: Ask Wizards
 published: '2013-02-26'
-column_slug: uncategorised
-column: uncategorised
+column_slug: askwizards
+column: Ask Wizards
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.activity_title_and_body
+    capture_id: 320779
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1177
+    captured_at: '2013-05-15 12:16:33+00'
+    label: Ask Wizards
+    detail: Wizards Ask Wizards title and question or answer text
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1177
     lang_detected: en

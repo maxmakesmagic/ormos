@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/round-14-feature-match-justin-gary-usa-vs-brad-swan-usa
 title: 'Round 14 Feature Match: Justin Gary(USA) vs Brad Swan(USA)'
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: koichiro-maki-5d888fae
   name: Koichiro Maki
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2526915
+    url: https://magic.wizards.com/en/node/762261
+    captured_at: '2022-01-29 04:05:13+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/762261
     lang_detected: en

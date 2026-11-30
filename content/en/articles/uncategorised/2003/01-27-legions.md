@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2003/01-27-legions
 title: Legions
 published: '2003-01-27'
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-checklists
+column: Card Checklists
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.publisher_label_and_url
+    capture_id: 1807032
+    url: http://www.wizards.com/Default.asp?x=magic/cardlist/legions,0
+    captured_at: '2004-12-30 19:23:30+00'
+    label: Card Checklists
+    detail: Wizards Cardlist label and x=magic/cardlist/ section
   title:
     page_key: wizards.com/default.asp?x=magic/cardlist/legions
     lang_detected: en

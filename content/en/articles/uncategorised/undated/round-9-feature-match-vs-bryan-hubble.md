@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/round-9-feature-match-vs-bryan-hubble
 title: 'Round 9 Feature Match: 齋藤友晴 VS Bryan Hubble'
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-e355d544
   name: 森慶太
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2526943
+    url: https://magic.wizards.com/en/node/762411
+    captured_at: '2022-01-23 04:28:05+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/762411
     lang_detected: en

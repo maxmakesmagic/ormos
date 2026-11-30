@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/semifinal-feature-match-zvi-mowshowitz-vs-jay-elarar
 title: 'Semifinal Feature Match: Zvi Mowshowitz vs Jay Elarar'
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: koichiro-maki-5d888fae
   name: Koichiro Maki
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2527071
+    url: https://magic.wizards.com/en/node/766861
+    captured_at: '2017-10-31 01:48:14+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/766861
     lang_detected: en

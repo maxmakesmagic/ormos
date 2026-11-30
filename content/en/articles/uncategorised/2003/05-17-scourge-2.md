@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2003/05-17-scourge-2
 title: Scourge
 published: '2003-05-17'
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-checklists
+column: Card Checklists
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.publisher_label_and_url
+    capture_id: 1356059
+    url: http://www.wizards.com/default.asp?x=magic/cardlist/scourge,0&amp;tablesort=8
+    captured_at: '2005-11-11 17:09:40+00'
+    label: Card Checklists
+    detail: Wizards Cardlist label and x=magic/cardlist/ section
   title:
     page_key: wizards.com/default.asp?x=magic/cardlist/scourge,0
     lang_detected: en

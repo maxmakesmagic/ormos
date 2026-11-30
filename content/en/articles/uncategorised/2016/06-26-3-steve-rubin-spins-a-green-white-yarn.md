@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-26-3-steve-rubin-spins-a-green-white-yarn
 title: (3) Steve Rubin Spins a Green-White Yarn
 published: '2016-06-26'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: marc-calderaro-9c70bf34
   name: Marc Calderaro
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478470
+    url: http://magic.wizards.com/en/node/1032051
+    captured_at: '2016-07-03 13:03:30+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1032051
     lang_detected: en

@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/04-18-top-moments-of-grand-prix-beijing-barcelona-and-albuquerque
 title: Top Moments of Grand Prix Beijing, Barcelona, and Albuquerque
 published: '2016-04-18'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: eventcoveragestaff
   name: Event Coverage Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2476719
+    url: http://magic.wizards.com/en/node/1017776
+    captured_at: '2016-06-14 10:32:33+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1017776
     lang_detected: en

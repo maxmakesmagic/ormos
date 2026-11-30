@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2005/07-09-round-15-jelly-got-back
 title: 'Round 15: Jelly Got Back'
 published: '2005-07-09'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: tedknutson
   name: Ted Knutson
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2520258
+    url: http://magic.wizards.com/en/node/543971
+    captured_at: '2016-07-03 13:21:33+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/543971
     lang_detected: en

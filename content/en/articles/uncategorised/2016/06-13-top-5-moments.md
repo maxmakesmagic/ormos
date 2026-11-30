@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-13-top-5-moments
 title: Top 5 Moments
 published: '2016-06-13'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: corbin-hosler-64016cda
   name: Corbin Hosler
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478130
+    url: http://magic.wizards.com/en/node/1029251
+    captured_at: '2016-06-19 01:32:08+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1029251
     lang_detected: en

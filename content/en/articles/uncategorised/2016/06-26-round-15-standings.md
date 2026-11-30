@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-26-round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-06-26'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478261
+    url: http://magic.wizards.com/en/node/1030066
+    captured_at: '2016-07-03 12:55:03+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1030066
     lang_detected: en

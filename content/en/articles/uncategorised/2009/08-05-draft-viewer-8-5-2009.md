@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/2009/08-05-draft-viewer-8-5-2009
 title: 'Draft Viewer: 8/5/2009'
 published: '2009-08-05'
-column_slug: uncategorised
-column: uncategorised
+column_slug: draft-viewer
+column: Draft Viewer
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.activity_title_and_body
+    capture_id: 325743
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/248
+    captured_at: '2010-01-15 16:50:28+00'
+    label: Draft Viewer
+    detail: Wizards Draft Viewer title and introduction
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/248
     lang_detected: en

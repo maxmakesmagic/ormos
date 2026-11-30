@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-11-round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-06-11'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478045
+    url: http://magic.wizards.com/en/node/1028591
+    captured_at: '2016-06-18 03:35:57+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1028591
     lang_detected: en

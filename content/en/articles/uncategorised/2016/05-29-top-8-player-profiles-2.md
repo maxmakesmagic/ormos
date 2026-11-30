@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/05-29-top-8-player-profiles-2
 title: TOP 8 PLAYER PROFILES
 published: '2016-05-29'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: jacobvanlunen
   name: Jacob Van Lunen
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477738
+    url: http://magic.wizards.com/en/node/1026061
+    captured_at: '2016-06-03 15:00:36+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1026061
     lang_detected: en

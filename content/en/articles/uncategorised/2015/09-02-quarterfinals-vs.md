@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2015/09-02-quarterfinals-vs
 title: 'Quarterfinals: 小倉陵 vs. 中村修平'
 published: '2015-09-02'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-b02c1cfc
   name: 林智加良
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522390
+    url: https://magic.wizards.com/en/node/591876
+    captured_at: '2017-10-31 06:25:10+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/591876
     lang_detected: en

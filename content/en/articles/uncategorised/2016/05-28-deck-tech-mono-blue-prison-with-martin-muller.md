@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/05-28-deck-tech-mono-blue-prison-with-martin-muller
 title: 'Deck Tech: Mono Blue Prison with Martin Müller'
 published: '2016-05-28'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: frankkarsten
   name: Frank Karsten
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477687
+    url: http://magic.wizards.com/en/node/1025711
+    captured_at: '2016-06-13 04:00:54+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1025711
     lang_detected: en

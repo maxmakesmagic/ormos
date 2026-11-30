@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-26-top-100-metagame-breakdown
 title: Top 100 Metagame Breakdown
 published: '2016-06-26'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: corbin-hosler-64016cda
   name: Corbin Hosler
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478463
+    url: http://magic.wizards.com/en/node/1032006
+    captured_at: '2016-07-01 12:37:53+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1032006
     lang_detected: en

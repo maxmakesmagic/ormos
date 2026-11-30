@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-11-round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-06-11'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477996
+    url: http://magic.wizards.com/en/node/1028436
+    captured_at: '2016-06-21 18:52:08+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1028436
     lang_detected: en

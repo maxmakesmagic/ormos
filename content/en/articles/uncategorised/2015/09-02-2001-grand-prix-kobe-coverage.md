@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2015/09-02-2001-grand-prix-kobe-coverage
 title: 2001 Grand Prix Kobe Coverage
 published: '2015-09-02'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522331
+    url: https://magic.wizards.com/en/node/591676
+    captured_at: '2017-10-31 04:29:24+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/591676
     lang_detected: en
