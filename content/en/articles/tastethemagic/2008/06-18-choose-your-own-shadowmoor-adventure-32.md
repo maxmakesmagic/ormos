@@ -67,6 +67,6 @@ Way back in 2003, Mark Rosewater cleverly adapted the [Choose Your Own Adventure
 
 Um, I'm putting the fiction back in it… flavor o' *Shadowmoor* style!
 
-Click [here](/en/articles/savortheflavor/2008/06-18-choose-your-own-shadowmoor-adventure-3) to get started.
+Click [here](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-19) to get started.
 
 Click [here](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-24) to read the Letter of the Week

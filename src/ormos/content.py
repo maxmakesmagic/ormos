@@ -181,6 +181,34 @@ class Person:
 
 
 @dataclass(frozen=True, slots=True)
+class AssociatedPage:
+    """Name one linked article part and its alternate captures."""
+
+    path: str
+    label: str = ""
+    aliases: tuple[str, ...] = ()
+    fragment: str = ""
+
+    @classmethod
+    def read(cls, value: str | dict[str, Any]) -> AssociatedPage:
+        """Accept the path-only form used for randomized links."""
+        if isinstance(value, str):
+            return cls(route(value))
+        fragment = value.get("fragment")
+        return cls(
+            route(value["path"]),
+            str(value["label"]),
+            tuple(route(path) for path in value.get("aliases") or ()),
+            component(fragment) if fragment else "",
+        )
+
+    @property
+    def href(self) -> str:
+        """Link to the part's page or position within a complete article."""
+        return f"{self.path}#{self.fragment}" if self.fragment else self.path
+
+
+@dataclass(frozen=True, slots=True)
 class Document:
     """Store the metadata for an archived page."""
 
@@ -194,7 +222,8 @@ class Document:
     column: str
     authors: tuple[Person, ...]
     flash_ids: tuple[str, ...] = ()
-    associated_pages: tuple[str, ...] = ()
+    associated_pages: tuple[AssociatedPage, ...] = ()
+    associated_aliases: tuple[str, ...] = ()
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -219,9 +248,22 @@ class Document:
             column=str(metadata.get("column") or column_slug or ""),
             authors=authors,
             associated_pages=tuple(
-                route(path) for path in metadata.get("associated_pages") or ()
+                AssociatedPage.read(value)
+                for value in metadata.get("associated_pages") or ()
+            ),
+            associated_aliases=tuple(
+                route(path) for path in metadata.get("associated_aliases") or ()
             ),
         )
+
+    @property
+    def associated_paths(self) -> set[str]:
+        """Return the paths that belong to this article in listings."""
+        paths = set(self.associated_aliases)
+        for page in self.associated_pages:
+            paths.add(page.path)
+            paths.update(page.aliases)
+        return paths
 
     @property
     def day(self) -> date | None:
@@ -311,6 +353,10 @@ class ArticleSource:
         if body is None:
             body = render_body(self.markdown)
         body, extra = _place_flash(body, embeds)
+        random_branches = tuple(
+            page.path for page in document.associated_pages if not page.label
+        )
+        article_parts = tuple(page for page in document.associated_pages if page.label)
         return render_page(
             "article.html",
             document.title,
@@ -329,9 +375,9 @@ class ArticleSource:
             wayback_url=self.wayback_url if web_url(self.wayback_url) else "",
             description=description,
             image_url=self.image_url if web_url(self.image_url) else "",
-            script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}"
-            if document.associated_pages
-            else "",
+            random_branches=random_branches,
+            article_parts=article_parts,
+            script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}" if random_branches else "",
         )
 
 

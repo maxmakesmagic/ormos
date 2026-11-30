@@ -373,15 +373,17 @@ class Site:
         )
 
     @staticmethod
-    def _author_rows(records: list[Document]) -> list[Document]:
+    def _grouped_rows(records: list[Document]) -> list[Document]:
         """Group associated pages under the introduction when it is listed."""
         associated_paths = {
-            path for record in records for path in record.associated_pages
+            path for record in records for path in record.associated_paths
         }
         return [
             record
             for record in records
-            if record.associated_pages or record.path not in associated_paths
+            if record.associated_pages
+            or record.associated_aliases
+            or record.path not in associated_paths
         ]
 
     def event_navigation(
@@ -499,7 +501,9 @@ class Site:
         events = []
         decks = []
         localized_authors = defaultdict(list)
-        for entry in sorted(self.entries.values(), key=lambda value: value.path):
+        records = sorted(self.entries.values(), key=lambda value: value.path)
+        listed_paths = {entry.path for entry in self._grouped_rows(records)}
+        for entry in records:
             if entry.kind == "event":
                 events.append(entry)
             elif entry.kind.startswith("deck"):
@@ -508,7 +512,7 @@ class Site:
                 articles.append(entry)
             if day := entry.day:
                 years[str(day.year)].append(entry)
-            if entry.column_slug:
+            if entry.column_slug and entry.path in listed_paths:
                 columns[entry.column_slug].append(entry)
             for person in dict.fromkeys(entry.authors):
                 authors[person.slug].append(entry)
@@ -520,6 +524,7 @@ class Site:
         if decks:
             self.entries_page("/decks", "Decks", decks)
 
+        author_rows = {slug: self._grouped_rows(rows) for slug, rows in authors.items()}
         author_slugs = sorted(
             author_names, key=lambda slug: (author_names[slug].casefold(), slug)
         )
@@ -527,7 +532,7 @@ class Site:
             "/authors",
             "Authors",
             [
-                (f"/authors/{slug}", author_names[slug], len(authors[slug]))
+                (f"/authors/{slug}", author_names[slug], len(author_rows[slug]))
                 for slug in author_slugs
             ],
         )
@@ -535,7 +540,7 @@ class Site:
             self.entries_page(
                 f"/authors/{slug}",
                 author_names[slug],
-                self._author_rows(authors[slug]),
+                author_rows[slug],
                 table_column="column",
                 paginate=False,
             )
@@ -543,7 +548,7 @@ class Site:
             self.entries_page(
                 f"/{lang}/authors/{slug}",
                 author_names[slug],
-                self._author_rows(records),
+                self._grouped_rows(records),
                 lang=lang,
                 table_column="column",
                 paginate=False,

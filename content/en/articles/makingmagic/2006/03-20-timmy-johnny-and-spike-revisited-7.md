@@ -67,4 +67,4 @@ So please test the test and then we'll talk. Don't worry. It's quite painless.
 
 See you after the test.
 
-[CLICK HERE TO BEGIN](https://web.archive.org/web/20060320000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220a)
+[CLICK HERE TO BEGIN](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-2)

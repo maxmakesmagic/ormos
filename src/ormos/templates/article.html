@@ -34,7 +34,15 @@
 {%- endif -%}
 </div>{% endif %}
 </header>
-<div class="article-body"{% if document.associated_pages %} data-associated-pages="{{ document.associated_pages | tojson | forceescape }}"{% endif %}>{{ body }}</div>{{ flash_after_body }}
+<div class="article-body"{% if random_branches %} data-associated-pages="{{ random_branches | tojson | forceescape }}"{% endif %}>{{ body }}</div>{{ flash_after_body }}
+{% if article_parts %}
+<details class="article-parts" data-pagefind-ignore>
+<summary>Article parts</summary>
+<ul>
+{% for part in article_parts %}<li>{{ link(part.href, part.label) }}</li>{% endfor %}
+</ul>
+</details>
+{% endif %}
 <footer class="article-footer" data-pagefind-ignore>
 {{- link("/id/" ~ document.id, "Permanent link") }} · {{ link(markdown_url, "View Markdown") }}
 {%- if wayback_url %} · {{ link(wayback_url, "Archived capture", {"rel": "nofollow"}) }}{% endif -%}
