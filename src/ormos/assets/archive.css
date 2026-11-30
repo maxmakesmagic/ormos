@@ -320,7 +320,19 @@ button:disabled { opacity: .72; cursor: wait; }
 }
 
 @media print {
-  .site-header, .site-footer, .skip, .pagination { display: none; }
+  .site-header, .site-footer, .skip, .pagination, .card-preview { display: none; }
   :root { background: white; color: black; }
   main { width: 100%; padding: 0; }
+}
+
+.card-preview {
+  position: fixed;
+  z-index: 2;
+  border-radius: .55rem;
+  box-shadow: 0 .3rem 1.25rem #211d1960;
+}
+.card-preview img {
+  display: block;
+  max-width: min(15.25rem, calc(100vw - 1rem));
+  border-radius: inherit;
 }

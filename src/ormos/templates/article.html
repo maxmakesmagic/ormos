@@ -2,6 +2,7 @@
 {% from "components.html" import author_links, link, publication_time %}
 
 {% block metadata -%}
+{% if card_script %}<script type="module" src="{{ card_script | escape_html }}"></script>{% endif %}
 <meta property="og:title" content="{{ title | escape_html }}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{{ (config.site.archive_origin ~ path) | escape_html }}">

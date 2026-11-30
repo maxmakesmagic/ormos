@@ -10,6 +10,7 @@ from pathlib import Path
 from shutil import copyfile
 from tempfile import TemporaryDirectory
 
+from .card_links import CARD_PREVIEW_SCRIPT, CardLinks
 from .content import ASSOCIATED_PAGES_SCRIPT, Document, render_document
 from .flash import FlashLibrary, FlashReferences
 from .html import FLASH_ROUTE, FLASH_SCRIPT, MEDIA_ROUTE, PODCAST_ROUTE, render_page
@@ -29,21 +30,31 @@ SITE_ASSETS = (
     "search.js",
     ASSOCIATED_PAGES_SCRIPT,
     MEDIA_NOT_FOUND_SCRIPT,
+    CARD_PREVIEW_SCRIPT,
 )
 URL_MAPS = ("wizards-urls.csv", "wizards-urls.jsonl")
 logger = logging.getLogger(__name__)
 _worker_flash: FlashReferences | None = None
 _worker_media_links: MediaLinks | None = None
+_worker_card_links: CardLinks | None = None
 
 
-def _init_render_worker(flash: FlashReferences | None, media_links: MediaLinks) -> None:
-    global _worker_flash, _worker_media_links
+def _init_render_worker(
+    flash: FlashReferences | None, media_links: MediaLinks, card_links: CardLinks
+) -> None:
+    global _worker_flash, _worker_media_links, _worker_card_links
     _worker_flash = flash
     _worker_media_links = media_links
+    _worker_card_links = card_links
 
 
 def _render_archive_document(job: tuple[Path, Path]) -> Document:
-    return render_document(job, flash=_worker_flash, media_links=_worker_media_links)
+    return render_document(
+        job,
+        flash=_worker_flash,
+        media_links=_worker_media_links,
+        card_links=_worker_card_links,
+    )
 
 
 @dataclass(frozen=True, slots=True)
@@ -94,6 +105,7 @@ class ArchiveBuilder:
         flash = FlashLibrary.read(data)
         podcasts = PodcastLibrary.read(data)
         media_links = MediaLinks.read(data)
+        card_links = CardLinks.read(data)
         event_names_path = data / "event-names.jsonl"
         event_names = (
             {row["code"]: row["name"] for row in read_json_lines(event_names_path)}
@@ -109,7 +121,11 @@ class ArchiveBuilder:
             site = Site(Path(staging_directory), event_names)
             self._copy_assets(site.output, library, flash, podcasts)
             self._render_documents(
-                site, files, flash.references() if flash.items else None, media_links
+                site,
+                files,
+                flash.references() if flash.items else None,
+                media_links,
+                card_links,
             )
             site.navigation(
                 library,
@@ -158,13 +174,14 @@ class ArchiveBuilder:
         files: list[Path],
         flash: FlashReferences | None,
         media_links: MediaLinks,
+        card_links: CardLinks,
     ) -> None:
         jobs = ((file, site.output) for file in files)
         # Recycle processes because the Markdown converter retains native memory.
         with get_context("spawn").Pool(
             self.jobs,
             initializer=_init_render_worker,
-            initargs=(flash, media_links),
+            initargs=(flash, media_links, card_links),
             maxtasksperchild=32,
         ) as pool:
             for document in pool.imap(_render_archive_document, jobs, chunksize=8):
