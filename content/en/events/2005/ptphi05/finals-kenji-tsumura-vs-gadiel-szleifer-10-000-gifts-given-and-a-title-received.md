@@ -332,7 +332,7 @@ Both players were already looking a little beat as they sat down to the most imp
 
 ### Game 1
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gifts Ungiven" src="https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gifts Ungiven" src="https://i.ormos.uk/70/80/7080bee3b203975a75a14095b091e6a565262d949d818c8c44e2c6396d0c4f01.jpg"></a></figure>
 
 Tsumura's opening hand was Tendo Ice Bridge, two swamps. plains, Hideous Laughter, two Final *Judgment*. He wasted no time before shuffling it back in. He stayed at six. Szleifer kept his opener. They waited for the cameras to zoom in so they could start.
 
@@ -364,7 +364,7 @@ Tsumura
  -1 Myojin of Seeing Winds  
  -1 Horobi's Whisper
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nezumi Graverobber" src="https://i.ormos.uk/94/f1/94f125c07b6c1c4985b7f3c89a858496ff94679d6812b47f4fcba348c17db87e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nezumi Graverobber" src="https://i.ormos.uk/94/f1/94f125c07b6c1c4985b7f3c89a858496ff94679d6812b47f4fcba348c17db87e.jpg"></a></figure>
 
 +4 Nezumi Graverobber  
  +3 Kodama of the North Tree  
@@ -449,7 +449,7 @@ No changes
 
 Tsumura led with Sakura-Tribe Elder, but Szleifer had no play until a turn-three Kodama's Reach. Tsumura sent out for a Swamp to go with his two Forests, untapped, and dropped Tendo Ice Bridge and Nezumi Graverobber, opting to flip it immediately.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Soulless Revival" src="https://i.ormos.uk/74/01/740155225aeee35950e767e879a1afd87d5eeedc4e1b67e50b427322298d2c6e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Soulless Revival" src="https://i.ormos.uk/74/01/740155225aeee35950e767e879a1afd87d5eeedc4e1b67e50b427322298d2c6e.jpg"></a></figure>
 
 Szleifer looked at his five lands and paused, eventually tapping five for Kodama of the North Tree. Tsumura sat on his five mana and waited. Szleifer Extracted away Tsumura's Final *Judgment*s, seeing a hand of Soulless Revival, Meloku, Plains, Forest, Sakura-Tribe Elder. He then played a Top and peeked, then swapped it for Sickening Shoal, pitching Cranial Extraction to get rid of the reanimator. Tsumura brought back his Elder and took five from the incoming Tree.
 

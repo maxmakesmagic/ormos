@@ -311,7 +311,7 @@ render_recovery:
 
 ### ■　夜明け
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Recruiter" src="https://i.ormos.uk/b7/87/b7873004a9082925dce0236757c80eb29f93c1e84118850c46f3d41036b7217b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Recruiter" src="https://i.ormos.uk/b7/87/b7873004a9082925dce0236757c80eb29f93c1e84118850c46f3d41036b7217b.jpg"></figure>
 
 話はかなりさかのぼりますPTQベネチアの名古屋予選。そのときPTQの予選ラウンドを全勝で駆け上がったデッキ。岡本尋曰く「なんか気持の悪いけどえらく強いデッキ」がゴブバンテージの歴史の始まりでした。《ゴブリン徴募兵/Goblin Recruiter》《ゴブリンの首謀者/Goblin Ringleader》のコンボを内蔵したデッキです。作成者は今年の日本選手権でオリジナルのビーストデッキでTop 4 に入賞した前川　徹でした、この頃から面白強いデッキを作っていたのですね。
 
@@ -321,7 +321,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Fire Marshal" src="https://i.ormos.uk/32/03/3203567aa7112e4219176108c3a4cc4072406bd54026428b81985f4c6714b217.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Fire Marshal" src="https://i.ormos.uk/32/03/3203567aa7112e4219176108c3a4cc4072406bd54026428b81985f4c6714b217.jpg"></figure>
 
 《モグの偏執狂/Mogg Maniac》と《スカークの炎の司令官/Skirk Fire Marshal》の20点コンボ入りです、このとき決勝ラウンドで前川を下した信下　淳はこう語っています「何度《破滅的な行為/Pernicious Deed》で流しても湧き出てくるんだよ！ゴブリンが！！」運良く《汚染/Contamination》と《新緑の魔力/Verdant Force》のコンボが最速で決まったため信下が勝利しました（注：今年の世界選手権では何人もの日本人プレイヤーがこの窮地を《スカークの探鉱者/Skirk Prospector》の能力で乗り越えている）。このときがFireBallProとゴブバンテージの運命の出会いだったのです。
 
@@ -351,7 +351,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Lackey" src="https://i.ormos.uk/02/b7/02b7213450a9cfc370794e84f0a22c9d8ebff6e47edfb1c21ac34177142fb83a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Lackey" src="https://i.ormos.uk/02/b7/02b7213450a9cfc370794e84f0a22c9d8ebff6e47edfb1c21ac34177142fb83a.jpg"></figure>
 
 　こうしてこのゴブリンたちは日本勢に多大な賞金と名誉をもたらしたのは皆さんがご存知の通りです。たったいま飛び込んできたニュースなのですが《ゴブリンの従僕/Goblin Lackey》が10月から禁止カードに指定されたそうです。[http://fireball.fc2web.com](https://web.archive.org/web/20050126224252/http://www.wizards.com/leaving.asp?url=http://fireball.fc2web.com&origin=sideboard_jpstrategy_20030904a)せっかく僕のホームパージに、普段ならごみ箱いきのゴブリンたちの注文が殺到していたとこなのに！
 

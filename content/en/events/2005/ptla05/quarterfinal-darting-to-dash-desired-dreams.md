@@ -365,7 +365,7 @@ Chang then took down one of Chris's Islands with Pillage. He must have felt his 
 
 Chris played a fourth land and cast Heartbeat of Spring and then passed the turn. With his life still at 17, it would take a lot of burn to finish him off. Chang killed the Sakura-Tribe Elder with a Frostling. Chris fetched an Island but Chang had a second Pillage to leave Chris with one Island and three Forests.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="grim Lavamancer" src="http://www.wizards.com/global/images/magic/general/grim_Lavamancer.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="grim Lavamancer" src="http://www.wizards.com/global/images/magic/general/grim_Lavamancer.jpg"></a></figure>
 
 Grim Lavamancer knocked Chris down to 16. Chris just passed on his turn. Either he wasn't worried or he had no more business spells. Chris played an Island and once again did nothing. Now Chang threw two Chars to put Chris at 7. A Slith Firewalker came across but Chris used a Moment's Peace to stay at 7.
 
@@ -377,7 +377,7 @@ Since Chris was on just 2 life the Lavamancer was still a real threat. Even if C
 
 Gifts Ungiven revealed Fact or Fiction, Revive, Mind's Desire and Nostalgic Dreams. Chang let Chris have the Fact or Fiction and a Mind's Desire. Chris cast a Fact or Fiction, which Change split as Cunning Wish or Heartbeat of Spring, Early Harvest, and double Forest.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mind's Desire" src="https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mind's Desire" src="https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg"></a></figure>
 
 Chris took the bigger pile. He cast a third Heartbeat of Spring, two Sakura-Tribe Elders, and then Early Harvest to untap all of his lands. He recast a Moment's Peace out of his graveyard to get the Storm count up to 13 for his Mind's Desire. 
 
@@ -409,7 +409,7 @@ After Chris laid a land, Chang wasted no time in throwing a Firebolt to the head
 
 In response to a Pillage on his lone Island, Chris played a Gifts Ungiven for Nostalgic Dreams, Heartbeat of Spring, Nostalgic Dream and Island. Chang decided to give Chris Heartbeat of Spring and an Island.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nostalgic Dreams" src="https://i.ormos.uk/e4/2c/e42c9ab8df8986fb2fb026389b45ebf4c1d33089a46f8a5ef4b554cde16fb033.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nostalgic Dreams" src="https://i.ormos.uk/e4/2c/e42c9ab8df8986fb2fb026389b45ebf4c1d33089a46f8a5ef4b554cde16fb033.jpg"></a></figure>
 
 Chris played the Island, the Heartbeat of Spring and a Nostalgic Dreams for three, returning Nostalgic Dreams, Gifts Ungiven and an Island. He was tapped out after this and passed the turn.
 
@@ -425,7 +425,7 @@ Chris was still at 11 life but it was getting close to the time where he would n
 
 Chang hit for three with the Slith to put Chris on 8. Chris used the newly fetched Gifts to give Chang the choice between Nostalgic Dreams, Revive, Cunning Wish and Mind's Desire. Chang decided to give Chris Mind's Desire and Cunning Wish. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Moment's Peace" src="https://i.ormos.uk/cc/6a/cc6a78d19228940f7096cf6219222f8b565564cfffff4f422fd270339a526e6b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Moment's Peace" src="https://i.ormos.uk/cc/6a/cc6a78d19228940f7096cf6219222f8b565564cfffff4f422fd270339a526e6b.jpg"></a></figure>
 
 Chris played down a Heartbeat of Spring and cast a Cunning Wish for Early Harvest. He then played the Early Harvest, untapping all six of his lands. A Mind's Desire here would be only for a measly four cards. He went all-in as he cast a Moment's Peace to drive the storm count up to four. That plus the Desire would reveal five cards. He would need a strong set of cards for five.
 
@@ -449,7 +449,7 @@ Chris went up to four mana when he sacrificed a Sakura-Tribe Elder. He didn't ha
 
 Chang finally had a third land and Pillaged an Island. Chris responded with a Gifts Ungiven. Chang gave him Nostalgic Dreams, Revive and placed Naturalize and Island into the graveyard.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Brain Freeze" src="https://i.ormos.uk/69/36/6936577d2390f4a8f6b547acfb5111f0ec8269bbde0d1b8838e64ef9086060ce.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Brain Freeze" src="https://i.ormos.uk/69/36/6936577d2390f4a8f6b547acfb5111f0ec8269bbde0d1b8838e64ef9086060ce.jpg"></a></figure>
 
 Chris used Nostalgic Dreams to return 3 cards, Naturalize, Sakura-Tribe Elder and Island while taking 2, 13. He dropped to 11 from replaying the Sakura-Tribe Elder.
 

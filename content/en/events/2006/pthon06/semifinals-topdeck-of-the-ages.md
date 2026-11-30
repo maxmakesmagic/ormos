@@ -315,7 +315,7 @@ It was Ruel's turn to mulligan for Game 5, while Jones for once did not have a t
 
 Bathe in Light let Jones's Wolves through again, and Ruel was suddenly desperate to stabilize the board and staunch the flow of blood.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Bathe in Light" src="https://i.ormos.uk/e2/33/e2330f9142c09112d64289348f5dbc758aead3f9b8e1e3480dd5b2f879300fd1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bathe in Light" src="https://i.ormos.uk/e2/33/e2330f9142c09112d64289348f5dbc758aead3f9b8e1e3480dd5b2f879300fd1.jpg"></a></figure>
 
 Castigate revealed Hooligan, Shock, Guerilla Tactics, Isamaru, and Kird Ape. Ruel stole the Shock, but Jones drew a Stomping Ground on his next turn, blasting Ruel's defending Hand of Cruelty from the board, and dropping Ruel to 3 life, losing a Wolf in the fray. Isamaru was called in as reinforcements for what felt like a fifth game worthy of Homer. 
 

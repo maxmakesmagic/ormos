@@ -332,7 +332,7 @@ I chased these guys down all over the globe and I was able to sit seven of them 
 
 **Pierre**: My best matchup was Aluren, and the worst Mind's Desire. I don’t think I could have gotten better matchups -- the Life deck being the deck I definitely didn’t want to face, and Madness being the one I did want to face.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sulfuric Vortex" src="https://i.ormos.uk/21/d4/21d463be5546f956282f28225070019a429dbcab373c131ce75845c6e1747f0d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sulfuric Vortex" src="https://i.ormos.uk/21/d4/21d463be5546f956282f28225070019a429dbcab373c131ce75845c6e1747f0d.jpg"></a></figure>
 
 **Shuhei**: RDW can win against almost any deck, but it has trouble catching up if the opponent starts out fast. However, if its opponent takes even just one or two turns to try to set up, RDW can just kill them. Probably the best matchup is against Cephalid Breakfast. For obvious reasons, the worst is Life. RDW has no chance against that deck without Sulfuric Vortex. I lost two rounds in the Swiss to Goblins, so I was hoping I didn't get paired up against Olivier. Since RDW works against just about any deck, I figured my chances against anyone but Arita were about equal.
 
@@ -366,7 +366,7 @@ I chased these guys down all over the globe and I was able to sit seven of them 
 
 ***BDM**: Turning to the Extended PTQ season, what do you expect the scene to look like in a couple of weeks?* 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Pulverize" src="https://i.ormos.uk/df/61/df61cd46e247c12b64670c6d44eea5d9765c74e0d69fff947fc733e36db31f00.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pulverize" src="https://i.ormos.uk/df/61/df61cd46e247c12b64670c6d44eea5d9765c74e0d69fff947fc733e36db31f00.jpg"></a></figure>
 
 **Pierre**: I would say the same decks as in Columbus, with a greater showing of Affinity. I expect to see a lot more Energy Flux and Pulverize and likes in the sideboards.
 
@@ -396,7 +396,7 @@ I chased these guys down all over the globe and I was able to sit seven of them 
 
 ***BDM**: Were there any decks from Columbus that finished outside the Top 8 that merit the attention of PTQ players? Were there any decks that did not show up in force but might do well in the wake of the Columbus results?*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Cephalid Illusionist" src="https://i.ormos.uk/62/dd/62ddaefae5bfa72c7b9c34b8e4a829b78bfda4e8e7bbffd3a3be611339f5eeb5.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cephalid Illusionist" src="https://i.ormos.uk/62/dd/62ddaefae5bfa72c7b9c34b8e4a829b78bfda4e8e7bbffd3a3be611339f5eeb5.jpg"></a></figure>
 
 **Pierre**: Yes!! The terrific Cephalid Breakfast!! An interesting deck made in Spain!! 
 
@@ -430,7 +430,7 @@ I chased these guys down all over the globe and I was able to sit seven of them 
 
 ***BDM**: Which of the Top 8 decks is going to be the easiest for PTQ players to just pick up and play? Which is the toughest? Can you explain why?* 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mind's Desire" src="https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mind's Desire" src="https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg"></a></figure>
 
 **Pierre**: The easiest would probably be Red Deck Wins because there's not much to think about when you're playing it. The toughest would be Mind's Desire: Very hard to play fast and clean 
 

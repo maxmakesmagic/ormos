@@ -606,7 +606,7 @@ Wow, BoaB! That sounds really impressive! Are you ready to take your first shot 
 
 Ummm…BoaB, there's a little problem here.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Forest" src="https://i.ormos.uk/6f/d7/6fd7071710dce1c801f9658701fc2ba0f9a72c38a913713dc54a1cd728a49b5d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Forest" src="https://i.ormos.uk/6f/d7/6fd7071710dce1c801f9658701fc2ba0f9a72c38a913713dc54a1cd728a49b5d.jpg"></a></figure>
 
 *Negative, friend-human Ben! I am powered with the most sophisticated money-saving computers ever devised by humanity, and this deck is the most budget tournament-legal Standard deck available!*
 
@@ -636,7 +636,7 @@ BoaB, this is just as bad as the first deck!
 
 *Negative! BoaB computes that you will never draw 100% of the same card with this deck over the course of 52 turns. This makes it much more filled with variety than Forests.dec!*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Island" src="https://i.ormos.uk/eb/93/eb93b1eb203c27f2966658b01209ebfe2501269bc3c02e96851481e6c93156e6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Island" src="https://i.ormos.uk/eb/93/eb93b1eb203c27f2966658b01209ebfe2501269bc3c02e96851481e6c93156e6.jpg"></a></figure>
 
 Sigh. Stupid robot!
 
@@ -693,7 +693,7 @@ Protein sack Ben?
 
 *Affirmative! BoaB does not mean this as an insult, friend protein sack Ben! Self is upgraded to state facts.*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Suntail Hawk" src="https://i.ormos.uk/ab/44/ab4453556fae8fe08db196dae14de4622c0b974a5e72b48414f81a08c011ddb6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Suntail Hawk" src="https://i.ormos.uk/ab/44/ab4453556fae8fe08db196dae14de4622c0b974a5e72b48414f81a08c011ddb6.jpg"></a></figure>
 
 Sure, whatever. Me and my robot pal are here to bring you a Building on a Budget exclusive - White Weenie on a budget! I fed a list of white commons into BoaB's self-regulating databanks, and asked him to come up with a sixty-card deck list. BoaB, is that deck ready to go?
 
@@ -741,7 +741,7 @@ BoaB!
 
 You'd have to mulligan several times just to get to the one Icatian Crier. This deck isn't any fun.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Eager Cadet" src="https://i.ormos.uk/3a/c4/3ac4ab3bd6566d53aec2924e4ef6f5a734fa7b8d277437a2461d4a8417644807.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Eager Cadet" src="https://i.ormos.uk/3a/c4/3ac4ab3bd6566d53aec2924e4ef6f5a734fa7b8d277437a2461d4a8417644807.jpg"></a></figure>
 
 *BoaB disagrees! BoaB knows that Icatian Crier can turn those lands into Eager Cadets. BoaB knows this fact to be true.*
 
@@ -757,7 +757,7 @@ So, we'd want to have a few one-drops, two-drops, three-drops, and maybe a four-
 
 ### One-Drops
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Boros Recruit" src="https://i.ormos.uk/01/99/019998ca88a5d8e601522b2a1edcbe39b72f20c528eb1a8462cb007940216ecd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Boros Recruit" src="https://i.ormos.uk/01/99/019998ca88a5d8e601522b2a1edcbe39b72f20c528eb1a8462cb007940216ecd.jpg"></a></figure>
 
 **Boros Recruit:** Tundra Wolves, but in *Ravnica*. First Strike is useful to have on large creatures, but is less important on a 1/1 - most creatures will be bigger than him, and so first strike will be irrelevant.
 
@@ -777,7 +777,7 @@ So, we'd want to have a few one-drops, two-drops, three-drops, and maybe a four-
 
 **Kjeldoran Outrider:** Another 2/2 that can fight other 2/2s and win. Can't kill 3-toughness creatures like Benalish Cavalry, but can survive in combat against guys much larger than him.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Master Decoy" src="https://i.ormos.uk/f6/48/f6482718820ce458bd669dba6a8d04c5e0d151d1eda0ab3daa92b0fa38b90c3b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Master Decoy" src="https://i.ormos.uk/f6/48/f6482718820ce458bd669dba6a8d04c5e0d151d1eda0ab3daa92b0fa38b90c3b.jpg"></a></figure>
 
 **Master Decoy:** Able to tap down other creatures. Weaker on offense than the other two-drops above, and probably weaker than the removal spells available.
 
@@ -799,7 +799,7 @@ So, we'd want to have a few one-drops, two-drops, three-drops, and maybe a four-
 
 **Absolver Thrull:** Cloudchaser Kestrel just seems better, since it comes out a turn sooner and can fly.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aven Cloudchaser" src="https://i.ormos.uk/80/4e/804e2ce3b8747993c2dc2ccf170b2f0703df510331b403c8acd52723cf9ba94b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aven Cloudchaser" src="https://i.ormos.uk/80/4e/804e2ce3b8747993c2dc2ccf170b2f0703df510331b403c8acd52723cf9ba94b.jpg"></a></figure>
 
 **Aven Cloudchaser**: See Cloudchaser Kestrel. If you were playing multiple colors, you could make the case that it's easier to cast Aven Cloudchaser or Absolver Thrull than Cloudchaser Kestrel. However, in mono-White (especially with only basic lands), the three-drop is just plain better.
 
@@ -813,7 +813,7 @@ Ivory Giant: You'd want to get him into play via Suspend, but you have to wait a
 
 *BoaB now has the relevant creature information. Tell me more, and BoaB will reformulate the deck.*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Faith's Fetters" src="https://i.ormos.uk/0f/1c/0f1c38a4f3b1f73c7a255166947f128396f8035f66b5932a18c4ffbb01bdc588.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Faith's Fetters" src="https://i.ormos.uk/0f/1c/0f1c38a4f3b1f73c7a255166947f128396f8035f66b5932a18c4ffbb01bdc588.jpg"></a></figure>
 
 ### Removal Spells
 
@@ -825,7 +825,7 @@ Ivory Giant: You'd want to get him into play via Suspend, but you have to wait a
 
 **Pacifism**: The prototypical White "can't attack or block" creature enchantment. Been around for years, you all know it and love it.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Temporal Isolation" src="https://i.ormos.uk/65/f2/65f2b6ec6fe31172e7fa7cbc1fb1992223371606e1c36e378c088191e90ae80e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Temporal Isolation" src="https://i.ormos.uk/65/f2/65f2b6ec6fe31172e7fa7cbc1fb1992223371606e1c36e378c088191e90ae80e.jpg"></a></figure>
 
 **Temporal Isolation**: Functionally similar to Pacifism, except it can be dropped at Instant speed. Since we don't have any shadow creatures that can be blocked by a creature enchanted by Temporal Isolation, one of its three drawbacks is negated. The other is that an opponent can swing, get through his creature, and then remove the Isolation to get in a solid hit. The third drawback is that after damage is on the stack, an opponent can sacrifice/remove their own creature, and deal damage. Here's how it works:
 
@@ -842,7 +842,7 @@ Good for you BoaB! Now, let's talk about the utility spells.
 
 ### Utility Spells
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fortify" src="https://i.ormos.uk/fd/b2/fdb20198ad3967150fa0b2ba0cd2547cab1b1b2370aa6fda475d96bc2526208d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fortify" src="https://i.ormos.uk/fd/b2/fdb20198ad3967150fa0b2ba0cd2547cab1b1b2370aa6fda475d96bc2526208d.jpg"></a></figure>
 
 **Fortify:** Army of Allah, but with your choice of offense or defense. Unlike other iterations of this spell, you can cast it outside of combat. Quite good for either dealing that killing blow, or keeping your guys alive against Pyroclasm, which I've mentioned quite a few times already. Pyroclasm is the natural enemy of White Weenie, give or take Silver Knight and Soltari Priest (and a couple of others). Avoid it at all costs.
 

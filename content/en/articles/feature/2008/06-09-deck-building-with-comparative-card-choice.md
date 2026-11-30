@@ -625,7 +625,7 @@ I am going to build a deck around a pretty cool card that I saw do well in PT–
 
 I am not going to copy his deck, but I like the general idea of his deck, so I will start with that and see where it takes me. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Furystoke Giant" src="https://i.ormos.uk/c5/7d/c57d6bbbeab3ebd252763edbae6132d923da83d7683afa4e6ac217d4ed7a0969.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Furystoke Giant" src="https://i.ormos.uk/c5/7d/c57d6bbbeab3ebd252763edbae6132d923da83d7683afa4e6ac217d4ed7a0969.jpg"></a></figure>
 
 Furystoke Giant is in some ways a one-sided Wrath of God that is also sometimes a huge Fireball to the face. It seems really powerful as long as there are enough critters around to power it up. 
 
@@ -649,7 +649,7 @@ Reveillark
 
 There are others, of course, but these seem to be the main contenders. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mogg War Marshal" src="https://i.ormos.uk/e5/25/e52549e41e3fe201d63e7a5ec8ca3118ebe64b367f39f3a3a5d9fc18e155232d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mogg War Marshal" src="https://i.ormos.uk/e5/25/e52549e41e3fe201d63e7a5ec8ca3118ebe64b367f39f3a3a5d9fc18e155232d.jpg"></a></figure>
 
 The next thing I want to do is look for things that can let me survive longer and get lots of creatures into play. Luckily, usually getting a lot of creatures into play is a good way to survive through blocking and trading. Ideally, I would have creatures that can block and trade, but also have creatures for later when I play my Furystoke Giant.
 
@@ -686,7 +686,7 @@ Black doesn't offer many cards, but it does offer Bitterblossom, which is likely
 
 ### Route 2: Green-Red
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Kitchen Finks" src="https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kitchen Finks" src="https://i.ormos.uk/f8/d9/f8d97c206bbc1dff8fd00b38f9124733c460eb3c748ce29136578e280b9e65a0.jpg"></a></figure>
 
 Green offered a whole bunch of stuff. The most interesting thing about green is that you get to play lots of mana accelerating creatures, which can speed up your strategy while giving you lots of random guys to tap to the Furystoke Giant. Of course the downside to this is that you might be tapping some of these to play the Giant in the first place.
 
@@ -788,7 +788,7 @@ Desert
 Quicksand  
 Pendelhaven
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Wolf-Skull Shaman" src="https://i.ormos.uk/29/72/2972a662c9a17c95f6876ed6036b76fcd0baceebd048402491faf2ef075acee2.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wolf-Skull Shaman" src="https://i.ormos.uk/29/72/2972a662c9a17c95f6876ed6036b76fcd0baceebd048402491faf2ef075acee2.jpg"></a></figure>
 
 Note that if I were to play four of all the spells above, I would be playing too many cards. We can't fit them all, but they can give a pretty good idea of where the deck might go. Note that because I wanted to include a few extra cards against Faeries, I am using Chameleon Colossus and Magus of the Moon. The Colossus is even an Elf for the purpose of Wolf-Skull Shaman! I also included Commune with Nature to help me find a Furystoke Giant when I need it.
 
@@ -841,7 +841,7 @@ Pendelhaven
 
 Well, there certainly is a lot more to cut from this version if all the cards in the main deck are four-ofs. Note that this deck might want some more actual removal spells, unlike the Elf version (which always wants Elves on top of the library, and thus doesn't like removal spells much).
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Wall of Roots" src="https://i.ormos.uk/c3/3d/c33d8255a52bd90b73319f3ff77b2d9d232d4d7c22d259ebc914c87ac2df8633.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wall of Roots" src="https://i.ormos.uk/c3/3d/c33d8255a52bd90b73319f3ff77b2d9d232d4d7c22d259ebc914c87ac2df8633.jpg"></a></figure>
 
 It seems like this deck will be filled with more powerful cards in general, with its mana accelerators being things like Magus of the Library and Wall of Roots. It also has no qualms about playing high-quality cards like Garruk Wildspeaker and Kitchen Finks, unlike the Elf version.
 
@@ -868,7 +868,7 @@ Of the two decks, the mixed version is better able to react to the metagame. I p
 
 Well, after using CCC on the decks, it seems like we are going to move ahead with the mixed version, which I will now dub "Root Stoker," since Wall of Roots is so awesome with Furystoke Giant.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Commune with Nature" src="https://i.ormos.uk/19/a2/19a28788a886b71d1a5c8caa38d99843f2ed2c7cfc4bf06373dc781d0a8c3b34.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Commune with Nature" src="https://i.ormos.uk/19/a2/19a28788a886b71d1a5c8caa38d99843f2ed2c7cfc4bf06373dc781d0a8c3b34.jpg"></a></figure>
 
 Now for the hard part: it's time to cut cards using the CCC method!
 
@@ -898,7 +898,7 @@ Of these cards, we want to play them on turns two, three and maybe four, so we a
 
 **1\. Relevance to Strategy**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Murderous Redcap" src="https://i.ormos.uk/65/2f/652fae02f7912a1e6079ecdc3b582c0618afa3743675266d8f34a213e8fae5aa.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Murderous Redcap" src="https://i.ormos.uk/65/2f/652fae02f7912a1e6079ecdc3b582c0618afa3743675266d8f34a213e8fae5aa.jpg"></a></figure>
 
 In this case, all the cards are pretty relevant to our strategy (for instance, they all work very well with Furystoke Giant), but since we are looking at things that protect us, how are they relevant to protecting us?
 
@@ -962,7 +962,7 @@ We will want to be playing at least one of these cards in the first four turns o
 
 **1\. Relevance to Strategy**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Gilt-Leaf Ambush" src="https://i.ormos.uk/4c/17/4c17fc760908ce496c28a1a5afdabd2385ff17f4cfd2e6ea9d386577467b89b5.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gilt-Leaf Ambush" src="https://i.ormos.uk/4c/17/4c17fc760908ce496c28a1a5afdabd2385ff17f4cfd2e6ea9d386577467b89b5.jpg"></a></figure>
 
 Gilt-Leaf Ambush – this card makes two creatures and can be played cheaply with Wall of Roots during an opponents turn. It also provides some extra defensive capabilities if you win the clash. The act of clashing can also help you find your Furystoke Giant a little better.  
 Imperious Perfect – This card can make a 2/2 Elf Warrior every turn for one mana, and works well with either Gilt-Leaf Ambush or Hunting Triad. However, it's a bit slow to get two creatures that are ready to be tapped for by Furystoke Giant.  
@@ -982,7 +982,7 @@ These cards give the most immediate access to many creatures, and thus simply ar
 
 ### Mana Acceleration
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Boreal Druid" src="https://i.ormos.uk/a9/b8/a9b8cf65b631965473f4b1045380b837d23cea9b699baff31c36350122a8caeb.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Boreal Druid" src="https://i.ormos.uk/a9/b8/a9b8cf65b631965473f4b1045380b837d23cea9b699baff31c36350122a8caeb.jpg"></a></figure>
 
 The next thing we should look at is things that can help accelerate our game plan. Here are the cards that seem relevant to that:
 
@@ -1012,7 +1012,7 @@ Magus of the Library – Powerful because this can have a secondary purpose of a
 
 **2\. Power Level in the Expected Metagame**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Magus of the Vineyard" src="https://i.ormos.uk/58/ef/58efe1c16a7843c94d951911f5a04d52b446bc2f1e3cfc22845d4a531a839683.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Magus of the Vineyard" src="https://i.ormos.uk/58/ef/58efe1c16a7843c94d951911f5a04d52b446bc2f1e3cfc22845d4a531a839683.jpg"></a></figure>
 
 Birds of Paradise, Llanowar Elves, and Boreal Druid all seem highly powerful in the metagame and are all similar in power level for this deck. Magus of the Vineyard might be more powerful than any of them, but it is difficult to determine without testing. I would definitely want to try it out, but simply for comparison purposes. It seems like at least half of the decks will greatly benefit at least as much as we will when it comes into play. Remember that they get to use the mana first! They might just kill him with Skred and play a Wall of Roots... that would be a pretty sad turn for us.
 
@@ -1080,7 +1080,7 @@ This means we can cut a bunch of mana accelerators, two defensive slots, and up 
 4 mana acceleration slots: -2 Boreal Druid, -2 Llanowar Elves  
  2 creature generator slots: -2 Hunting Triad
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Hunting Triad" src="https://i.ormos.uk/bf/c0/bfc0aca130b94a3e0534a3167a78297da68b63a8bfb37e7c5576aca201ba0bec.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hunting Triad" src="https://i.ormos.uk/bf/c0/bfc0aca130b94a3e0534a3167a78297da68b63a8bfb37e7c5576aca201ba0bec.jpg"></a></figure>
 
 I cut 4 mana accelerators because 6 one-cost accelerators is enough that you will get one on turn one a lot of the time, and when you add Wall of Roots in for turn two, the odds go way up for having one then. The most important thing for this cut is that I didn't want to cut the Wall of Roots because it is pulling double duty as a defensive card, and the other 10 one-drop accelerators are all pretty similar in terms of this deck.
 

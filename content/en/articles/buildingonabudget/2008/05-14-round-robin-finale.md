@@ -736,7 +736,7 @@ Hello everyone, and welcome to the last part of the first Building on a Budget R
 
 This is a pure budget deck—Words of War cost a third of a ticket each, and Squee costs two tickets each—the rest of the cards are pretty much bulk pricing. My goal with this deck was to combine it with Zur's Weirding—we already have a ton of card drawing in place (and card drawing equals life with Zur's Weirding) and cards that come back from the graveyard (Squee), so it seems like an easy fit.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Zur's Weirding" src="https://i.ormos.uk/f4/a6/f4a6a73a86fb6a53bea14e65d098ff826d58deb736590817ed33c26305ccce8f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Zur's Weirding" src="https://i.ormos.uk/f4/a6/f4a6a73a86fb6a53bea14e65d098ff826d58deb736590817ed33c26305ccce8f.jpg"></a></figure>
 
 When building a Zur's Weirding deck, there are three goals in mind: One, you want to be able to be at least slightly ahead when you drop the Weirding to the board. If your opponent is already winning the game, Zur's Weirding will lock you out of being able to draw any answers, and you *will* lose. If you are ahead, however, you pretty much stay ahead and that's the game right there and then. Two, you want cards that can get around the Weirding effect—transmute cards, tutors, flashback cards, cards that come back from the graveyard, etc. Third, you want a way to swing life totals. Even something as simple as double Fountain of Youth plus a Weirding, in an otherwise even game, equals a lock on the game.
 
@@ -784,7 +784,7 @@ Secondary extinction drops Cloak and Dagger on turn two, and I answer with Loote
 
 Record: 1-0
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Squee, Goblin Nabob" src="https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Squee, Goblin Nabob" src="https://i.ormos.uk/bc/de/bcdea8213de7ad2e94585aa03a02cfc122b892f1213f09da8a1c5fe74da2733f.jpg"></a></figure>
 
 **Game 2: Drunkensushi (Elves / Changelings)**
 
@@ -823,7 +823,7 @@ Swetz gets down triple Cloudpost in the first three turns and proceeds to destro
 
 Record: 4-1
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Honden of Seeing Winds" src="https://i.ormos.uk/9c/e0/9ce03040f96c4f05b60c62ff54acdeea1520392148614fb0c3a059591bc20893.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Honden of Seeing Winds" src="https://i.ormos.uk/9c/e0/9ce03040f96c4f05b60c62ff54acdeea1520392148614fb0c3a059591bc20893.jpg"></a></figure>
 
 **Game 6: hephaest (Shrines)**
 
@@ -850,7 +850,7 @@ I get the set-up with Compulsion, Words of War and Squee, and use them to burn d
 
 Record: 5-2
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Fiery Temper" src="https://i.ormos.uk/dc/b4/dcb41a2de60b08bbca5b28d17b7bb034595c4ce2f07b224f3a8602fdb8fb9a75.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fiery Temper" src="https://i.ormos.uk/dc/b4/dcb41a2de60b08bbca5b28d17b7bb034595c4ce2f07b224f3a8602fdb8fb9a75.jpg"></a></figure>
 
 **Game 8: jusjade81 (Mono-Green Treefolk)**
 

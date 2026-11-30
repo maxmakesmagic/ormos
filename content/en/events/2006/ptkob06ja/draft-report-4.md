@@ -652,7 +652,7 @@ render_recovery:
 
 実際に、「スノーマスター」中村 修平、「華麗なる天才」小室 修、「"元"リミテッダー」塩津 龍馬といったプロ達に、このパックの内容を開示して意見を仰いだところ、全員が《コー追われの物あさり/Looter il-Kor》を選択している。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Looter il-Kor" src="https://i.ormos.uk/6f/1c/6f1c3cb6f02c30d1144e0fe5d9f5698336b4974821f468c5ea8e18f695e577dd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Looter il-Kor" src="https://i.ormos.uk/6f/1c/6f1c3cb6f02c30d1144e0fe5d9f5698336b4974821f468c5ea8e18f695e577dd.jpg"></a></figure>
 
 **中村**　「さすがに、この環境のコモンではトップ3に入りますからね。《コー追われの物あさり/Looter il-Kor》より優先してピックしたいコモンは《遍歴のカゲロウ獣/Errant Ephemeron》か《絞殺の煤/Strangling Soot》くらいですよ。」
 
@@ -685,7 +685,7 @@ render_recovery:
 **4 《ゴルゴンの世捨て/Gorgon Recluse》**  
  他候補：《精神攪乱/Mindstab》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Merieke Ri Berit" src="https://i.ormos.uk/d3/b0/d3b08f5b79ec8000a5298817ba88f1c9dd6068430a1cf252fe0f08508d8b360e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Merieke Ri Berit" src="https://i.ormos.uk/d3/b0/d3b08f5b79ec8000a5298817ba88f1c9dd6068430a1cf252fe0f08508d8b360e.jpg"></a></figure>
 
 **5 《メリーキ・リ・ベリット/Merieke Ri Berit》**  
  他候補：《補強/Fortify》《マナを間引くもの/Mana Skimmer》
@@ -727,7 +727,7 @@ Pack 1における鈴木の残りのピックは以下の通り。
 
 **■Pack 2**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Clockwork Hydra" src="https://i.ormos.uk/aa/55/aa552a55f32c24263040f22533b32c9f4c43f002048080a3df2e66ffbda4670a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Clockwork Hydra" src="https://i.ormos.uk/aa/55/aa552a55f32c24263040f22533b32c9f4c43f002048080a3df2e66ffbda4670a.jpg"></a></figure>
 
 **1 《機械仕掛けのハイドラ/Clockwork Hydra》**  
  他候補：《時間の孤立/Temporal Isolation》《ちらつくスピリット/Flickering Spirit》《巣立つ大口獣/Fledgling Mawcor》《歪んだ爪の変成者/Crookclaw Transmuter》
@@ -794,7 +794,7 @@ Pack 1における鈴木の残りのピックは以下の通り。
 
 **■Pack 3**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Riftwing Cloudskate" src="https://i.ormos.uk/54/44/5444c88a4a35ee7a54cc59e53579ec743aa211c1d470b292e2818a1dd953420e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Riftwing Cloudskate" src="https://i.ormos.uk/54/44/5444c88a4a35ee7a54cc59e53579ec743aa211c1d470b292e2818a1dd953420e.jpg"></a></figure>
 
 さて、中々に厳しい状況となった鈴木ではあるが、Pack 3は順周りである。
 

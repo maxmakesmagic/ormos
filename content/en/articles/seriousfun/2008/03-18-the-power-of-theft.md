@@ -837,7 +837,7 @@ I'll show you some sample decks in a bit, but these are *the* most critical card
 
 **Bribery**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Bribery" src="https://i.ormos.uk/6d/7d/6d7d40972a1b3699f12c68a448a8349e215db39b393e8a2f09ae9a1888de2e9b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bribery" src="https://i.ormos.uk/6d/7d/6d7d40972a1b3699f12c68a448a8349e215db39b393e8a2f09ae9a1888de2e9b.jpg"></a></figure>
 
 This is *the* core of any good Big Stealy deck—because unlike almost all of the other theft cards, this one doesn't depend on anything being in *play*.
 
@@ -851,7 +851,7 @@ Also, pick your targets. In general, you want to pick decks that look like they 
 
 **Vedalken Shackles**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Vedalken Shackles" src="https://i.ormos.uk/c7/bb/c7bbfd5521a05cc41b34afe1af6520206a356f5371d60ebd6f396b0c2bae92b1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vedalken Shackles" src="https://i.ormos.uk/c7/bb/c7bbfd5521a05cc41b34afe1af6520206a356f5371d60ebd6f396b0c2bae92b1.jpg"></a></figure>
 
 Other steal effects generally work only once, which leaves you at a loss; if you yoink someone's Spiritmonger with a Take Possession and then someone else whips out a Countryside Crusher that you covet more, you're up the creek.
 
@@ -867,7 +867,7 @@ Leave your options wide open, and the flexibility of Vedalken Shackles will serv
 
 **Clone**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Clone" src="https://i.ormos.uk/5b/3f/5b3fd70e4ede6075e3206598115331c17fb178ef2a302a613b16947490dab58e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Clone" src="https://i.ormos.uk/5b/3f/5b3fd70e4ede6075e3206598115331c17fb178ef2a302a613b16947490dab58e.jpg"></a></figure>
 
 While every good Big Stealy deck has a dash of the enchantment-stealing effects, beginning with Control Magic and moving on up the chart, sometimes the idea of having your dude taken from you by a simple Naturalize is a bit much. You want something more permanent (or as permanent as things get in a removal-filled multiplayer environment).
 
@@ -881,7 +881,7 @@ Also, while a bit pricey, four mana is not a bad price for "Destroy a legendary 
 
 **Reins of Power**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Reins of Power" src="https://i.ormos.uk/e2/42/e2420ccb9e8d6ce17394d5bcf7ad47865760dd52e4f4cd9021eef307f061b0a0.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Reins of Power" src="https://i.ormos.uk/e2/42/e2420ccb9e8d6ce17394d5bcf7ad47865760dd52e4f4cd9021eef307f061b0a0.jpg"></a></figure>
 
 This is my secret tech. Big Stealy often has a problem with facing large hordes of creatures, since you're generally stealing one or two big threats at a time. But thanks to this obscure *Stronghold* card, you can steal someone's *whole army* for a turn! Now they're just as vulnerable as you are... And probably just as dead.
 
@@ -950,7 +950,7 @@ So. Do you go with *no* threats and rely on the world to provide you with dudes?
 
 A lot of one-ofs, and certainly cards we've been trying to argue him out of (come on, dude, *Do or Die? Dash Hopes?*), but the concept here is pretty clear: In return for giving up consistent counterspell support, you instead load your deck with black removal and/or discard, then pluck the best guys out of opponents' graveyards with spells like Necromancy and Animate Dead. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Shriekmaw" src="https://i.ormos.uk/6b/d6/6bd62361ea6f1c99f414da166d290c91cbe3585d2c67b5d9048d3b1537946d61.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shriekmaw" src="https://i.ormos.uk/6b/d6/6bd62361ea6f1c99f414da166d290c91cbe3585d2c67b5d9048d3b1537946d61.jpg"></a></figure>
 
 The problem you run into is the same as a lot of Big Stealy decks—a reliance on enchantments. That's actually not that big a drawback at many tables, since most people aren't packing twelve Disenchant effects, but it *does* mean that sometimes your entire plan falls to a Krosan Grip. However, the ability to be more active in destroying things that bother you is often a trade-up, depending on the group.
 
@@ -984,7 +984,7 @@ I've been waiting for this:
 
 "HWAAA?"
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Fling" src="https://i.ormos.uk/ed/c5/edc53ad2b252c92edba74d8ca37ed397a8bc42bf860d64d4766ad56e25047c94.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fling" src="https://i.ormos.uk/ed/c5/edc53ad2b252c92edba74d8ca37ed397a8bc42bf860d64d4766ad56e25047c94.jpg"></a></figure>
 
 Sacrifice effects won't protect you from a Bribery, or stop him from beating you over the head with your neighbor's best dude, but they *will* stop him from stealing your guys. Cards like Altar of Dementia, Goblin Bombardment / Blasting Station, Spawning Pit, or even Tooth and Claw can cause the best effects to fizzle (and hopefully give you more guys to do stuff with later).
 

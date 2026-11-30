@@ -918,7 +918,7 @@ render_recovery:
   - Psionic Gift
   occurrences: 1
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Solitary Confinement" src="https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Solitary Confinement" src="https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg"></a></figure>
 
 The third week of PTQ season rolled around and I had only played in one PTQ and a Grand Prix Trial to that point. On the plus side the u-g threshold deck that I designed with the help of Mike Flores had been doing exceptionally well. I had yet to lose before the fifth round of a tournament with it and both Matt Boccio and Justin Polin had put up back-to-back Top 8s the previous weekend.
 
@@ -952,7 +952,7 @@ I would have been better off with Jordan's suggestion although I don't really li
 
 I played four rounds out of eight. There were almost 190 players in the tournament and I only managed to beat one of them - my first round opponent Lenny Ovaitte who was playing u-g without any Ray of Revelations before or after board. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Second Thoughts" src="https://i.ormos.uk/b4/9c/b49c86595654840dbb5ceb7e84d15a78f8afe76d41a62f0ae0ca827c79007506.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Second Thoughts" src="https://i.ormos.uk/b4/9c/b49c86595654840dbb5ceb7e84d15a78f8afe76d41a62f0ae0ca827c79007506.jpg"></a></figure>
 
 While I was losing in the second round to Nick Detwiler and his monoblack deck I got to see unusual plays on either side of me. To my right Bryn Kenney (Solitary Confinement) was playing against Patrick Sullivan (u-g madness). It was the second game and Patrick was attacking with a 6/6 Player Rewards token. Bryn got a lot of second looks when he removed it from the game with Second Thoughts and drew a card in the process. Patrick could only blink in amazement and make another token...which was also removed from the game with a Second Thoughts. By this point, Pat's eyes were wide with disbelief and he looked over at me questioningly as he made a third token.
 
@@ -962,7 +962,7 @@ Meanwhile, to my left, Ray Tautic was playing the u-w Walamies deck from World's
 
 The most gracious person that bashed my head in all day was my round three opponent, Aris Dutka. He politely conceded when he saw that he had no way out of the lock game one. Very aggressive u-g beatdown backed by multiple Ray of Revelations knocked me out of contention for the Top 8 by the third round.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Circular Logic" src="https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Circular Logic" src="https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg"></a></figure>
 
 I was looking to win one more match before dropping from the tournament. Unfortunately, so was Mario Melillo. Mario was playing monoblack which does not have much of a chance game one against Confinement. Mario managed to get two Coffers in play while I had the soft lock down. He attempted to resolve a Guiltfeeder. While he had something like 20 extra mana to protect it from Circular Logic, it wasn't enough for two of them. Braids and Nantuko Shade just owned me for the next two games and I had finally had enough at 1-3-0.
 
@@ -992,7 +992,7 @@ I decided to follow the winner of the Ricciardi/Tsai matchup. I had playtested w
 
 Game one
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aquamoeba" src="https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aquamoeba" src="https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg"></a></figure>
 
 Tony won the roll and elected to play first. He sent back the fist seven cards because there was but one forest among them. The next six cards contained 5 land and an Arrogant Wurm and Tony kept it, hoping to draw a madness enabler within the first few turns. Chunk seemed content with his cards and the match got underway. The Shark drew and played an Aquamoeba on the second turn which Chunk answered with a Wild Mongrel.
 
@@ -1006,7 +1006,7 @@ Mike went on the offensive starting on his next turn and Tony succumbed to the l
 
 Tony sided in Quiet Speculations, Krosan Reclamations, and Phantom Centaurs.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Krosan Reclamation" src="https://i.ormos.uk/9a/84/9a8428fbe61c464f2c394660f3d77f8d4e8974e05181290385e55016c2333649.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Krosan Reclamation" src="https://i.ormos.uk/9a/84/9a8428fbe61c464f2c394660f3d77f8d4e8974e05181290385e55016c2333649.jpg"></a></figure>
 
 Tony keeps a two land hand that contained island and Centaur Garden. Chunk seemed to debate for a while before keeping his hand as well.
 
@@ -1018,7 +1018,7 @@ Tony finally drew his third land but his Mongrels had to sit back on their haunc
 
 A fourth land allowed Tony to make a 6/6 all his own and Chunk made a Mongrel but did not attack on his turn. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Werebear" src="https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Werebear" src="https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg"></a></figure>
 
 Tony attacked with his Roar token on his next turn. Chunk just shrugged and offered his token in trade. Tony accepted and played an Aquamoeba. Chunk had only missed one land drop at this point and had two Werebears to boot. Tony thought about Circular Logic-ing Chunk's next Roar token but realized that Chunk could pay if he wanted to.
 
@@ -1030,7 +1030,7 @@ Tony played another Aquamoeba. Chunk discarded and played his fourth Roar of the
 
 Nothing happened for the next couple of turns until Chunk decided to send in a Roar of the Wurm which got to choose which Arrogant Wurm it would kill after Tony made a second one during combat and double blocked.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wonder" src="https://i.ormos.uk/4a/32/4a32c96b1af0f7d3263cd22626f6f93943da6d76c0c3920f1292e5a7a78f7486.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wonder" src="https://i.ormos.uk/4a/32/4a32c96b1af0f7d3263cd22626f6f93943da6d76c0c3920f1292e5a7a78f7486.jpg"></a></figure>
 
 Tony drew Wonder and had Circular Logic backup for the Krosan Reclamation sitting in Chunk's yard. Tony thought for a long time about this turn. If he attacked with everybody he would win unless Chunk had a Moment's Peace and then he would lose on the return attack. There were 6 cards in Tony's graveyard and Chunk could make 9 mana including his Werebears - 7 if he flashed back Krosan Reclamation. Chunk was still at 18. In the end, Tony decided to pitch Wonder to one Aquamoeba, a forest to another and attack for six. Chunk attempted to shuffle the Wonder back in but Tony discarded Logic to the Wild Mongrel and Chunk could not pay for it. I think Tony should have at least swung in with the Mongrel as well since he knew he would be discarding the Logic and giving it +1/+1. Chunk took 6 and went to 12. He Aether Bursted one of Tony's Wurms during the end step.
 
@@ -1050,7 +1050,7 @@ Chris played a forest and a Catalyst Stone pointing it at Chunk's suddenly price
 
 Chris seemed happy to play an island this turn and Speculate for three Roar of the Wurms. Chunk continued to be studious and found a Catalyst Stone of his own leveling the flashback field. Chunk had an opportunity to swing in with the Werebear for one point of damage this turn but missed it. A number of onlookers - most notably Jon Sonne - wondered if this would come back to bite Chunk in the trunk.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aether Burst" src="https://i.ormos.uk/1b/3d/1b3d8a6e71d068e97a60806ff8482a09fcaf85b02b638245066132bc9bffb2fd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aether Burst" src="https://i.ormos.uk/1b/3d/1b3d8a6e71d068e97a60806ff8482a09fcaf85b02b638245066132bc9bffb2fd.jpg"></a></figure>
 
 Chris played a fourth land and made a 6/6 which drew an Aether Burst on Chunk's turn. Suddenly the Werebear was the biggest thing on the table and poked Chris for four. Chunk also played a Wild Mongrel.
 
@@ -1074,7 +1074,7 @@ Chris cast Careful Study - putting the all-important Wonder in his graveyard - o
 
 Chris replayed the Werebear and Chunk finally drew a forest and played Wild Mongrel.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Grizzly Fate" src="https://i.ormos.uk/63/7b/637ba52e2fdb42b61bf8f60e585df1be6af4716e95be42e9970bbf3a6ca223f3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Grizzly Fate" src="https://i.ormos.uk/63/7b/637ba52e2fdb42b61bf8f60e585df1be6af4716e95be42e9970bbf3a6ca223f3.jpg"></a></figure>
 
 Chris attacked Chunk down to 16 and cast Grizzly Fate with threshold. Chunk cracked back with his Wild Mongrel discarding two Roars of the Wurm and playing one of them during his second main phase.
 
@@ -1092,7 +1092,7 @@ Chunk missed his second land drop after casting another Careful Study discarding
 
 Chunk found a forest and played a Werebear as well. Chris attacked and made another Mongrel.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Envelop" src="https://i.ormos.uk/df/f0/dff07eeb7337bb3257e4dab8a89b8660068867645898a54f105bb3087fc9f183.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Envelop" src="https://i.ormos.uk/df/f0/dff07eeb7337bb3257e4dab8a89b8660068867645898a54f105bb3087fc9f183.jpg"></a></figure>
 
 Chunk did not find another land but made a Mongrel of his own. Chris attempted to Speculate but once again it was Enveloped.
 

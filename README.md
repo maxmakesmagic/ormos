@@ -30,6 +30,15 @@ Flash uses the pinned Ruffle package installed by `npm ci`. The Flash catalog in
 To place a Flash player in an article, add `![Animation name](/flash/<catalog-id>)` as a separate paragraph.
 Add a `poster_url` to the catalog entry if readers open the embedded player from a preview image.
 
+Use a `card-frame` figure in Markdown to add a frame around a card image.
+Keep an original card link around the image when available. Add a `figcaption` if the archive records a caption.
+
+```html
+<figure class="card-frame">
+  <img src="https://i.ormos.uk/..." alt="Card name">
+</figure>
+```
+
 The search plan records the order of pages within each shard. Keep that order when you edit `data/search-plan.json` because Pagefind uses it to assign page numbers.
 When you add a canonical page, append its path to a shard or add a shard for it.
 

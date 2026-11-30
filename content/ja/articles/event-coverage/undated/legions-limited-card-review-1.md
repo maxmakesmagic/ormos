@@ -396,7 +396,7 @@ render_recovery:
 
 《エイヴンの救い手/Aven Redeemer》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Aven Redeemer" src="https://i.ormos.uk/d2/16/d216228c582337323bb24a974e796fd25e840fbcbe11b92e7090ec2307fa0ea7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Aven Redeemer" src="https://i.ormos.uk/d2/16/d216228c582337323bb24a974e796fd25e840fbcbe11b92e7090ec2307fa0ea7.jpg"></figure>
 
 黒田:お、ちょうどカードリストの一番最初にある(笑)。白のコモンではこれが一番強いと思うんやけど、どう？  
  森田:うん、《急降下爆撃兵/Dive Bomber》と比べると、圧倒的に強くなった気がしますね。兵士じゃなくなったから《篤信の魔除け/Piety Charm》が打てないけど。  
@@ -426,7 +426,7 @@ render_recovery:
 
 《宝石の手の報復者/Gempalm Avenger》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gempalm Avenger" src="http://www.wizards.com/global/images/magicjp/general/Gempalm_Avenger.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gempalm Avenger" src="http://www.wizards.com/global/images/magicjp/general/Gempalm_Avenger.jpg"></figure>
 
 黒田:宝石の手シリーズは、この環境のスペルみたいなもんやね。俺はまだ、これを使ったこと無いけど、どうやった？  
  森田:普通に呼ぶことはまず無いです(笑)。でも、サイクリングとしてはうれしいでよ。《戦士の誉れ/Warrior's Honor》になったり、《狙い撃ち/Guided Strike》になったり。兵士がいない！ってのは、デッキに問題アリかな(笑)。
@@ -448,7 +448,7 @@ render_recovery:
 
 《希望の壁/Wall of Hope》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wall of Hope" src="https://i.ormos.uk/e0/99/e0999ffff5052bfbfb101e2d6cfa9ceb83808ba4b54039b21c95c52661dd4f1a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wall of Hope" src="https://i.ormos.uk/e0/99/e0999ffff5052bfbfb101e2d6cfa9ceb83808ba4b54039b21c95c52661dd4f1a.jpg"></figure>
 
 黒田:これまた固くてうざい。  
  森田:この壁のおかげで、ちょっと白青が強くなったかも。序盤の地上を止めて、その間に上から殴れそうっすね。とにかく、タフネス 2 と 3 は大違いや。  
@@ -469,7 +469,7 @@ render_recovery:
 
 《アクローマに仕える者/Akroma's Devoted》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Akroma's Devoted" src="https://i.ormos.uk/a4/a7/a4a794251eeb8cb4d80a3a769157c2af2ae8259f9cfff7dcb52ee49b432bee71.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Akroma's Devoted" src="https://i.ormos.uk/a4/a7/a4a794251eeb8cb4d80a3a769157c2af2ae8259f9cfff7dcb52ee49b432bee71.jpg"></figure>
 
 黒田:ここからアンコモン。 4 マナ 2 / 4 ってサイズがまず合格やね。自分自身もタップしないから、これだけで十分な強さ。  
  森田:それだけでもいいのに、他のクレリックが強くなるから《エイヴンの救い手/Aven Redeemer》なんかがすごいクリーチャーになりますね。なかなか強いと思います。
@@ -504,7 +504,7 @@ render_recovery:
 
 《急襲する鉤爪兵/Swooping Talon》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Swooping Talon" src="https://i.ormos.uk/13/2e/132e1c73791bc0b7938fdc8d0c861574c07099d6a78cd8790fb9b1b5f94118f4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Swooping Talon" src="https://i.ormos.uk/13/2e/132e1c73791bc0b7938fdc8d0c861574c07099d6a78cd8790fb9b1b5f94118f4.jpg"></figure>
 
 黒田:アンコモンの筆頭カードその 2 。強いー。  
  森田:これはタフネスが高すぎ。大抵、タフネス 2 以下のクリーチャーを完封してまう。普通に地上クリーチャーでも強かったと思うけど、飛んでるからさらに点数アップですね。
@@ -526,7 +526,7 @@ render_recovery:
 
 《怒りの天使アクローマ/Akroma, Angel of Wrath》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/e2/ca/e2caf9c25cfa975b97c4d97eb1b023fa77eba2a84fd90ac43f323c9d62994a05.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/e2/ca/e2caf9c25cfa975b97c4d97eb1b023fa77eba2a84fd90ac43f323c9d62994a05.jpg"></figure>
 
 黒田:うわ、レアに入ったとたん、きたきた。意味の分からないカード。重いといえば重いけど、そんなの関係ないね。これを引くまで耐えられるようなデッキにすればいいだけやし。  
  森田:白のレアの中では、文句無くトップですね。なんでも能力付けたらええんちゃうで(笑)。  
@@ -565,7 +565,7 @@ render_recovery:
 
 《次元の先達/Planar Guide》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Planar Guide" src="https://i.ormos.uk/4a/ae/4aaeea86473a9d4a8e422639a7630a9365d360282358478caf838d243e6b20ca.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Planar Guide" src="https://i.ormos.uk/4a/ae/4aaeea86473a9d4a8e422639a7630a9365d360282358478caf838d243e6b20ca.jpg"></figure>
 
 黒田:これもスタンダード向きやねえ。《神の怒り/Wrath of God》を避けたり、相手のトークンを一掃したり。  
  森田:確かに、リミテッドで 1 マナ 1 / 1 が入ることはそうそうないです。この能力も使えるのかどうか微妙。でも、《新星の僧侶/Nova Cleric》よりは明らかに強いですね(笑)。  

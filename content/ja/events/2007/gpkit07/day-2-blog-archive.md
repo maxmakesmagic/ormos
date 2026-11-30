@@ -1954,7 +1954,7 @@ render_recovery:
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Fertile Ground" src="https://i.ormos.uk/84/15/84153b0e30ad71683b0c5d7254be4b879578132545e5bc876208f76fd119d010.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fertile Ground" src="https://i.ormos.uk/84/15/84153b0e30ad71683b0c5d7254be4b879578132545e5bc876208f76fd119d010.jpg"></a></figure>
 
 森田は、デッキの多色化をサポートできる《肥沃な大地/Fertile Ground》が2枚あるので、メインに据えた2色をベースに3色目のカードは多少色拘束の厳しいカードでも積極的にデッキに入れてゆくといった方向になりそうだ。
 
@@ -2001,7 +2001,7 @@ render_recovery:
 *R6 vs.マエダ ケンタロウさん（赤青タッチ白）*  
 *勝ち（×○○）*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Thoughtseize" src="https://i.ormos.uk/b7/0c/b70c0738c4970a546bd6049d9d68b30a8881457b9d053fc989b634bed87f3874.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Thoughtseize" src="https://i.ormos.uk/b7/0c/b70c0738c4970a546bd6049d9d68b30a8881457b9d053fc989b634bed87f3874.jpg"></a></figure>
 
 **森田**　「1ゲーム目を《焼夷の命令》で負け、サイドインした《思考囲い》が大活躍でした。後の2ゲームで、都合よく《チャンドラ・ナラー》を《思考囲い》でハンデスできたのが勝因ですね」
 
@@ -2048,7 +2048,7 @@ render_recovery:
 
 **■朴 俊映(韓国)**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Garruk Wildspeaker" src="https://i.ormos.uk/17/15/1715f6063dd0670d6865762b45f45d3ccae57d02b3d2e508cd6e014dd35347f7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Garruk Wildspeaker" src="https://i.ormos.uk/17/15/1715f6063dd0670d6865762b45f45d3ccae57d02b3d2e508cd6e014dd35347f7.jpg"></a></figure>
 
 韓国籍の朴 俊映ではあるが、十二分に日本語でコミュニケーションが可能だったため、インタビューは非常にスムーズに行われた。
 
@@ -2084,7 +2084,7 @@ render_recovery:
 
 **■今川 浩匡(大阪)**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Shriekmaw" src="https://i.ormos.uk/6b/d6/6bd62361ea6f1c99f414da166d290c91cbe3585d2c67b5d9048d3b1537946d61.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shriekmaw" src="https://i.ormos.uk/6b/d6/6bd62361ea6f1c99f414da166d290c91cbe3585d2c67b5d9048d3b1537946d61.jpg"></a></figure>
 
 大阪の若手として「うみんちゅう」の愛称で知られる今川 浩匡。浅原 晃(神奈川)との最後のトップデック合戦に関して「はずかしいからあんま書かんといてください」と笑いながらインタビューに答えてくれた。
 
@@ -2603,7 +2603,7 @@ Round 8、今川の相手はPark,Young-Jun（韓国）。初日全勝同士の�
 
 **Game 2**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Hornet Harasser" src="https://i.ormos.uk/b0/9a/b09a1370b27cae6f48890438cbb0166dc0459728dd99c1857dcce5c303d6311b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hornet Harasser" src="https://i.ormos.uk/b0/9a/b09a1370b27cae6f48890438cbb0166dc0459728dd99c1857dcce5c303d6311b.jpg"></a></figure>
 
 3ターン目の森の《臭汁飲みの向こう見ず/Stinkdrinker Daredevil》を浅原が《渦巻沈め/Whirlpool Whelm》するところからゲームが動き出す。
 
@@ -2892,7 +2892,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
 **Game 2**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Doran, the Siege Tower" src="https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Doran, the Siege Tower" src="https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg"></a></figure>
 
 双方マリガンからのスタート。
 
@@ -2932,7 +2932,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
 <table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Akira Asahara - Clash</div>&#10;<div>Grand Prix Kitakyushu // Day 2 - Draft 2</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071113234431/http://www.wizards.com/magic/samplehand.asp?x=mtgevent/gpkit07/jblog2&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>39 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>9 &#10;                            <a>Island</a><br>7 &#10;                            <a>Mountain</a><br><hr>16 lands</td>&#10;<td>2 &#10;                            <a>Adder-Staff Boggart</a><br>1 &#10;                            <a>Inkfathom Divers</a><br>1 &#10;                            <a>Paperfin Rascal</a><br>2 &#10;                            <a>Ringskipper</a><br>1 &#10;                            <a>Sentinels of Glen Elendra</a><br>2 &#10;                            <a>Silvergill Douser</a><br>1 &#10;                            <a>Sower of Temptation</a><br>1 &#10;                            <a>Streambed Aquitects</a><br>1 &#10;                            <a>Tar Pitcher</a><br><hr>12 creatures</td>&#10;<td>1 &#10;                            <a>Broken Ambitions</a><br>1 &#10;                            <a>Consuming Bonfire</a><br>1 &#10;                            <a>Lash Out</a><br>2 &#10;                            <a>Ponder</a><br>3 &#10;                            <a>Rebellion of the Flamekin</a><br>3 &#10;                            <a>Whirlpool Whelm</a><br><hr>11 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Rebellion of the Flamekin" src="https://i.ormos.uk/37/8d/378d8d4ed8a6be58d700cf38188a20f915c03333cc146f706694c9ef47cc481d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rebellion of the Flamekin" src="https://i.ormos.uk/37/8d/378d8d4ed8a6be58d700cf38188a20f915c03333cc146f706694c9ef47cc481d.jpg"></a></figure>
 
 「フェアリーが一番やりたい部族ですね」といった理由から、そもそもの単純な強さから、《誘惑蒔き/Sower of Temptation》をピックしてドラフトをはじめたという浅原。第1パック終盤で見かけた《炎族の反乱/Rebellion of the Flamekin》を、「もしかしたら行けるかも」くらいの淡い期待とともにピックしている。
 
@@ -2995,7 +2995,7 @@ Player of the Yearレースのためにもこの大会ではぜひともポイ�
 
 **Game 2**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Silvergill Douser" src="https://i.ormos.uk/58/4b/584b25a9ba14bf5cd054a596d3b3059abc30a4ae5c94434c469bde461d8a0769.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Silvergill Douser" src="https://i.ormos.uk/58/4b/584b25a9ba14bf5cd054a596d3b3059abc30a4ae5c94434c469bde461d8a0769.jpg"></a></figure>
 
 《バネ葉の太鼓/Springleaf Drum》《キスキンの短刀挑み》《川床の水大工/Streambed Aquitects》と流れるようなマナカーブを描く中野だが、しかし土地が2枚で止まってしまう。
 

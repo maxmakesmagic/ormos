@@ -343,7 +343,7 @@ render_recovery:
 
 調整を続けていくうちにサイクリングに勝てるデッキがいくつか出て来ました。《総帥の召集/Patriarch's Bidding》とサイクリ　ングビーストを組み合わせたデッキや、緑白（もしくは色を足して）の《爆発的植生/Explosive Vegetation》デッキ、田中さんが使っていた白黒コントロールなどです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Explosive Vegetation" src="https://i.ormos.uk/c0/e5/c0e5600b48018de4c563d58d022b7ef033287e373ec722de3db6b3eeb35496e5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Explosive Vegetation" src="https://i.ormos.uk/c0/e5/c0e5600b48018de4c563d58d022b7ef033287e373ec722de3db6b3eeb35496e5.jpg"></figure>
 
 この中でどうして緑白黒の《爆発的植生/Explosive Vegetation》デッキになったのかというと、何回目かの練習のとき、原田さんが緑白と白黒の良い所を足したようなデッキを持ってきているのを見て、緑白黒の《爆発的植生/Explosive Vegetation》を使いはじめました。
 
@@ -384,7 +384,7 @@ render_recovery:
 2回戦 Palle Poulsen 青黒  
  0-2　（通算 1-1）
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Chromeshell Crab" src="https://i.ormos.uk/56/e9/56e9473154552abb52dc8906c31f3a622782faeb78c45bdd7a4f0df2f15e45c7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Chromeshell Crab" src="https://i.ormos.uk/56/e9/56e9473154552abb52dc8906c31f3a622782faeb78c45bdd7a4f0df2f15e45c7.jpg"></figure>
 
 今度は置いたランドを見てげんなり。かなり分が悪い相手である。1本目は頭を2度いじられたあとにヴィザラが出て来てそのまま死亡。2本目ミスプレイにより死亡。
 
@@ -448,7 +448,7 @@ render_recovery:
 11回戦 Joost Vollebregt　ビースト召集  
  2-1　（通算 9-2）
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Read the Runes" src="https://i.ormos.uk/24/54/24544f6062ba867accee7b73f1ad9e7f387352a96ef4d16ff15e0274f05d82e0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Read the Runes" src="https://i.ormos.uk/24/54/24544f6062ba867accee7b73f1ad9e7f387352a96ef4d16ff15e0274f05d82e0.jpg"></figure>
 
 1本目　《萎縮した卑劣漢/Withered Wretch》を早いターンに出したような気がします。  
  2本目　《萎縮した卑劣漢/Withered Wretch》を引けず、やばいなーと思いつつ天使で殴っていたら《頭脳いじり/Head Games》→《総帥の召集/Patriarch's Bidding》と繋げられあっさり死亡。  

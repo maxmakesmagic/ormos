@@ -1419,7 +1419,7 @@ I do offer some thoughts, where appropriate, using the multiplayer "animal eleme
 
 Many good cards were left off (red alone had about ten solid entries to consider). Ah well, the hazards of a large set. I'll entertain varying "how could you miss . . ." opinions that are thoughtful enough to tell me what card(s) they'd take off this list and why, but don't expect to persuade me from my choices. See, I'm *never* wrong, because I employ entirely objective methods and **Magic** is a game of quantifiable science. Lucky me.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gratuitous Violence" src="https://i.ormos.uk/0d/3c/0d3c35f545ee7a68e0e8f201dbaee89d181e6a3ff8e076c40fef8fbb77c03891.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gratuitous Violence" src="https://i.ormos.uk/0d/3c/0d3c35f545ee7a68e0e8f201dbaee89d181e6a3ff8e076c40fef8fbb77c03891.jpg"></a></figure>
 
 **10\. Gratuitous Violence**  
 
@@ -1439,7 +1439,7 @@ Has there ever been a creature that gives you *this* much card advantage? Cockro
 
 Arcanis is so good that I'm letting it represent the entire cycle of 3CCC "hero" Legends. Visara the Dreadful or Jareth, Leonine Titan would look almost as nifty in this spot.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Chain of Acid" src="https://i.ormos.uk/b4/83/b48307c6595e64590482d19cb4f4d1dbbca56d5f658e3c9ada7d7e5e10cab292.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chain of Acid" src="https://i.ormos.uk/b4/83/b48307c6595e64590482d19cb4f4d1dbbca56d5f658e3c9ada7d7e5e10cab292.jpg"></a></figure>
 
 **7\. Chain of Acid**  
 
@@ -1475,7 +1475,7 @@ And yes, you can sack your new army to various enchantments and artifacts.
 
 See my [preview article](/en/articles/seriousfun/2002/09-17-blue-gets-blatant) a couple of weeks ago on this one.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Akroma's Vengeance" src="https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Akroma's Vengeance" src="https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg"></a></figure>
 
 **1\. Akroma's Vengeance**  
 
@@ -1493,7 +1493,7 @@ Aaron wanted me to make a deck that used all ten of these cards, but I think he 
 
 As I'm the history guy, let's talk history. This set contains a lot of hits for Type 1 (that oft-maligned format with all the Moxes and Lotuses and Squires). Let's take a look at what *Onslaught* has to add to the largest pool of **Magic** cards.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Weathered Wayfarer" src="https://i.ormos.uk/7b/31/7b31a7f2dfe5e86d0a6940e21a463c8cda7112e03a37439d6378db1e584b6fc3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Weathered Wayfarer" src="https://i.ormos.uk/7b/31/7b31a7f2dfe5e86d0a6940e21a463c8cda7112e03a37439d6378db1e584b6fc3.jpg"></a></figure>
 
 **10\. Weathered Wayfarer**  
 
@@ -1527,7 +1527,7 @@ Duresses five through eight for black. Duress is a good card, and this gives you
 
 Juzam Djinns five through eight. Unlike Blistering Firecat, the mana cost remains the same.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Polluted Delta" src="https://i.ormos.uk/39/d4/39d479d7a772a61bb86aed017ec2d8a7c8f23399350b838f4d98b31568a9faba.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Polluted Delta" src="https://i.ormos.uk/39/d4/39d479d7a772a61bb86aed017ec2d8a7c8f23399350b838f4d98b31568a9faba.jpg"></a></figure>
 
 **2\. Future Sight**  
 
@@ -1545,7 +1545,7 @@ This list is obviously saturated with subjectivity. With that in mind, I'm hopin
 
 Enough caveats. Here are some cards to make you scratch your chin:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Shade's Breath" src="https://i.ormos.uk/7f/ab/7fab5ef3d105075460243e7abee32190da18fdfc51fa8029be90cce51b01a28b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shade's Breath" src="https://i.ormos.uk/7f/ab/7fab5ef3d105075460243e7abee32190da18fdfc51fa8029be90cce51b01a28b.jpg"></a></figure>
 
 **10\. Shade's Breath**
 
@@ -1573,7 +1573,7 @@ Animal Magnetism, Riptide Shapeshifter, and Erratic Explosion all have similar a
 
 **5\. Imagecrafter**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Imagecrafter" src="https://i.ormos.uk/d9/59/d959b8691e6e8430cc84b72b716acb43ac0637f05f40e1032a296109c997af6d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Imagecrafter" src="https://i.ormos.uk/d9/59/d959b8691e6e8430cc84b72b716acb43ac0637f05f40e1032a296109c997af6d.jpg"></a></figure>
 
 Consider Imagecrafter as a placeholder for all of *Onslaught*'s blue "change creature" cards like Artificial Evolution, Mistform Mutant, Standardize, and Trickery Charm. These cards form the foundation of a billion ideas. For instance, wouldn't a blue-green deck with Wirewood Savage and/or Elvish Vanguard be fun? Doesn't Lord of Atlantis deserve to be a Merfolk? Shouldn't Engineered Plague be more powerful? Oh, the possibilities!
 
@@ -1585,7 +1585,7 @@ Anyone who loves Oath of Ghouls should see potential in Oversold Cemetery. Black
 
 Speaking of comes-into-play effects, Astral Slide is a real gem. Essentially, as long as you can reliably produce a handful of cards with cycling, you have a handful of uncounterable Liberates. Well, sort of. It triggers when any player cycles, it can target opposing creatures, and you get to draw a card from any cycling you do. Somewhere amid this weirdness is a terrific opportunity for a deck.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Words of Wilding" src="https://i.ormos.uk/e7/3d/e73d8a861844431907af836f820a087fc5fe111e2af84211318b940a9ddb604f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Words of Wilding" src="https://i.ormos.uk/e7/3d/e73d8a861844431907af836f820a087fc5fe111e2af84211318b940a9ddb604f.jpg"></a></figure>
 
 **2\. Skirk Fire Marshal**  
 
@@ -1601,7 +1601,7 @@ All the Words hold terrific combo potential, but Words of Wilding seems like it 
 
 Here are my picks for the top ten most innovative cards in *Onslaught* (in alphabetical order):
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Astral Slide" src="https://i.ormos.uk/6e/68/6e68eec7787e054b412d9658a74c5a3509c860882854bb1302592c42a4d6e636.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Astral Slide" src="https://i.ormos.uk/6e/68/6e68eec7787e054b412d9658a74c5a3509c860882854bb1302592c42a4d6e636.jpg"></a></figure>
 
 **1\. Astral Slide**  
 
@@ -1619,7 +1619,7 @@ Too often, the focus of a new set is on the new splashy cards. Well, despite Bla
 
 *Onslaught* challenged the designers to find new ways to create "tribal" (creature race matters) cards. The beauty of this card is that it has great flavor but also pushes a player to include more Soldiers in his or her deck.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Future Sight" src="https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Future Sight" src="https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg"></a></figure>
 
 **5\. Future Sight**  
 
@@ -1649,7 +1649,7 @@ This card started out in *Odyssey* as a card called [Endless Bears](/en/articles
 
 ### The Always-Brief Randy Buehler: Top Eleven (Cheater!) Signs That the Times Are Changing
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sandskin" src="https://i.ormos.uk/d4/dd/d4ddb23ff7e590cbae8a95b25a4562dc9b1d399d8bd6fdd6286f4436edcb4ff9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sandskin" src="https://i.ormos.uk/d4/dd/d4ddb23ff7e590cbae8a95b25a4562dc9b1d399d8bd6fdd6286f4436edcb4ff9.jpg"></a></figure>
 
 **11\. Sandskin**  
 Gaseous Form is now seen as a damage prevention mechanic.
@@ -1669,7 +1669,7 @@ Blue traded away Ray of Command for Conquer and a third-round draft pick.
 **6\. Embermage Goblin**  
  Tim is red.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skirk Prospector" src="https://i.ormos.uk/ec/e7/ece738fb788582a95df37c51bfce18e5a903b17ab6bc5222824a85d2817f4e3d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skirk Prospector" src="https://i.ormos.uk/ec/e7/ece738fb788582a95df37c51bfce18e5a903b17ab6bc5222824a85d2817f4e3d.jpg"></a></figure>
 
 **5\. Grinning Demon**  
  Demons are back, just as Brady promised.

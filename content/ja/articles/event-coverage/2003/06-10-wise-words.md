@@ -294,21 +294,21 @@ render_recovery:
 
 というわけだ。けして読者を悪いほうへ導こうとしているわけではないのがわかってくれたかな。ところで、上の質問に間違ってしまっているのはみんな今のもしくは昔のチームメイトだ。オレはこれらのカードのピックするタイミングを分かっているかって？前のセットでは、最終的に、《森林守りのエルフ/Timberwatch Elf》がみんなの心をがっちり掴み、最強コモンに上り詰めたけれど、このセットは「一択だよ、一択」といったカードはない。それでも、いつものようなプロの間での熱心な議論により、いくつかのカードには絞られている。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Zombie Cutthroat" src="https://i.ormos.uk/5a/2b/5a2b1b175fd12812f5434f9affe5c07241d05c5e35e0c1591ad3b270815aecbd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Zombie Cutthroat" src="https://i.ormos.uk/5a/2b/5a2b1b175fd12812f5434f9affe5c07241d05c5e35e0c1591ad3b270815aecbd.jpg"></a></figure>
 
 《ゾンビの殺し屋/Zombie Cutthroat》  
  こいつは黒いカードで、コストに黒マナが書いてあるが、別に《沼/Swamp》は無くてもよい。テンポ重視のリミテッドで、重いカードが増えた今、この殺し屋は何よりも早いカードで、マナがあっても無くても表返すことが出来る。5ライフは大きな代償と思えるかもしれないが、カードアドバンテージをとって4ターン目に3/4が場に残るんだから強力以外の何者でもない。まあ、ライフが残り少なくなっていたらこいつを表には出来ないが、こう考えてくれないか？別に自分から好き好んでライフを減らすんじゃなくて、相手のライフをそうしようとするゲームをしているんだ。こいつは相手のライフを削るという計画をかなり進めてくれる。
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rush of Knowledge" src="https://i.ormos.uk/bd/5d/bd5d346a7df79a0b722506939c84f46ff407f01dfce6f07bf833201c2e768d81.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rush of Knowledge" src="https://i.ormos.uk/bd/5d/bd5d346a7df79a0b722506939c84f46ff407f01dfce6f07bf833201c2e768d81.jpg"></a></figure>
 
 《流れ込む知識/Rush of Knowledge》  
 《連合戦略/Allied Strategies》って覚えてるかい？あのカードで三枚ドローできただけでもかなりうれしかっただろ。ところが実はあのカードは紙だったらしい。なぜなら同じコストで、特別なコンセプトも必要なく、ずーーーっと多くのをカード引ける可能性のあるカードがあるからだ。相手が手札に《星の嵐/Starstorm》を抱えていて君のパーマネントを一掃してしまうのでない限りは、《流れ込む知識/Rush of Knowledge》は勝ちを決めるカードになる。別に5ターン目に使う必要は無いってことを覚えていてほしい。相手とカードを何枚か交換して、お互いの手札が1～2枚になったらカードを5枚引く。ほら、勝った。
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lingering Death" src="https://i.ormos.uk/35/3d/353d1b1f8cda246cc10ee82a56c39626d08baee65ded9c9d888d10ad1d018aad.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lingering Death" src="https://i.ormos.uk/35/3d/353d1b1f8cda246cc10ee82a56c39626d08baee65ded9c9d888d10ad1d018aad.jpg"></a></figure>
 
 《長引く死/Lingering Death》  
  こいつと肩を並べるものはいくつかあるものの、俺の中ではこいつがコモン最強の除去カードだ。「スカージが入ったら、メインにエンチャント除去を入れるね」なんて Victor van den Broek が皮肉を言っていた。さすがに《帰化/Naturalize》はどうかと思うが、《ナントゥーコ自警団/Nantuko Vigilante》なら入ってもおかしくない。確かに《長引く死/Lingering Death》は除去として働くまでにちょっと時間はかかるが、コストは安いし、《戦慄をなす者ヴィザラ/Visara the Dreadful》から《火花鍛冶/Sparksmith》から黒いクリーチャーからゾンビまで何でも葬り去れる。どんなクリーチャーもこのカードの被害者となってしまうってわけだ。何でも殺せるってのはかなりいいと思うんだけど。
@@ -317,7 +317,7 @@ render_recovery:
 
 この文字を並び替えてみると、なんと《ペミンのオーラ/Pemmin's Aura》のアナグラムになっている。WotC社は頭が悪いんじゃないかって？クリプトナイトとかっていう物質が、人間にクリプトン星人のパワーを与えてくれるって話だったが、オレが思うにこのカードこそ名前が語るとおり、まさにそれだと思う
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pemmin's Aura" src="https://i.ormos.uk/20/48/2048326fed08a71365aa7d4deebe6b2d49de88f709d50305b51e5383c73a3904.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pemmin's Aura" src="https://i.ormos.uk/20/48/2048326fed08a71365aa7d4deebe6b2d49de88f709d50305b51e5383c73a3904.jpg"></a></figure>
 
 《変異種/Morphling》はばかげた強力カードだったが、そんなに能力は持っていなかった。唯一つ持っていた能力と言えば、「対戦相手をもっともむかつく方法で倒す」だったが、それではクリーチャーは殺せなかっただろ？このまえのPT横浜で惜しくもベスト8を逃してしまったJon Sternは、トロントのプレリリースでドラフトしていて、このカードを対戦相手のクリーチャーにつけて+1/-1の能力を何回も使うことで、相手のクリーチャーを除去できることに気がついた。オレたちも我が目を疑ったね。
 
@@ -329,7 +329,7 @@ render_recovery:
 
 考えてくれ。各色にいる土地サイクリングのクリーチャーはどれも強力で色マナ拘束も少ない。と同時に3色目他のカードを出す際の土地としても機能するのだ。3枚の同じ土地サイクリングのカードがあれば、その土地を一枚入れるだけでよいと思うかもしれないが、それだと厄介なことになったりする。個人的にはその土地を2枚にするのがいいかと思う。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Chartooth Cougar" src="https://i.ormos.uk/ad/f6/adf6d822a097098923e6c31dd06f1b62bcb3f61130a8f10051dc3e9c59f58cf5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chartooth Cougar" src="https://i.ormos.uk/ad/f6/adf6d822a097098923e6c31dd06f1b62bcb3f61130a8f10051dc3e9c59f58cf5.jpg"></a></figure>
 
 まだ、超強力カード《永遠のドラゴン/Eternal Dragon》について話してないな。コモンの土地サイクリングカードもゲームを支配できるほど強力だ。《気高き院僧/Noble Templar》はがっちりしていてクレリック、兵士のどちらのデッキにも入る。《海辺のレインジャー/Shoreline Ranger》はデカイし飛んでいる。《よじれた嫌悪者/Twisted Abomination》はそう簡単に対処できない。《黒焦げ牙のクーガー/Chartooth Cougar》は「The Abyss」と呼ぶにふさわしい。《エルフの逸脱者/Elvish Aberration》はデカイの一言に尽きる。
 
@@ -341,7 +341,7 @@ Gab Tsangが土地サイクリングに関して面白い理論を展開して�
 
 黒で決まりだ。コモンも数がそろってるし最強というにふさわしい。さっきコモン最強の3枚を挙げていたけどそのうち2枚は黒だったし。この2枚の紹介だけだとスカージの黒は上位陣だけがいいカードってことになりかねないので、他のコモンカードも見てみようか。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Clutch of Undeath" src="https://i.ormos.uk/df/0c/df0cd57b6c2e04a1cd6d2a25776d1621972a053954a3379060e2add63101b056.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Clutch of Undeath" src="https://i.ormos.uk/df/0c/df0cd57b6c2e04a1cd6d2a25776d1621972a053954a3379060e2add63101b056.jpg"></a></figure>
 
 《すがりつく不死/Clutch of Undeath》‐相手のクリーチャーを殺すか、自分のクリーチャーを止められなくさせるか、お好きなほうをお選びください。5マナは重いが効果は絶大。再生する奴もイチコロさ。
 
@@ -349,7 +349,7 @@ Gab Tsangが土地サイクリングに関して面白い理論を展開して�
 
 《墓の刈り取り/Reaping the Graves》‐インスタントってところがちょっとおかしいな。墓地回収呪文だが2：1とか3：1交換なんて朝飯前だ。  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Twisted Abomination" src="https://i.ormos.uk/c1/93/c193772361eeeeb2bfed1b1ee2745f36233737cc06addc42de13d21876c6f0f6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Twisted Abomination" src="https://i.ormos.uk/c1/93/c193772361eeeeb2bfed1b1ee2745f36233737cc06addc42de13d21876c6f0f6.jpg"></a></figure>
 
 《よじれた嫌悪者/Twisted Abomination》‐ホントにコモンでいいのだろうか。確かに重い、でもなかなか死なない。
 
@@ -359,12 +359,12 @@ Gab Tsangが土地サイクリングに関して面白い理論を展開して�
 
 ### この週末に評価が上がったカード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Daru Spiritualist" src="https://i.ormos.uk/2c/a5/2ca521017cdea9516ab1c16adce9cebcd49ba9fe47a1e78ceac2d707965212c9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Daru Spiritualist" src="https://i.ormos.uk/2c/a5/2ca521017cdea9516ab1c16adce9cebcd49ba9fe47a1e78ceac2d707965212c9.jpg"></a></figure>
 
 《ダールの降霊者/Daru Spiritualist》  
  4体《不快な助祭/Vile Deacon》の入った白黒クレリックデッキをドラフトしたが、事故ったりして苦しかった。準決勝でSternにあたってなんとか勝ったが、この2マナ1/1はさながらPhantomsのBen Affleckだった。（どういうことかピンとこないならJay and Silent Bob Strike Backをレンタルビデオ屋で借りてきてくれ。Clerks、 Mallrats、 Chasing Amy、Dogmaどれも見たことが無いならまずはそれを借りてくるところからスタートだ。）Sternの赤緑デッキに対して2ターン目にこいつを出しただけで驚くほど強かった。なんてったってこっちのクリーチャーが誰も死ななくなったんだから。こいつの前では《ショック/Shock》も紙くずだし、《鞭草の絡め手/Whipgrass Entangler》で何回も対象を取ることができるのは言うまでも無いことだ。分かったことはクレリックデッキをドラフトしたときは弱そうに見えるカードも実は強かったりするということだ。たとえクレリックマスターのRich Hoaenが騙されたとしても。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Krosan Warchief" src="https://i.ormos.uk/68/ff/68ff570d6e27db3391632d564e9eec1ea6c9cc1075107ebe5650032d1802865f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Krosan Warchief" src="https://i.ormos.uk/68/ff/68ff570d6e27db3391632d564e9eec1ea6c9cc1075107ebe5650032d1802865f.jpg"></a></figure>
 
 《クローサの戦長/Krosan Warchief》  
  ああ、こいつは強いって分かってはいたさ。でも土曜の夜のチーム戦で使う機会に恵まれるまでこんなに強いとは思ってもいなかった。ホントおかしいくらい強い。まずは《ワイアウッドの野人/Wirewood Savage》で一枚引けた。その次のターンにほとんど止められない《黒焦げ牙のクーガー/Chartooth Cougar》を出せた。こいつは自分の身も守れるところがまたいい。完璧だと言えないかい？戦長はどの色も強いとは思っていた。最初はクレリックデッキが強いと思っていたが、戦長がいないせいでもっとも弱い一派らしい。ほんとおかしいな。

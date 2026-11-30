@@ -241,7 +241,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Well of Lost Dreams" src="https://i.ormos.uk/65/42/654260faab531f093049c809a7ed1db05314bb852dd4b7c1bfb3d1cc2e2ea8fd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Well of Lost Dreams" src="https://i.ormos.uk/65/42/654260faab531f093049c809a7ed1db05314bb852dd4b7c1bfb3d1cc2e2ea8fd.jpg"></a></figure>
 
 Since *Darksteel* came out, many people have eyed Well of Lost Dreams and wondered what things might come of it. The card seems so breakable, so full of untapped power. Gaining life is easy, and this makes drawing cards easy too. However, we have yet to see any deck really abuse the Well.
 
@@ -265,7 +265,7 @@ Once you have the Well in play, it's all gravy. Pretty much everything you do be
 
 ### Tips on Playing the Deck
 
-*   <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Noble Templar" src="https://i.ormos.uk/b6/06/b606819483d5bc7ee2a44d6d1c637d50ea54076ce0e5d29bc9151687a092fb1a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+*   <figure class="card-frame"><a><img alt="Noble Templar" src="https://i.ormos.uk/b6/06/b606819483d5bc7ee2a44d6d1c637d50ea54076ce0e5d29bc9151687a092fb1a.jpg"></a></figure>
 
     Play your Secluded Steppes on the first turn so they don't slow you down, and Plainscycle your Noble Templar early. They are only good for stopping large attackers, but aren't that great because they die to the Solar Tide.
 *   It is generally better to use Whipcorder to tap a creature down rather than blocking and trading. Whipcorder essentially always quasi-trades with their best attacker for the upkeep of a white mana, when you want the ability.
@@ -275,7 +275,7 @@ Once you have the Well in play, it's all gravy. Pretty much everything you do be
 
 ### Adding Money to the Deck
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Exalted Angel" src="https://i.ormos.uk/cd/5a/cd5af9d238953959c9957533acd2734e17eafb573f2a569ef661ad8e15aab897.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Exalted Angel" src="https://i.ormos.uk/cd/5a/cd5af9d238953959c9957533acd2734e17eafb573f2a569ef661ad8e15aab897.jpg"></a></figure>
 
 It would be very nice to add Green to this deck, allowing the use of Birds of Paradise and a few synergistic green cards like Ravenous Baloth and Ageless Entity. If you enjoy the Elf strategies, Wellwisher can also do some nasty things with Well of Lost Dreams. Overall, the best card that could possibly be added to this deck is Exalted Angel – mother of all life gain, beatings, and everything in between. If you wanted to take a much more controllish route, you could pull out all the mediocre creatures and use Wrath of God with Icy Manipulator, but you might find yourself winning without the help of Well of Lost Dreams.
 

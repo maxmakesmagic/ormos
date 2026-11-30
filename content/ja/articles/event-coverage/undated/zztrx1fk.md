@@ -449,11 +449,11 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></figure>
 
 　このデッキのキーカードは8枚。《稲妻の裂け目/Lightning Rift》はクリーチャー除去とフィニッシュブローを兼ねています。用はサイクリングすることによって、カードを使わずに《ショック/Shock》を永続的に撃ってしまおうという訳です。古い話だと《呪われた巻物/Cursed Scroll》に似てますね。2枚張ると2倍お得なのも嬉しいです。《霊体の地滑り/Astral Slide》はデッキの潤滑剤。相手のクリーチャーによる攻撃を防いだり、デッキに入っている場に出た時に効果を及ぼすクリーチャーを使いまわしたりできます。《賛美されし天使/Exalted Angel》を変異で出しておいて、《霊体の地滑り》でリムーブすると表になって帰ってきてちょっとお得です。このようにサイクリングで効果を発する8枚のエンチャントメントで場をコントロールしつつ、そのドローで次のサイクリングを引いてくるという構造になっています。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Astral Slide" src="https://i.ormos.uk/20/ba/20ba139485fcd22eb699138d236ea992aead615f7ede72ea7e7a3435704c037a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Astral Slide" src="https://i.ormos.uk/20/ba/20ba139485fcd22eb699138d236ea992aead615f7ede72ea7e7a3435704c037a.jpg"></figure>
 
 ◆　サイクリングの選択
 
@@ -461,7 +461,7 @@ render_recovery:
 
 《めった切り/Slice and Dice》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Slice and Dice" src="https://i.ormos.uk/aa/1c/aa1c0c1366e3456193d30b90b54196f12a6ce028d122a9818e1237c28db60f10.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Slice and Dice" src="https://i.ormos.uk/aa/1c/aa1c0c1366e3456193d30b90b54196f12a6ce028d122a9818e1237c28db60f10.jpg"></figure>
 
 　これはほぼ全ての人が選択しています。サイクリングコストはやや重い![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)ですが、サイクリング時に発生する効果や普通に使用することを考えると納得がいきます。基本的にゆっくりと場をコントロールするこのデッキでは、クリーチャーに対する対処手段が必要です。サイクリングであり除去呪文でもある《めった切り》は、まさにうってつけでは無いでしょうか？　だからといって盲目的に入れるのも問題でしょう。サイクリングの時は1点をすべてのクリーチャーに与えます。ということはタフネス１のクリーチャーにしか効きません。環境にそれらのクリーチャーが存在しなければ意義も薄れてくるでしょう。普通に使用したら今度は４点をすべてのクリーチャーに。この場合はかなり《神の怒り/Wrath of God》に近い働きをします。これで除去できるような環境なら合格でしょう。
 
@@ -473,7 +473,7 @@ render_recovery:
 
 　基本的にはただのサイクリングとして使います。よく採用されている理由としてはサイクリングコストが無色で済む点と、対戦相手の土地が不足している場合や《激動/Upheaval》を打ち辛くするために、普通に《石の雨/Stone Rain》として使用することもあるためです。まあ別に大して重要視もされていない様なので、無色のサイクリングコストが付いている別のカードがメタゲーム的に効果があると思えば、そちらを選択してもかまわないでしょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Starstorm" src="https://i.ormos.uk/a3/3e/a33e5c060ce7e152029847edaf151830eda25efad6f4aa4d0af2eeb7336a7509.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Starstorm" src="https://i.ormos.uk/a3/3e/a33e5c060ce7e152029847edaf151830eda25efad6f4aa4d0af2eeb7336a7509.jpg"></figure>
 
 《星の嵐/Starstorm》
 
@@ -483,7 +483,7 @@ render_recovery:
 
 　たった![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)でサイクリングできるのは流石に優秀です。基本的にサイクリング専用で入っているのですが、極まれに《恭しきマントラ/Reverent Mantra》として使用する機会もあります。これはほぼ全ての![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)アストラルリフトに採用されているのを見れば、サイクリングコストが安いことの重要性が解るはずです。《稲妻の裂け目》を使用するにあたって追加のマナが掛かるため安ければ安いほど使い勝手が良くなるという訳。２枚以上場に出したときも、２回以上起動させたい場合にもサイクリングコストが安いことが重要ということです。他に１マナのサイクリングコストを持つ呪文が無いことも選ばれている基準でしょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Renewed Faith" src="https://i.ormos.uk/2c/99/2c994a8bf279a8386bfe27bfca53b6bf34a63cf7ece821e97b56420dff6495ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Renewed Faith" src="https://i.ormos.uk/2c/99/2c994a8bf279a8386bfe27bfca53b6bf34a63cf7ece821e97b56420dff6495ba.jpg"></figure>
 
 《新たな信仰/Renewed Faith》
 

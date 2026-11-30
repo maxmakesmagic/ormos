@@ -194,7 +194,7 @@ render_recovery:
 
 ### さらなる投資
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Steely Resolve" src="https://i.ormos.uk/ac/b5/acb5efa0e24e3c67dd4c3cfe7dc84d558ae7a9f03de20b90cd954d5df4153c94.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Steely Resolve" src="https://i.ormos.uk/ac/b5/acb5efa0e24e3c67dd4c3cfe7dc84d558ae7a9f03de20b90cd954d5df4153c94.jpg"></a></figure>
 
 　今週は、コラムの特殊性を鑑みて、ちょっと違う風に行きたいと思う。最初は第８版とミラディンだけに限定して考えていたので、そんなにたくさん選択肢があるわけじゃなかった。このセットからカードを足すのなら、《真鍮の都/City of Brass》がマナの助けになるだろう。でも、むしろ今回提案するのは、もうすぐスタンダードから落ちるカード……《頑強な決意/Steely Resolve》だ。《頑強な決意》をスピリットにすれば、実に面白いスピリットの部族デッキが組めるだろう（神河物語にたくさんスピリットがいると仮定すれば、こいつは問題にならないだろう）。これがあれば、自分たちが《死者の嘆き、崩老卑》の弱点の影響を受けないようにした上で、デッキの残りの部分を十分有効にすることができるだろうね！ 神河物語のどんなスピリットが対象を取ることができるのかわからないけど、少なくとも《天使の従者/Angelic Page》から始めることはできるんだしね！
 

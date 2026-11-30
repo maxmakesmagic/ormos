@@ -465,7 +465,7 @@ For the purpose of this article, I'm going to stick to talking about cards from 
 
 The numbers I'm using to represent R&D's opinions on cards' viability were generated at the end of *Time Spiral* development, which puts them about eight months earlier in our Standard rotation (we hadn't played with *Planar Chaos* or *Future Sight* yet). But because we don't re-run our numbers on prior sets once a new set finishes, this is the latest *Time Spiral* analysis we have.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Rift Bolt" src="https://i.ormos.uk/e1/40/e14081b7cb36875a8345360202c89d5766b7f09a4e26722cf68ee488e88f896c.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rift Bolt" src="https://i.ormos.uk/e1/40/e14081b7cb36875a8345360202c89d5766b7f09a4e26722cf68ee488e88f896c.jpg"></a></figure>
 
 **1) Rift Bolt**
 
@@ -478,7 +478,7 @@ Cards we had scoring similar to Rift Bolt: Premature Burial, Mishra, Artificer P
 
 **2-4) The Dragonstorm Trio (Dragonstorm, Bogardan Hellkite, Lotus Bloom)**
 
-<table><tbody><tr><td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Dragonstorm" src="https://i.ormos.uk/49/ef/49efa769ab5819c289a9679876f56eee2aebe275ee355a9b23b8b44de42986eb.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Bogardan Hellkite" src="https://i.ormos.uk/26/2b/262bc5391c395a6056aceb6c0c5e0b4cccc833482e6ed44cf8bbd813828c4b54.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Lotus Bloom" src="https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Dragonstorm" src="https://i.ormos.uk/49/ef/49efa769ab5819c289a9679876f56eee2aebe275ee355a9b23b8b44de42986eb.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Bogardan Hellkite" src="https://i.ormos.uk/26/2b/262bc5391c395a6056aceb6c0c5e0b4cccc833482e6ed44cf8bbd813828c4b54.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Lotus Bloom" src="https://i.ormos.uk/52/20/5220e336f37f0e177c9a2b42bcdc1129eec8d6b4ef53e44ece23e0e8e9582515.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 We had Dragonstorm decks internally, and they contained four copies of each of the above-named cards. They also contained four Rite of Flame, four Seething Song, and some number of additional Dragons. Some were mono-red, some were red-blue and had the expected amount of card filtering and drawing. So why didn't we think they were very good?
 
@@ -492,7 +492,7 @@ Cards we had scoring similar to Dragonstorm: Mystical Teachings, Opaline Sliver
 
 Mystical Teachings was also quite underrated at the time; we discovered its power during the development of the block's later sets. We had Lotus Bloom as a good card, in the top 15 cards in the set, but it has shown itself to be top 5.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Tendrils of Corruption" src="https://i.ormos.uk/66/0b/660bdfd143f93584c6a45e705a7c731be1ffd5d84f48df4de0b66c59925db87e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tendrils of Corruption" src="https://i.ormos.uk/66/0b/660bdfd143f93584c6a45e705a7c731be1ffd5d84f48df4de0b66c59925db87e.jpg"></a></figure>
 
 **5) Tendrils of Corruption**
 
@@ -505,7 +505,7 @@ Cards we had scoring similar to Tendrils of Corruption: Harmonic Sliver, Drifter
 
 ### Five *Time Spiral* Cards That Showed Up Far Less Than We Thought
 
-**<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Serra Avenger" src="https://i.ormos.uk/52/d1/52d1581403dbbd2a364f79c8dbc222fb5c47183e779cea801cefd830ab6469ab.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>**
+**<figure class="card-frame"><a><img alt="Serra Avenger" src="https://i.ormos.uk/52/d1/52d1581403dbbd2a364f79c8dbc222fb5c47183e779cea801cefd830ab6469ab.jpg"></a></figure>**
 
 **1) Serra Avenger**
 
@@ -516,7 +516,7 @@ Funnily enough, the Avenger has seen more play in Legacy—the format where 99% 
   
   
 
-**<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ancestral Vision" src="https://i.ormos.uk/59/f5/59f52dda6db4e4b9c126811da0876e8084dfd8dbc939a705bc2cb016a58a1a62.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>**
+**<figure class="card-frame"><a><img alt="Ancestral Vision" src="https://i.ormos.uk/59/f5/59f52dda6db4e4b9c126811da0876e8084dfd8dbc939a705bc2cb016a58a1a62.jpg"></a></figure>**
 
 **2) Ancestral Vision**
 
@@ -527,7 +527,7 @@ I believe our high ranking of this card is due to our previous low ranking of th
   
   
 
-**<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Cancel" src="https://i.ormos.uk/d3/91/d39134d1e8da2a66ad7b65d62822101672c6f741c74ef4cc1ba031e501d32798.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>**
+**<figure class="card-frame"><a><img alt="Cancel" src="https://i.ormos.uk/d3/91/d39134d1e8da2a66ad7b65d62822101672c6f741c74ef4cc1ba031e501d32798.jpg"></a></figure>**
 
 **3) Cancel**
 
@@ -536,7 +536,7 @@ A count of twenty-four maindeck Cancels at Regionals puts it on par—in the cur
   
   
 
-**<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Magus of the Scroll" src="https://i.ormos.uk/0e/e0/0ee0854cdef78ea4ae69406ae2e7ac7050312f9b4d9ec267f4ba48fdf3e397c5.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>**
+**<figure class="card-frame"><a><img alt="Magus of the Scroll" src="https://i.ormos.uk/0e/e0/0ee0854cdef78ea4ae69406ae2e7ac7050312f9b4d9ec267f4ba48fdf3e397c5.jpg"></a></figure>**
 
 **4) Magus of the Scroll**
 
@@ -547,7 +547,7 @@ What happens is that we tend to give the highest ratings to the cards with the m
   
   
 
-**<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Magus of the Disk" src="https://i.ormos.uk/59/47/59476c3f730e4284cc6d707289aa54454fbb68a2d0553f10d30b129a86612d2d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>**
+**<figure class="card-frame"><a><img alt="Magus of the Disk" src="https://i.ormos.uk/59/47/59476c3f730e4284cc6d707289aa54454fbb68a2d0553f10d30b129a86612d2d.jpg"></a></figure>**
 
 **5) Magus of the Disk**
 

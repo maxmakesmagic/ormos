@@ -524,18 +524,18 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Ravenous Baloth" src="https://i.ormos.uk/fd/56/fd56996782627442863813418ed90d8a3e5661b8b4d3e55f6d4df2fa63bc740c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Ravenous Baloth" src="https://i.ormos.uk/fd/56/fd56996782627442863813418ed90d8a3e5661b8b4d3e55f6d4df2fa63bc740c.jpg"></figure>
 
 とにかく、軽い軽い。  
  緑の 4 マナ域といえば、《幻影のケンタウロス/Phantom Centaur》か《貪欲なるベイロス/Ravenous Baloth》で悩むところだったのですが、このデッキではそもそも 4 マナ域にクリーチャーが存在しません。これは世にはびこるサイカトグデッキを強烈に意識したものでしょう。最序盤の、カウンターが打てない間にクリーチャーを展開し、12 枚の火力でサポートして、相手にダメージを与え続けるのがねらいです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Phantom Centaur" src="https://i.ormos.uk/81/2c/812c7e3b1cec42b4054406bfe1bd023ea796aae0d13fa7fcd4694368a481123c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Phantom Centaur" src="https://i.ormos.uk/81/2c/812c7e3b1cec42b4054406bfe1bd023ea796aae0d13fa7fcd4694368a481123c.jpg"></figure>
 
 サイドボードを見ても、やはりサイカトグ対策が大量に入っていることが分かります。黒除去対策の《たい肥/Compost》と、土地を攻める《沸騰/Boil》。単純にダメージを与えるだけでなく、様々な角度から攻撃しようという姿勢がうかがえます。
 
 しかし、現実は厳しいものです。予想通りマスターズ本戦にはかなりのサイカトグデッキがいたわけですが、実際の対戦結果を見る限り、ステロイドが有利だった、という結果を見いだすまでには至りませんでした。勝率は5 割を若干上回るかな？というぐらいでしたし、トップ 4 に残ったのも、サイカトグは 2 名、ステロイドは全滅。勝ち組はサイカトグの方だったと言わざるを得ません。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></figure>
 
 ステロイドがサイカトグに負けるパターンはいくつか思いつきますが、その中でも典型的なのが、クリーチャーを引かずに火力ばかり引く、というパターンです。確かに青黒はライフゲイン能力を持ちませんから、火力も効果的なのですが、毎ターン火力を本体に投げつけているだけで勝てるようなら、赤単のバーンデッキはもっと活躍しているでしょう。序盤に 2 、 3 体のクリーチャーを展開して、クロックをかけるからこそ、火力呪文も生きてくるのです。  
  クリーチャーが場に出ていないと、《象の導き/Elephant Guide》も無駄カードです。そもそもサイドアウト候補のカードですから、この対戦ではあまり引きたくないというのが正直な意見です。  
@@ -553,7 +553,7 @@ render_recovery:
 
 《生ける願い/Living Wish》を採用しているため、サイドボードも多種多様になっています。《虚無魔道士の代言者/Nullmage Advocate》はあまり見かけませんが、《罠の橋/Ensnaring Bridge》や《霊体の地滑り/Astral Slide》など、致命的なカードに対しての解答となり得るでしょう。ただし、能力を使うのにタップがいりますから、即座に使いたい場合は、墓地に《憤怒/Anger》を落としておかなければならないのが難点です。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Contested Cliffs" src="https://i.ormos.uk/d7/cd/d7cd249c0504bf1d08d29bef7018754b076c61740c4fbde1f263d91d05fc77ed.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Contested Cliffs" src="https://i.ormos.uk/d7/cd/d7cd249c0504bf1d08d29bef7018754b076c61740c4fbde1f263d91d05fc77ed.jpg"></figure>
 
 さて、このデッキのコンセプトは、名前の通りビーストです。  
  総勢 11 枚のビーストは、コスト、サイズともに申し分ありません。どれもタフネスが 4 あるので、クリーチャー戦で相手を圧倒できる力を秘めています。  
@@ -565,12 +565,12 @@ render_recovery:
 このデッキは、先ほどのステロイドのようなスピードがありませんが、柔軟性に富んでいます。クリーチャー戦が主体となる同型対決や、赤単のような、前のめりなデッキに対して有利な勝負ができるでしょう。また、クリーチャーのサイズが大きいため、《稲妻の裂け目/Lightning Rift》が効きにくく、《霊体の地滑り/Astral Slide》も楽に破壊できるので、サイクリングデッキに対しても有利な展開が期待できます。しかし、動きが大振りになりがちなので、サイカトグに対しては、やはり苦戦するところがあると思います。  
  （実際、Gary Wise はマスターズにおいて、前述の高速ステロイドを 2 回撃破していますが、ベスト 8 でサイカトグに破れています。）
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></figure>
 
 さて、様々なタイプのステロイドを見てきました。現環境で考えられる形を、一通り紹介できたのではないかと思います。  
  しかし、率直な意見を言ってしまうと、現環境で赤緑というデッキを選択することはお勧めできません。 6 / 6 のワームトークンを代表とする、巨大クリーチャーの群れをどうにもできないことが大きな理由のひとつです。これだけならまだギリギリなんとかなったのですが、オンスロートの《賛美されし天使/Exalted Angel》は本当にどうしようもありません。ライフゲイン能力に優れている、サイクリングデッキの台頭も、ステロイドにとっては逆風です。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Renewed Faith" src="https://i.ormos.uk/2c/99/2c994a8bf279a8386bfe27bfca53b6bf34a63cf7ece821e97b56420dff6495ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Renewed Faith" src="https://i.ormos.uk/2c/99/2c994a8bf279a8386bfe27bfca53b6bf34a63cf7ece821e97b56420dff6495ba.jpg"></figure>
 
 そして、本来なら「お客さん」であるはずのサイカトグに対しても、黒い除去で完封されて負けるケースが多くなってしまいました。とにかく、除去のコストの方がクリーチャーのコストより安いので、《たい肥/Compost》を出して手札を補充していかないと勝負にならないのです。
 
@@ -578,6 +578,6 @@ render_recovery:
  一応、リアニメイトや《一瞬の平和/Moment's Peace》対策になる《ナントゥーコの追跡者/Nantuko Tracer》もいますが、どちらにしても《カヴーのタイタン/Kavu Titan》や《疾風のマングース/Blurred Mongoose》と比べると涙を誘います。  
  ・・・まあ、《カヴーのタイタン/Kavu Titan》は歴代の 2 マナクリーチャーと比べてもかなり優秀な部類に入りますから、そこまで要求するのはやりすぎかもしれませんけどね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Kavu Titan" src="https://i.ormos.uk/9c/b4/9cb4b62bee08fbd42feb34aa668152cf91c2fd3ce759f76643c173b609ced3f3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Kavu Titan" src="https://i.ormos.uk/9c/b4/9cb4b62bee08fbd42feb34aa668152cf91c2fd3ce759f76643c173b609ced3f3.jpg"></figure>
 
 と、ここまでネガティブなことばかりを書いてしまいましたが、ステロイドにも少しだけ、希望が見えてきました。新しいエキスパンションであるレギオンには、構築レベルと思われる 2 マナクリーチャーが何枚も存在しているのです。これによって、ステロイドが勢いを取り戻すことができるのかどうか、そのあたりを次回からは見ていきたいと思います。それでは、また。

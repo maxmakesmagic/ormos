@@ -319,7 +319,7 @@ render_recovery:
 ---
 The first pack was heavy white with a Spikeshot Goblin, a Slith Ascendant, Skyhunter Cub and a Aether Spellbomb. After the Spikeshot Goblin was first picked and the Cub was picked second, Russell decided that he would fight for white and picked the Slith Ascendant over Aether Spellbomb. The next pack had another Spikeshot Goblin, which Russell grabbed.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Leonin Scimitar" src="https://i.ormos.uk/49/98/499808167cd8969e6bf5fb56f83e244fae827d69ceac656a1a3cea3ecc00eb57.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Leonin Scimitar" src="https://i.ormos.uk/49/98/499808167cd8969e6bf5fb56f83e244fae827d69ceac656a1a3cea3ecc00eb57.jpg"></a></figure>
 
 Russell opened up a Solemn Simulacrum, Lightning Greaves and a Leonin Scimitar, Russell picked the scimitar which can make the Spikeshot a little more deadly. The 4th pack also had a Spikeshot Goblin which was first picked, which made it look like Russell was going to have to fight for both white and red. Russell wheeled a Ogre Leadfoot and a Thoughtcast and thought about moving into blue and red.
 
@@ -329,7 +329,7 @@ Russell picked a Titanium Golem over an Auriok Transfixer, and then managed to g
 
 Hematite Golem was picked over another Auriok Transfixer and an Atog. Pyrite Spellbomb was then taken by the player to Russell's left, leaving him a Lightning Greaves. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Grab the Reins" src="https://i.ormos.uk/31/55/31558ff7eb526424715aae25f38c4df21c701d29dcd49412fc3064696ef05311.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Grab the Reins" src="https://i.ormos.uk/31/55/31558ff7eb526424715aae25f38c4df21c701d29dcd49412fc3064696ef05311.jpg"></a></figure>
 
 Russell opened up a Grab the Reins, Electrostatic Bolt and a Crystal Shard, after some time thinking he picked the Grab the Reigns. Russell then got a wheel of a Auriok Transfixer and a Titanium Golem.
 

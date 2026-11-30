@@ -1315,7 +1315,7 @@ There were many paths I could take when building an Oros deck. Oros's triggered 
 
 I took a look at the list of white, black, red, artifact, and land cards available in Standard right now (including gold and hybrid cards that contain white, black and red). There were a huge number of ideas that I came up with for potential Oros builds for this week's column. This is going to be an exercise in brainstorming—I ended up with two vastly different decks by the time I get around to playtesting, but I imagine that many other people might be inspired for different decks based on what is contained below.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Oros, the Avenger" src="https://i.ormos.uk/c9/af/c9afd62bcd4e26115199e74bf1fd2d1b747569af60d38af2e4b8f3493557ab44.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oros, the Avenger" src="https://i.ormos.uk/c9/af/c9afd62bcd4e26115199e74bf1fd2d1b747569af60d38af2e4b8f3493557ab44.jpg"></a></figure>
 
 **The Dragon**  
 Oros, the Avenger
@@ -1347,7 +1347,7 @@ Furnace of Rath, Fury of the Horde, Psychotic Fury, Relentless Assault, Sunhome,
 
 One thought I had—what if Oros needs to deal with creatures that have a higher-than-three toughness? The above five cards are all ways for Oros to directly deal extra damage to creatures. Furnace of Rath lets Oros strike for 12 and deal 6 to each creature, whereas the other four cards all allow Oros to have his triggered ability paid for twice via double strike or multiple combat phases. The only probem is that the cheapest this would cost is eight (![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) to activate Oros twice, ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) for Psychotic Fury), so this is not a good early-game or cost-efficient option. Still, having one or two of these cards in the deck—just in case—seemed like a good idea. This was especially true in the cast of Sunhome, which could be used repeatedly, and could also double as a land for a deck's mana count.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Hide" src="https://i.ormos.uk/0a/8e/0a8eb4e01249ee184db0a072a8feac4394067acda53e15b0aa8472f5ad9b925c.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hide" src="https://i.ormos.uk/0a/8e/0a8eb4e01249ee184db0a072a8feac4394067acda53e15b0aa8472f5ad9b925c.jpg"></a></figure>
 
 **Enchantment / Artifact Removal**  
 Aura of Silence, Disenchant, Hide // Seek
@@ -1431,7 +1431,7 @@ He gets down Ornithopter with Fire Whip, Stuffy Doll, and a bunch of haste creat
 
 Record: 0-2
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Chronomantic Escape" src="https://i.ormos.uk/62/ad/62ad927bfa7c3ff94de6b6903aebab00106e7ba5d117e143ecbd6b250af69dbe.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chronomantic Escape" src="https://i.ormos.uk/62/ad/62ad927bfa7c3ff94de6b6903aebab00106e7ba5d117e143ecbd6b250af69dbe.jpg"></a></figure>
 
 **Game 3 (Just because I am a glutton for punishment): Skintail (Blue-White Enchantress)**
 
@@ -1484,7 +1484,7 @@ I get stuck at three lands and a signet, and he gets out double Virulent Sliver,
 
 Record: 1-2
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Proclamation of Rebirth" src="https://i.ormos.uk/20/6f/206fa76c0b8ce340a774edc0e9c2eadc2d9f7ce0a284a3b04fbdaeb32de7c1e7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Proclamation of Rebirth" src="https://i.ormos.uk/20/6f/206fa76c0b8ce340a774edc0e9c2eadc2d9f7ce0a284a3b04fbdaeb32de7c1e7.jpg"></a></figure>
 
 **Game 4: Morthoseth1 (Blue-Red-White Control)**
 
@@ -1521,7 +1521,7 @@ He throws Psionic Blast at my head, and in response I kill his flyer with my Hel
 
 Record: 4-3
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Stuffy Doll" src="https://i.ormos.uk/eb/c9/ebc98da819313153ecf19d66a0cbc8417381e439ec3fd940ba67338cd57e47b5.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stuffy Doll" src="https://i.ormos.uk/eb/c9/ebc98da819313153ecf19d66a0cbc8417381e439ec3fd940ba67338cd57e47b5.jpg"></a></figure>
 
 **Game 8: Kablan (Zombies!)**
 

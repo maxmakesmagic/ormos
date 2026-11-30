@@ -397,7 +397,7 @@ render_recovery:
   - Ghastly Demise
   occurrences: 1
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></figure>
 
 This first round saw affable japester and self-described "Marine Biologist" Jürgen Hahn square off against the King of Ontario, Kyle Reid. Reid is reigning Regional and Provincial Champion, and followed up with a Top 16 at Grand Prix - Montreal. Reid is running modern Psychatog. Hahn is with Green-Red-Blue Madness.
 
@@ -421,7 +421,7 @@ With no mulligans on either side, Game 2 was assured to be a more civilized affa
 
 Hahn madnessed out an Arrogant Wurm in respnse, threatening Gainsay with two mana. Reid dropped Force Spike. Hahn shrugged and paid. The Spike was the fourth card in Reid's graveyard, letting him Demise the Wurm.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Merfolk Looter" src="https://i.ormos.uk/21/f1/21f13577e08dfabe36fd570de5c856a0b3774e0041f5772454e5377bcc26861c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Merfolk Looter" src="https://i.ormos.uk/21/f1/21f13577e08dfabe36fd570de5c856a0b3774e0041f5772454e5377bcc26861c.jpg"></a></figure>
 
 Nantuko Blightcutter joined Hahn's team, and he started taking big chunks out of Reid's life total. A Fact or Fiction gave Reid more options, but they just served to keep fresh troops off the board. Another Delusions brought Reid to twenty-two. Hahn just kept swinging. Repulse sent the Blightcutter home, but Reid had no counter for it on the way back. He scooped it up.
 

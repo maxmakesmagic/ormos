@@ -181,7 +181,7 @@ Goblins: (50x3) + (70x2) + (35x1) = 325
 
 These results might influence my ensuing progress one way or another (encouraging Goblins and discouraging Blue-Green).
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Arcbound Ravager" src="https://i.ormos.uk/e0/41/e041a32d63de6200dc67a303e9fa68523448e28399c2684ec2ec70e4b0eacfb5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td><i>Even at its height, Ravager Affinity seldom exceeded a 40% share of the metagame.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Arcbound Ravager" src="https://i.ormos.uk/e0/41/e041a32d63de6200dc67a303e9fa68523448e28399c2684ec2ec70e4b0eacfb5.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td><i>Even at its height, Ravager Affinity seldom exceeded a 40% share of the metagame.</i></td>&#10;</tr>&#10;</tbody></table>
 
 A few points to remember:
 
@@ -209,7 +209,7 @@ A few points to remember:
 
 **Exploit it:** One question is always if, in the words of Randy Buehler, a rock-paper-scissors metagame can be answered by a grenade—that is, if there is a deck available that happens to dominate an entire metagame. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ebony-Owl Netsuke" src="https://i.ormos.uk/8d/a5/8da5c1386228dcbaffa70ecde0cfbde5fd29b0e1e231bf6393b898e7a1202e83.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ebony-Owl Netsuke" src="https://i.ormos.uk/8d/a5/8da5c1386228dcbaffa70ecde0cfbde5fd29b0e1e231bf6393b898e7a1202e83.jpg"></a></figure>
 
 Sometimes choosing this deck may represent a risky move, and will defy the logic of avoiding bad matchups against decktypes. Many players, like Nicolas Labarre with Merfolk in Rome, and Tiago Chan with Owl in Honolulu, have taken decks with dominating matchups against control and terrible matchups against aggro to terrific finishes in control-swamped environments.
 

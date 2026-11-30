@@ -1185,7 +1185,7 @@ This Top 8 featured three different kinds of red decks. Here is the more straigh
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Boggart Ram-Gang" src="https://i.ormos.uk/7f/5c/7f5cec463b146c6f3096b15ae9f0aca60ab38e4c8e7a9d1a1ad0e4d5be74102b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Boggart Ram-Gang" src="https://i.ormos.uk/7f/5c/7f5cec463b146c6f3096b15ae9f0aca60ab38e4c8e7a9d1a1ad0e4d5be74102b.jpg"></a></figure>
 
 Chan's deck is a non-obvious Goblins deck. All these creatures are just solid... It wasn't until I actually hit the Goblin Kings that I realized that Mogg Fanatic, Tattermunge Maniac, Vexing Shusher, Boggart Ram-Gang, and Boartusk Liege are *all* Goblins (... sorry Magus of the Moon)!
 
@@ -1227,7 +1227,7 @@ Devoted Druid in particular seems pretty awesome; I look forward to seeing it in
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Wispmare" src="https://i.ormos.uk/9e/43/9e4352f85a2d5261c42a9ef64d14bca98a9d20cc1ffa4936b4eba75adf082747.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wispmare" src="https://i.ormos.uk/9e/43/9e4352f85a2d5261c42a9ef64d14bca98a9d20cc1ffa4936b4eba75adf082747.jpg"></a></figure>
 
 It's nice from my perspective to see Mannequin back in the competitive circles. Probably the best new deck from the early days of *Lorwyn* Standard, Mannequin has taken a back seat to the *other* blue-black deck, Faeries. Now hybridized with the Momentary Blink / Reveillark branch of Standard, Mannequin has a couple of new options.
 
@@ -1243,7 +1243,7 @@ In addition, a deck like this with its infinite nonbasic lands probably needs a 
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sower of Temptation" src="https://i.ormos.uk/b4/98/b498d6754b0657511a332a1d21c10529f7bc76fd4b5f698c24be03e06e2d93a1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sower of Temptation" src="https://i.ormos.uk/b4/98/b498d6754b0657511a332a1d21c10529f7bc76fd4b5f698c24be03e06e2d93a1.jpg"></a></figure>
 
 Sometimes you will see a reader's eyebrow rise up when he sees Sower of Temptation in a Merfolk deck. *That's a Faerie.* Well, yes. However, it's *also* a Wizard!
 
@@ -1261,7 +1261,7 @@ The only thing I would caution you about is that this version of Merfolk lacks M
 
 This list is essentially the same as GerryT's from [last week's Swimming with Sharks](/en/articles/swimmingwithsharks/2008/05-15-faeries-faeries-faeries-faeries-faeries).
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Cryptic Command" src="https://i.ormos.uk/00/81/00814ae484b39325de313cada517e41de6094f50aebc40a7bf8956806e6d3629.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cryptic Command" src="https://i.ormos.uk/00/81/00814ae484b39325de313cada517e41de6094f50aebc40a7bf8956806e6d3629.jpg"></a></figure>
 
 The plan is simple. Suspend Ancestral Vision. Resolve Bitterblossom. Let your early-game, non-mana-reliant card advantage do all the work while you hang back with flash creatures that can pick up the pace or just defend against spot removal at any time.
 

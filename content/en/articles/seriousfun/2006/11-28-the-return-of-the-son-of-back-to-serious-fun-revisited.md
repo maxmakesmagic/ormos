@@ -321,7 +321,7 @@ But I'll try to make it all better by introducing a new casual format. As a bonu
 
 *The expectation*: With all creatures attacking every turn, a Stuffy Doll should have lots of work to do! There are certainly plenty of other creatures that shine in combat, if you have no Dolls. But you should get four anyway.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Stuffy Doll" src="https://i.ormos.uk/eb/c9/ebc98da819313153ecf19d66a0cbc8417381e439ec3fd940ba67338cd57e47b5.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stuffy Doll" src="https://i.ormos.uk/eb/c9/ebc98da819313153ecf19d66a0cbc8417381e439ec3fd940ba67338cd57e47b5.jpg"></a></figure>
 
 *Suggested deck restrictions*: While the format can probably work fine in most groups without modification, some groups will try harder than others to circumvent the spirit of the event. In such cases, I recommend allowing only creatures and lands in decks. (Note that doing this not only eliminates the threat of something like Ensnaring Bridge, but also reduces the chances of a -X/-X effect getting rid of a Stuffy Doll.)
 
@@ -343,7 +343,7 @@ Meanwhile, I'm moving on to a new topic, while I still have the floor!
 
 ### What About Teferi?
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></figure>
 
 One of the more potent discussions that has come up on the Serious Fun message boards since I signed off with a Stuffy Doll preview has been about Teferi, Mage of Zhalfir. The discussion boils down to this: Is Teferi too powerful to be a “fun” multiplayer card?
 

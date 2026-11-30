@@ -789,7 +789,7 @@ Feels like a normal game so far, right? Just remember that my Etched Oracle and 
 
 *Turn 4*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Etched Oracle" src="https://i.ormos.uk/ae/8e/ae8ee573b1e1b05e8033db52c6c4d56f89d4b68db5f990e042859255cd51b647.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Etched Oracle" src="https://i.ormos.uk/ae/8e/ae8ee573b1e1b05e8033db52c6c4d56f89d4b68db5f990e042859255cd51b647.jpg"></a></figure>
 
 I play a Swamp, then go for it and play Etched Oracle. Doing so takes me to fifteen life and puts me at risk of losing the Oracle without the card-drawing payback, but I need to staunch the early bleeding, especially if he pulls out more critters with haste. The turn passes to Diktator, who attacks with his Goblins. I block and kill Raging Goblin, take one damage, then lose the Oracle to Volcanic Hammer. Oh well, that's still card advantage.
 
@@ -811,7 +811,7 @@ I play a Terminal Moraine, then the Clone I just drew to give myself a Rukh Egg.
 
 *Turn 9*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Stormscape Battlemage" src="https://i.ormos.uk/c1/6a/c16a5ee7f5054a197545ac1a75a18b545c260ab4bec4bc7ee6a2d318646386fc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stormscape Battlemage" src="https://i.ormos.uk/c1/6a/c16a5ee7f5054a197545ac1a75a18b545c260ab4bec4bc7ee6a2d318646386fc.jpg"></a></figure>
 
 I play a Mountain, then Stormscape Battlemage with double-kicker. I kill his Goblin Goon, gain three life, then cast Wayfarer's Bauble. Things are looking up. I now have the Battlemage and Rukh Egg to face off against his lone Rukh Egg. Diktator draws, then Carbonizes my Egg/Clone. I make a frowny face in the game, then make another when he Electrostatic Bolts my Battlemage. “Go red!” he says, and I pathetically add a charge counter to Mirrodin's Core.
 

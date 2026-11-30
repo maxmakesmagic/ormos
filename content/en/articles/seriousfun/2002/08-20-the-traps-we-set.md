@@ -677,7 +677,7 @@ This is most fun, of course, when you're tapped out.
 
 "Oh, you're tapped out? Well, I'll just Swords to Plowshares your creature."
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Refreshing Rain" src="https://i.ormos.uk/e5/8a/e58a8197b8a6a72d6b0039a8c13ae75af2aa2c202b6f4afefbccda199125b6fa.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Refreshing Rain" src="https://i.ormos.uk/e5/8a/e58a8197b8a6a72d6b0039a8c13ae75af2aa2c202b6f4afefbccda199125b6fa.jpg"></a></figure>
 
 "Oh, you're tapped out? Well, I'll just Earthquake for 6."
 
@@ -693,7 +693,7 @@ I'll give you at least two choices from each of the five colors, in ascending or
 
 Hard as it is to believe, green somehow got screwed in this category! While green *does* enjoy Vine Dryad, there are few good green instants that you *tap* lands for, much less those you *don't.* So our list is short and less than spectacular. Invigorate lets you give life to one opponent so you can hurt another. Refreshing Rain may be the only strictly life-gain spell I play nowadays. The Rain can really come through in amazing ways, especially against the hell-bent black deck that overcommits to deal the final blow.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Downhill Charge" src="https://i.ormos.uk/c3/3b/c33bba4c066891c7f0e756490949699b7235b542f617244b38ce190c962b02e1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Downhill Charge" src="https://i.ormos.uk/c3/3b/c33bba4c066891c7f0e756490949699b7235b542f617244b38ce190c962b02e1.jpg"></a></figure>
 
 ### Red
 
@@ -703,7 +703,7 @@ The other red instant to consider is Downhill Charge, which is a nice way to com
 
 ### Black
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dark Triumph" src="https://i.ormos.uk/61/5d/615d01bee91009789ed2a47e148a71936b23a7793c42e3818bf25cccaa0cbdd8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dark Triumph" src="https://i.ormos.uk/61/5d/615d01bee91009789ed2a47e148a71936b23a7793c42e3818bf25cccaa0cbdd8.jpg"></a></figure>
 
 Endowed with one of the best sorceries you can use for free (Massacre), black ranges from mediocre to impressive when working instantly. Contagion is pretty good, but Snuff Out and Spinning Darkness are usually better.
 
@@ -715,7 +715,7 @@ If black's tricks are tasty, blue's are downright delicious. Let's start with Su
 
 Ensnare can be tricky to use--most casual groups will require you to announce fast effects before attackers (and, therefore, defending players) are announced--but the payoff comes in Stasis-style decks when you get the islands back in your hand (to use with Foil) and you can replay them to pay for the enchantment's upkeep. Oh, and all the creatures that everyone's been trying to use to ruin your fun are now tapped. (Stasis decks are twice-a-year sorts of things--I don't recommend playing them more often than that--but like all mana-denial decks, they serve a purpose.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Misdirection" src="https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Misdirection" src="https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg"></a></figure>
 
 One of the nastiest spider cards in existence is Misdirection. I'm not a big fan of deflection--you're blue, you're untapped, so nothing fun ever happens--but you *know* that *someone* is waiting for you to tap out. So you give them that little ray of hope that maybe you screwed up and left yourself vulnerable just before your lockdown was complete. They unleash their Ghitu Fire--and you shove it back down their throat.
 
@@ -725,7 +725,7 @@ It's only fair to point out a few targeting spells that circumvent Misdirection:
 
 It's astonishing how much the good guys can get done with no mana. In multiplayer, a tapped plains may be one of the best lands you can have!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ramosian Rally" src="https://i.ormos.uk/81/dd/81dda4391e4960528f3371a87303f21a74776b6dd5fb87a823fb1388373e797f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ramosian Rally" src="https://i.ormos.uk/81/dd/81dda4391e4960528f3371a87303f21a74776b6dd5fb87a823fb1388373e797f.jpg"></a></figure>
 
 We'll start with small fry, like Scars of the Veteran, Sivvi's Ruse, and Orim's Cure. These are all preventative but can be used to save lives in combat after blockers are declared. Abolish has a unique role in multiplayer environments; it is the silver bullet to Limited Resources and other similar crushing, mana-denying enchantments.
 

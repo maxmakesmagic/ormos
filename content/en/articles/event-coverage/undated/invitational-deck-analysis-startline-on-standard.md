@@ -1937,7 +1937,7 @@ OBC の本命だった青緑マッドネス。
  その基本構成は《マーフォークの物あさり/Merfolk Looter》に《アクアミーバ/Aquamoeba》を追加、マナベースに《真鍮の都/City of Brass》が必要であるという認識まで、メインはほとんど同じものを使用しています。  
  サイドボードは Davis が《麻痺の感触/Stupefying Touch》を豪華 4 枚投入、 Alex はケンタウルスが 8 枚となかなかに個性的な作りに仕上がっている様子。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Force Spike" src="https://i.ormos.uk/37/91/37911f65c95cfc71226d21e6cfa4241401bbc5810b33dea07aa84f36f5a127ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>先手ゲーを制するこの一枚</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Force Spike" src="https://i.ormos.uk/37/91/37911f65c95cfc71226d21e6cfa4241401bbc5810b33dea07aa84f36f5a127ff.jpg"></figure><br><i>先手ゲーを制するこの一枚</i></td>&#10;</tr>&#10;</tbody></table>
 
 インビテーショナルという性質上、オンスロートがいち早く使えるとあって各人が苦心してオンスロートのカードを使用しているのが見受けられるのですが、さすがに青緑マッドネスで使用できるのは《帰化/Naturalize》ぐらいでした。  
  Davis に至っては開き直ってオンスロートのカードを 1 枚も使ってません。
@@ -1976,7 +1976,7 @@ Davis と Pikula の同士討ちは置いておくとしても、それ以外の
 どのような情報交換がなされたかは分かりませんが、ともかく Nitter と Wise がチョイスしたのは同様の青緑タッチ白のスレッショルドでした。  
  もちろんオンスロートのフェッチランドの恩恵を一番受けたのはこのデッキタイプであることは確かでしょうが、デッキ構成には疑問を感じざるを得ません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mystic Enforcer" src="https://i.ormos.uk/84/87/8487e881bf8fab9ff32d8b6f3ab73b9921d096ea0053a6f5bcfacd600f04127d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>4 マナドラゴンも過去の遺物？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Mystic Enforcer" src="https://i.ormos.uk/84/87/8487e881bf8fab9ff32d8b6f3ab73b9921d096ea0053a6f5bcfacd600f04127d.jpg"></figure><br><i>4 マナドラゴンも過去の遺物？</i></td>&#10;</tr>&#10;</tbody></table>
 
 まずは《秘教の処罰者/Mystic Enforcer》が本当に必要かということです。  
  この 6/6 トークンが空を飛ぶ時代に、わざわざスレッショルドしないと同じサイズにならない 4 マナクリーチャーを使うメリットはあるでしょうか？  
@@ -2005,7 +2005,7 @@ Davis と Pikula の同士討ちは置いておくとしても、それ以外の
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mobilization" src="https://i.ormos.uk/c5/0a/c50a798c9be5cec4b1dc1ee3d9315fbab8574f6df866142b909838b86c3fc4d0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i><a>《不可思議/Wonder》</a>環境の《Kjeldoran Outpost》の価値は？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Mobilization" src="https://i.ormos.uk/c5/0a/c50a798c9be5cec4b1dc1ee3d9315fbab8574f6df866142b909838b86c3fc4d0.jpg"></figure><br><i><a>《不可思議/Wonder》</a>環境の《Kjeldoran Outpost》の価値は？</i></td>&#10;</tr>&#10;</tbody></table>
 
 いやはや懐かしいデッキが帰ってきたものです。  
 《ゴブリンの塹壕/Goblin Trenches》がこのアーキタイプに属していたとはいえ、純正 2 色のパーミッションとはカウンターポストを彷彿とさせますね。
@@ -2052,7 +2052,7 @@ Davis と Pikula の同士討ちは置いておくとしても、それ以外の
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>一匹通るだけで射程圏内</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></figure><br><i>一匹通るだけで射程圏内</i></td>&#10;</tr>&#10;</tbody></table>
 
 確かに Kibler には敗れているものの、後一押しというところまでは追い詰めていました。  
  これは青緑が《神の怒り》《一瞬の平和》でコントロールされてしまうのに比べて、《ミラーリの目覚め》に対しては火力を有するステロイドの方が優位に戦えるということを示唆しています。
@@ -2079,7 +2079,7 @@ Davis と Pikula の同士討ちは置いておくとしても、それ以外の
 
 さて《ゴブリンの群衆追い/Goblin Piledriver》という《無謀なる突進/Reckless Charge》と並んで異常な突進力を得て、《火花鍛冶/Sparksmith》というクリーチャーコントロールまで手にしたゴブリンがこのような非業の死を遂げたのは何ででしょうか？
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>お前も辛いだろうが、俺も痛いんだ！</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure><br><i>お前も辛いだろうが、俺も痛いんだ！</i></td>&#10;</tr>&#10;</tbody></table>
 
 まず 1 枚の土地で止まって死んでいくのがあまりに多すぎました。 これを防止するために、《山/Mountain》か《ゴブリンの穴ぐら/Goblin Burrows》を入れた方がいいでしょう（《蛮族のリング/Barbarian Ring》は《火花鍛冶》があるので痛すぎるかもしれません）。
 
@@ -2128,7 +2128,7 @@ Davis と Pikula の同士討ちは置いておくとしても、それ以外の
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Braids, Cabal Minion" src="https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>こいつの活躍はメタゲーム次第</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Braids, Cabal Minion" src="https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg"></figure><br><i>こいつの活躍はメタゲーム次第</i></td>&#10;</tr>&#10;</tbody></table>
 
 さて 2 回も《ミラーリの目覚め》デッキに遭遇して 1-1 。  
  豊富な手札破壊に《陰謀団の先手ブレイズ/Braids, Cabal Minion》を使っているということで相性がよさそうなものですが、意外に苦戦した理由は OBC に無かった（当たり前ですが）《神の怒り》。  
@@ -2148,7 +2148,7 @@ Davis と Pikula の同士討ちは置いておくとしても、それ以外の
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Opposition" src="https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>この《陰謀団の先手ブレイズ》でタップします !?</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Opposition" src="https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg"></figure><br><i>この《陰謀団の先手ブレイズ》でタップします !?</i></td>&#10;</tr>&#10;</tbody></table>
 
 何と言うか、グランプリミルウォーキーの 4 色ブレイズを見たときのように唖然としましたね。  
  確かに青緑の《対立》ベースのデッキに《燻し》《影魔道士の浸透者/Shadowmage Infiltrator》を投入するということは私も考えはしました。  
@@ -2175,7 +2175,7 @@ Davis と Pikula の同士討ちは置いておくとしても、それ以外の
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Battle Screech" src="https://i.ormos.uk/72/97/7297489ad70e9663fc560c27112ac65bbdc534d6a097bffb89c1a8d1a4c10be7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>一度に 4 体とは《対立》にとって好都合</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Battle Screech" src="https://i.ormos.uk/72/97/7297489ad70e9663fc560c27112ac65bbdc534d6a097bffb89c1a8d1a4c10be7.jpg"></figure><br><i>一度に 4 体とは《対立》にとって好都合</i></td>&#10;</tr>&#10;</tbody></table>
 
 さて Punisher 。  
  OBC で話題を呼んだこのデッキに Walamies が加えたのはタップ能力でした。  
@@ -2229,7 +2229,7 @@ OBC 後半に突如として躍進した《ミラーリの目覚め》デッキ�
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elephant Ambush" src="https://i.ormos.uk/73/c9/73c9d830c02928bf028ea8b8dcf063ef01a0a623b2799d275c136785581e9af9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>これに殴り倒されるのはどんな気分？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Elephant Ambush" src="https://i.ormos.uk/73/c9/73c9d830c02928bf028ea8b8dcf063ef01a0a623b2799d275c136785581e9af9.jpg"></figure><br><i>これに殴り倒されるのはどんな気分？</i></td>&#10;</tr>&#10;</tbody></table>
 
 こっちはうって変わって粘り腰な《ミラーリの目覚め》デッキ。  
  Kibler と Thoren の対照的な選択が面白いですね。

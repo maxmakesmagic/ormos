@@ -299,7 +299,7 @@ We here at Sideboard Online like to keep you, the reader, as close to the action
 
 **Wake – 79**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></figure>
 
 Edging out Blue-Green for the number one spot is the cheatingest deck around, Mirari's Wake. It's commonly said about it that when you're playing it, it's like you're playing a different format than your opponent. Championed by both the Dutch and German brain trusts, Wake was not the well-kept secret they thought it was. As the players set out to their first round it looked like everyone and his qualified brother was sacrificing Krosan Verge. Nowadays the Exalted Angels are in the board, and Decree of Justice has moved up to center stage. Also, Mana Leak is a better fit for the deck than Counterspell because of its wonky mana base. Expect to see more mirrors in the Top 8.
 
@@ -313,7 +313,7 @@ The Japanese design that took top honors at Grand Prix – Bangkok served as the
 
 **Red-Green – 28**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Phantom Centaur" src="https://i.ormos.uk/b6/39/b63907223958da33a6e43b5afedd1da90f3ba89a47169e611d79112d05b05046.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phantom Centaur" src="https://i.ormos.uk/b6/39/b63907223958da33a6e43b5afedd1da90f3ba89a47169e611d79112d05b05046.jpg"></a></figure>
 
 Good old rock, nothing beats that. The loss of Llanowar Elves meant little to this oft-played powerhouse. Still sporting the same powerful line-up topped by Phantom Centaur, and still running those same Elephant Guides, Red-Green showed up in deceptively large numbers. To hear reports from players, almost no-one was playing it. Still, in a shifting format it's always comforting to go with what works, and Red-Green definitely has the history to support that. It lost Compost, but thankfully black cards seem to have fallen out of favor.
 
@@ -327,7 +327,7 @@ Hoping for the Blue-Green half of the majority of the matchups, these players pl
 
 **Goblins – 14**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Clickslither" src="https://i.ormos.uk/5c/f7/5cf7f07125ee04f9b0ecd64480089e42d185fa87f742f640ef40c7a939bfe7a9.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Clickslither" src="https://i.ormos.uk/5c/f7/5cf7f07125ee04f9b0ecd64480089e42d185fa87f742f640ef40c7a939bfe7a9.jpg"></a></figure>
 
 Standing in pure defiance of the Bidding archetype are these players who are with regular old mono-red goblins. Packing a suite of burn and the punch-through power of Clickslither, together with the Bidding decks they cement Goblins as a solid third in the metagame.
 
@@ -345,7 +345,7 @@ Championed by Brian Kibler and doctored from Nassif's hyper-Decree deck, this de
 
 **White-Green Control – 5**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Nantuko Monastery" src="https://i.ormos.uk/f7/a6/f7a678f90720380fdf4b839f40cfb823ac68f4a4a540ead3a7098c30b94f4778.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Monastery" src="https://i.ormos.uk/f7/a6/f7a678f90720380fdf4b839f40cfb823ac68f4a4a540ead3a7098c30b94f4778.jpg"></a></figure>
 
 A bit of an enigma, these decks aim to stay alive as long as possible, then clear the board and win with Nantuko Monastery. Some of them only have forests for Verge and Monastery, but others draw on the power of Krosan Tusker and assorted other spells.
 

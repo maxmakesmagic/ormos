@@ -1576,7 +1576,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Liege of the Hollows" src="https://i.ormos.uk/52/2b/522bbc99e29532ab02cc7b077075b9947d84b49a9791d6c146447ec344f64e3a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Liege of the Hollows" src="https://i.ormos.uk/52/2b/522bbc99e29532ab02cc7b077075b9947d84b49a9791d6c146447ec344f64e3a.jpg"></a></figure>
 
 ### Introduction: Squirrels and Sharing
 
@@ -1586,7 +1586,7 @@ If their introduction to tournament **Magic** doesn't ring a bell, it’s probab
 
 During *Urza's* Block, that time when incredible card advantage engines were being printed in every set, when Windfall made players wince, Memory Jar gave Tinker its first call up to the big leagues, and Yawgmoth's Bargain paved the way for the first of several powerful combination decks, green got into the card advantage scheme as well. *Urza's Legacy* gave us a bang-up Elf of incredible talent: Deranged Hermit.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Deranged Hermit" src="https://i.ormos.uk/3c/19/3c19c555ce381d5b08d8ca6785b8938ee13cefc08a37f305ef26c2c8efe3cc1e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Deranged Hermit" src="https://i.ormos.uk/3c/19/3c19c555ce381d5b08d8ca6785b8938ee13cefc08a37f305ef26c2c8efe3cc1e.jpg"></a></figure>
 
 ### A Crazy, Colorful, Elf
 
@@ -1626,7 +1626,7 @@ On one hand, there was Toby Wachter's Pack Hunt deck. Early on in the Grudge Mat
 
 While extremely explosive, 4-Pack was quickly phased out of the Neutral Ground metagame by decks headlined by Parallax Wave or Dark Ritual as US Regionals approached.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skyshroud Poacher" src="https://i.ormos.uk/73/e3/73e3718f21eddb554a55223069e9c1ef3fc4b9ae1d1aedf8ebdaf46e2b79587f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skyshroud Poacher" src="https://i.ormos.uk/73/e3/73e3718f21eddb554a55223069e9c1ef3fc4b9ae1d1aedf8ebdaf46e2b79587f.jpg"></a></figure>
 
 Then a number of designers hit upon the fact that Skyshroud Poacher, whose job it was to fetch Elves, was himself a Rebel. During rather an embarrassing time for Squirrels in competitive **Magic**, the once-proud Deranged Hermit was getting pulled out of libraries at the top of a Rebel chain starting with Ramosian Sergeant and stabilized by Lin Sivvi, Defiant Hero. The instability of these decks in terms of mana base, and the fact that Deranged Hermit simply meant more card advantage for a deck that was already generating both board position and card advantage via Rebels, meant that few top players would choose the archetype.
 
@@ -1652,7 +1652,7 @@ Lest Deranged Hermit have a monopoly on the tournament Squirrel scene during the
 
 The Lost World was an extremely powerful, if eccentric, build. Designed to generate tons of forests via Skyshroud Claim, the deck then used Squirrel Wrangler to convert each of those forests into multiple Squirrels, continuing with the Squirrels-as-card-advantage theme. Because Squirrel Wrangler's "other" ability would then make the numerous Squirrels also very large and dangerous, The Lost World could open up a game by stalling the ground with Vine Trellis and Rib Cage Spider... and then end it immediately with one huge attack.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Squirrel Wrangler" src="https://i.ormos.uk/ee/6b/ee6b2a3f412ca97f1eb0bfd2886f75582dc6f3fd971975e89482d80609e02377.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Squirrel Wrangler" src="https://i.ormos.uk/ee/6b/ee6b2a3f412ca97f1eb0bfd2886f75582dc6f3fd971975e89482d80609e02377.jpg"></a></figure>
 
 It would have been interesting to see what kind of effect Squirrels would have had on the *Masques* Block Constructed metagame if Skyshroud Claim/Squirrel Wrangler had been discovered earlier, but in at least one tournament, the Squirrels showed they could hang with the Rebellion.
 
@@ -1700,7 +1700,7 @@ More important than the gains made in Squirrel size, the current Block has intro
 
 Ho's deck played on several of the themes that other U/G decks that showed up in Osaka focused on, specifically madness (Arrogant Wurm, Basking Rootwalla, Circular Logic), flashback (Roar of the Wurm), and threshold (Werebear). 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Squirrel Nest" src="https://i.ormos.uk/6e/ca/6ecab2258035d473a572637fa7e4caf0448db2dcaef1ea343778693d259967b2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Squirrel Nest" src="https://i.ormos.uk/6e/ca/6ecab2258035d473a572637fa7e4caf0448db2dcaef1ea343778693d259967b2.jpg"></a></figure>
 
 Unlike most of the Osaka decks, especially those more centered on madness, Ho's design did not play Aether Burst. Instead, he chose to play with two of the most dominating cards available in the format: Upheaval and the aforementioned Squirrel Nest.
 

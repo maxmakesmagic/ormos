@@ -704,7 +704,7 @@ That's about all I can think up for land-based mana engines. Undoubtedly, more e
 
 In any case, here are some additional engine parts to tease your imagination. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mana Echoes" src="https://i.ormos.uk/a7/ad/a7ad3d6b3f52e3de0ed8379396c64a54b91050e1658407c2a6e75682017b4798.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mana Echoes" src="https://i.ormos.uk/a7/ad/a7ad3d6b3f52e3de0ed8379396c64a54b91050e1658407c2a6e75682017b4798.jpg"></a></figure>
 
 ### Mana Echoes
 
@@ -727,7 +727,7 @@ Um, what he said. Moving on . . . quickly . . .
 
 ### Verdant Succession
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Verdant Succession" src="https://i.ormos.uk/f6/d4/f6d4de7b8d74b1869245f6b4b14b25d71a8d47151768cfe56f1db92c6040b37b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Verdant Succession" src="https://i.ormos.uk/f6/d4/f6d4de7b8d74b1869245f6b4b14b25d71a8d47151768cfe56f1db92c6040b37b.jpg"></a></figure>
 
 Before *Onslaught* pushed *Invasion, Planeshift,* and *Apocalypse* out of Standard, a mana engine involving Verdant Succession, Nantuko Tracer, and Phyrexian Altar existed. With Succession on the table, you sacrificed your Tracer to the Altar for one mana and used the Succession to get another Nantuko Tracer, which targeted the first Tracer now in your graveyard to add back into your library. Rinse and repeat. It was a neat trick (see [Deck Challenge 2](/en/articles/houseofcards/2002/06-06-into-the-light) under "Rogues Gallery" for a decklist), but we no longer have Phyrexian Altar in Standard. Artificial Evolution to the rescue! Add Skirk Prospector and change all instances of "Goblin" to either "Insect" or "Druid" and you have the same loop. 
 

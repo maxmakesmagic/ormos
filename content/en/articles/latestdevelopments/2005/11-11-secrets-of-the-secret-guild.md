@@ -775,7 +775,7 @@ When looking back at old blue-black constructed archetypes for inspiration durin
 
 So we tried to find a few creatures that felt blue and black and make them worth looking at. Dimir Cutpurse began life as a 1/1 for the same mana cost as it has now. Over time, he crept up to 2/1 and then to 2/2.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Moroii" src="https://i.ormos.uk/bf/3e/bf3e4e2850f887f751ca68f4e511d15da42aad3cabd90f9e565784e2b740be9c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Moroii" src="https://i.ormos.uk/bf/3e/bf3e4e2850f887f751ca68f4e511d15da42aad3cabd90f9e565784e2b740be9c.jpg"></a></figure>
 
 Moroii was submitted as the following card:
 
@@ -813,7 +813,7 @@ If you are a fan of blue-black (and there are many of you out there… that was 
 
 As I did in my previous two guild week articles, here are some spicy Multiverse comments from the development of the Dimir cards.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Twisted Justice" src="https://i.ormos.uk/1b/3a/1b3a653f10079d00f2b03dbd66855a80f898377ff6e1051678dcee4a61f87de8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Twisted Justice" src="https://i.ormos.uk/1b/3a/1b3a653f10079d00f2b03dbd66855a80f898377ff6e1051678dcee4a61f87de8.jpg"></a></figure>
 
 **Twisted Justice** began life as a four-mana rare with transmute. It was kinda silly.
 
@@ -831,7 +831,7 @@ As I did in my previous two guild week articles, here are some spicy Multiverse 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Psychic Drain" src="https://i.ormos.uk/d9/f8/d9f8db8d0924d25be077052ec708f192c5bb83be3571cb6c80cca38cea0996d5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Psychic Drain" src="https://i.ormos.uk/d9/f8/d9f8db8d0924d25be077052ec708f192c5bb83be3571cb6c80cca38cea0996d5.jpg"></a></figure>
 
 **Psychic Drain** (also once a rare) had some flavor issues. Why was this a blue-black card? Luckily the card name (thank you Creative Team!) solved everything.
 
@@ -844,7 +844,7 @@ As I did in my previous two guild week articles, here are some spicy Multiverse 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dimir Doppelganger" src="https://i.ormos.uk/76/5c/765c6ed2c0f653a80043a3e12373ce4ecb3af42101684194eb8be072246358df.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dimir Doppelganger" src="https://i.ormos.uk/76/5c/765c6ed2c0f653a80043a3e12373ce4ecb3af42101684194eb8be072246358df.jpg"></a></figure>
 
 **Dimir Doppelganger** was the card I mention a few weeks ago designed by Mark Gottlieb that later gave him fits as the rules manager. Take that!
 
@@ -861,7 +861,7 @@ As I did in my previous two guild week articles, here are some spicy Multiverse 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Bloodletter Quill" src="https://i.ormos.uk/f2/24/f224fe847a3ae3a64bf632b6d51fb2997f479013df4eef45374157c027072401.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bloodletter Quill" src="https://i.ormos.uk/f2/24/f224fe847a3ae3a64bf632b6d51fb2997f479013df4eef45374157c027072401.jpg"></a></figure>
 
 **Bloodletter Quill** was a card we kept making better and better. I don't think most players understand how good this card actually is…
 

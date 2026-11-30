@@ -325,7 +325,7 @@ render_recovery:
 
 クリーチャーの質が上がり、より攻撃に転じやすくなった白。さらにコモンで《火花鍛冶/Sparksmith》への対抗手段を手に入れたことでより活躍の機会が期待される。デッキタイプはクレリックとソルジャーの2方向に別れることになるとは思うが、カード自体の単純な強さでTOP５を挙げていこうと思う。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>もはや彼の存在におびえることはない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure><br><i>もはや彼の存在におびえることはない</i></td>&#10;</tr>&#10;</tbody></table>
 
 １位  
 《盲信の審問官/Zealous Inquisitor》  
@@ -355,7 +355,7 @@ render_recovery:
 《流れ込む知識/Rush of Knowledge》  
  ドローすることは最も簡単なアドバンテージ確保の一つである。1枚のカードで得られる枚数が多ければ多いほど優位に立てるのは明らかで、このカードは5枚程度のカードをもたらしてくれることになるだろう。《集中/Concentrate》や《部族の団結/Tribal Unity》に比べても遜色なく、まさに最強のコモンカードと呼ぶにふさわしい。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rush of Knowledge" src="https://i.ormos.uk/58/68/5868f8e2e274f7703c072238df09e149cd47d632b3b768c93557fda313780674.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>3色目でも欲しいカード筆頭</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Rush of Knowledge" src="https://i.ormos.uk/58/68/5868f8e2e274f7703c072238df09e149cd47d632b3b768c93557fda313780674.jpg"></figure><br><i>3色目でも欲しいカード筆頭</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《凍結/Frozen Solid》  
@@ -381,7 +381,7 @@ render_recovery:
 《よじれた嫌悪者/Twisted Abomination》  
  土地サイクリング能力を持ったシリーズの中でも群を抜いて優秀な、巨大な再生能力つきクリーチャー。その戦闘シーンでの支配力はすさまじく、たとえメインカラーでなくても沼１枚とこのカードだけをタッチで入れるまである。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Twisted Abomination" src="https://i.ormos.uk/f4/f1/f4f175710b5260ff03325baa668f213d5e60665f189f9d619c0e3a391e7b968b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>コモンならざる破格のコストパフォーマンス</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Twisted Abomination" src="https://i.ormos.uk/f4/f1/f4f175710b5260ff03325baa668f213d5e60665f189f9d619c0e3a391e7b968b.jpg"></figure><br><i>コモンならざる破格のコストパフォーマンス</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《ゾンビの殺し屋/Zombie Cutthroat》  
@@ -427,7 +427,7 @@ render_recovery:
 
 緑には何もない。緑をやっているプレイヤーはレギオンまででデッキを完成させておく必要がある。スカージは緑以外の色の補完をするための色といってもいいだろう。緑のカードのコモンTOP５は以下の通りである。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zombie Cutthroat" src="https://i.ormos.uk/eb/b9/ebb95d79c328e81a976f14745332dde616bbaf27f5a54781ea333b30f45c3db4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>緑の最強カード？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Zombie Cutthroat" src="https://i.ormos.uk/eb/b9/ebb95d79c328e81a976f14745332dde616bbaf27f5a54781ea333b30f45c3db4.jpg"></figure><br><i>緑の最強カード？</i></td>&#10;</tr>&#10;</tbody></table>
 
 １位  
 《促成の突然変異/Accelerated Mutation》  

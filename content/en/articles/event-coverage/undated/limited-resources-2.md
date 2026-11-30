@@ -1583,7 +1583,7 @@ render_recovery:
 
 スカージから入ってくるカードは小細工が効くものが多く、《ドラゴンの鱗/Dragon Scales》は《間に合わせの鎧》ほど凶悪ではないもののコモンで挑発ハメが実現できるなかなか悪くないものですし、何より《最前線の策士/Frontline Strategist》はコンバットトリックとしては最高です。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Frontline Strategist" src="https://i.ormos.uk/8c/93/8c93d3bf419f11176e79f3d77d234e1cec4f0ed24abf0db264a3c29ee61a03c7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Frontline Strategist" src="https://i.ormos.uk/8c/93/8c93d3bf419f11176e79f3d77d234e1cec4f0ed24abf0db264a3c29ee61a03c7.jpg"></figure>
 
 ただ残念なことに《栄光の探求者》のパックが減ってしまったため、 2 マナからのテンポ戦術にはかなりの痛手となってしまいました。
 
@@ -1621,7 +1621,7 @@ render_recovery:
 
 これは戦線を支える《戦場の衛生兵》がピックしづらくなったということですが、逆に言えばクレリックの中身的にはかなり薄かったパックが 1 つだけになったということでもあります。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zealous Inquisitor" src="https://i.ormos.uk/b3/00/b300f0b5a288effc937a66ade39f8692e7384505b5f069bcff7f11ff567be90b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Zealous Inquisitor" src="https://i.ormos.uk/b3/00/b300f0b5a288effc937a66ade39f8692e7384505b5f069bcff7f11ff567be90b.jpg"></figure>
 
 最後のパックに望みを託す-という、やや運ゲーチックな状況は少なくなったのです。
 
@@ -1661,7 +1661,7 @@ render_recovery:
 
 依然除去は強力なことには変わりありませんが、絶対必要条件となる可能性はかなり少なくなったと言えます。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Frozen Solid" src="https://i.ormos.uk/d4/d4/d4d43986b3295735a1d971cc67b3d65188efa6c4c4d3951e0bdb544568de1f6d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Frozen Solid" src="https://i.ormos.uk/d4/d4/d4d43986b3295735a1d971cc67b3d65188efa6c4c4d3951e0bdb544568de1f6d.jpg"></figure>
 
 また《凍結/Frozen Solid》、場合によっては《罪の意識/Guilty Conscience》などこの色でも除去らしいものが追加されていますし、《最前線の策士》《レイヴンギルドの信徒/Raven Guild Initiate》など地上を止める手段までもが。
 
@@ -1689,7 +1689,7 @@ render_recovery:
 
 -after Scourge
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Death's-Head Buzzard" src="https://i.ormos.uk/fa/54/fa543492fd2325c1ce404b37686dfc74110e1c11ae92202509197dd49cf33fa1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Death's-Head Buzzard" src="https://i.ormos.uk/fa/54/fa543492fd2325c1ce404b37686dfc74110e1c11ae92202509197dd49cf33fa1.jpg"></figure>
 
 《溶岩使いの技》が減りました。
 
@@ -1737,7 +1737,7 @@ render_recovery:
 
 -after Scourge
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zombie Cutthroat" src="https://i.ormos.uk/eb/b9/ebb95d79c328e81a976f14745332dde616bbaf27f5a54781ea333b30f45c3db4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Zombie Cutthroat" src="https://i.ormos.uk/eb/b9/ebb95d79c328e81a976f14745332dde616bbaf27f5a54781ea333b30f45c3db4.jpg"></figure>
 
 《屍肉喰らい/Carrion Feeder》《ゴブリンの盗賊/Goblin Brigand》から始まるビートダウン、《切り刻まれた軍勢》にエンチャントされる《すがりつく不死/Clutch of Undeath》。
 
@@ -1771,7 +1771,7 @@ render_recovery:
 
 単純に黒が強化されたのは評価すべきです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dragon Shadow" src="https://i.ormos.uk/1f/75/1f7575b837682874ef4abb20acae73467d02cbf5d719838735dd816409e6f3b5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dragon Shadow" src="https://i.ormos.uk/1f/75/1f7575b837682874ef4abb20acae73467d02cbf5d719838735dd816409e6f3b5.jpg"></figure>
 
 《ナントゥーコの鞘虫/Nantuko Husk》ほどでは無いものの、《共生するエルフ/Symbiotic Elf》や墓地回収カードと相性の良い《屍肉喰らい》や、《アフェット式底ざらい》で手に入れるアドバンテージをさらに強化する《荷降ろし/Unburden》。
 
@@ -1813,7 +1813,7 @@ render_recovery:
 
 こればっかりは諦めるしかないでしょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Raven Guild Initiate" src="https://i.ormos.uk/ae/d8/aed853590c5f58063976509b9e6e3608a61211cfcaa55ea559f926dbb81e5c98.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Raven Guild Initiate" src="https://i.ormos.uk/ae/d8/aed853590c5f58063976509b9e6e3608a61211cfcaa55ea559f926dbb81e5c98.jpg"></figure>
 
 ただスカージの青はそれなりに強力で、凶悪なアドバンテージを誇る《流れ込む知識/Rush of Knowledge》、器用な大型フライヤー《海辺のレインジャー/Shoreline Ranger》など見るべきものは意外にあります。
 
@@ -1853,7 +1853,7 @@ render_recovery:
 
 低マナクリーチャーが姿を消し、ある意味辛いのが大型クリーチャーの種族がエルフであること。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fierce Empath" src="https://i.ormos.uk/f7/72/f772fcf367a8694c1d0bfdb23bf77461569bc667ed835253ea17ac84a5ef048d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Fierce Empath" src="https://i.ormos.uk/f7/72/f772fcf367a8694c1d0bfdb23bf77461569bc667ed835253ea17ac84a5ef048d.jpg"></figure>
 
 確かに《ワイアウッドの伝令/Wirewood Herald》で《ワイアウッドの守護者/Wirewood Guardian》を持ってこれるのは悪くありませんが、それでもビーストという種族を生かせない大型クリーチャーはあまり歓迎すべき存在では無いでしょう。
 

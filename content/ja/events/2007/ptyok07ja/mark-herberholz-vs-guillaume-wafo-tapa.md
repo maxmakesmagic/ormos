@@ -225,7 +225,7 @@ render_recovery:
 
 Wafo-Tapaの先行でゲームが開始。まずはコントロール対決の基本、互いに土地を並べあう。この間に両者は《戦慄艦の浅瀬/Dreadship Reef》を繰り返し起動し、互いに潤沢なマナベースを確保していく。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mystical Teachings" src="https://i.ormos.uk/63/ce/63cede77ff7ede3c4f7828280b434860b3383a52a225473cbfbd561a5b9ccef8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mystical Teachings" src="https://i.ormos.uk/63/ce/63cede77ff7ede3c4f7828280b434860b3383a52a225473cbfbd561a5b9ccef8.jpg"></a></figure>
 
 先に動いたのはHerberholz。Wafo-Tapaのエンドに《神秘の指導/Mystical Teachings》から《神秘の指導》をサーチ、さらに次のターン《神秘の指導》から《消えない賛歌/Haunting Hymn》をサーチし、次のターンに《取り消し/Cancel》を２枚構えつつキャスト。カウンター合戦の結果勝ったのはHerberholz。Wafo-Tapaの手札が空になり、墓地に《神秘の指導》を残すのみとなった。一方先にクロックをかけたのはWafo-Tapaの《ウルザの工廠/Urza's Factory》。毎ターン１体ずつ攻撃を加えてプレッシャーをかける。
 
@@ -302,7 +302,7 @@ Herberholzは手札5枚の状態から《永劫の年代史家》を直接プレ
 が、さらにWafo-Tapaは《砕岩を食うもの》をX=1で待機、Herberholzの《神秘の指導》フラッシュバックに対しては《吸収するウェルク》をお見舞いする。  
  当然《滅び》はサイドアウトしてしまっているため対処がすこぶる難しい。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Extirpate" src="https://i.ormos.uk/e0/13/e0133b55a5d3d2db46c123cafaea3713fbf70707ee0bd8a28bcc465d02a7d946.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Extirpate" src="https://i.ormos.uk/e0/13/e0133b55a5d3d2db46c123cafaea3713fbf70707ee0bd8a28bcc465d02a7d946.jpg"></a></figure>
 
 Herberholzは《根絶》を自分の墓地の《広漠なる変幻地》に対してプレイして抵抗してはみるものの、結局この２体のクリーチャーへの対処手段を手にすることができなかった。
 

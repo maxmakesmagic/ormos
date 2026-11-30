@@ -180,7 +180,7 @@ render_recovery:
 
 ### ◆《併合/Annex》
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Annex" src="https://i.ormos.uk/c1/61/c161d03bed7307050a16617012bd226f10538b4ef2cfc0d99f449a660f43b6e5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>その後の展開に明らかな差が</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Annex" src="https://i.ormos.uk/c1/61/c161d03bed7307050a16617012bd226f10538b4ef2cfc0d99f449a660f43b6e5.jpg"></figure><br><i>その後の展開に明らかな差が</i></td>&#10;</tr>&#10;</tbody></table>
 
 　ホントに最後の２・３手目まで残っていることの多いカードですが、実はこの環境にとてもマッチした優秀カードなんです。残念ながら序盤に唱えなければならないという前提条件があるのですが。変異の攻防や強力カードの使用又は阻止に、３色目の補強に、さらに相手の都合が悪ければ事故に陥ることもありその後の展開に明らかな差が付きます。変異を面白くするため全体的に環境が重く設定されているので、より効果的に展開力の差が開くのです。もちろんそれ以前にデッキを構成するためのカードをピックしておかなければならないのですが。例えば青緑のようにクリーチャーパワーで押し切るデッキ構成の場合には純粋にマナブーストと対戦相手の行動の阻害に、タッチで除去呪文を採用する場合にはマナサポートに。とは言っても目の前の脅威には無力なのが欠点であるため他で補ってあげる必要性があります。
 
@@ -190,7 +190,7 @@ render_recovery:
 
 ### ◆《デス・マッチ/Death Match》
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Death Match" src="https://i.ormos.uk/83/b0/83b09b58a11cc84e5cbadd4a2e9fb8b317266c40384601706acf7d67da28e709.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>もはや違うゲームに</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Death Match" src="https://i.ormos.uk/83/b0/83b09b58a11cc84e5cbadd4a2e9fb8b317266c40384601706acf7d67da28e709.jpg"></figure><br><i>もはや違うゲームに</i></td>&#10;</tr>&#10;</tbody></table>
 
 　これは強いです。レアカードであるため使用する機会が少なくよく見過ごされがちですが、ゲームを支配するだけの影響力を持っています。さすがに《残酷な蘇生/Cruel Revival》などといっしょにあったらそちらを選択してしまうのですが、このカードの良い所は流れて来やすいことなのです。ということで後はデッキを《デス・マッチ》用に作らないといけません。クリーチャーを多めに採用したり、《アフェット式底ざらい/Aphetto Dredging》を早めに取ったりして作るのが得策です。感覚的には《デス・マッチ》環境下に入った場合、常に場にはお互いを合わせて１体もしくは２体ぐらいのクリーチャーしか存在しなくなります。互いにクリーチャーを潰しあい、そしてクリーチャーが止まってしまった方が負けるという展開になるのでクリーチャーの質より数が重要なのです。《敵意の信奉者/Disciple of Malice》などはクリーチャーの水増しにもなりますし、サイクリングして《デス・マッチ》を探しにいったりもできて便利なので合わせてピックしておきましょう。
 
@@ -204,7 +204,7 @@ render_recovery:
 
 ### ◆《カマールの召喚術/Kamahl's Summons》
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Kamahl's Summons" src="https://i.ormos.uk/3f/d8/3fd8ef7a0d4f718a0e67959f8b002ea9666f4e4d6e85037d79b0d4a86ef06272.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>実はとんでもないパワーカード！？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Kamahl's Summons" src="https://i.ormos.uk/3f/d8/3fd8ef7a0d4f718a0e67959f8b002ea9666f4e4d6e85037d79b0d4a86ef06272.jpg"></figure><br><i>実はとんでもないパワーカード！？</i></td>&#10;</tr>&#10;</tbody></table>
 
 　一見馬鹿っぽく見えるのですが、始めから使うことを意識しているととんでもないことに。例えば後手4ターン目まで何もしないで我慢したとします。そのとき相手の場には変異が2体、自分の手札にクリーチャー5体が居る状況で《カマールの召喚術》をキャスト。対戦相手は僅か1体しか持っていなかったなんて状況になると、それだけで勝ててしまうこともしばしば。クリーチャーカードしか取れなかったときなどに大活躍すること間違い無いでしょう。目安としては少なくともクリーチャー18体以上はデッキに入っている必要があるかと思っています。というか実際に負けたことがあったり。
 

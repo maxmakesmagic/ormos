@@ -584,7 +584,7 @@ render_recovery:
  なかなか侮れないエンチャントクリーチャー。ソルジャーデッキなどが台頭するとすれば採用されるかもしれません。《熟達の刃の精鋭/Deftblade Elite》につければかなりのはまり状態が期待でき、  
  墓地に言った後は《ダールの槍騎兵/Daru Lancer》…ではなく、《賛美されし天使/Exalted Angel》を素出しして再装着、スーパー天使を完成させることもできます。まぁ所詮エンチャントクリーチャーなんですけどね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Silver Knight" src="https://i.ormos.uk/4e/8f/4e8f9e1f14518f5a5c41f9683dd34b74fb3d41e486dbd129ffd78a30e0269621.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Silver Knight" src="https://i.ormos.uk/4e/8f/4e8f9e1f14518f5a5c41f9683dd34b74fb3d41e486dbd129ffd78a30e0269621.jpg"></figure>
 
 《銀騎士/Silver Knight》  
  恐怖の赤単キラーの登場です。はっきりいってこいつはかなりやばい存在です（赤単にとって）。いままでいくつもの白ウィニーを作ってきましたが（特にエクステンデッドで）いつも頭を悩まされるのは赤単対策でした。止めたいのは地上クリーチャー、でもプロテクション赤を持ってるのはシャドーのついた《サルタリーの僧侶/Soltari Priest》しかいなくて《コーの戦士/Warrior en-Kor》とのコンボで止めようとすると《焦熱の火猫/Blistering Firecat》が突き抜けてくる、とどうもしっくりこなかったんですが、こいつは両方を万事解決してくれますし《絶対の法/Absolute Law》の様にメインでは役立たずという訳ではありません。まさに求めていた品質といったところでしょうか。  
@@ -604,7 +604,7 @@ render_recovery:
  天使にするか兵士にするか、相手と状況によって使い分けられるのがこのカードの強さでしょうか。ただどちらにしてもコストが想像以上に重いので大量にマナの出るデッキでしか使えません。《ミラーリの目覚め/Mirari’s Wake》デッキに入れるにしてもソーサリーなので《狡猾な願い/Cunning Wish》で持ってこれませんし。  
  うーーん、《爆発的植生/Explosive Vegetation》を使ったデッキやサイクリングデッキには入るかもしれませんがなんとも言えないところです。《サイカトグ/Psychatog》がはやったときのサイクリングデッキにはいいかもしれません、なんせカウンター出来ずに兵士がわらわら生まれるのはサイカトグデッキにとってはかなり厳しいものが有りますから。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="eternal dragon" src="https://i.ormos.uk/5a/12/5a123533e7f4fe376414a02141fb201b4f22205d4f7733dce724222cc1cba08a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="eternal dragon" src="https://i.ormos.uk/5a/12/5a123533e7f4fe376414a02141fb201b4f22205d4f7733dce724222cc1cba08a.jpg"></figure>
 
 《永遠のドラゴン/Eternal Dragon》  
  白いカードアドバンテージ発生器、7マナで１ドローと言えば聞こえはいいですが、引けるカードは平地のみでしかも7マナのうち5マナはアップキープに支払わなければいけない。アドバンテージカードとしてははっきり言ってたいした事は無いです。じゃあこのカードはクズなのかと言うとそんなことは無くて、  
@@ -617,7 +617,7 @@ render_recovery:
 《流刑の終末論者/Exiled Doomsayer》  
 《賛美されし天使/Exalted Angel》対策なんですが、何で同じ色の白にあるんだ？　緑にあって２マナ2/2ぐらいだったら良かったんですけどね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="astral slide" src="https://i.ormos.uk/20/ba/20ba139485fcd22eb699138d236ea992aead615f7ede72ea7e7a3435704c037a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="astral slide" src="https://i.ormos.uk/20/ba/20ba139485fcd22eb699138d236ea992aead615f7ede72ea7e7a3435704c037a.jpg"></figure>
 
   
  と言うわけで、ざーっと白いカードを見ていきましたが全体的にサイクリングデッキを強化するカードが目に付きます。  
@@ -639,7 +639,7 @@ render_recovery:
  これはブロック構築での活躍が期待できそうなカードで、ビーストを主体にしたデッキに投入するともの凄く引けるので、面白そうです。  
  スタンダードでは今のところこれと相性の良さそうなデッキってのはあまりなさそうですが、うまく使ったコンボデッキが登場しても驚けません。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Morphling" src="https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Morphling" src="https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg"></figure>
 
 《ペミンのオーラ/Pemmin’s Aura》  
 《変異種/Morphling》製造機。エンチャントクリーチャーといえば、へたをするとカードアドバンテージを取られるのが弱点の一つなんですがこいつは一味違います。なんと言っても青マナ１つさえ浮いていれば対象にならなくなる為、元（クリーチャ－）から除去されてさよーならーってのがなくなります。しかもエンチャントなので3/3よりでかいのにつけて異常なパワーを作り出すことも可能ですし、タップ能力のあるクリーチャーにつければいろいろなコンボデッキが組めるでしょう。しかも相手にのクリーチャーにつけて除去として使うことも可能な一品。  
@@ -647,7 +647,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Vampiric tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Vampiric tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></figure>
 
 《長期計画/Long-Term Plans》  
  続きまして復刻版シリーズのこのカードはどうでしょうか？　元ネタの《吸血の教示者/Vampiric Tutor》は超強力カードとして今尚エクステンデッドでも活躍中です。上から3枚目というのが果たしてどれほど遅いのかってのがこのカードの焦点だと思うのですが、こればっかりはデッキの内容とサーチするカードによって変わるので何ともいえません。ただ現状は"願い"シリーズがあるので「銀の弾丸戦術（特定の相手にのみ効くカードをメイン戦から使う戦術、緑デッキに対する《冬眠/Hibernation》など）」として使うにしても、普通に使うにしてもこちらを使うには一工夫必要なのは間違いありません。
@@ -662,7 +662,7 @@ render_recovery:
 《悪戯なクェイナー/Mischievous Quanar》  
 《早摘み/Early Harvest》コンボ用カードその２、こちらは単純明快、基本地形から9マナ以上出るようにして（《繁茂/Wild Growth》や、《ミラーリの目覚め/Mirari’s Wake》などを使って）《早摘み/Early Harvest》をコピーしまくるだけで無限マナが出ます。あとは《好機/Opportunity》などをコピーして相手に打ち続けてライブラリーアウトさせたり、《猛火/Blaze》でとどめをさすだけです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Stifle" src="https://i.ormos.uk/97/9d/979dd82134907015a394fc7722c3870b08a9146a9a1df5ed99e427bf3acbff13.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Stifle" src="https://i.ormos.uk/97/9d/979dd82134907015a394fc7722c3870b08a9146a9a1df5ed99e427bf3acbff13.jpg"></figure>
 
 《もみ消し/Stifle》  
  第一印象は「効果付きサイクリング専用のカウンターでしょ？こんなん使うの？」とあまり良くありませんでした。しかしその後いろいろなサイトで、これがスペル以外ほぼありとあらゆるものを打ち消せる事を知って評価は一変しました。「もしかするとこのカードがScourgeで一番良く見るカードになるかもしれない」それほど評価が上がりました。少なくとも全てのデッキに対して（だいたいはですが）１対１交換してくれますし、マッドネスの《堂々巡り/Circular Logic》に対するカウンター（マッドネス状態になる事をカウンターする）や《藪跳ねアヌーリッド/Anurid Brushhopper》の除去（戻ってくるのをカウンターする）に使ったりと何とも予想外の物までカウンターしてくれるので面白いです。  
@@ -677,7 +677,7 @@ render_recovery:
 
 では続きまして黒です。今回の黒は構築に関してはかなりしょぼいです。効果的な除去もイカス手札破壊も無くてちょっぴり寂しいんですが、黒いビートダウンデッキを強化する可能性のあるカードはちらほらありますので今回の黒はそこら辺に期待って感じです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Carrion Feeder" src="https://i.ormos.uk/14/b9/14b9878fad49ae8d5bceadc0a155199c61dfdd43b0b92b4d0c523a2f6afa5c34.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Carrion Feeder" src="https://i.ormos.uk/14/b9/14b9878fad49ae8d5bceadc0a155199c61dfdd43b0b92b4d0c523a2f6afa5c34.jpg"></figure>
 
 《屍肉喰らい/Carrion Feeder》  
  なかなか良さそうな１マナクリーチャーです。戦闘ダメージをスタックにのせてパクッ、除去に対応してパクッ。ほっておくととんでもないサイズまで成長してくれそうで、特に《腐れ肺の再生術師/Rotlung Reanimator》や《よろめく大群/Shambling Swarm》などの死んだ時に効果が出るクリーチャーと相性が良さそうです。ゾンビなのも微妙にいいところですね。
@@ -698,7 +698,7 @@ render_recovery:
 《最後の罰/Final Punishment》  
  わかりやすい《崇拝/Worship》対策カードです。共にソーサリーなので《燃え立つ願い/Burning Wish》で持ってこれるのも売りで、特に《苦悶の触手/Tendrils of Agony》の方はコンボデッキのとどめとして使われる可能性もあります。7th の《魂の饗宴/Soul Feast》より優れてるかは使ってみないとわからないです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="The Abyss" src="https://i.ormos.uk/c9/c6/c9c63c9cdf31d2417563a5e133462188e5df1c48739d01d5397a0a56667bd6a5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="The Abyss" src="https://i.ormos.uk/c9/c6/c9c63c9cdf31d2417563a5e133462188e5df1c48739d01d5397a0a56667bd6a5.jpg"></figure>
 
 《墓への呼び声/Call to the Grave》  
  こちらは超懐かしいカードの復刻版です。  

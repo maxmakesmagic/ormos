@@ -615,7 +615,7 @@ To illustrate this, let's take a look at a successful control deck of mine in mu
 
 Now let's be frank here: Lin Sivvi, Defiant Hero makes this deck tick. She's the legendary kick-butt babe who allows this deck to recurse Lawbringers and Lightbringers in the late game, giving you incredible long-term power. With Lin Sivvi, you can continually recur the Aven Riftwatcher every turn against some overwhelming attacker—"In response to your attack, I fetch the Riftwatcher as a blocker. Then, once it's dead, I put it back into my library with her second ability to be fetched again the next turn"—thus staving off damage and gaining you 4 life a turn. And unlike all the other Rebels, you can do it for the lowest possible cost: the Rebel's converted mana cost. (And every mana counts when you're trying to hold back mana for a counterspell.) 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Lin Sivvi, Defiant Hero" src="https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lin Sivvi, Defiant Hero" src="https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg"></a></figure>
 
 Now here's the question: What's the most important thing to protect in this deck? Hint: It's *not*Lin Sivvi.
 
@@ -635,7 +635,7 @@ Bad control players are afraid to let anything die, because to them, "losing thi
 
 Don't mourn for her. The needs of the many outweigh the need of the few. Or the one. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Plains" src="https://i.ormos.uk/a9/cb/a9cbce640ae3bd99d1206828d6cf9d1b2ef82b302565a27b5b2145d480e1bd55.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Plains" src="https://i.ormos.uk/a9/cb/a9cbce640ae3bd99d1206828d6cf9d1b2ef82b302565a27b5b2145d480e1bd55.jpg"></a></figure>
 
 But hey! Superfluous *Star Trek* references aside, you know what *is* vital to this deck?
 
@@ -653,7 +653,7 @@ Lin Sivvi? See ya. Land? Critical. [\*](#footnote1) But you have to know what ne
 
 It's the midgame. You have a Lin Sivvi in hand, a Defiant Falcon, and an Absorb. On the board you have seven mana available—four white and three blue—and, thanks to your other *active*Lin Sivvi, you also have a Thermal Glider, a Jhovall Queen, a Nightwind Glider, and a Ballista Squad. Like any good control player, all of your mana is currently open. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Wrath of God" src="https://i.ormos.uk/1c/76/1c7633c6007420adc91b0201fe7c065396a3ee0ba40c12278c9d47f8dfa05396.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wrath of God" src="https://i.ormos.uk/1c/76/1c7633c6007420adc91b0201fe7c065396a3ee0ba40c12278c9d47f8dfa05396.jpg"></a></figure>
 
 Your opponent plays Wrath of God. Do you counter?
 
@@ -687,7 +687,7 @@ Seriously. A single resolved Deus of Calamity is nearly impossible for this deck
 
 Thankfully, you *do* have some spot removal to get rid of things like that. One Deus can be handled. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Garruk Wildspeaker" src="https://i.ormos.uk/17/15/1715f6063dd0670d6865762b45f45d3ccae57d02b3d2e508cd6e014dd35347f7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Garruk Wildspeaker" src="https://i.ormos.uk/17/15/1715f6063dd0670d6865762b45f45d3ccae57d02b3d2e508cd6e014dd35347f7.jpg"></a></figure>
 
 Three or four of them means you might as well start digging your grave. Which is why a single Overrun effect means you are going to lose. *Badly*.
 

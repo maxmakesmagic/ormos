@@ -548,7 +548,7 @@ render_recovery:
 
 ### オレの見てきた中で、最も間違って使われているカードは……
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Haunted Cadaver" src="https://i.ormos.uk/5d/9f/5d9fb0fd59b1ec6130e29a4e261cbc5775ba5520f8974faf8f1df82ac4446391.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>こいつは<a>《精神攪乱スラル/Mindstab Thrull》</a>なんかじゃない。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Haunted Cadaver" src="https://i.ormos.uk/5d/9f/5d9fb0fd59b1ec6130e29a4e261cbc5775ba5520f8974faf8f1df82ac4446391.jpg"></figure><br><i>こいつは<a>《精神攪乱スラル/Mindstab Thrull》</a>なんかじゃない。</i></td>&#10;</tr>&#10;</tbody></table>
 
 　《憑依された死者/Haunted Cadaver》。言っとくけど、マジだぜ。たとえば、こんなシチュエーションに記憶があるだろう。自分が先攻で、２ターン目にクリーチャーを出して、３ターン目に変異を出す。相手も３ターン目に変異を出し、自分が４ターン目に何かクリーチャーを出した後、相手は変異で殴ってすかさず表を向け、生け贄に捧げてご褒美に預かろうとする。これで３対１のカード・アドバンテージだ。もう負けっこないはずだ。じゃないか？
 
@@ -556,7 +556,7 @@ render_recovery:
 
 　テーブルを見てみよう。対戦相手は手札をたくさん抱えてはいるが、自分の３体のクリーチャーに対抗するものは何も無い。残念ながら、相手は２ターン目以降２マナのクリーチャーを引けていないようだし、相手が何かプレイするチャンスが来る前に、こっちが攻撃とプレイを続けていけばいいわけだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cursed Scroll" src="https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cursed Scroll" src="https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg"></figure>
 
 　いいかい、マジックで勝つってことは、単純にカード・アドバンテージで語れるほど簡単でわかりやすいことじゃないんだ。かつては確かにそうだったが、テンペストのプレリリースで《呪われた巻物/Cursed Scroll》がカード・アドバンテージを無視するようなコンセプトと共に登場したとき、ゲームの比重はテンポに移っていった。今や俺たちは、この２つの間の妥協点に到達してるわけだ。
 
@@ -572,7 +572,7 @@ render_recovery:
 
 　**Magic** Onlineがユーザーに与えてくれる良い点の一つに、普段使われないようなカードを別な時に使ってみる機会を与えてくれるということがある。その結果、年に１枚か２枚は、他のプレイヤーが発見できなかった強さを持っているカード（大抵はレア）を見つけることになる。オレはオンスロートでも、こんな１枚を発見した（別にオレが最初の発見者だなんていうつもりは無いが、他ではこの話を見かけたことが無かったんでね）。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Death Match" src="https://i.ormos.uk/83/b0/83b09b58a11cc84e5cbadd4a2e9fb8b317266c40384601706acf7d67da28e709.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Death Match" src="https://i.ormos.uk/83/b0/83b09b58a11cc84e5cbadd4a2e9fb8b317266c40384601706acf7d67da28e709.jpg"></figure>
 
 　今回紹介することになるカードは、大抵は隣にパスされ、ごくたまに使われることもある《デス・マッチ/Death Match》だ。一ヶ月ほど前、オレはユージン・ハーヴェイを交えたテーブルで緑黒をドラフトしていた。そこで開けた３パック目から出てきたのが《デス・マッチ/Death Match》だった。このカード、特にその中の「いずれかのクリーチャーが場に出たとき、……」を見たとき、こいつが緑黒の主力である《共生するエルフ/Symbiotic Elf》や《ナントゥーコの鞘虫/Nantuko Husk》 あたりと絡むと面白いことになるのを発見し、一周してくることを願って隣に回すことにした。きっちり帰ってきたよ。
 
@@ -588,7 +588,7 @@ render_recovery:
 
 　それではここで、**Magic** Onlineでドラフトをしている人たちのための演習を。ログインしてソート機能を使い、最も枚数の多い手持ちカードトップ10を調べてみてほしい。簡単だろう？ その結果は、自分のそのセットにおけるドラフトの性格をよく反映してくれるだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cephalid Looter" src="https://i.ormos.uk/69/c3/69c35ee18623752673921294290e40cc116e53f61145faec57d33dd70595ae07.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cephalid Looter" src="https://i.ormos.uk/69/c3/69c35ee18623752673921294290e40cc116e53f61145faec57d33dd70595ae07.jpg"></figure>
 
 　オレはまずオデッセイに戻ってこいつをやってみた。その結果、オレが最も多く取っていたカードは《セファリッドの物あさり/Cephalid Looter》と《春の儀式/Rites of Spring》だった。前者はオレが青好きであること（ついでに言うと、この多くは流れてきたもののはずだ）を示しているし、後者は、特にこいつが入ることでタッチカラーを選択できることになる能力に対し、俺が多大な感謝をし、あるいは恐れていることを意味している。
 
@@ -596,7 +596,7 @@ render_recovery:
 
 ### ゲイリー・ワイズ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></figure>
 
 １ 《忘れられた洞窟/Forgotten Cave》  
  ２ 《隔離されたステップ/Secluded Steppe》  
@@ -613,7 +613,7 @@ render_recovery:
 
 ### カイ・ブッディ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Airborne Aid" src="https://i.ormos.uk/22/3a/223a2c252c7a168425a9ebf03ce7dc0eb5bab7018387d9a6386682cb90936af1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Airborne Aid" src="https://i.ormos.uk/22/3a/223a2c252c7a168425a9ebf03ce7dc0eb5bab7018387d9a6386682cb90936af1.jpg"></figure>
 
 １ 《忘れられた洞窟/Forgotten Cave》  
  ２ 《平穏な茂み/Tranquil Thicket》  
@@ -630,7 +630,7 @@ render_recovery:
 
 ### パトリック・メロ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Aphetto Dredging" src="https://i.ormos.uk/3e/1a/3e1a7306537894705c2d978743b09feccf7746ac5f70928ea4057d1229058039.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Aphetto Dredging" src="https://i.ormos.uk/3e/1a/3e1a7306537894705c2d978743b09feccf7746ac5f70928ea4057d1229058039.jpg"></figure>
 
 １ 《忘れられた洞窟/Forgotten Cave》  
  ２ 《アフェット式底ざらい/Aphetto Dredging》  
@@ -647,7 +647,7 @@ render_recovery:
 
 ### ガブリエル・ナッシフ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 １ 《平穏な茂み/Tranquil Thicket》  
  ２ 《ワイアウッドのエルフ/Wirewood Elf》  
@@ -665,7 +665,7 @@ render_recovery:
 
 ### ジェンス・トーレン
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nantuko Husk" src="https://i.ormos.uk/b2/96/b29615d5a725027110118f1de386ff185576a57712c2ea1b69dc3b5eefb1b432.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Nantuko Husk" src="https://i.ormos.uk/b2/96/b29615d5a725027110118f1de386ff185576a57712c2ea1b69dc3b5eefb1b432.jpg"></figure>
 
 １ 《金切り声のノスリ/Screeching Buzzard》  
  ２ 《共生するエルフ/Symbiotic Elf》  
@@ -682,7 +682,7 @@ render_recovery:
 
 ### アントン・ジョンソン
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crown of Suspicion" src="https://i.ormos.uk/db/c9/dbc93450f7987d5dae6bc45dee9edd8a9b9a990b5c9466cdbfffee640858d690.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crown of Suspicion" src="https://i.ormos.uk/db/c9/dbc93450f7987d5dae6bc45dee9edd8a9b9a990b5c9466cdbfffee640858d690.jpg"></figure>
 
 １ 《激浪の年代学者/Riptide Chronologist》  
  ２ 《孤立した砂州/Lonely Sandbar》  
@@ -700,7 +700,7 @@ render_recovery:
 
 ### トミー・ワラミーズ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Erratic Explosion" src="https://i.ormos.uk/9a/ef/9aefa69ae64aa65c868b66fff56c8bc065fa9fa10c1259182d0b23e8ab656be4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Erratic Explosion" src="https://i.ormos.uk/9a/ef/9aefa69ae64aa65c868b66fff56c8bc065fa9fa10c1259182d0b23e8ab656be4.jpg"></figure>
 
 １ 《うつろう爆発/Erratic Explosion》  
  ２ 《突進する石背獣/Charging Slateback》  
@@ -717,7 +717,7 @@ render_recovery:
 
 ### 藤田剛史
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Imagecrafter" src="https://i.ormos.uk/ec/dc/ecdc0b997b7c9ee606b07521e66480ddd54e30197cf1a5905f9b7d942cf4fd13.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Imagecrafter" src="https://i.ormos.uk/ec/dc/ecdc0b997b7c9ee606b07521e66480ddd54e30197cf1a5905f9b7d942cf4fd13.jpg"></figure>
 
 １ 《ゴブリンのそり乗り/Goblin Sledder》  
  ２ 《ゴブリンの監督官/Goblin Taskmaster》  
@@ -734,7 +734,7 @@ render_recovery:
 
 ### テリー・ツァン
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crown of Vigor" src="https://i.ormos.uk/bd/bb/bdbb87974d9d044e3612af29bd9d1dd7654c1b13ce75d452dda72ebf174f255e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crown of Vigor" src="https://i.ormos.uk/bd/bb/bdbb87974d9d044e3612af29bd9d1dd7654c1b13ce75d452dda72ebf174f255e.jpg"></figure>
 
 １ 《新たな信仰/Renewed Faith》  
  ２ 《エルフの戦士/Elvish Warrior》  
@@ -751,7 +751,7 @@ render_recovery:
 
 ### ギャブ・ツァン
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cruel Revival" src="https://i.ormos.uk/e5/35/e53581b6c63b1c1769a56fab71747b50d3ab588e930a0d1c764d2fe083466dcb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cruel Revival" src="https://i.ormos.uk/e5/35/e53581b6c63b1c1769a56fab71747b50d3ab588e930a0d1c764d2fe083466dcb.jpg"></figure>
 
 １ 《虫つぶし/Swat》  
  ２ 《残酷な蘇生/Cruel Revival》  
@@ -768,7 +768,7 @@ render_recovery:
 
 ### ピーター・ズィゲティ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lay Waste" src="https://i.ormos.uk/f4/eb/f4eb8f09c6a34a44916829d5865e5b17bc6e8091f88b3174ebb18bdce35eb1cc.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lay Waste" src="https://i.ormos.uk/f4/eb/f4eb8f09c6a34a44916829d5865e5b17bc6e8091f88b3174ebb18bdce35eb1cc.jpg"></figure>
 
 １ 《忘れられた洞窟/Forgotten Cave》  
  ２ 《やせた原野/Barren Moor》  
@@ -786,7 +786,7 @@ render_recovery:
 
 ### デイヴ・ハンフリー
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Vitality Charm" src="https://i.ormos.uk/fc/3f/fc3f07882dd7e6096b6dc67edd0e5da6d378f51ade307a3df478ab6c5e6d8607.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Vitality Charm" src="https://i.ormos.uk/fc/3f/fc3f07882dd7e6096b6dc67edd0e5da6d378f51ade307a3df478ab6c5e6d8607.jpg"></figure>
 
 １ 《活力の魔除け/Vitality Charm》  
  ２ 《ワイアウッドの野人/Wirewood Savage》  
@@ -803,7 +803,7 @@ render_recovery:
 
 ### ロブ・ドハティ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wirewood Savage" src="https://i.ormos.uk/f0/04/f00422a7f6cac24b2c822311628c4f10e03e36764f86d96552b607437d716f81.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wirewood Savage" src="https://i.ormos.uk/f0/04/f00422a7f6cac24b2c822311628c4f10e03e36764f86d96552b607437d716f81.jpg"></figure>
 
 １ 《ワイアウッドの野人/Wirewood Savage》  
  ２ 《ワイアウッドの伝令/Wirewood Herald》  

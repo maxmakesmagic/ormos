@@ -199,7 +199,7 @@ I eventually decided that in multiplayer, *politics matter*. Learning what your 
 
 For example: A new player called Ray recently joined our group, and in the third game he pulled out a Blue/White deck. Within moments, he had played Lifetap and a few other color hosers, then Sleight of Minded them to affect whoever was on the table. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Lifetap" src="https://i.ormos.uk/72/7b/727b0ca6381ab0e83e3501fb342faee9aaf5cb037b54c7d837a352701381854f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lifetap" src="https://i.ormos.uk/72/7b/727b0ca6381ab0e83e3501fb342faee9aaf5cb037b54c7d837a352701381854f.jpg"></a></figure>
 
 We crushed him.
 
@@ -235,7 +235,7 @@ Anthony dislikes politics, to the point where I’m told he doesn’t allow tabl
 
 *Note*: Keep in mind that I’m not saying that politics are a substitute for lousy decks. You need to have *some* power to back up your sneakiness, and decks that can’t handle staple multiplayer cards like Wrath of God or Darksteel Colossus are going to fail on a regular basis. Politics are simply another edge to be considered when you’re thinking about what kind of deck you want to play.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Darksteel Colossus" src="https://i.ormos.uk/1f/ee/1fee9066fa4471923665e8c989c07e2042b96b59dea0e411dec56ef7e75029b7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Darksteel Colossus" src="https://i.ormos.uk/1f/ee/1fee9066fa4471923665e8c989c07e2042b96b59dea0e411dec56ef7e75029b7.jpg"></a></figure>
 
 “But Ferrett,” you say. “It’s not all about winning!” And I absolutely agree; when you’re sitting down at a kitchen table with your pals, it’s all about the good times. If you want to win all the time, you play ugly combo decks that either alienate your friends or turn the whole table into a race to see who can go off on turn 4.
 

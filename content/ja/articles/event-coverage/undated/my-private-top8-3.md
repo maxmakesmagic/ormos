@@ -96,7 +96,7 @@ render_recovery:
 
 ### 1　怒りの天使アクローマ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/e2/ca/e2caf9c25cfa975b97c4d97eb1b023fa77eba2a84fd90ac43f323c9d62994a05.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/e2/ca/e2caf9c25cfa975b97c4d97eb1b023fa77eba2a84fd90ac43f323c9d62994a05.jpg"></figure>
 
 　文句無しの最凶最悪にして極悪非道の…。なんですかね～これは？　唯一の欠点はその非常に重いマナコストなんですが、召還不可能ってほどでもないのがまた問題です。![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![5 Mana](https://i.ormos.uk/33/3c/333cbd82f68b5e306003b2955e517a94ffa7a3ea03087365c10afad540856dce.gif)とシンボルもキツめではありますが、2色でデッキが構成できていて少しゲームが長引けば余裕で現実可能な重さに理解不能としか言い様がありません。
 
@@ -106,7 +106,7 @@ render_recovery:
 
 ### 2　生命を破滅させるもの
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bane of the Living" src="https://i.ormos.uk/48/b6/48b63c085f53b773437210184ef336188a4e6278d62310ef150725019bcddba1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Bane of the Living" src="https://i.ormos.uk/48/b6/48b63c085f53b773437210184ef336188a4e6278d62310ef150725019bcddba1.jpg"></figure>
 
 　まさに破滅といった感じです。
 
@@ -116,7 +116,7 @@ render_recovery:
 
 ### 3　残忍な先祖返り
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Feral Throwback" src="https://i.ormos.uk/ed/73/ed734c2dda6ee6b19bf8afca033659a635d1f1e9b3269f9ad14574601a00457f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Feral Throwback" src="https://i.ormos.uk/ed/73/ed734c2dda6ee6b19bf8afca033659a635d1f1e9b3269f9ad14574601a00457f.jpg"></figure>
 
 　挑発とセットになってはならない増幅がセットになってしまっているクリーチャー。なぜなら巨大なクリーチャーに挑発が付くことによって簡単にロック状態が完成してしまうからです。しかも《残忍な先祖返り》はそれほど重くなくなおかつ増幅2となっていて、明らかに異常であるのが傍目からでもわかります。例えば2枚のビーストを見せて7/7になったとします。この時点で集団ブロックですら対処できないような状況であったならばすみやかにゲームが終了してしまうでしょう。よしんば対処できたとしても、後から出てくるビースト達に蹂躙される未来が待っているだけです。
 
@@ -124,7 +124,7 @@ render_recovery:
 
 ### 4　虚ろの死霊
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Hollow Specter" src="https://i.ormos.uk/8e/ff/8eff8e447852f21af2b1d901cc2ff7f390750a6a60d638ca6ec39abed721f8d6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Hollow Specter" src="https://i.ormos.uk/8e/ff/8eff8e447852f21af2b1d901cc2ff7f390750a6a60d638ca6ec39abed721f8d6.jpg"></figure>
 
 　死霊系の中では最近めずらしくクリーチャーとしての性能が高くなっています。とは言ってもクリーチャー単体としては普通といった感じなのでしょうが。やはり見るべき所はその能力ですね。マナが掛かってしまうのは若干使いづらいですが、最初の方に全開でマナを消費して重要な物から順に抜いていけばテンポもそれほど失わなくてすむことになります。なぜなら相手はテンポを重視して動くことがすぐにできなくなるからです。その後１マナ分だけ能力を使っていけばカードアドバンテージをどんどん取っていくことができるでしょう。もちろんその間は押されることになりますが、すぐに逆転し勝利を掴むことができるはずだと思います。
 
@@ -132,7 +132,7 @@ render_recovery:
 
 ### 5　神経スリヴァー
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Synapse Sliver" src="https://i.ormos.uk/66/85/66853e8344911760886fbe3f26505f6d4c82eb92dfdc25b93affb21283f4e274.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Synapse Sliver" src="https://i.ormos.uk/66/85/66853e8344911760886fbe3f26505f6d4c82eb92dfdc25b93affb21283f4e274.jpg"></figure>
 
 　レアのスリヴァー達は総じて重く設定されています。しかしその重さに見合った能力もまた持っているものです。中でも特に青のイリュージョンと相性がいいのが《神経スリヴァー》で、色も合っているから一石二鳥とはこのことですね。
 
@@ -142,7 +142,7 @@ render_recovery:
 
 ### 6　陽光弾の軍団兵
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sunstrike Legionnaire" src="https://i.ormos.uk/86/ab/86ab1ef59916ba014aeb532a948cc9563900980b7db0dfdb3f95512f394a4665.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sunstrike Legionnaire" src="https://i.ormos.uk/86/ab/86ab1ef59916ba014aeb532a948cc9563900980b7db0dfdb3f95512f394a4665.jpg"></figure>
 
 　一見使えるのかどうかまったく解りませんが、実はある状況において圧倒的な優位を得ることができます。それはどのような状況であるかと言えば、序盤の攻防に他なりません。過去に《猛攻撃/Onslaught》とゆうカードがありましたが、効能というより目的はいっしょです。相手のブロッカーをバタバタと倒して行きこちらの攻撃を通す目的で使用します。実際にクリーチャーとしての役割は少なく中盤以降は役に立つことはないでしょう。
 
@@ -150,7 +150,7 @@ render_recovery:
 
 ### 7　種子生まれの詩神
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Seedborn Muse" src="https://i.ormos.uk/64/c3/64c3555577d3ceb0b710964421630be3c979f06d546bd124da11d50dd1a8af8f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Seedborn Muse" src="https://i.ormos.uk/64/c3/64c3555577d3ceb0b710964421630be3c979f06d546bd124da11d50dd1a8af8f.jpg"></figure>
 
 　詩神。それは召還した者の環境に大きな影響を与えるクリーチャー達のこと。
 
@@ -158,7 +158,7 @@ render_recovery:
 
 ### 8　つつき這い虫
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Clickslither" src="https://i.ormos.uk/05/5b/055b29ce58c8214ef425d5ca4394b6cb0a425c8624d6a44aabee28c177efe662.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Clickslither" src="https://i.ormos.uk/05/5b/055b29ce58c8214ef425d5ca4394b6cb0a425c8624d6a44aabee28c177efe662.jpg"></figure>
 
 　単純な話少し大きな《ナントゥーコの鞘虫/Nantuko Husk》です。餌にするクリーチャーはゴブリンに限定されてしまいますが、それを補う能力を持っています。まずサイズが3/3であること。これにより餌を食べずともある程度のブロッカーに攻撃を邪魔されることはなく、さらに3点ものダメージを与えていくことができます。もしブロックされてしまってもトランプルを得るため効率良くゲームを進めて行くことができるでしょう。また速攻を持っているためダメージレースで圧倒的な優位を保つことができます。
 

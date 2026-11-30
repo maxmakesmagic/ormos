@@ -373,7 +373,7 @@ render_recovery:
   - Essence Fracture
   occurrences: 1
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Glory Seeker" src="https://i.ormos.uk/93/aa/93aa41d480864f5d1b60f516f769158a52e3f3f2d0a751ff535e33b5c723b361.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Glory Seeker" src="https://i.ormos.uk/93/aa/93aa41d480864f5d1b60f516f769158a52e3f3f2d0a751ff535e33b5c723b361.jpg"></a></figure>
 
 "I think I built my deck wrong."
 
@@ -387,7 +387,7 @@ As the first day of Grand Prix Philadelphia drew to a close, I had the opportuni
 
 [Matt Linde & Brock Parker](/en/events/2002/gpphi02/round-4-brock-parker-vs-matt-linde): Both of these players were generally happy with their decks, and both played off-color morphing creatures to add to their creature count. They agreed that they should have run the highest casting cost off-color morph creatures possible in order to better fuel their Erratic Explosions.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Contested Cliffs" src="https://i.ormos.uk/b4/f7/b4f72a7bb7be52db05046df4bc89b14c5e41b23f7f89c6b5fa91ea2650eee3d1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Contested Cliffs" src="https://i.ormos.uk/b4/f7/b4f72a7bb7be52db05046df4bc89b14c5e41b23f7f89c6b5fa91ea2650eee3d1.jpg"></a></figure>
 
 [Josh Bennett](/en/events/2002/gpphi02/round-2-josh-bennett-vs-steve-horowitz): "My deck really didn't have any ways to break through in a stalemate. I didn't have a Dirge or a Wave, but my removal spells were incredible. The only change I would have made would have been to run with the Spitting Gourna as another late game beefy creature to go with the Barkhide Mauler and Treespring Lorian."
 

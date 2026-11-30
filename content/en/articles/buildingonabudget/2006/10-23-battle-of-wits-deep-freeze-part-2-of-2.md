@@ -1235,7 +1235,7 @@ Lo and behold, A\_State\_of\_Disipation goes to cast Natural Affinity again, and
 
 I transmute Dimir House Guard into Nekrataal, which I use to kill his early Yavimaya Enchantress. He plays Serra Angel, which I Eradicate. One of the perks of Eradicate is that I get to see his hand and deck, and he's only got two ways to kill an enchantment in his deck (a pair of Naturalize). He uses the one in his hand to take out one of my Signets, and then casts Angel of Mercy.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Death Denied" src="https://i.ormos.uk/e4/7f/e47f1e28a74c26287363f8327196a5f79cdb24ad56f81c94e8e739f3fd2a255b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Death Denied" src="https://i.ormos.uk/e4/7f/e47f1e28a74c26287363f8327196a5f79cdb24ad56f81c94e8e739f3fd2a255b.jpg"></a></figure>
 
 I transmute for Boomerang, Boomerang my Nekrataal, and recast it, killing his Angel. I then transmute for Death Denied and use it to get back Dimir House Guard and Dimir Infiltrator, allowing me to transmute yet again. This time, I get Diabolic Tutor and Muddle the Mixture, cast Tutor to get Battle of Wits, and drop Battle of Wits with two Islands open for Muddle the Mixture, in case he drew his second Naturalize. He hadn't, and I win.
 
@@ -1286,7 +1286,7 @@ I get turn 2 Signet, turn 3 Ninja of the Deep Hours, turn 4 Battle of Wits (in o
 
 He gets Dimir Guildmage and Scrying Sheets. I get a Signet and then Transmute on turn 3 for Battle of Wits. This forces him to hold back his mana (he only has one Island), because he needs to keep Battle of Wits from hitting the table. This allows me to drop Ninja of the Deep Hours onto the board and then transmute for Last Gasp to kill his Guildmage. He taps out to cast Ribbons of Night, and I Muddle the Mixture it and drop Battle of Wits. He Repeals Battle of Wits. I recast it, transmute for a second Muddle, and win.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ribbons of Night" src="https://i.ormos.uk/cc/68/cc68b3e2ed52455302f95bebfb853b747a2afb7f6a00378b3e798dc93de8ea5e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ribbons of Night" src="https://i.ormos.uk/cc/68/cc68b3e2ed52455302f95bebfb853b747a2afb7f6a00378b3e798dc93de8ea5e.jpg"></a></figure>
 
 *Record: 7-4*
 
@@ -1333,7 +1333,7 @@ He gets Drowned Rusalka and Vexing Sphinx. I kill the Sphinx immediately with Re
 
 *Record: 11-5*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Arashi, the Sky Asunder" src="https://i.ormos.uk/e2/1d/e21d8d05a7b87c1c0d5f88b67391ea1c12a499e8694e93b5492ff8a9c343e19a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Arashi, the Sky Asunder" src="https://i.ormos.uk/e2/1d/e21d8d05a7b87c1c0d5f88b67391ea1c12a499e8694e93b5492ff8a9c343e19a.jpg"></a></figure>
 
 **Game 17: Cardboard Junkie (G/B/U fatties)**
 
@@ -1382,7 +1382,7 @@ Rotating Out:
 
 I've taken a look over *Time Spiral*, and here are some of the cards that you might see coming to a Battle of Wits deck near you a couple of months down the road:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Careful Consideration" src="https://i.ormos.uk/61/db/61dbacf17896d08de423f3dfcd9eec632eda25af311a78de125d4bc0e3f57660.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Careful Consideration" src="https://i.ormos.uk/61/db/61dbacf17896d08de423f3dfcd9eec632eda25af311a78de125d4bc0e3f57660.jpg"></a></figure>
 
 Careful Consideration  
 Chromatic Star  

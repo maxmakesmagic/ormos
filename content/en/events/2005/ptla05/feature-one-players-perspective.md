@@ -400,7 +400,7 @@ Notice that I beat most of the creature decks I played. Both mighty Affinity dec
 
 My deck doesn't do anything broken.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="undead gladiator" src="https://i.ormos.uk/5b/5c/5b5cc84c774205b25a8c55a476f90146cc751e7e75875f5b8fc56c8b1a8c8955.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="undead gladiator" src="https://i.ormos.uk/5b/5c/5b5cc84c774205b25a8c55a476f90146cc751e7e75875f5b8fc56c8b1a8c8955.jpg"></a></figure>
 
 I played against two decks with Life from the Loam engines, and even managed to beat one. But taking down a deck like Neil Reeves' in Round 3 isn't easy when you are trying to fight Gifts Ungiven for Life from the Loam, Barren Moor, Tranquil Thicket, and Lonely Sandbar with an equally ponderous - but far less powerful - Undead Gladiator selection engine. I nearly lost to the Dragonstorm deck, despite being way ahead in all three games, because in Game 1, when I was up maybe six or seven cards against an opponent with no hand… he just topdecked Kokusho after Kokusho.
 
@@ -414,7 +414,7 @@ Here are some problems with my deck:
 
 You can do basically the same thing, but better, by playing the new cards. How much better is Eternal Dragon in concert with Temple Garden? Doesn't that allow for a Life from the Loam engine in place of Undead Gladiator?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sphere of law" src="http://www.wizards.com/global/images/magic/general/Sphere_of_law.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sphere of law" src="http://www.wizards.com/global/images/magic/general/Sphere_of_law.jpg"></a></figure>
 
 I actually think the concept of my deck was solid, and if the PTQs are all Boros Deck Wins and Affinity to start, some sort of White Control deck with life gain and board-removal elements is probably a decent idea. However, for this tournament, it wasn't an optimal choice.
 

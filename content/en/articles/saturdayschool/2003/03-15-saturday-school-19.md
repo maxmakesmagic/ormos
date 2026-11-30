@@ -651,7 +651,7 @@ Thanks for your help. --Rune
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Meteor Crater" src="https://i.ormos.uk/95/32/9532e6f97b509d24641308dfa45fe4c82da49d1ee3bc4ed4c7acf33a64118779.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Meteor Crater" src="https://i.ormos.uk/95/32/9532e6f97b509d24641308dfa45fe4c82da49d1ee3bc4ed4c7acf33a64118779.jpg"></a></figure>
 
 **Q:** **Meteor Crater** reads: "![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif): Choose a color of a permanent you control. Add one mana of that color to your mana pool." Is colorless a color? Can I choose a artifact or say itself as that chosen permanent that I control?  
  --Chris
@@ -682,7 +682,7 @@ Thanks for your help. --Rune
 
 ### *Legions* Questions
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Hunter Sliver" src="https://i.ormos.uk/67/a4/67a4dfe569aea0946e2c771d3427aec5986e846bb077ea9cd37e2ae0b53bef70.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hunter Sliver" src="https://i.ormos.uk/67/a4/67a4dfe569aea0946e2c771d3427aec5986e846bb077ea9cd37e2ae0b53bef70.jpg"></a></figure>
 
 **Q:** Is provoke cumulative? Will multiple **Hunter Sliver**s allow me to force more than one creature to block each attacking Sliver?  
  --Brian D. Schenck
@@ -705,7 +705,7 @@ Thanks for your help. --Rune
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gempalm Polluter" src="https://i.ormos.uk/7f/1c/7f1c743fa64b02b1247d33aa179508b881ecdea4429729e5806a43d150f7c5f9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gempalm Polluter" src="https://i.ormos.uk/7f/1c/7f1c743fa64b02b1247d33aa179508b881ecdea4429729e5806a43d150f7c5f9.jpg"></a></figure>
 
 **Q:** I run a Zombie deck with **Library of Leng**. Is it possible to cycle **Gempalm Polluter** to the top of my library and draw it again? If not, why?
 
@@ -762,7 +762,7 @@ Aaron Forsythe wrote an article about morph triggers [here](/en/articles/feature
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Feral Throwback" src="https://i.ormos.uk/ea/01/ea01a00c825b39b70577e38ecc6a37847b19cce0af5c9d943cef986ce5f447c9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Feral Throwback" src="https://i.ormos.uk/ea/01/ea01a00c825b39b70577e38ecc6a37847b19cce0af5c9d943cef986ce5f447c9.jpg"></a></figure>
 
 **Q:** If I play a card with amplify, like **Feral Throwback**, and I have a hand full of Mistform creatures (**Mistform Mutant, Mistform Stalker**) can I pay their costs and turn them into Beasts?
 
@@ -802,7 +802,7 @@ Mana abilities don't go on the stack, and resolve right away when they are playe
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Shahrazad" src="https://i.ormos.uk/fc/c5/fcc53b2a7ea693875de1d3f3329d034e4c3dc205011d70df43ef39896fac59b4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shahrazad" src="https://i.ormos.uk/fc/c5/fcc53b2a7ea693875de1d3f3329d034e4c3dc205011d70df43ef39896fac59b4.jpg"></a></figure>
 
 **Q:** During a **Shahrazad** subgame, if someone were to play **Traumatize**, and then use **Tormod's Crypt** to remove that player's graveyard from the game, what happens to those cards in the main game?  
  --Michael Berry
@@ -839,7 +839,7 @@ The difference appears when the blocking creature can't be damaged by the Basili
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Contamination" src="https://i.ormos.uk/80/21/802116df9a46a459910b3126e8912c7ec580d42f39b2767ef17d17fc60d0c76b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Contamination" src="https://i.ormos.uk/80/21/802116df9a46a459910b3126e8912c7ec580d42f39b2767ef17d17fc60d0c76b.jpg"></a></figure>
 
 **Q:** Can you explain how **Contamination** affects **Hickory Woodlot** and **Phyrexian Tower**?  
  --Charles Hanifin

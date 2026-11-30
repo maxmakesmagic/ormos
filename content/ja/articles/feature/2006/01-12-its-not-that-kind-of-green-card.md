@@ -353,7 +353,7 @@ render_recovery:
 
 　まずはクイズを。今日のスタンダードで最強の緑カードは？
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sakura-Tribe Elder" src="https://i.ormos.uk/17/31/1731a9c531686ffb96538d7f8bd7a47bf1fbbe28653ee6c62ed2f13cc2e0e34c.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sakura-Tribe Elder" src="https://i.ormos.uk/17/31/1731a9c531686ffb96538d7f8bd7a47bf1fbbe28653ee6c62ed2f13cc2e0e34c.jpg"></a></figure>
 
 　君の答えが「神河物語の《桜族の長老/Sakura-Tribe Elder》」以外だったら、君はここ一年半ばかりの構築マジックに注意を払っていなかったってことだ。気取らない、足の生えた……違うな……**鱗**の並んだ《不屈の自然/Rampant Growth》は環境を走り回り、初登場の時点から《電結の荒廃者/Arcbound Ravager》の突入を受け止めるアブソーバーとなりつつ御主人様のためにマナをそろえ、フォーマットの他のカードが過去のものとなっても未だに活躍し続けている。《桜族の長老/Sakura-Tribe Elder》は、森が満載の《ブランチウッドの鎧/Blanchwood Armor》攻撃型のデッキを満足させながら、同時に多色コントロールを可能にさせ、さらには二つの領域――時間稼ぎとマナ調整――のエキスパートであることから、コンボデッキにすら選択肢となり、《不朽の理想/Enduring Ideal》デッキから《花の神/Hana Kami》無限回転から《春の鼓動/Heartbeat of Spring》デッキまで、様々なトーナメントで勝ちまくっている。
 

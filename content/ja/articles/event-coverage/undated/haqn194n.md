@@ -794,7 +794,7 @@ render_recovery:
 
 ### ３、Cyclingデッキ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Astral Slide" src="https://i.ormos.uk/20/ba/20ba139485fcd22eb699138d236ea992aead615f7ede72ea7e7a3435704c037a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Astral Slide" src="https://i.ormos.uk/20/ba/20ba139485fcd22eb699138d236ea992aead615f7ede72ea7e7a3435704c037a.jpg"></figure>
 
 このデッキはある意味OBCなデッキです。もちろんこの O はオンスロートの O なんですが、今回ウルザから復活したメカニズムサイクリングを目一杯生かしたデッキでトーナメントに出てる方なら最近よく見かけるようになったデッキでしょう。さてこのデッキなんと言ってもクリーチャー除去が効きません。一応クリーチャーが入ってるのは入ってますが、別にそれで勝つ気がほとんど無かったり、《霊体の地滑り/Astral Slide》のおかげで除去できなかったりと普通デッキに数枚入っているクリーチャー除去スペルが無駄になってしまいます。ここがおそらくこのデッキが強いデッキになった１番の要で、今後スタンダードのデッキを組む時は常に影響を与え続けるデッキになるでしょう。少し前の様に大量のクリーチャーコントロールカードを入れるだけではなく、今後はエンチャント対策などのカードが必要になってくるのかもしれません。ではリストの方を。
 
@@ -802,7 +802,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></figure>
 
 まずぱっとこのデッキを見てもらえればわかりますがこのデッキに入ってるスペルはほとんど唱えません。実際に唱えそうなのはクリーチャーと《霊体の地滑り/Astral Slide》と《稲妻の裂け目/Lightning Rift》ぐらいで、後のスペルは極端な話サイクリングの文字さえあればなんでもよくて、サイクリングが軽い・たまに普通に唱えそう・効果がおまけでついてくるスペルを選んでます。ここら辺は《陽光の突風/Solar Blast》とかでもいいんで好みに合わせて変えてみてください。さてこのサイクリングデッキもかなり基本に忠実なつくりになっているのであまり書く事はありませんが、少しだけ特にサイドボードにマニアックなカードが入ってるのでそれについて解説を。
 
@@ -812,13 +812,13 @@ render_recovery:
 
 《カーターの願望/Kirtar's Desire》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Kirtar's Desire" src="https://i.ormos.uk/a3/04/a304a57127cfa0cde1f958218a326eeeb6b1fd9f37451637756a673967783d1c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Kirtar's Desire" src="https://i.ormos.uk/a3/04/a304a57127cfa0cde1f958218a326eeeb6b1fd9f37451637756a673967783d1c.jpg"></figure>
 
 これは後で触れますが、《神の怒り/Wrath of God》ではなくこちらを優先しています。どちらがいいのか自分もまだ分かってないのですが、《神の怒り/Wrath of God》では青緑デッキを相手にした時にたまに間に合わない時が有った（この間に合わないは《堂々巡り/Circular Logic》されてます）のと《影魔道士の浸透者/Shadowmage Infiltrator》を止める為に《カーターの願望/Kirtar's Desire》を採用してます。これもまだまだ変更の余地ありです。
 
 《真実の信仰者/True Believer(ON)》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="True believer" src="https://i.ormos.uk/55/ad/55adc6048020c16967e7541b8a4d2c431bebc2ef2637be1f0bb041b371be5ccb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="True believer" src="https://i.ormos.uk/55/ad/55adc6048020c16967e7541b8a4d2c431bebc2ef2637be1f0bb041b371be5ccb.jpg"></figure>
 
 少し臭います。が、黒コントロールの《消えないこだま/Haunting Echoes》と《精神ヘドロ/Mind Sludge》を停める為にはこれしか思いつきませんでした。緑入りの三色バージョンだと《独房監禁/Solitary Confinement》と《起源/Genesis》をサイドに入れて黒コンを完封する作戦なんですが、この二色バージョンだと《真実の信仰者/True Believer》で何とかしのぎたいところです。一見すぐ死んでしまいそうですが、普通黒コン対サイクリングで黒コン側が残す除去は《チェイナーの布告/Chainer's Edict》だけで《真実の信仰者/True Believer》が場にいるとプレーヤーを対象に取れないので《チェイナーの布告/Chainer's Edict》で死ぬ事はありません。
 
@@ -826,7 +826,7 @@ render_recovery:
 
 《獅子面のタイタン、ジャレス/Jareth, Leonine Titan》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Jareth, Leonine Titan" src="https://i.ormos.uk/9c/12/9c125149db553d38764b781198fd178985dfe88caff6f8c9436ce675142422f3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Jareth, Leonine Titan" src="https://i.ormos.uk/9c/12/9c125149db553d38764b781198fd178985dfe88caff6f8c9436ce675142422f3.jpg"></figure>
 
 なぜこいつが？と思われる方も少なくないかと思いますが、なぜかこいつです。いや別にピットファイターが好きだからとかそう言うわけで選んでるわけじゃないですよ。きちんと理由がありまして、このデッキはサイド後は本当にきついです。デッキのキーであるエンチャントは確実に割られますし、それに対抗する手段も《オーラ術師/Auramancer》しかなくさびしい限りです。となるとサイド後はクリーチャーである程度攻防をコントロールできた方が良いという考えで《獅子面のタイタン、ジャレス/Jareth, Leonine Titan》を採用しました。最初は《賛美されし天使/Exalted Angel》を入れていたんですが、同キャラ戦でこちらの方がやや活躍したので、こちらにしました。
 
@@ -864,13 +864,13 @@ render_recovery:
 え、あの変なピットファイターは何だって？  
  それによく見ると１種類変なゴブリンが混ざってるし・・・。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></figure>
 
 えーーっと、個人的に《火花鍛冶/Sparksmith》がどうしても好きになれなかったんですよねー。いっつも《蛮族のリング/Barbarian Ring》やフェッチランドをたくさん引いて二、三回撃ったら自分のライフが無くなっちゃってたって事がよくあって、それでメインから外しちゃうと今度はどうしても緑系に辛くなるんで、じゃあ巨大飛行クリーチャーで対抗するかって事で《刃の翼ロリックス/Rorix Bladewing》を採用しました。そうするとさすがに六マナ溜まる頃に遅いって事になって、じゃあ《スカークの探鉱者/Skirk Prospector》を入れるか。っとまぁこんな感じでこのデッキができました。
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Prospector" src="https://i.ormos.uk/99/18/9918a8727607613f4cbc430610637fc8361fe09888afd14157aae0f3243b9e94.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Prospector" src="https://i.ormos.uk/99/18/9918a8727607613f4cbc430610637fc8361fe09888afd14157aae0f3243b9e94.jpg"></figure>
 
 そして《渋面の溶岩使い/Grim Lavamancer》が入ってないのはもちろんゴブリンじゃないから(笑)です。一見ファンに見えますが結構やりおりますのでぜひ使ってみてください。（本当に強いですよ《刃の翼ロリックス/Rorix Bladewing》）
 
@@ -878,7 +878,7 @@ render_recovery:
 
 以上が今使ってる赤単です。メインボードはともかくサイドボード後の土地破壊型は唯一と言っていいぐらいの、サイクリングデッキ・《ミラーリの目覚め/Mirari's Wake》デッキに対抗できるサイドボードなので参考にして下さい。あと土地破壊型にサイドチェンジした後の注意として、一色を狙い打つというのを忘れないように心がけてください。例えばサイクリングデッキとやった場合赤マナなら赤マナを、白マナなら白マナをどちらか一方を徹底的に狙ってください。もし手に土地破壊スペルがあって狙ってるほうの土地が無ければ撃たないという選択肢もありますんで、そこら辺は状況に応じて判断をお願いします。予選を赤単で出るってのは一見馬鹿げてますが、決して悪いことではないと思います。赤単にもようやく春が訪れようとしています、赤使いの皆さん頑張ってください。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Visara the Dreadful" src="https://i.ormos.uk/d2/f1/d2f181453f843c9a0e955bf68c5f06dc1f45ec29308cd5eb5743eeecb52d5924.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Visara the Dreadful" src="https://i.ormos.uk/d2/f1/d2f181453f843c9a0e955bf68c5f06dc1f45ec29308cd5eb5743eeecb52d5924.jpg"></figure>
 
 今回はオンスロートによって増えたデッキを紹介しました。もし、もしも次回があれば（多分無理っぽい気が・・・）いつも出てくる緑系のデッキって奴について紹介していきたいと思います。最後に前回の黒コンが多少チェンジしたのでデッキを載せておきます。《東の聖騎士/Eastern Paladin》より《戦慄をなす者ヴィザラ/Visara the Dreadful》のほうがいいのでは？　という指摘をいただきまして、まったくもってそのとおりです。《戦慄をなす者ヴィザラ/Visara the Dreadful》を忘れてました。という訳でこんな感じになりました。
 

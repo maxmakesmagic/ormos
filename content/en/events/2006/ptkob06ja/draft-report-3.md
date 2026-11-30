@@ -935,7 +935,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sangrophage" src="https://i.ormos.uk/b5/35/b535e4b38793f6438181a7a537ef9148233110866e03bbaf676db246dc92b002.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sangrophage" src="https://i.ormos.uk/b5/35/b535e4b38793f6438181a7a537ef9148233110866e03bbaf676db246dc92b002.jpg"></a></figure>
 
 第1ドラフトでは「不人気の気配を感じて切り込んだ」緑で確実な手ごたえをつかんでいる斉藤が第2ドラフトで仕上げているのが「マッドネス」のエンジンをしっかりと組み込んだ黒単タッチ赤。
 
@@ -985,7 +985,7 @@ render_recovery:
 
 **■3rd Draft －Pack 2**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Call of the Herd" src="https://i.ormos.uk/f6/d0/f6d0e7f3bd2dde245daa5930ce7b41061d8ece55498f7a59c63c51562895ff8f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Call of the Herd" src="https://i.ormos.uk/f6/d0/f6d0e7f3bd2dde245daa5930ce7b41061d8ece55498f7a59c63c51562895ff8f.jpg"></a></figure>
 
 1.《獣群の呼び声/Call of the Herd》  
  2.《不安定性突然変異/Unstable Mutation》  
@@ -1008,7 +1008,7 @@ render_recovery:
 
 **■3rd Draft －Pack 3**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Errant Ephemeron" src="https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Errant Ephemeron" src="https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg"></a></figure>
 
 1.《遍歴のカゲロウ獣/Errant Ephemeron》  
  2.《裂け目翼の雲間を泳ぐもの/Riftwing Cloudskate》  

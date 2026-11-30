@@ -306,7 +306,7 @@ UG 系 : 10 人
 
 **・UG （青緑）系　10 人**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wonder" src="https://i.ormos.uk/4a/32/4a32c96b1af0f7d3263cd22626f6f93943da6d76c0c3920f1292e5a7a78f7486.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wonder" src="https://i.ormos.uk/4a/32/4a32c96b1af0f7d3263cd22626f6f93943da6d76c0c3920f1292e5a7a78f7486.jpg"></a></figure>
 
 　青緑デッキに関しては非常にデッキの幅が広く、必ず入っているのは《野生の雑種犬/Wild Mongrel》と《不可思議/Wonder》と《入念な研究/Careful Study》あたりであろうか。
 
@@ -330,7 +330,7 @@ UG 系 : 10 人
 
 **・ WG（白緑）Beatdown** 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Anurid Brushhopper" src="https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Anurid Brushhopper" src="https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg"></a></figure>
 
 　ジャッジメントの恩恵を一番受けた、現環境の新勢力。  
  　白緑ビートダウンと言って思いつくのは《栄光/Glory》と、《藪跳ねアヌーリッド/Anurid Brushhopper》。
@@ -349,7 +349,7 @@ UG 系 : 10 人
 
 **・WU （白青）Beatdown** 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Battle Screech" src="https://i.ormos.uk/3a/a0/3aa0062a83e295d619ec2aa81420b2451eeac14739095c52d846fa67bb4d6994.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Battle Screech" src="https://i.ormos.uk/3a/a0/3aa0062a83e295d619ec2aa81420b2451eeac14739095c52d846fa67bb4d6994.jpg"></a></figure>
 
 　今回、石田格がプレイしているデッキがこのデッキである。
 

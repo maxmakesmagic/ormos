@@ -265,7 +265,7 @@ render_recovery:
 
 How many players can a color support? In one of the craziest turns of events, the draft between Gabriel Nassif, Gab Tsang and David Rood vs. Osyp Lebedowicz, Gerard Fabiano, and John Fiorillo, the two teams had **five** red drafters out a possible six. Only Fabiano didn't play red, instead opting for a blue-white build.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Matsu-Tribe Sniper" src="https://i.ormos.uk/b0/e5/b0e5f8c7a1bffef602f34345da0929b651b2a2f2c1004dd8cd8159fcb9797888.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Matsu-Tribe Sniper" src="https://i.ormos.uk/b0/e5/b0e5f8c7a1bffef602f34345da0929b651b2a2f2c1004dd8cd8159fcb9797888.jpg"></a></figure>
 
 While Nassif was feeling confident with his two Matsu-Tribe Snipers, Lebedowicz didn't like having even two red drafters on his team. He said that the draft was so unusual because of the shear quantity of red cards that it threw his team off their gameplan.
 
@@ -329,7 +329,7 @@ When Nassif finally did get to two lands, he played out a Matsu-Tribe Sniper fol
 
 Finally he started in with a few spells. He put the Sniper into Mystic Restraints and Thoughtbind on a Burr Grafter. Nassif was bringing out the beef with a Scaled Hulk.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Waxmane Baku" src="https://i.ormos.uk/b3/e7/b3e796ef27c838dfaa4421b9bfdef2469f92e9469037adb29f43bb16ca25248a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Waxmane Baku" src="https://i.ormos.uk/b3/e7/b3e796ef27c838dfaa4421b9bfdef2469f92e9469037adb29f43bb16ca25248a.jpg"></a></figure>
 
 Fabiano answered with a Moonlit Strider and a Waxmane Baku. The Scaled Hulk came across for 4. With seven mana available all Nassif could manage was an Orochi Ranger.
 

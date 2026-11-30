@@ -963,7 +963,7 @@ render_recovery:
 
 ### ５、白緑デッキ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glory" src="https://i.ormos.uk/23/d4/23d4a40abbbcb3b0df807126e4acab8c7773826340b24ce0b10fc5f055bea897.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Glory" src="https://i.ormos.uk/23/d4/23d4a40abbbcb3b0df807126e4acab8c7773826340b24ce0b10fc5f055bea897.jpg"></figure>
 
 このデッキは青緑デッキと戦い方はほとんど同じです。優秀な緑色のクリーチャーを白の《栄光/Glory》でサポートしながら攻撃します。
 
@@ -981,7 +981,7 @@ render_recovery:
 
 今これを書いてる段階で有力なカウンターデッキはおそらくこのデッキのみでしょう。前環境の王者《激動/Upheaval》《サイカトグ/Psychatog》は果たして《嘘か真か/Fact or Fiction》を失っても生きていけるのか？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></figure>
 
 オデッセイが使えるようになって最初に考えた人も多いと思います。多くの人にダメだと言われてますが、《激動/Upheaval》デッキは自分の中では確実にまだかすかに生き残っています。ただ僕自身もはっきりとした形はまだつかめていません、が確実に生き残ってる気がするのです。今回二つの激動デッキをあげますが、どちらもまだ満足な結果が出ていません。果たして本当に《激動/Upheaval》が復権する、そんな日がやってくるのでしょうか？
 

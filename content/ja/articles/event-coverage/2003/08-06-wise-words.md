@@ -198,7 +198,7 @@ render_recovery:
 
 　オレが、ＧＰデトロイトを重要視していなかったのは確かだ。認めよう。世界選手権に向けて他の3つのフォーマットの調整があったし、オレがブロック構築をプレイするのはこの大会だけしかないので、もっとほかの事に時間をかけた方が得策だと踏んだんだ。環境を分析する前にオレが感じたことは、このトーナメントの12回戦まではひどいものだということだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Form of the Dragon" src="https://i.ormos.uk/9b/cf/9bcf331cf2264a4c565027659acf80e3058289f5548d46408c7d8208cfa86a22.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Form of the Dragon" src="https://i.ormos.uk/9b/cf/9bcf331cf2264a4c565027659acf80e3058289f5548d46408c7d8208cfa86a22.jpg"></a></figure>
 
 　考えてみよう。オンスロートブロック構築を特徴付けるデッキはゴブリンであり、このデッキのミラーマッチで勝負のカギを握るのは引きで、どっちのプレイヤーがどれだけ良いカードを引けるかどうかで運命が大きく左右される。あまりプレイスキルが入り込む余地が無いように思えるんだが、そうじゃないかい？しかし、デトロイトの結果が出たことにより、メタゲームが進展し、環境は一変することとなった。デトロイトで成功したデッキのアーキタイプは、全てゴブリンを窒息させるためにデザインされたコントロールデッキであった。それらは、ボブ・マーハーの赤白コントロール、CMU-TOGITのスライド、白コントロール、ネイト・ヘイスの白黒コントロール、《ドラゴン変化/Form of the Dragon》デッキ各種であり、それらが互いに激しく競い合うこととなった。皆さん、プレイスキルが重要である健康的な環境が戻ってまいりました。オレはとても嬉しいぞ。
 
@@ -206,7 +206,7 @@ render_recovery:
 
 ### ＰＴＲ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Searing Flesh" src="https://i.ormos.uk/60/13/6013a47c64ebe5543350ad88771422c8bad3dacff975d0719b3fc9d030669988.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Searing Flesh" src="https://i.ormos.uk/60/13/6013a47c64ebe5543350ad88771422c8bad3dacff975d0719b3fc9d030669988.jpg"></a></figure>
 
 　時は全ての傷を癒してくれる。2年前、このページでオレは悪名高きPTR（ピーター・ツァイ）と無益な争いを繰り広げていた。しかし、それ以来互いの相違を克服し、彼のやり方を認識した。彼はこのゲームをよりよいものにする助けとなることをしており、自分の利益よりも全体の一部としての役割を優先している。
 
@@ -218,7 +218,7 @@ render_recovery:
 
 　ランディ、キミがもしこれを読んでいるなら、バンコクのリストが転がり込んできて歓声を上げているのは知ってるぞ。オンスロートが発売されたとき、このセットが焦点を当てている、部族シナジーがいつかは構築戦に何らかの影響を与えるとは思っていたが、実際にはそれがこんなに遅くなったわけで、これは誰も予想できていなかったんじゃないだろうか？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Matron" src="https://i.ormos.uk/0d/b7/0db761035368458f9f352c011d1ea6868992462ecc6a4c61fb74af634e5183e2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Matron" src="https://i.ormos.uk/0d/b7/0db761035368458f9f352c011d1ea6868992462ecc6a4c61fb74af634e5183e2.jpg"></a></figure>
 
 　確かに《めった切り/Slice and Dice》が無ければ、ウィザードデッキも日の目をみていたかもしれない（もちろんカイ・ブッディ主導で、ドイツのほかの2人の卓越した有能な人材と共に作り出される）。《森林守りのエルフ/Timberwatch Elf》の存在が世間に知られたとき、エルフデッキは本気で考える段階へと来たが、それもむちゃな話だった。数年にわたり、良いカードより良いデッキをピックすることを心がけてきた。例としてオレがいつも言っているのは、《嘘か真か/Fact or Fiction》をスライデッキで使うのはありえないけど《生ける屍/Living Death》やそれに準じるようなカードを使うのはアリだってことだ。
 
@@ -248,7 +248,7 @@ CMU-TOGIT 1 対 YMG 0
 
 　火曜の夜、オレたちはロチェスタードラフトをやったのだが、1番席に座ったオレは開けたブースターに非常に悩まされることとなった。見るべきカードは、
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Vitality Charm" src="https://i.ormos.uk/fc/2c/fc2cded04b0ee021004c48cc62f478083a1eb3e28ca518d342b67168332e87a2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vitality Charm" src="https://i.ormos.uk/fc/2c/fc2cded04b0ee021004c48cc62f478083a1eb3e28ca518d342b67168332e87a2.jpg"></a></figure>
 
 《圧倒する防衛者/Daunting Defender》  
 《天然の城塞/Crude Rampart》  

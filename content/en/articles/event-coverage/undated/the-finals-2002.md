@@ -1201,7 +1201,7 @@ render_recovery:
 
 ### キーカード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Undead Gladiator" src="https://i.ormos.uk/b3/17/b317fd2148c47d0a1d530f57c73a7f2634ead98bda439a782fb79a23561a7b33.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Undead Gladiator" src="https://i.ormos.uk/b3/17/b317fd2148c47d0a1d530f57c73a7f2634ead98bda439a782fb79a23561a7b33.jpg"></figure>
 
 《アンデッドの剣闘士/Undead Gladiator》  
  　このデッキのキーカードです。手札整理、序盤のブロッカー、終盤のアタッカーとして八面六臂の活躍するカードです。更にはこれを4枚投入したことにより《陰謀団式療法/Cabal Therapy》のメイン投入が可能となりました。2ターン目にサイクリングするか、それとも我慢して3ターン目に場に出すか。それが生死の鍵になることがよくあります。充分検討してから選択してください。
@@ -1418,7 +1418,7 @@ render_recovery:
 
 １本目  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Repulse" src="https://i.ormos.uk/a0/66/a066db4e264015a0037a2f35bdd520bdfd18034cf447f485843c8e53f8482d47.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Repulse" src="https://i.ormos.uk/a0/66/a066db4e264015a0037a2f35bdd520bdfd18034cf447f485843c8e53f8482d47.jpg"></figure>
 
 　《夜景学院の使い魔/Nightscape Familiar》に飛んできたや《燻し/Smother》を《排撃/Repulse》。これは《対抗呪文/Counterspell》されるが２枚目の《排撃/Repulse》で回避に成功。これでアドバンテージに差が生じてドロースペルの連打から《サイカトグ/Psychatog》に繋げて勝ち。
 
@@ -1588,7 +1588,7 @@ render_recovery:
 
 ### ３本目
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Haunting Echoes" src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Haunting Echoes" src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"></figure>
 
   
  　初手が《沼/Swamp》4枚と《もぎとり/Mutilate》、《占骨術/Skeletal Scrying》2枚ととても勝負にならなく弱くてマリガン。ところが次の6枚は沼3枚と《強迫/Duress》、《罠の橋/Ensnaring Bridge》、《消えないこだま/Haunting Echoes》とかなり理想的。

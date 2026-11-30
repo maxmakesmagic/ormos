@@ -685,7 +685,7 @@ Jonssonは《樫族の肉裂き》を《秘教の抑制/Mystic Restraints》し�
 
 今回の小室の初手は《森/Forest》2枚《桜族の長老/Sakura-Tribe Elder》2枚と強固なマナベースに《聖鐘の僧団/Order of the Sacred Bell》《密の反抗/Hisoka's Defiance》《木霊の力/Kodama's Might》。プランの見える、悪くない手札である。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kodama's Might" src="https://i.ormos.uk/a8/9a/a89a23a25c157a42ed25f02a2ce68869e514268d790ad2b47f5074ebdf6f872e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kodama's Might" src="https://i.ormos.uk/a8/9a/a89a23a25c157a42ed25f02a2ce68869e514268d790ad2b47f5074ebdf6f872e.jpg"></a></figure>
 
 例によってJonssonの《空民の雲乗り/Soratami Cloudskater》でゲームが開幕する。続いて《空民の雨刻み/Soratami Rainshaper》と航空戦力で押してくるが、小室は第2ターンに《桜族の長老》、第3ターンには《桜族の長老》2枚と、着実にマナベースを構築していく。
 

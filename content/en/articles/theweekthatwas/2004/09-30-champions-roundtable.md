@@ -1072,7 +1072,7 @@ To get an early read on the set and its impact in tournament play, I spoke with 
 
 ***BDM**: Are there any cards that stand out for Constructed? Specifically, are there any cards that intrigue you for Standard? If you were preparing for States/Provincials/Prefectural Championships, what cards would you be focused on?*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sakura-Tribe Elder" src="https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sakura-Tribe Elder" src="https://i.ormos.uk/86/6e/866ed5c7b7a6e4df2160c93b49b6f2984a11b0878453785928c480e91fe89413.jpg"></a></figure>
 
 **Aeo Paquette**: If you know me at all you know I'm strictly a Limited player. I've never really cared for Constructed, so I haven't really looked into it at all. If I were to say off the top of my head what the top 5 constructed cards are…in no order I would say Zo-Zu the Punisher, Ghostly Prison, Hinder, Cranial Extraction and…well…I guess Sakura-Tribe Elder.
 
@@ -1104,7 +1104,7 @@ To get an early read on the set and its impact in tournament play, I spoke with 
 
 **Ken Krouner**: Ghostly Prison was a key card. This really needed to be printed to give control decks a shot. Imi Statue looks good in conjunction with Ghostly Prison, but I fear it isn't quite enough on its own.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Imi Statue" src="https://i.ormos.uk/f6/12/f6128f5640b9fa0d3c4d6fefa0c83e7862d2ed1d84564109ad2be2bffb25cc5f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Imi Statue" src="https://i.ormos.uk/f6/12/f6128f5640b9fa0d3c4d6fefa0c83e7862d2ed1d84564109ad2be2bffb25cc5f.jpg"></a></figure>
 
 **Zvi Mowshowitz**: Imi Statue gets a "good hustle" and there a few other nice cards for standard of course, but I think, "meet the new metagame -- same as the old metagame."
 
@@ -1124,7 +1124,7 @@ Nezumi Shortfang is going to destroy any slow deck without point removal, from b
 
 **Osyp Lebedowicz**: I like red-white in Limited, all the colors are pretty solid though. I would shy away from blue, though. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cage of Hands" src="https://i.ormos.uk/4e/ae/4eaedf4fd952408dfd91633d7f8e893b91c59342808efe9475d9361b347ce100.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cage of Hands" src="https://i.ormos.uk/4e/ae/4eaedf4fd952408dfd91633d7f8e893b91c59342808efe9475d9361b347ce100.jpg"></a></figure>
 
 **Mike Flores**: See my column next week. :)
 

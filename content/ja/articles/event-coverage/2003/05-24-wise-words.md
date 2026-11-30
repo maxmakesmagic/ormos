@@ -113,7 +113,7 @@ render_recovery:
 
 　キューブ・ドラフトを知らないなら、心からお勧めする。キューブとは、カードの束だ。どのカードを入れるかは、そのキューブを作った人が決める。その中からランダムにカードをピックし、ドラフトする。今回私は、4つのキューブしかドラフトしなかった。カジュアル・プレイをやりたがっているトーナメント・プレイヤーがいるなら、このフォーマットはうってつけだ。私がプレイした4つは、次の通り。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Black Lotus" src="https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ファースト・ピックか? </i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Black Lotus" src="https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg"></a></figure><br><i>ファースト・ピックか? </i></td>&#10;</tr>&#10;</tbody></table>
 
 1.  Mark Zajdnerのキューブ - 過去最も強力だった、350枚のカード。アルファ、ベータ、外国語版黒縁、フォイル、などなど。
 2.  Pat Chapinのキューブ - Patのキューブは、毎回中身が異なる。彼は常に新しいカードを作っているからだ。Chapinにとっては、セットを作ること自体が楽しいのである。だから、彼のセットの中には、大量のプロクシーが入っている。
@@ -126,7 +126,7 @@ render_recovery:
 
 　最後に、ちょっとしたことを。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ravenous Baloth" src="https://i.ormos.uk/a4/79/a479edc203a57b78fae0cecefd05e8e52ea75c0a513e92d9e0fd062d7834b363.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ravenous Baloth" src="https://i.ormos.uk/a4/79/a479edc203a57b78fae0cecefd05e8e52ea75c0a513e92d9e0fd062d7834b363.jpg"></a></figure>
 
 *   先週のコラムで私は、Jordan Berkowitzがヴェニスでプレイしたビースト・デッキは、Antonino DeRosaがデザインしたものだと書いた。実際には、このデッキをデザインしたのはRoger Sorinoだ。彼は何年も安定した成績を修めているが、突出した成績を出したことがなかった。プロツアーのメンタリティは「トップ8か無か」なので、あまり知られる機会がなかったのだ。というわけで、このデッキのクレジットは、何年も良いゲームをプレイしている男に帰属する。
 *   君がプロツアー・ファンなら、www.togit.comを見てみるといい。Osyp Lebedowiczが書いた、“Ask Joe Black”という新しいコラムがある。4月17日のやつを除けば、抱腹絶倒ものだ。

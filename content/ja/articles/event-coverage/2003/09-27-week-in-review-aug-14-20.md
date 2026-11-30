@@ -243,7 +243,7 @@ render_recovery:
 
 　世界選手権は、プロにとって第8版以降のメタゲームがどうなるかの見本となるはじめての機会でした。そしてどうやらその答えは《ミラーリの目覚め/Mirari's Wake》だったようです。それは明らかに最強のデッキで、初日無敗のプレイヤー6人のうち5人までがそのデッキをプレイしていました。しかし、初日にトップに立ったのは、ゴブリン召集デッキのフランスのシルヴェイン・ラウリオでした。日本人の手によるこのデッキはグランプリ・バンコクで初登場し、メタゲームを席巻しました。この週末にゴブリンは再び登場し、ジョン・フィンケル（赤単）、ズヴィ・モショウィッツ、トップ8に残ったウォルフガング・エダーなどによってプレイされています。他に現れたメジャーなデッキは黒白コントロール（ナッシフがヨーロッパ選手権で使用したものと似たデッキ）と青緑マッドネスです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Patriarch's Bidding" src="https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Patriarch's Bidding" src="https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg"></a></figure>
 
 　2日目はロチェスター・ドラフトで、ここを勝ったのは誰あろうカイ・ブディでした。カイの最終順位は17位で、彼は青白の兵士のアーキタイプを好んでいます。彼のドラフトはそれが１回と、もう１回は赤黒で、それで無敗となったのです。
 
@@ -294,7 +294,7 @@ render_recovery:
 
 ### 今週の好プレイ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Frontline Strategist" src="https://i.ormos.uk/76/d0/76d0cbc270fbcf3bf58d8e6d79701cab4483476d203410780d63f62d40f4ae2b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Frontline Strategist" src="https://i.ormos.uk/76/d0/76d0cbc270fbcf3bf58d8e6d79701cab4483476d203410780d63f62d40f4ae2b.jpg"></a></figure>
 
 　ジャスティン・ゲイリーは今年のチーム対抗戦の第１ラウンドでアルホ・トイッカとあたりました。状況はアメリカにとって良くなく、ゲイブ・ウォールズはとっくにマッチを落としていましたし、ジャスティンもトイッカの爆弾満載の赤緑デッキに１本目を負けていました。
 
@@ -302,7 +302,7 @@ render_recovery:
 
 ### 今週の珍プレイ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phage, the Untouchable" src="https://i.ormos.uk/9d/19/9d1917d4526f578866ddc3dee1ea7f96f2fc733519afda54e59876a43ec8097f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phage, the Untouchable" src="https://i.ormos.uk/9d/19/9d1917d4526f578866ddc3dee1ea7f96f2fc733519afda54e59876a43ec8097f.jpg"></a></figure>
 
 　世界選手権3日目の第2ラウンドに、青緑デッキのラファエル・レヴイは、クリストファー・ギボンスの《騙し討ち/Sneak Attack》デッキと当たることになりました。彼が《騙し討ち/Sneak Attack》を場に出したとき、レヴィにとっては良い状況とは言えませんでした。彼は《野生の雑種犬/Wild Mongrel》で攻撃し、《尊大なワーム/Arrogant Wurm》をブロッカーとして出せるように3マナを残しておきました。彼の対戦相手は赤マナをタップし、送り込んできたクリーチャーは……《触れられざる者フェイジ/Phage, the Untouchable》だったのです！
 
@@ -314,7 +314,7 @@ render_recovery:
 
 　ラファエレ・ロ・モロは世界選手権のエクステンデッドのラウンドで、フィーチャーマッチの席で戦っていました――もっとも、彼はフィーチャーが大嫌いでした。たくさんの観客のによる余計なプレッシャーは、集中の妨げとなってしまうからです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Careful Study" src="https://i.ormos.uk/60/81/608126616a8d5705f1c1005d5b5fe95283d63e28379bd7bf75806e0835611080.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Careful Study" src="https://i.ormos.uk/60/81/608126616a8d5705f1c1005d5b5fe95283d63e28379bd7bf75806e0835611080.jpg"></a></figure>
 
 　場には彼の《野生の雑種犬/Wild Mongrel》と《ワームの咆哮/Roar of the Wurm》のトークンが相手の《尊大なワーム/Arrogant Wurm》と向かい合っていて、有利な状況でした。どちらのプレイヤーも手札は無く、どちらの墓地にも《不可思議/Wonder》は落ちていません。現在は追加ターンの5ターン目で、ロ・モロにとって残り4点の相手のライフを削るためには、あと１回のドローしか残っていませんでした。
 

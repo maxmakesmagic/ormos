@@ -436,7 +436,7 @@ This is the final installment of my series evaluating the cards of *Onslaught* f
 
 ### Elves
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Timberwatch Elf" src="https://i.ormos.uk/68/42/68422896993f70da8adc082bcf6f94756f0069e37c0bbbf07ce03d695a56f1af.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Timberwatch Elf" src="https://i.ormos.uk/68/42/68422896993f70da8adc082bcf6f94756f0069e37c0bbbf07ce03d695a56f1af.jpg"></a></figure>
 
 No tribe improved more with the addition of *Legions* to the *Onslaught* Block Limited environment than the elves did. The additions of Timberwatch Elf and multiple 2/2 elves for two mana make every other card in the tribe better, because that’s a base of power and speed that the little guys just didn’t have before.
 
@@ -446,7 +446,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/50/39/50398dde7d4a66cac33cee8ab38f72e06f19c3a00994ae9122de449a557913c9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/50/39/50398dde7d4a66cac33cee8ab38f72e06f19c3a00994ae9122de449a557913c9.jpg"></a></figure>
 
 **Silvos, Rogue Elemental**  
  Silvos has always been nuts, but green wasn’t always the color you wanted to be. Now, with no one picking green in *Onslaught* and so much green in *Legions*, the biggest pit fighter is seeing his value soar. Not like it needed to. On a pure power basis, there are few cards in the set that top Silvos and most of the ones that top him are a lot more expensive. An automatic first pick.
@@ -459,7 +459,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mythic Proportions" src="https://i.ormos.uk/3b/88/3b882bf1d2361e82793c09cafb9d3643e90bd9063c5390b57570b92d0c05c644.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mythic Proportions" src="https://i.ormos.uk/3b/88/3b882bf1d2361e82793c09cafb9d3643e90bd9063c5390b57570b92d0c05c644.jpg"></a></figure>
 
 **Mythic Proportions**  
  With two very playable enchantment kill morphs (Nantuko Vigilante and Daru Sanctifier) in *Legions*, Proportions falls behind the cards in front of it on the list because it’s easier to deal with than they are, but really, it can be just as strong or stronger than any but Silvos. The math here is simple: creatures who gain 8 on both sides are strong. Too strong. It’s a beating.
@@ -469,7 +469,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wirewood Savage" src="https://i.ormos.uk/70/ac/70acdf90fdce0248b887e64a50e504253b03e18452c46a649fb2df19f10784cc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wirewood Savage" src="https://i.ormos.uk/70/ac/70acdf90fdce0248b887e64a50e504253b03e18452c46a649fb2df19f10784cc.jpg"></a></figure>
 
 **Wirewood Savage**  
  Another riser on the charts. The Savage is now harder to kill and triggers more often thanks to *Legions’s* extensive green reserves, creating an oft-times ridiculous card-drawing engine that just can’t be overcome by conventional weapons. I dislike the fact that you often are casting a 2/2 on turn three that can’t really attack or block, but a turn later, when the Undorak, Vorine or Canopy Crawler hits play, you’ll know it’s more than worth it.
@@ -485,7 +485,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Elven Riders" src="https://i.ormos.uk/3d/3f/3d3f97eba2d6972aa2bfebe10bb4b703e5a80703457c68c5997e9614648f81fc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Elven Riders" src="https://i.ormos.uk/3d/3f/3d3f97eba2d6972aa2bfebe10bb4b703e5a80703457c68c5997e9614648f81fc.jpg"></a></figure>
 
 **Elven Riders**  
  In a tribe with no other evasion cards, the Riders really stand out as a way of breaking through when the opposing defense has you otherwise stymied. A great target for Wirewood Herald, one trick to consider with the Riders in times of desperation is attacking when the only potential blocker is a wall: people often forget they can be used to stop them.
@@ -501,7 +501,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wellwisher" src="https://i.ormos.uk/3d/3e/3d3e1de2ca5f17e9bc2bebcfa991837075f5f28127efbaa80b97368565df79d8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wellwisher" src="https://i.ormos.uk/3d/3e/3d3e1de2ca5f17e9bc2bebcfa991837075f5f28127efbaa80b97368565df79d8.jpg"></a></figure>
 
 **Wellwisher**  
  Fewer ways for the Wisher to die plus more playable elves for the Wisher to bind with means good times for the Wisher. Creatures that don’t interact with the field of play frustrate me normally, but this little girl just wins games on occasion, and that’s a pretty good effect for two mana. Obviously, you’ll want to be using your judgment on this card’s strength in the second pack; if you have no elves and you see one in a booster, you may want to downgrade its draft value a tad.
@@ -514,7 +514,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wirewood Herald" src="https://i.ormos.uk/bd/0b/bd0bf3100922d7995220d2fa69f8492e52258e56551991dee274c9af9f0b7cad.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wirewood Herald" src="https://i.ormos.uk/bd/0b/bd0bf3100922d7995220d2fa69f8492e52258e56551991dee274c9af9f0b7cad.jpg"></a></figure>
 
 **Wirewood Herald**  
  Another much-improved elf, I liked the Herald a lot before Legions, but it never seemed to function as your deck’s second Timberwatch Elf back then. Now, people should be deathly afraid of the possibilities of the 1/1’s death and oft-times that means they won’t attack as long as it’s untapped. Don’t stupidly attack with it assuming your opponent will take it out with larger creatures: They can usually handle the one point of damage.
@@ -527,7 +527,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wirewood Pride" src="https://i.ormos.uk/99/03/9903d8b1f58b229afbacc65f692b9d8f7e3dcfac7bf06fc95ec0b3f2b958472a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wirewood Pride" src="https://i.ormos.uk/99/03/9903d8b1f58b229afbacc65f692b9d8f7e3dcfac7bf06fc95ec0b3f2b958472a.jpg"></a></figure>
 
 **Wirewood Pride**  
  Total judgment call here. Put the pack down, count your elves and decide if the Pride’s going to make the grade. With enough elves, it’s a 10th pick card that will trade for one or more creatures or save your own from opposing burn and at that cost, its definitely worth its mettle. At worst though, it’s a good sideboard card for the green mirror, because if you don’t have the elves, someone has to.
@@ -540,7 +540,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Birchlore Rangers" src="https://i.ormos.uk/d0/92/d092d48cf303f8cbb2cfa593721eae940c005f1a643aa4441c7912147240af86.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Birchlore Rangers" src="https://i.ormos.uk/d0/92/d092d48cf303f8cbb2cfa593721eae940c005f1a643aa4441c7912147240af86.jpg"></a></figure>
 
 **Birchlore Rangers**  
  Once in a while, the Rangers prove to me more than just another morph, boosting your Wellwisher’s ego and providing the extra mana of any color you need to help cast those last crucial spells. I’m the first to admit it doesn’t look like anything great, but hey, sometimes we use inferior cards to gain superior results.
@@ -553,7 +553,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Heedless One" src="https://i.ormos.uk/d6/dc/d6dc43455088f2cc3324a62c6db6b8c2b66afee1bb8fc945731b68d9d63ee0d1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Heedless One" src="https://i.ormos.uk/d6/dc/d6dc43455088f2cc3324a62c6db6b8c2b66afee1bb8fc945731b68d9d63ee0d1.jpg"></a></figure>
 
 **Heedless One**  
  Obviously, this will move up with the number of elves in your stack, but the Heedless One relies too much on other creatures surviving to be good, especially considering a chump block will turn into a trade if your opponent has a way of killing your other elves.
@@ -566,7 +566,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Taunting Elf" src="https://i.ormos.uk/01/f1/01f18efa9cf4d8eed9e6cf1d32c86c86ffbe2995dfa36f22f204671ef6a70cc9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Taunting Elf" src="https://i.ormos.uk/01/f1/01f18efa9cf4d8eed9e6cf1d32c86c86ffbe2995dfa36f22f204671ef6a70cc9.jpg"></a></figure>
 
 **Taunting Elf**  
  A good card to grab in case you get a Timberwatch Elf or two, the Taunter is seldom a card I’ll ever want in my deck, proving to be the equivalent of a very dangerous Wave of Indifference, a card I’d rather not run if at all possible.
@@ -579,7 +579,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Bloodline Shaman" src="https://i.ormos.uk/ce/77/ce77d38d8002faff9f0de2d0b03de30383ce40e455f34915f45726e7fe7fe4c6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bloodline Shaman" src="https://i.ormos.uk/ce/77/ce77d38d8002faff9f0de2d0b03de30383ce40e455f34915f45726e7fe7fe4c6.jpg"></a></figure>
 
 **Bloodline Shaman**  
  I hate this card with a passion, its ability getting you an extra card once every five turns if you have eight creatures of the type you’re naming. You need to draw two cards this way to eliminate the disadvantage in casting a card that otherwise does nothing. Of course, if you need a wizard for your Lavamancer’s Skill, you might want to get this desperate.
@@ -593,7 +593,7 @@ The one problem with these demi-humans is the lack of late-game punch, making th
 **Biorhythm**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  Eight mana is a lot, probably too much for the effect, because you have so little control over how many creatures are in play in Limited. Too bad too: if you could consistently get your opponents to no creatures, the card would be pretty nutty.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Words of Wilding" src="https://i.ormos.uk/e7/3d/e73d8a861844431907af836f820a087fc5fe111e2af84211318b940a9ddb604f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Words of Wilding" src="https://i.ormos.uk/e7/3d/e73d8a861844431907af836f820a087fc5fe111e2af84211318b940a9ddb604f.jpg"></a></figure>
 
 **Words of Wilding**  
  2/2s are great on turn two. They aren’t too good on turn ten.

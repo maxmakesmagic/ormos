@@ -230,13 +230,13 @@ render_recovery:
 
 ### 怪しげなデッキ選択
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Beast Attack" src="https://i.ormos.uk/e3/fb/e3fbdaf25944e0676e5e3c5555dbe52e25fd75dadf6dfefeaaacbfba54e1b510.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Beast Attack" src="https://i.ormos.uk/e3/fb/e3fbdaf25944e0676e5e3c5555dbe52e25fd75dadf6dfefeaaacbfba54e1b510.jpg"></a></figure>
 
 　俺がマスターズのために選んだガキのようなビーストデッキに関して、思うところがあるヤツもたくさんいると思う。そこで、こいつを選んだ理由を順番に説明していこう。マスターズに出発する１０分前、オレはまだデッキが決まっていなかったが、オレのとりとめもない思考の結論は、マスターズにリアニメートやサイクリングを持ってくるやつはほとんどいないだろうということだった。ブライアン・フォックスのオリジナルになるビーストデッキは、青黒に対しては安定した勝率を保持できているし、どこかのロクにテストもしなかったバカが直前になって《千足虫/Gigapede》を取り除いたりしないかぎり、そいつは間違いのないところだ。オレはこのフォーマットでのベストのデッキはサイカトグだと思ってるが、そいつを回した経験があまり無かったもんで、そのままミラーマッチの海に飛び込む気にはならなかった。いずれにせよ、こいつは純粋に大真面目なメタゲーム上の選択だし、ジェフ・カニンガムがニール・リーブズとの第３ゲームの２ターン目にディスカードする羽目になりさえしなきゃ、決勝に行っていたのはオレかもしれなかったんだ。オレがこれをMagic Onlineの８人トーナメントに持ち込むかって聞くんなら、そいつは多分に疑問だが、マスターズに持っていくデッキとしては悪くないぜ。ブライアン、サンキュー。
 
 ### 歴代最高のドラフトテーブル
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Inspirit" src="https://i.ormos.uk/58/7d/587d3eb139389ce6f27276e2d6ea38bea08464142e5133fd564f9e7f08ed88c7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Inspirit" src="https://i.ormos.uk/58/7d/587d3eb139389ce6f27276e2d6ea38bea08464142e5133fd564f9e7f08ed88c7.jpg"></a></figure>
 
 　フィンケル対ブッディの対戦が実現するまでは、この週末で一番の注目は第４ドラフトの１番テーブルだった。エキスパートたちの一致した意見では、そいつは史上最高のドラフトテーブルだし、少なくとも歴代の公認トーナメントにおいては間違いなくトップだということだ。大前提として、まずブッディとフィンケルは絶対で、それに加えて、歴代でも十指に入るドラフトプレイヤー、例えばウィリアム・ジェンセンなりマイク・チュリアンなりがいなけりゃいけないだろう。
 
@@ -248,7 +248,7 @@ render_recovery:
 
 ### キツいピック
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Exalted Angel" src="https://i.ormos.uk/cd/5a/cd5af9d238953959c9957533acd2734e17eafb573f2a569ef661ad8e15aab897.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Exalted Angel" src="https://i.ormos.uk/cd/5a/cd5af9d238953959c9957533acd2734e17eafb573f2a569ef661ad8e15aab897.jpg"></a></figure>
 
 　ああ悲しきかなギャブ・ツァン。彼の席順は３番で、おそらく１番が白黒、２番が青赤プレイヤーと来る流れで、ピックは順に《ワイアウッドの野人/Wirewood Savage》《毒吐きゴルナ/Spitting Gourna》といい感じで始まっていた。次は彼がパックを開ける番で、そこから出てきたのは２枚目の《ワイアウッドの野人/Wirewood Savage》と凶悪なる《賛美されし天使/Exalted Angel》だった。どっちを取る？ オレなら天使だ。まだ序盤だし、上は白じゃない。だが確かに微妙な線で、オレも何人かのプロに意見を聞いてみたが、意見はきれいに二つに分かれた。ギャブは野人を取り、パワーより一貫性を選んだ。ヤツが飛行クリーチャーを取れるかどうかは知らないが、いずれにせよあと２パックのチャンスがある。しかし、代わりに《暴動/Insurrection》を含む自バックからの３枚を手にしたのは下のアメリカ人、ルガー・ヘバートだった。ジェンス・トーレンはヘバートと12ラウンドで当たって勝利を収め、去年のプロツアーでの２回のトップ４がプロ・スタンディングから無くなろうとしている瀬戸際で、グレイヴィ・トレインの座席の確保に成功した。
 
@@ -273,7 +273,7 @@ render_recovery:
  ７ ノア・ボーケン  
  ８ セッポ・トイッカ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Visara the Dreadful" src="https://i.ormos.uk/d6/3e/d63e4a554c1a91dd0cda0cde4fb759407dcc3cc5b7302f1a2c607f1bde5cc294.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Visara the Dreadful" src="https://i.ormos.uk/d6/3e/d63e4a554c1a91dd0cda0cde4fb759407dcc3cc5b7302f1a2c607f1bde5cc294.jpg"></a></figure>
 
 　オレが開けた１パック目からは、麗しき《戦慄をなす者ヴィザラ/Visara the Dreadful》が他の強い黒のカード３枚と共に出てきた。ルードは《うなるアンドラック/Snarling Undorak》を取り、トンプソンは《虫つぶし/Swat》をひっつかみ、メノは白いカード、ミルヴィッヒは黒カード、ウルフマンははっきりと青赤を主張し、ノアは最後の取る価値のある黒をかっさらい、セッポは折り返しで《真珠槍の急使/Pearlspear Courier》と《ダールの騎兵/Daru Cavalier》を取った。
 

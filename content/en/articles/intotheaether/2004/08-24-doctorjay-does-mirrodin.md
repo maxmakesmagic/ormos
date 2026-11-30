@@ -1051,7 +1051,7 @@ So I go to the Leagues room and sort the spreadsheet that comes up by Starting D
 
 Here are my cards, handily sorted by color in the deckbuilding window:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Slith Ascendant" src="https://i.ormos.uk/a2/a6/a2a6ea59eb5edfd8098b2e650cf6ca2cc1058997c6b4006b875e05752094a78f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Slith Ascendant" src="https://i.ormos.uk/a2/a6/a2a6ea59eb5edfd8098b2e650cf6ca2cc1058997c6b4006b875e05752094a78f.jpg"></a></figure>
 
 **White:**  
 Echoing Calm, Stand Firm, Leonin Den-Guard, Loxodon Mender, Skyhunter Cub, Slith Ascendant.
@@ -1068,7 +1068,7 @@ Echoing Ruin, Molten Rain, Screaming Fury (foil), Shatter, Shrapnel Blast, Krark
 **Green:**  
 Deconstruct, Journey of Discovery, Stand Together, Fangren Hunter, Tangle Asp, Tel-Jilad Wolf, Viridian Acolyte, Viridian Joiner.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Krark's Thumb" src="https://i.ormos.uk/82/ed/82ed5ffc31ba8b7b223967d587ddf11a5d84f3678d9d50ec7b1a34f06eafec4a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Krark's Thumb" src="https://i.ormos.uk/82/ed/82ed5ffc31ba8b7b223967d587ddf11a5d84f3678d9d50ec7b1a34f06eafec4a.jpg"></a></figure>
 
 **Artifacts:**  
 Krark's Thumb, Arcane Spyglass, Bonesplitter, Chimeric Egg, Grafted Wargear, Heartwood Shard, Leonin Scimitar, Lightning Coils, Necrogen Spellbomb, Neurok Stealthsuit, Opaline Bracers, Slagwurm Armor, Sparring Collar, Sunbeam Spellbomb, Sword of Fire and Ice, Talisman of Impulse, Talisman of Indulgence, Talisman of Unity, Tanglebloom, Tooth of Chiss-Goria, Vulshok Battlegear, Vulshok Guantlets, AEther Spellbomb
@@ -1087,7 +1087,7 @@ When I looked at this particular pile of cards, my first reaction was that I wan
 
 My second reaction was that building a deck around Solarion sounded cool. But I could only get this far before I got stuck...
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Solarion" src="https://i.ormos.uk/68/11/6811869a987936f00e734b16c5d88738463d91a7124bbe203d7934f3c3d97270.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Solarion" src="https://i.ormos.uk/68/11/6811869a987936f00e734b16c5d88738463d91a7124bbe203d7934f3c3d97270.jpg"></a></figure>
 
 Viridian Acolyte  
 Gold Myr  
@@ -1123,7 +1123,7 @@ Tie-breaker points, as the name denotes, basically count for ranking people who 
 
 This isn't meant to be an exhaustive strategy article, obviously, but it is worth noting what the heck happened. I'll give a snapshot of each match along with high-level reasons why I won or lost. Again, treat this as a window into what can happen in the Sealed Leagues.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Megatog" src="https://i.ormos.uk/29/f0/29f022a867e9c984c07dc7a54cadbe992f6fa77080d03004cd7df8fcb58472d2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Megatog" src="https://i.ormos.uk/29/f0/29f022a867e9c984c07dc7a54cadbe992f6fa77080d03004cd7df8fcb58472d2.jpg"></a></figure>
 
 I win my first match against a 5-color opponent 2-0, though I'm a little land-shy both games. Leonin Den-Guard swinging a Bonesplitter wins me Game 1 and Ornithopter with Grafted Wargear wins me Game 2. I also win my second match 2-0, mostly thanks to Sword of Ice and Fire strapped to fliers. In the first game I'm able to scream "MEGATOG HUNGRY!!!!" as he tramples through as a 17/18 Sword-wielding monstrosity. I love Megatog.
 
@@ -1147,7 +1147,7 @@ Trading a ticket for a win might be a nice situation for me and my opponent, but
 
 I'll be honest, in the moment, I am paralyzed with how to respond. I should have refused and reported my opponent to an Adept. Instead, I say something like "Nah, I'm trying to get a feel for my deck." He says okay, we play, and I win 2-0 because of Leonin Den-Guard with two pieces of equipment the first game and a key Shatter on his Empyrial Plate the second game. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Soul Nova" src="https://i.ormos.uk/92/44/924404022ad295c33e22140bbad07596e7d39071637e6cc1442843843d0d5ca6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Soul Nova" src="https://i.ormos.uk/92/44/924404022ad295c33e22140bbad07596e7d39071637e6cc1442843843d0d5ca6.jpg"></a></figure>
 
 In my last "official" match, I beat an 1800+ rated player 2-1, although he's clearly making better play decisions than me (I don't know what time it is for him, but it's pushing 1AM for me). Once again, flying weenies with equipment take game one. In the second game I basically use up all of my resources early and thus can't respond to Skyhunter Patrol swinging a Leonin Scimitar at my face (his Soul Nova on my twice-equipped Den-Guard doesn't help either). In the third game both Arcbound Crusher and Megatog get huge and overrun his forces after I Shrapnel Blast his Loxodon Mystic. There are no victory screams for Megatog this time around, just a weary pat on the back for a job well done.
 
@@ -1167,7 +1167,7 @@ Based on my success in the first week, my hope is to nab good cards that are red
 
 Here is what I open:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Oblivion Stone" src="https://i.ormos.uk/01/ee/01ee754833644b409edba253f970615ff4201a8750da7d46654bb5d818c62b4d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oblivion Stone" src="https://i.ormos.uk/01/ee/01ee754833644b409edba253f970615ff4201a8750da7d46654bb5d818c62b4d.jpg"></a></figure>
 
 Alpha Myr  
 Electrostatic Bolt  
@@ -1189,7 +1189,7 @@ Pause a moment and take in the full enormity of how utterly fantastic that pack 
 
 Now my total card pool looks like this (new cards are italicized):
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Raise the Alarm" src="https://i.ormos.uk/c7/50/c750344f5ae25d4a79e5b9018f76721460daef109e88d6e570a90f39c1e01e0d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Raise the Alarm" src="https://i.ormos.uk/c7/50/c750344f5ae25d4a79e5b9018f76721460daef109e88d6e570a90f39c1e01e0d.jpg"></a></figure>
 
 **White:**  
 Echoing Calm, Stand Firm, Leonin Den-Guard, Loxodon Mender, Skyhunter Cub, Slith Ascendant, *Raise the Alarm*.
@@ -1206,7 +1206,7 @@ Echoing Ruin, Molten Rain, Screaming Fury (foil), Shatter, Shrapnel Blast, Krark
 **Green:**  
 Deconstruct, Journey of Discovery, Stand Together, Fangren Hunter, Tangle Asp, Tel-Jilad Wolf, Viridian Acolyte, Viridian Joiner, *Groffskithur*.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Loxodon Warhammer" src="https://i.ormos.uk/b5/99/b599fce950b66ebd3aa9547f31eb84999afd193c153cbbe083921856a1f2e5e7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Loxodon Warhammer" src="https://i.ormos.uk/b5/99/b599fce950b66ebd3aa9547f31eb84999afd193c153cbbe083921856a1f2e5e7.jpg"></a></figure>
 
 **Artifacts:**  
 Krark's Thumb, Arcane Spyglass, Bonesplitter, Chimeric Egg, Grafted Wargear, Heartwood Shard, Leonin Scimitar, Lightning Coils, Necrogen Spellbomb, Neurok Stealthsuit, Opaline Bracers, Slagwurm Armor, Sparring Collar, Sunbeam Spellbomb, Sword of Fire and Ice, Talisman of Impulse, Talisman of Indulgence, Talisman of Unity, Tanglebloom, Tooth of Chiss-Goria, Vulshok Battlegear, Vulshok Guantlets, AEther Spellbomb, *Loxodon Warhammer*, *Golem-Skin Gauntlets*, *Oblivion Stone*.

@@ -217,7 +217,7 @@ render_recovery:
 
 ### ■ 先入観から・・・・・
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>限定の白眉、藤田剛史曰く</i><i>限定はこのカードを中心に回るだろう。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></figure><br><i>限定の白眉、藤田剛史曰く</i><i>限定はこのカードを中心に回るだろう。</i></td>&#10;</tr>&#10;</tbody></table>
 
 まずはＰＴシカゴで世界のトッププロ達に意見をきいてみました。
 
@@ -227,7 +227,7 @@ render_recovery:
 《神の怒り/Wrath of God》が《星の嵐/Starstorm》にとって変わるくらいで、逆に《消えないこだま/Haunting Echoes》や《天啓の光/Ray of Revelation》が無いのはアストラルスライドデッキにとって好都合でしょう。  
  なんといっても《賛美されし天使/Exalted Angel》を効率よく除去できるカードが無いことは決定的です。更にカウンターデッキの不在も追い風です。効率のよいカウンターやドロースペルの無いこの環境でカウンターデッキの存在は不可能です。さらにさらに効果的なハンドデストラクションカードも有りません。天敵カードと天敵デッキの無いこのデッキがこの環境の大本命で有ることに間違いは無いでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Patriarch's Bidding" src="https://i.ormos.uk/65/f1/65f16db2de9a45892677ede76eda2487d9bbf0a2bcb675248be1ad1506cd45a8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>世界チャンピオン、ロマノ曰く</i><br><i>サイクル♪サイクル♪ど～ん！</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Patriarch's Bidding" src="https://i.ormos.uk/65/f1/65f16db2de9a45892677ede76eda2487d9bbf0a2bcb675248be1ad1506cd45a8.jpg"></figure><br><i>世界チャンピオン、ロマノ曰く</i><br><i>サイクル♪サイクル♪ど～ん！</i></td>&#10;</tr>&#10;</tbody></table>
 
 　レギオンでもこのデッキを押さえ付ける決定的なカードはなさそうです。強力なクリーチャーコントロールデッキであるアストラルスライドデッキ。いまのところ、他に考えれそうなデッキはクリーチャーデッキなので、不毛な争いにならなければ良いのですが。いつかの PT ニューヨークのように・・・・・。  
  次にスタンダードからインポートできそうなデッキはスライ。このデッキもあまりスタンダードと変わらないのですが、アストラルスライドデッキに分が悪いのは問題ですね。  
@@ -285,7 +285,7 @@ render_recovery:
 
 まぁアストラルスライドは許せる（ホントは許せないが）んですが、《賛美されし天使/Exalted Angel》がどうしようもありません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>そもそもこいつが強すぎる！</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></figure><br><i>そもそもこいつが強すぎる！</i></td>&#10;</tr>&#10;</tbody></table>
 
 　変異後対抗できるカードは、  
  　《残酷な蘇生/Cruel Revival》《戦慄をなす者ヴィザラ/Visara the Dreadful》《アクローマの復讐/Akroma's Vengeance》などなど大味なカードばかり。  

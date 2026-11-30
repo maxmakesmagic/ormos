@@ -187,7 +187,7 @@ He calls it Boros Deck Wins although he was not sure if that was going to be an 
 
 "When I arrived here on Wednesday I played some games and I was able to win some of them with it so I though it would be good. But actually the deck turned out to be so strong."
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sacred Foundry" src="https://i.ormos.uk/d9/6b/d96b25c433d5195f2ef09bfcb6e4fce9262c096335ed47a4c0bbce6862becabc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sacred Foundry" src="https://i.ormos.uk/d9/6b/d96b25c433d5195f2ef09bfcb6e4fce9262c096335ed47a4c0bbce6862becabc.jpg"></a></figure>
 
 What is that makes the deck so powerful? "The guild land - Sacred Foundry - when I use I don't get manascrewed. When my opponent uses it he takes two damage. It is very good." 
 
@@ -201,7 +201,7 @@ Itaru Ishida won Grand Prix Singapore last year with his Gush-a-Tog build that w
 
 Itaru was uncharacteristically enthusiastic when I asked him if the Life from the Loam was replacing Gush from last season's version that won him GP Singapore. He lit up and nodded enthusiastically, "Exactly!"
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Oxidize" src="https://i.ormos.uk/5e/44/5e4490b666a278ed5276e75b40e607162724a94c1863cfa71a2d756fdbd627c3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oxidize" src="https://i.ormos.uk/5e/44/5e4490b666a278ed5276e75b40e607162724a94c1863cfa71a2d756fdbd627c3.jpg"></a></figure>
 
 Eight players in the tournament chose to pilot Ishida's Dredge-a-Tog build and 75% of them made it to Day Two. Many have fallen back in the standings although Kenji Tsumura was in an excellent position to make a run at a Sunday showing. 
 

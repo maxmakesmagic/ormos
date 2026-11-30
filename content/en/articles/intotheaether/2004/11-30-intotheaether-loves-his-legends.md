@@ -695,7 +695,7 @@ That's 2-3 in my most recent games, but probably should have been 3-2 if I had p
 
 Here is my next round of changes:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="No-Dachi" src="https://i.ormos.uk/9b/10/9b1065714983fab67cd93dd4168ab27915810c252ef9db8439c41c074e605f55.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="No-Dachi" src="https://i.ormos.uk/9b/10/9b1065714983fab67cd93dd4168ab27915810c252ef9db8439c41c074e605f55.jpg"></a></figure>
 
 **OUT:** 2 No-Dachi
 
@@ -763,7 +763,7 @@ I think that this too was a modified preconstructed deck, or at least it played 
 
 Okay, Candles' Glow was really cool the first couple of times I cast it. I especially liked how it balanced out the life I lost taking a hit before a Reciprocate. Then...then, well, I realized that it didn't do nearly as much as I hoped it would do. I mean, yes it helps keep Samurai (or me) alive and gives me a life pad in the process. But think of it this way: Do I want three or four copies of a Healing Salve effect in my deck? I think the answer is no...it seems silly to include four copies of Candles' Glow. Do I keep my single copy around, then? Again, no. With only one copy, I can't reliably count on the life pad or the damage prevention. As a result, Candles' Glow is pretty neat, but not neat enough to keep when there are other, better alternatives in the “combat tricks” category. Now, if Test of Faith were around in *Kamigawa* Block, I think that would be a very spiffy effect for a Samurai deck.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Otherworldly Journey" src="https://i.ormos.uk/0c/4b/0c4b53bfe4a3da3e9e217b29b03b919738c8d7564cb72382e846a80872f5ab62.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Otherworldly Journey" src="https://i.ormos.uk/0c/4b/0c4b53bfe4a3da3e9e217b29b03b919738c8d7564cb72382e846a80872f5ab62.jpg"></a></figure>
 
 **OUT:** 1 Otherworldly Journey
 
@@ -777,7 +777,7 @@ Let me be clear: Against everything else, I haven't found Cage of Hands to be th
 
 Okay, so I've dropped four of the deck's more entertaining combat tricks after grousing that the deck needed more tricks. Luckily, the remaining cards in the deck are worth increasing in number.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Blessed Breath" src="https://i.ormos.uk/dd/e3/dde3b501f1f1bd5835ca8fa4499820f34268b42d0a1d3e295d2c190c95b773c1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Blessed Breath" src="https://i.ormos.uk/dd/e3/dde3b501f1f1bd5835ca8fa4499820f34268b42d0a1d3e295d2c190c95b773c1.jpg"></a></figure>
 
 **IN:** 3 Blessed Breath
 
@@ -807,7 +807,7 @@ I'll post a few more games before my thoughts on what happens next week. Suffice
 
 A lot of really cool things happened in this game. I saw my first Dragon Spirit -- Kokusho, the Evening Star -- which I was able to Reciprocate. I had Kami of Ancient Law and Sensei Golden-Tail in play at the same time, allowing me my first glimpse at a Samurai Spirit. And, to top it off, I successfully cast Takeno, Samurai General with four Samurai (Spirit included) in play to take down my opponent. He managed to recycle a Spreading Plague twice with Hana Kami, but otherwise I pretty much walked over him.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Takeno, Samurai General" src="https://i.ormos.uk/b0/93/b093994693d961fe1aace56eef09ecbad72e2a46a62c6369ed555fdd7e1da621.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Takeno, Samurai General" src="https://i.ormos.uk/b0/93/b093994693d961fe1aace56eef09ecbad72e2a46a62c6369ed555fdd7e1da621.jpg"></a></figure>
 
 *Game 23: Red/Blue Spirit/Arcane*
 

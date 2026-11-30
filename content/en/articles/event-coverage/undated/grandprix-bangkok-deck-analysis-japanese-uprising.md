@@ -1438,7 +1438,7 @@ Nicolai Herzog が青緑マッドネスで欧州選手権を制してから一�
 
 エンドカードが《思考停止/Brain Freeze》ではなく《苦悶の触手/Tendrils of Agony》なのは、より少ないストームでゲームを決めることができる-ことによれば《精神の願望》を必要としない可能性があるわけで、これは青緑バージョンより優れていると言えます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Tendrils of Agony" src="https://i.ormos.uk/12/98/1298c973895da3172c83a380759401f30a248b751c20d463dc3a2340da1d0682.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>吸い殺すのは良いね</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Tendrils of Agony" src="https://i.ormos.uk/12/98/1298c973895da3172c83a380759401f30a248b751c20d463dc3a2340da1d0682.jpg"></figure><br><i>吸い殺すのは良いね</i></td>&#10;</tr>&#10;</tbody></table>
 
 ただドローサポートに《冥府の契約/Infernal Contract》が出てくる辺りから怪しくなってきて、サイドボードの《呪文乗っ取り/Spelljack》に至ってはやや狙い過ぎの感まであるかと。
 
@@ -1506,7 +1506,7 @@ Nicolai Herzog が青緑マッドネスで欧州選手権を制してから一�
 
 さすがにこう毎回登場するデッキでは、コメントするところもありません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Moment's Peace" src="https://i.ormos.uk/81/3f/813fdd9276032063207aaa234a4a22afff432fd49716aadb5522b041df079cef.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>計算を狂わせる一枚</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Moment's Peace" src="https://i.ormos.uk/81/3f/813fdd9276032063207aaa234a4a22afff432fd49716aadb5522b041df079cef.jpg"></figure><br><i>計算を狂わせる一枚</i></td>&#10;</tr>&#10;</tbody></table>
 
 ただサイドボードの《一瞬の平和/Moment's Peace》は非常に珍しいと言えます。
 
@@ -1574,7 +1574,7 @@ Nicolai Herzog が青緑マッドネスで欧州選手権を制してから一�
 
 これがまた強い！
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Decree of Justice" src="https://i.ormos.uk/37/c5/37c54fbe91a8ad6c4b3f7f098028b0b14251fc912f1e1a9bc6893c2485892e5b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ずいぶん都合の良いエンドカード</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Decree of Justice" src="https://i.ormos.uk/37/c5/37c54fbe91a8ad6c4b3f7f098028b0b14251fc912f1e1a9bc6893c2485892e5b.jpg"></figure><br><i>ずいぶん都合の良いエンドカード</i></td>&#10;</tr>&#10;</tbody></table>
 
 まずサイクリングなのでカウンターできません。
 
@@ -1652,7 +1652,7 @@ Nicolai Herzog が青緑マッドネスで欧州選手権を制してから一�
 
 それをたった 1 枚のカードが支えることになった-それが《総帥の召集/Patriarch's Bidding》です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Patriarch's Bidding" src="https://i.ormos.uk/65/f1/65f16db2de9a45892677ede76eda2487d9bbf0a2bcb675248be1ad1506cd45a8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>我が軍勢は不死身なり</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Patriarch's Bidding" src="https://i.ormos.uk/65/f1/65f16db2de9a45892677ede76eda2487d9bbf0a2bcb675248be1ad1506cd45a8.jpg"></figure><br><i>我が軍勢は不死身なり</i></td>&#10;</tr>&#10;</tbody></table>
 
 さんざん特攻してきたゴブリンをさばききり、相手の手札も無くなってきた・・・・と考えてると突然まとめての復活。
 

@@ -704,7 +704,7 @@ render_recovery:
 
 ということにもなります。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 大体が《火花鍛冶》なんて放置してたらゲームになりません。  
  それがコモンでしかも除去の豊富な赤にあるなんて不公平もいいところ。  
@@ -736,7 +736,7 @@ render_recovery:
 こういう状況が生まれるのがオンスロートの変異。  
 ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)を残されるだけで容易に 2 択が成立してしまうのが頭の痛いところです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></figure>
 
 ということは変異を先に展開できるという意味からも、
 
@@ -763,7 +763,7 @@ render_recovery:
 
 ### ということです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></figure>
 
 ただしとにかく軽ければいいというわけでもありません。
 
@@ -783,7 +783,7 @@ render_recovery:
 
 ### ●オンスロートのテンポカード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Vitality Charm" src="https://i.ormos.uk/fc/3f/fc3f07882dd7e6096b6dc67edd0e5da6d378f51ade307a3df478ab6c5e6d8607.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Vitality Charm" src="https://i.ormos.uk/fc/3f/fc3f07882dd7e6096b6dc67edd0e5da6d378f51ade307a3df478ab6c5e6d8607.jpg"></figure>
 
 インベイジョンブロックでアドバンテージが優先されたように、オンスロートで意識すべきことはテンポだと思います。  
  これは私の考えなので人によっては違うかもしれませんが、少なくとも変異クリーチャーがテンポ主義を助長しているのは確かなはずです。
@@ -791,7 +791,7 @@ render_recovery:
 先攻有利なことは前に述べましたが、それは変異クリーチャーを相手より先に出せるという意味でした。  
  ならば変異クリーチャーと戦えるクリーチャーを先に展開できるという事が魅力的だとは思えませんか？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glory Seeker" src="https://i.ormos.uk/f4/b1/f4b1a106d8fd8e531f6a71455e05ea9326c8f53e99e26700a24b5ecfd9da5f83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Glory Seeker" src="https://i.ormos.uk/f4/b1/f4b1a106d8fd8e531f6a71455e05ea9326c8f53e99e26700a24b5ecfd9da5f83.jpg"></figure>
 
 **白：《栄光の探求者》  
  青：《霧衣の壁/Mistform Wall》  
@@ -810,7 +810,7 @@ render_recovery:
  ただしどれだけ飛行や畏怖能力が便利だとはいえ、圧倒的なテンポの前では意味を成さないということは覚えておいてください。  
  《栄光の探求者》が攻めてくる前では、《切り刻まれた軍勢》だろうが《樺の知識のレインジャー/Birchlore Rangers》が裏を向いていようが同じなのです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Ascending Aven" src="https://i.ormos.uk/ca/3d/ca3d9a6416eebc9b6ac7badaffb165485362bb880bc6d238b788a108838ccbda.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Ascending Aven" src="https://i.ormos.uk/ca/3d/ca3d9a6416eebc9b6ac7badaffb165485362bb880bc6d238b788a108838ccbda.jpg"></figure>
 
 **白：《平和な心/Pacifism》《篤信の魔除け》  
  青：特に無し  
@@ -843,7 +843,7 @@ render_recovery:
 
 そう変異クリーチャーが基本の世界だからこそ、オンスロートの熊-《栄光の探求者》が重宝されるというわけです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glory Seeker" src="https://i.ormos.uk/f4/b1/f4b1a106d8fd8e531f6a71455e05ea9326c8f53e99e26700a24b5ecfd9da5f83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Glory Seeker" src="https://i.ormos.uk/f4/b1/f4b1a106d8fd8e531f6a71455e05ea9326c8f53e99e26700a24b5ecfd9da5f83.jpg"></figure>
 
 私はマジックオンラインでオンスロートが使えるようになった 11 月始めからすぐドラフトを始めましたが、そのほとんどが白＋赤か黒でした。  
  とにかく軽い兵士と除去というのが基本的な構成で、結果から言うとほとんど負けなかったのです。
@@ -883,7 +883,7 @@ render_recovery:
 基本的に《疾風衣の侵略者》は《栄光の探求者》より早くピックしますが、本音では《栄光の探求者》は取れるだけ取りたいところ。  
  ただどうしても下家に勘違いされやすいのでさすがにそこまではしません。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Daru Cavalier" src="https://i.ormos.uk/77/14/77143ac93add394e79ab4ea7e2cb575c06e3a1939f9b493ea2a34bd8d16070bb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Daru Cavalier" src="https://i.ormos.uk/77/14/77143ac93add394e79ab4ea7e2cb575c06e3a1939f9b493ea2a34bd8d16070bb.jpg"></figure>
 
 また《ダールの騎兵》は出てくるパックによって評価が変わります。  
  さすがに 1 体だけでは入れたくならないので、集めるためには早めに取り始めなくてはいけません。  
@@ -894,7 +894,7 @@ render_recovery:
  確かに兵士デッキ以外に価値が無いためによく回っているのですが、それでもこの環境に稀有な戦闘補助スペル。  
  +2/+2 はもちろんのこと、《平和な心》《溶岩使いの技》を破壊する手段をメインに用意できるというのは頼もしい限りです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Piety Charm" src="https://i.ormos.uk/ca/01/ca0111fe55cf0e9a75015a33a3b5d413e77ad02593f0cb0cfcf386f8b1a2fc38.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Piety Charm" src="https://i.ormos.uk/ca/01/ca0111fe55cf0e9a75015a33a3b5d413e77ad02593f0cb0cfcf386f8b1a2fc38.jpg"></figure>
 
 《石弾投擲兵》は地味なのですが、スタック後に表返ることによって変異同士の勝負に勝てるというのは大きいでしょう。  
  なにより変異コストが軽いことが使いやすさにつながっています。
@@ -903,7 +903,7 @@ render_recovery:
  ただし《カタパルト兵団/Catapult Squad》だけは別格で、自身が 2 マナ 2/1 というパフォーマンスに加えて非常に有用な能力を有しています。  
  特に《ダールの騎兵》との組み合わせは恐るべきものです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Catapult Squad" src="https://i.ormos.uk/57/ad/57ad293eb9e5ba2ed460f9c49f4e8d3a11bb91eb482e90793647666c0402f193.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Catapult Squad" src="https://i.ormos.uk/57/ad/57ad293eb9e5ba2ed460f9c49f4e8d3a11bb91eb482e90793647666c0402f193.jpg"></figure>
 
 理想的な兵士デッキはこれらのカード群に除去を追加したもの-おそらくベストは《ショック》《陽光の突風》など火力をタッチした形だと思います。  
  ただオンスロートの赤は豊富なために隣りが赤くても共存することは可能ですが、《火花鍛冶》はともかくクリーチャーにはあまり手は出さない方がいいでしょう。  

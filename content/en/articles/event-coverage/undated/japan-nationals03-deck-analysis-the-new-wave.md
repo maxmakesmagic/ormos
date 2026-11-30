@@ -1639,7 +1639,7 @@ render_recovery:
 
 これは主にウェイクを想定したもので、《一瞬の平和/Moment's Peace》という欠点はあるものの、大敵である《神の怒り/Wrath of God》に対する強力なカウンターとなり得ます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>一閃！</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></figure><br><i>一閃！</i></td>&#10;</tr>&#10;</tbody></table>
 
 ただステロイドの基本構成にはあまり含まれないカードであるために、様々なカードを 3 枚に減らすなどデッキ構築には苦心したようです。
 
@@ -1677,7 +1677,7 @@ render_recovery:
 
 確かにクリーチャー除去が《神の怒り》頼みなウェイクにとって《影魔道士の浸透者》は致命的な存在であり、適当に《強迫》でバックアップするだけで容易に勝てるはずです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shadowmage Infiltrator" src="https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>確かに強いがそれもメタ次第</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Shadowmage Infiltrator" src="https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg"></figure><br><i>確かに強いがそれもメタ次第</i></td>&#10;</tr>&#10;</tbody></table>
 
 ですが言い換えればステロイドには無防備そのもので、《集中》無し、 2 枚の《セファリッドの円形競技場/Cephalid Coliseum》と不利な要素づくめ。
 
@@ -1709,7 +1709,7 @@ Finals'02 を制した黒コントロール。
 
 ですがこのデッキの場合、それに加えて《萎縮した卑劣漢/Withered Wretch》、さらには《墓生まれの詩神/Graveborn Muse》《ラクァタスのチャンピオン/Laquatus's Champion》とかなりのオフェンシブサイドボーディングが可能になっています。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Laquatus's Champion" src="https://i.ormos.uk/0b/a8/0ba82fe35d405b8043556fb8af39a11f9684f4c08ae8ece025d87548037260f8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ブロック構築から久しぶり</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Laquatus's Champion" src="https://i.ormos.uk/0b/a8/0ba82fe35d405b8043556fb8af39a11f9684f4c08ae8ece025d87548037260f8.jpg"></figure><br><i>ブロック構築から久しぶり</i></td>&#10;</tr>&#10;</tbody></table>
 
 これは除去を抜きにくくする奇襲効果もありますが、もう一つ付け加えるなら黒いスペルにそこまで頼らずにデュエルを進めることができるようになる-つまりビートダウン相手、《たい肥》を相手にした場合にも効果的です。
 
@@ -1751,7 +1751,7 @@ Finals'02 を制した黒コントロール。
 
 特に、緑系デッキの宿命である《神の怒り》に脆い点が《ゾンビの横行》によって補強されているところがポイントでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zombie Infestation" src="https://i.ormos.uk/d1/2f/d12fe5bb03fdeaaed19b5424a0fa1e5d45f45a7cf8cebb6e426205cd9143bc0c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>全体除去にも負けぬプレッシャー</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Zombie Infestation" src="https://i.ormos.uk/d1/2f/d12fe5bb03fdeaaed19b5424a0fa1e5d45f45a7cf8cebb6e426205cd9143bc0c.jpg"></figure><br><i>全体除去にも負けぬプレッシャー</i></td>&#10;</tr>&#10;</tbody></table>
 
 もちろんこのマッドネスは黒を足した部分だけが優れているわけではなく、例えばメインの《幻影のケンタウロス/Phantom Centaur》。
 
@@ -1821,7 +1821,7 @@ Finals'02 を制した黒コントロール。
 
 ちなみに《疑い深い濃霧獣》は《枝折りロリアン/Branchsnap Lorian》でも良いような気もしますが、《めった切り/Slice and Dice》を警戒したというのと、ビートダウンに対してはブロッカーなので《渋面の溶岩使い/Grim Lavamancer》などのパワー 1 クリーチャーを考慮したそうで（他にも思い入れがあるとのことです）。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Leery Fogbeast" src="https://i.ormos.uk/bf/b6/bfb6cc7558b5ba23ab5cc232cc757c7d01a5cec2d49494ceee4470be443d2d68.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ふぉぐー。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Leery Fogbeast" src="https://i.ormos.uk/bf/b6/bfb6cc7558b5ba23ab5cc232cc757c7d01a5cec2d49494ceee4470be443d2d68.jpg"></figure><br><i>ふぉぐー。</i></td>&#10;</tr>&#10;</tbody></table>
 
 さてここで《疑い深い濃霧獣》以外の珍しいカードたちの紹介を。
 
@@ -1875,7 +1875,7 @@ Finals'02 を制した黒コントロール。
 
 そもそも土地破壊をテーマにしているのに 21 枚の土地は少なすぎるのは自明であり、また土地破壊、クリーチャー、火力、とコンセプトが多い中の《焦熱の火猫》が浮いているのが問題- というのもあまりクリーチャーが引けない展開が予想されるからで、そういう意味ではあまり使われていない《ゴブリンの監督官/Goblin Taskmaster》を優先的に採用してるのはうなずけるところです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fledgling Dragon" src="https://i.ormos.uk/45/fb/45fb0632181e997f0f751808688cc2d541c0caaf9f33f8f8cf6e70e99994773e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>こいつが決め技だ！</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Fledgling Dragon" src="https://i.ormos.uk/45/fb/45fb0632181e997f0f751808688cc2d541c0caaf9f33f8f8cf6e70e99994773e.jpg"></figure><br><i>こいつが決め技だ！</i></td>&#10;</tr>&#10;</tbody></table>
 
 土地破壊で動きを止めて、単体でフィニッシャーになり得る存在と考えると、《焦熱の火猫》の代わりはおそらく《巣立つドラゴン/Fledgling Dragon》が良いはず。
 
@@ -1909,7 +1909,7 @@ Finals'02 を制した黒コントロール。
 
 つまり《強迫》はその問題をダイレクトに解決してくれるわけですし、サイドボードの《催眠の悪鬼/Mesmeric Fiend》は《霊体の地滑り》と組み合わされると悪夢そのものです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mesmeric Fiend" src="https://i.ormos.uk/32/8f/328f379193f1dda8bf0462c2382f7e221785e2d6c4e158c356478fdefe1b63da.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>手癖が悪くてすみません</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Mesmeric Fiend" src="https://i.ormos.uk/32/8f/328f379193f1dda8bf0462c2382f7e221785e2d6c4e158c356478fdefe1b63da.jpg"></figure><br><i>手癖が悪くてすみません</i></td>&#10;</tr>&#10;</tbody></table>
 
 特にコントロールデッキは《霊体の地滑り》を軽視する方向にあるので（実際 2 枚目以降が無駄なので）、思ったより達成されやすいコンボだったりします。
 

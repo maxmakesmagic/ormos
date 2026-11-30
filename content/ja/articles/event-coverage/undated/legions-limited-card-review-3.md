@@ -427,7 +427,7 @@ render_recovery:
  森田：　「えっ、 5 色デッキ？」  
  黒田：　はは(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crypt Sliver" src="https://i.ormos.uk/79/f3/79f39dde8180cd2c1ef7f49798ceecf55cfc638a1743044b1c8c19cd1e43cff8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crypt Sliver" src="https://i.ormos.uk/79/f3/79f39dde8180cd2c1ef7f49798ceecf55cfc638a1743044b1c8c19cd1e43cff8.jpg"></figure>
 
 《墓所スリヴァー/Crypt Sliver》
 
@@ -443,7 +443,7 @@ render_recovery:
 森田：　これはやばい。おちょくってるとしか思えない(笑)。まだ、《血の執行司祭/Blood Celebrant》の方が強いんちゃうかな？  
  黒田：　東野さんと中野が PTQ で引いてて、同時に「したたるはやばい、したたるはやばい」って念仏みたいに言ってた。やっぱり黒使いは見るとこがいっしょ(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Embalmed Brawler" src="https://i.ormos.uk/07/d6/07d6f4e5ac8d9d1e2db0c7acb3c94db2644c502e34430060e0d494ac6afae6f6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Embalmed Brawler" src="https://i.ormos.uk/07/d6/07d6f4e5ac8d9d1e2db0c7acb3c94db2644c502e34430060e0d494ac6afae6f6.jpg"></figure>
 
 《腐れざる喧嘩屋/Embalmed Brawler》
 
@@ -462,7 +462,7 @@ render_recovery:
  森田：　うん。 4 / 3 関係ない。  
  黒田：　すまん(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Turncoat" src="https://i.ormos.uk/65/13/651339a92aa00b5bc56efbef02344d80d35d6a091b60915243dd24fefbfff56f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Turncoat" src="https://i.ormos.uk/65/13/651339a92aa00b5bc56efbef02344d80d35d6a091b60915243dd24fefbfff56f.jpg"></figure>
 
 《ゴブリンの裏切り者/Goblin Turncoat》
 
@@ -487,7 +487,7 @@ render_recovery:
  森田：　すかーく。  
  黒田：　普通やな(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skinthinner" src="https://i.ormos.uk/dc/e8/dce8ab38005f204aa50da608b8dac5bbc9c6bd958543c96128b30d84001f4bd7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skinthinner" src="https://i.ormos.uk/dc/e8/dce8ab38005f204aa50da608b8dac5bbc9c6bd958543c96128b30d84001f4bd7.jpg"></figure>
 
 《煙吐く発動者/Smokespew Invoker》
 
@@ -505,7 +505,7 @@ render_recovery:
  森田：　そうすね、守りにはむいてない。  
  黒田：　後手のときは嬉しくないんよなー。よく裏向きで相打ちになる。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Vile Deacon" src="https://i.ormos.uk/dd/8d/dd8daa80b42cea1a69e4aade5260eae04f485dea151a02de3841244dafd60721.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Vile Deacon" src="https://i.ormos.uk/dd/8d/dd8daa80b42cea1a69e4aade5260eae04f485dea151a02de3841244dafd60721.jpg"></figure>
 
 《不快な助祭/Vile Deacon》
 
@@ -522,7 +522,7 @@ render_recovery:
 
 ### ―――――　アンコモン　――――
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Aphetto exterminator" src="http://www.wizards.com/global/images/magicjp/general/Aphetto_exterminator.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Aphetto exterminator" src="http://www.wizards.com/global/images/magicjp/general/Aphetto_exterminator.jpg"></figure>
 
 《アフェットの駆除屋/Aphetto Exterminator》
 
@@ -546,7 +546,7 @@ render_recovery:
  黒田：　使わない(笑)いくらなんでも、こいつ自身がアホすぎる。  
  森田：　《血の執行司祭/Blood Celebrant》よりアホですね(笑)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Deathmark Prelate" src="https://i.ormos.uk/64/85/6485b7335e7080020a5c30c53504669e91492992ac9ab9727f3d8acb15c323b4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Deathmark Prelate" src="https://i.ormos.uk/64/85/6485b7335e7080020a5c30c53504669e91492992ac9ab9727f3d8acb15c323b4.jpg"></figure>
 
 《死を刻む僧院長/Deathmark Prelate》
 
@@ -565,7 +565,7 @@ render_recovery:
  黒田：　そのデュエルで、《萎縮の呪詛/Withering Hex》も貼られた。いろいろと初体験(笑)  
  森田：　すごい(笑)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Noxious Ghoul" src="https://i.ormos.uk/9b/c4/9bc4f6e4c793691ed6ee71413bb9370c4564c27452d73643873a5c0923700ce4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Noxious Ghoul" src="https://i.ormos.uk/9b/c4/9bc4f6e4c793691ed6ee71413bb9370c4564c27452d73643873a5c0923700ce4.jpg"></figure>
 
 《有毒グール/Noxious Ghoul》
 
@@ -602,7 +602,7 @@ render_recovery:
 
 ### ―――――　レア　――――
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bane of the Living" src="https://i.ormos.uk/48/b6/48b63c085f53b773437210184ef336188a4e6278d62310ef150725019bcddba1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Bane of the Living" src="https://i.ormos.uk/48/b6/48b63c085f53b773437210184ef336188a4e6278d62310ef150725019bcddba1.jpg"></figure>
 
 《生命を破滅させるもの/Bane of the Living》
 
@@ -628,7 +628,7 @@ render_recovery:
  森田：　え、《ゾンビの横行／Zombie Infestation》用？  
  黒田：　環境違うやろ(笑)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></figure>
 
 《墓生まれの詩神/Graveborn Muse》
 
@@ -643,7 +643,7 @@ render_recovery:
  森田：　デカイすね。死んでもすごい。  
  黒田：　 7 マナ 5 / 5 飛行だけでも充分やのにね。さりげなく《残酷な蘇生/Cruel Revival》で死ぬのは面白いな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Hollow Specter" src="https://i.ormos.uk/8e/ff/8eff8e447852f21af2b1d901cc2ff7f390750a6a60d638ca6ec39abed721f8d6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Hollow Specter" src="https://i.ormos.uk/8e/ff/8eff8e447852f21af2b1d901cc2ff7f390750a6a60d638ca6ec39abed721f8d6.jpg"></figure>
 
 《虚ろの死霊/Hollow Specter》
 
@@ -663,7 +663,7 @@ render_recovery:
  黒田：　サイクリングついてて良かった。ほとんど毎回サイクルしてそうやけどね(笑)  
  森田：　さっきのレジェンドにくらべたら、出たときの期待もデカイし、使ってみたいですね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Toxin Sliver" src="https://i.ormos.uk/58/a0/58a09263f27f01d60d413e1874b5a93bc7d0c3d132e812cabfb567c99ce4f197.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Toxin Sliver" src="https://i.ormos.uk/58/a0/58a09263f27f01d60d413e1874b5a93bc7d0c3d132e812cabfb567c99ce4f197.jpg"></figure>
 
 《毒素スリヴァー/Toxin Sliver》
 

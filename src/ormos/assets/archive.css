@@ -119,6 +119,28 @@ caption { font-weight: 600; text-align: start; }
 :where(th, td)[align="right"] { text-align: right; }
 :where(th, td)[align="left"] { text-align: left; }
 th { background: #f0e9dc; }
+
+.article-body .card-frame {
+  width: max-content;
+  max-width: 100%;
+}
+.card-frame > :is(img, a) {
+  display: block;
+  max-width: 100%;
+  padding: 13px;
+  border-radius: 13px;
+  background: #000;
+  box-shadow: -4px 5px 4px rgb(0 0 0 / 42%);
+}
+.card-frame > a > img { display: block; }
+.card-frame > figcaption {
+  contain: inline-size;
+  margin-block-start: .55em;
+  font-size: .85em;
+  line-height: 1.45;
+  text-align: center;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;

@@ -1889,7 +1889,7 @@ If you have enormous, game-winning creatures in your collection, use them in you
 
 **Emperor Love**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dawn's Reflection" src="https://i.ormos.uk/94/07/9407edc869151b0fdd0c8099ddd923665ce175d862bb038a6a96c37f5c3b1f84.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dawn's Reflection" src="https://i.ormos.uk/94/07/9407edc869151b0fdd0c8099ddd923665ce175d862bb038a6a96c37f5c3b1f84.jpg"></a></figure>
 
 When I first started watching Emperor games, I was amazed how often I saw a single Forest from an emperor enchanted with two Wild Growths, a Fertile Ground, and a Dawn's Reflection. Since land-destruction is absent, Enchant Land cards are good mana-acceleration. Even better, they are mana acceleration that a flanker can cast on her emperor's land. Two favorite tricks are Early Harvest and Deserted Temple, which are common in emperor decks and sometimes used by flankers to fuel their emperor's New Frontiers, Weird Harvests, etc. Most flanker decks I've seen spend their early turns helping their emperor get the mana necessary to do crazy things. Emperor games are often, though not always, determined by which emperor casts New Frontiers first.
 
@@ -1949,7 +1949,7 @@ Over on the other side of the table, TDRTAZ draws four extra cards thanks to all
 
 Then it's WlLD RED's turn. He draws four extra cards, plays a Forest, taps his super-Forest, then plays a foil Mirari. After that... Well, I can't really follow what happens next, actually. I'll let the game log tell the story and have you fill in the details yourself:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="New Frontiers" src="https://i.ormos.uk/a4/6c/a46c0ce0274b06b5453b3c821980ab113313946b3bd67b429cac262c21c0f230.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="New Frontiers" src="https://i.ormos.uk/a4/6c/a46c0ce0274b06b5453b3c821980ab113313946b3bd67b429cac262c21c0f230.jpg"></a></figure>
 
 8:06 WlLD RED plays New Frontiers. (X is 5).  
  8:06 WlLD RED plays triggered ability from Mirari.  
@@ -2019,7 +2019,7 @@ Then it's WlLD RED's turn. He draws four extra cards, plays a Forest, taps his s
  8:23 WlLD RED plays triggered ability from Mirari.  
  8:23 WlLD RED puts a copy of Burning Wish on the stack.  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Allied Strategies" src="https://i.ormos.uk/9a/92/9a92babf9d3afa2adc0e68bde55908446ab1a92a087696a954ce9ecc12a2d26c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Allied Strategies" src="https://i.ormos.uk/9a/92/9a92babf9d3afa2adc0e68bde55908446ab1a92a087696a954ce9ecc12a2d26c.jpg"></a></figure>
 
 8:25 WlLD RED plays Allied Strategies: targeting XxBlack DragonxX.  
  8:25 WlLD RED plays triggered ability from Mirari.  
@@ -2063,7 +2063,7 @@ With about a day left in the second week, my first article went up and I receive
 
 It's now the third week of the League, which means each of the participants gets to add a booster pack of Darksteel to their overall card pool. It's possible, given the right fifteen cards, that I could have a monored deck. That just sounds cool, although right now the splashes of white and blue are tasty. I'm hoping for solid red cards, solid equipment, and an excuse to either drop blue or white wouldn't be terrible either. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Darksteel Colossus" src="https://i.ormos.uk/1f/ee/1fee9066fa4471923665e8c989c07e2042b96b59dea0e411dec56ef7e75029b7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Darksteel Colossus" src="https://i.ormos.uk/1f/ee/1fee9066fa4471923665e8c989c07e2042b96b59dea0e411dec56ef7e75029b7.jpg"></a></figure>
 
 Instead, my karma from the first two weeks reverses. Here's what I open:
 

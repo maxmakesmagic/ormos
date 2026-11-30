@@ -401,7 +401,7 @@ Ben Stark is a young player on the move. He won the Last Chance Qualifier in Hou
 
 ### Game 1
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fiery Temper" src="https://i.ormos.uk/dc/b4/dcb41a2de60b08bbca5b28d17b7bb034595c4ce2f07b224f3a8602fdb8fb9a75.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fiery Temper" src="https://i.ormos.uk/dc/b4/dcb41a2de60b08bbca5b28d17b7bb034595c4ce2f07b224f3a8602fdb8fb9a75.jpg"></a></figure>
 
 There are no mulligans and both players lay lands for three turns. Everything seemed pretty peaceful until Ben end of turn when Mark set the tone for the game and aimed a Flame Burst at Ben's dome. The next turn it was Fiery Temper which was followed by a main phase Volcanic Hammer. By the time he started his fifth turn Ben was at 12. To make matters worse he had three Underground Rivers in play and couldn't effectively counter any of Mark's burn. A Violent Eruption, a Fiery Temper and a couple of Barbarian Rings later they were ready for Game 2.
 
@@ -437,7 +437,7 @@ Ben was still glowing: "So...what are you going to do? Play or draw?
 
 "That's what I thought. I wasn't sure. If I had won Game 1 I would have followed whatever you did Game 2 for this game. But I had to guess last game."
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Read the Runes" src="https://i.ormos.uk/97/78/97785c75e2f96407ea3ee05836a42d701f0e5ee6b94e0408ddab237b18a07069.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Read the Runes" src="https://i.ormos.uk/97/78/97785c75e2f96407ea3ee05836a42d701f0e5ee6b94e0408ddab237b18a07069.jpg"></a></figure>
 
 Ben played a turn two Compulsion and Mark answered with a Grim Lavamancer. The red mage started going to work on Ben's life totals--swinging with the Lavamancer and Volcanic Hammer were his tools. Cunning Wish found Ghastly demise and Ben put an end to the Grim Lavamancer shenanigans toot sweet.
 

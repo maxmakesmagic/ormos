@@ -245,7 +245,7 @@ Kenji Tsumura 1, Eivind Nitter 0
 
 ### Game 2
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ninja of the Deep Hours" src="https://i.ormos.uk/0b/73/0b737077856284a9a39ef0b577fa8bf5b46822ad181c16dc82cb8075e70c903a.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ninja of the Deep Hours" src="https://i.ormos.uk/0b/73/0b737077856284a9a39ef0b577fa8bf5b46822ad181c16dc82cb8075e70c903a.jpg"></a></figure>
 
 Due to Kenji's shaky English, the players shuffled in silence, and both kept their hands for Game 2. Nitter led with Kami of Ancient Law and then snuck Ninja of the Deep Hours into play on his attack. He played a third land and passed.
 
@@ -255,7 +255,7 @@ Kenji tried Kodama of the North Tree next, but it ran into Mana Leak. Nitter att
 
 Kenji's Hierarch attacked and went unblocked. A second one was Mana Leaked but unfortunately for Nitter, Kenji could pay because one of his two untapped lands was Selesnya Sanctuary. Both Hierarchs attacked on the next turn. Isamaru jumped in front of one of them and Shock finished it off. Meloku continued the trading of blows.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Loxodon Hierarch" src="https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Loxodon Hierarch" src="https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg"></a></figure>
 
 Congregation at Dawn then resolved, again for two Hierarchs and a Selesnya Guildmage. Nitter Charred the on-board Hierarch and fell to 8. He sighed, "This is so hopeless."
 

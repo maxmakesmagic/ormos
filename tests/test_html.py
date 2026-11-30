@@ -3,8 +3,24 @@
 from pathlib import Path
 from textwrap import dedent
 
-from ormos.content import ArticleSource, Document
+from ormos.content import ArticleSource, Document, render_body
 from ormos.html import PUBLIC_ARCHIVE_ORIGIN, render_page
+
+
+def test_card_frame_keeps_the_original_link_and_caption() -> None:
+    """Keep the card frame class through HTML sanitization."""
+    html = render_body(
+        '<figure class="card-frame" onclick="discard()">'
+        '<a href="https://cards.example/lotus">'
+        '<img src="https://i.ormos.uk/lotus.jpg" alt="Black Lotus"></a>'
+        "<figcaption><em>Black Lotus</em></figcaption></figure>"
+    )
+
+    assert '<figure class="card-frame">' in html
+    assert '<a href="https://cards.example/lotus"><img ' in html
+    assert 'alt="Black Lotus"></a>' in html
+    assert "<figcaption><em>Black Lotus</em></figcaption>" in html
+    assert "onclick" not in html
 
 
 def test_page_template_renders_shared_metadata() -> None:

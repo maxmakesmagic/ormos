@@ -361,7 +361,7 @@ render_recovery:
  森田:青白とかの、兵士がいっぱい入ってるデッキだと特に強そう。  
  黒田: この環境には無かった《濃霧/Fog》系のカード。ありきたりやけど、《無頓着の波/Wave of Indifference》なんかに対応できるのは魅力やね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Aven Liberator" src="https://i.ormos.uk/c7/14/c71444af31ca9f3b6f5095e5336570f67a664c3fe971f34c7c2fd48c95b82e60.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Aven Liberator" src="https://i.ormos.uk/c7/14/c71444af31ca9f3b6f5095e5336570f67a664c3fe971f34c7c2fd48c95b82e60.jpg"></figure>
 
 《エイヴンの解放者/Aven Liberator》  
  黒田:最初見たときは、これを裏向きで出すことなんてあんの？って思ってたけど…  
@@ -381,7 +381,7 @@ render_recovery:
  黒田:新種のサイクリングやね。白いカードにはけっこうダブルマナがあるから、これで 2 枚目の平地を持ってこれるときが嬉しいな。  
  森田:普通に出しても、バカみたいに固いから一応役に立ちますね。特に相手が緑のときは活躍してくれる。でも、やっぱりちょっと重いかなあ？我慢できずにサイクリングしてることの方が多いですね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zealous Inquisitor" src="https://i.ormos.uk/b3/00/b300f0b5a288effc937a66ade39f8692e7384505b5f069bcff7f11ff567be90b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Zealous Inquisitor" src="https://i.ormos.uk/b3/00/b300f0b5a288effc937a66ade39f8692e7384505b5f069bcff7f11ff567be90b.jpg"></figure>
 
 《盲信の審問官/Zealous Inquisitor》  
  黒田:こいつはかなりの強さ。相手にダメージを移し替えるのはまずいやろー。  
@@ -416,7 +416,7 @@ render_recovery:
  森田:普通に、 5 マナ 3 / 3 飛行で十分すね。わけのわからん能力ついててもあんまり関係ない(笑)  
  黒田:確かに(笑)でも《刃の翼ロリックス/Rorix Bladewing》を出そうとしてるところに、こいつを出されたら腹立つやろうなあ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Daru Warchief" src="https://i.ormos.uk/60/cc/60cc5f57f85448d647f9812bf6a1d13d406ebc335d83a36de9e3ebb80d324133.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Daru Warchief" src="https://i.ormos.uk/60/cc/60cc5f57f85448d647f9812bf6a1d13d406ebc335d83a36de9e3ebb80d324133.jpg"></figure>
 
 《ダールの戦長/Daru Warchief》  
  黒田:これはいかんなあ。  
@@ -451,7 +451,7 @@ render_recovery:
 
 ### ―――――　レア　―――――
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dawn Elemental" src="https://i.ormos.uk/08/1b/081bbac9e272ec4461f3f09f793d7a06a25c69d4507a2947148cfe8035581fc7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dawn Elemental" src="https://i.ormos.uk/08/1b/081bbac9e272ec4461f3f09f793d7a06a25c69d4507a2947148cfe8035581fc7.jpg"></figure>
 
 《曙光の精霊/Dawn Elemental》  
   

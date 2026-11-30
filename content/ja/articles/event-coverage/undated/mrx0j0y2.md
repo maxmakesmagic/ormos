@@ -480,7 +480,7 @@ render_recovery:
 
 ### カード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></figure>
 
 《刃の翼ロリックス/Rorix Bladewing》  
  　《刃の翼ロリックス/Rorix Bladewing》は、信じられないくらい強い。赤マナが3個必要だが、そんなことは関係ない。たとえ-2/-1されようと、このカードを最初に取るべきだ。私は今のところ緑が好きだから、このカードは「最初に取るべきカードリスト」第3位だが (《戦慄をなす者ヴィザラ/Visara the Dreadful》が1位で、《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》が2位)、これらの中からどれを選ぼうと、特に問題はないと思う。
@@ -490,7 +490,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 《火花鍛冶/Sparksmith》  
  　レギオン登場以前、このカードは「いかれた」カードだったが、今は明らかにもっと強いだろう。クリーチャーの質と量は以前より増えているにもかかわらず、クリーチャー除去は減っており、ゴブリンの数も増えているのだから。以下に並べた爆弾のどれよりも優れている。このカードを使えば、8ターン早くゲームに勝つことができるからだ。
@@ -500,7 +500,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Butcher Orgg" src="https://i.ormos.uk/a8/27/a827f5ed963e0d808271c58a0766d5c4a8dc4230d08fc103ec9f403220a8d2ee.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Butcher Orgg" src="https://i.ormos.uk/a8/27/a827f5ed963e0d808271c58a0766d5c4a8dc4230d08fc103ec9f403220a8d2ee.jpg"></figure>
 
 《解体するオーグ/Butcher Orgg》  
  　《解体するオーグ/Butcher Orgg》は、ある一つの点でほんの少しだけ強くなった。すなわち、挑発クリーチャーが登場したおかげで、《憤怒の冠/Crown of Fury》が非常に有用になったのだ。しかしながら、対戦相手がより大量のクリーチャーを展開するようになったため、このクリーチャーが最初の攻撃を生き延びる可能性は、ますます少なくなってしまった。だが、それがどうした。いずれにせよ、1回攻撃できれば、ほぼ確実に勝つことができる。
@@ -513,7 +513,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></figure>
 
 《ショック/Shock》  
  　重い爆弾の対極に位置する《ショック/Shock》の価値は、それがもたらす最終結果ではなく、費用対効果比率にある。《ショック/Shock》は、自身の3倍以上のコストを持つクリーチャーを破壊することができる。したがって《ショック/Shock》を撃つ同じターンに、別の呪文をプレイすることができるわけだ。極めて速いカードである。さらに対戦相手のクリーチャーにエンチャントがついているなら、カード・アドバンテージももたらしてくれるだろう。
@@ -523,7 +523,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Words of War" src="https://i.ormos.uk/be/ad/bead116cccb2a6b526eeb0a04473352b0a00d6bf6b4373ef4245287dec2bd501.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Words of War" src="https://i.ormos.uk/be/ad/bead116cccb2a6b526eeb0a04473352b0a00d6bf6b4373ef4245287dec2bd501.jpg"></figure>
 
 《戦争の言葉/Words of War》  
  　知らない人がたくさんいるトリックがある。このカードの能力は置換能力なので、最初に指定した対象が何らかの方法でプロテクトされてしまったら、もう一度能力を起動して、別の対象を指定すれば良い。これにより、他のクリーチャーを破壊するか、少なくとも対戦相手に2点のダメージを与えることができる。これを知っていれば、このカードの使い勝手は少し良くなるはずだ。
@@ -536,7 +536,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></figure>
 
 《スカークの猛士/Skirk Commando》  
  　《焦熱の火猫/Blistering Firecat》や《ゴブリンの機械技師/Goblin Machinist》よりも上にきているのはなぜか。理由は2つある。1つは、赤変異をブロックすべき理由が、レギオン登場により少なくなったこと。もう1つは、このカードがクリーチャー除去であること。もっとも、もし私が、カード取りきりのドラフトでこれらのカードに遭遇したら、《焦熱の火猫/Blistering Firecat》を取って現金を手にするだろう。悪く思わないでほしい。しかしながら、ほんのわずかの差で、《スカークの猛士/Skirk Commando》の方が上だと思うのだ。
@@ -549,7 +549,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Festering Goblin" src="https://i.ormos.uk/5a/8d/5a8dd7f607dd62b158bce9ff554c89eb89c09c4822320d383299bda7b7d3d31f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Festering Goblin" src="https://i.ormos.uk/5a/8d/5a8dd7f607dd62b158bce9ff554c89eb89c09c4822320d383299bda7b7d3d31f.jpg"></figure>
 
 《ただれたゴブリン/Festering Goblin》  
  　私は《ただれたゴブリン/Festering Goblin》が好きだ。こいつはコストが低いため、もっと高いカードと刺し違えることが可能だ。場合によっては、複数のカードと刺し違えることさえできる。このクリーチャーがいる限り、対戦相手は《火花鍛冶/Sparksmith》をプレイすることができない上、君自身の《火花鍛冶/Sparksmith》を強化する。こいつは第1ターンにプレイできる上、変異と刺し違えることができる。《ナントゥーコの鞘虫/Nantuko Husk》に食わせるのに、これ以上のクリーチャーはいない。《残酷な蘇生/Cruel Revival》で手に戻すのも最高だ。これでたったの1マナなのだから、お買い得であると言えよう。
@@ -562,7 +562,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Threaten" src="https://i.ormos.uk/38/2e/382eb7b95a9bc805da36d6260af4e0ade83a6ae3700e2f03bf5a3adc291f3b6a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Threaten" src="https://i.ormos.uk/38/2e/382eb7b95a9bc805da36d6260af4e0ade83a6ae3700e2f03bf5a3adc291f3b6a.jpg"></figure>
 
 《脅しつけ/Threaten》  
  　レギオン登場以前、私は一度も《脅しつけ/Threaten》に負けたことがなかったが、現在このカードはここまで上がってきた。なぜか? 一言で言おう。挑発だ。対戦相手の《クローサのむさぼり獣/Krosan Vorine》をかっぱらい、攻撃し、相手の変異を挑発すれば、両方死ぬ。すばらしいとは思わないかい? このフォーマットでは、クリーチャーを生け贄に捧げる方法がほとんどないため、単なる「少しばかりの追加ダメージを与える」カードになってしまう可能性が高いから注意すること。
@@ -573,7 +573,7 @@ render_recovery:
 《投げ落とすコンドル/Airdrop Condor》  
  　《投げ落とすコンドル/Airdrop Condor》は2つの理由から、もっと上にあるべきだ。ゴブリンが増え、クリーチャー除去は減った。とはいえ、2/2クリーチャーが5マナもするのは、到底理想的とは言い難い。したがってこのカードは、このリストの下半分のトップになる。下半分とはつまり、あまり有用だとは思えないカードのリストだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Commando Raid" src="https://i.ormos.uk/4b/8c/4b8ce33d006c5251499ea7c1b5da2eba560f492b5f12fcc9fe7fa43a4ecc0cbd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Commando Raid" src="https://i.ormos.uk/4b/8c/4b8ce33d006c5251499ea7c1b5da2eba560f492b5f12fcc9fe7fa43a4ecc0cbd.jpg"></figure>
 
 《猛士の襲撃/Commando Raid》  
  　私がこのカードを好きになったことは今まで一度もないが、このカードがないよりあった方が、より多くのデッキを組むことができるのは確かだ。この環境においては、変異をブロックすべき理由はほとんどないため、従来より《猛士の襲撃/Commando Raid》の価値は高まったと言える。だからといって、《ゴブリンのそり乗り/Goblin Sledder》と同じくらい有用だというつもりはない。ブロックされないクリーチャーがあり、そのクリーチャーが破壊されず、さらに3マナ残っていなければ、このカードは機能しないのだから。
@@ -586,7 +586,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Taskmaster" src="https://i.ormos.uk/d1/b1/d1b1ef3430401845c0bb8f8298e425a3736e4293a59192257b4cae3077570e1b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Taskmaster" src="https://i.ormos.uk/d1/b1/d1b1ef3430401845c0bb8f8298e425a3736e4293a59192257b4cae3077570e1b.jpg"></figure>
 
 《ゴブリンの監督官/Goblin Taskmaster》  
  　ゲームも最終盤になれば、《ゴブリンの監督官/Goblin Taskmaster》と引き替えに、このクリーチャーより遥かに大きいクリーチャーを破壊することができるかもしれないが、そうでなければ、このカードはオフカラー変異とほとんど変わらない。したがって通常このクリーチャーは、オフカラー変異と同様に扱えば良いが、一つだけ例外がある。もし君が、《火花鍛冶/Sparksmith》は持っているけど他にゴブリンを持っていないなら、このクリーチャーを使おう。
@@ -602,7 +602,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Piledriver" src="https://i.ormos.uk/e0/28/e028bf4e23e62eaa1870bfecbadf33920c2f11fa9e833447546feb679b2ee65b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Piledriver" src="https://i.ormos.uk/e0/28/e028bf4e23e62eaa1870bfecbadf33920c2f11fa9e833447546feb679b2ee65b.jpg"></figure>
 
 《ゴブリンの群衆追い/Goblin Piledriver》  
  　もし君のデッキに部族カードが大量に入っているなら、《ゴブリンの群衆追い/Goblin Piledriver》の価値は多少高まるだろう。だが、たとえそうであってもこのクリーチャーは、せいぜい変異と刺し違えるのが関の山だ。もし構築戦のデッキか、トレード用のバインダーに入れたいなら、このカードを取ってもいいけど、ドラフトで勝ちたいと思うのなら、このカードを取ってはいけない。
@@ -615,7 +615,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lay Waste" src="https://i.ormos.uk/f4/eb/f4eb8f09c6a34a44916829d5865e5b17bc6e8091f88b3174ebb18bdce35eb1cc.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lay Waste" src="https://i.ormos.uk/f4/eb/f4eb8f09c6a34a44916829d5865e5b17bc6e8091f88b3174ebb18bdce35eb1cc.jpg"></figure>
 
 《不毛化/Lay Waste》  
  　対戦相手が土地事故を起こした時には有用だが、それでもこのカードをサイクリングするよりプレイした方が良い状況は、ほとんどないだろう。とはいえこのサイクリング能力は、有用なカードが欲しい時とか、《稲妻の裂け目/Lightning Rift》の能力を使いたい時などには、それなりに機能する。もし君のデッキが十分速いなら、この呪文をプレイすることにより、対戦相手のスピードを遅らせる方法が、有効かもしれない。
@@ -631,7 +631,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Slaver" src="http://www.wizards.com/global/images/magicjp/general/Cabal_Slaver.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cabal Slaver" src="http://www.wizards.com/global/images/magicjp/general/Cabal_Slaver.jpg"></figure>
 
 《陰謀団の奴隷商人/Cabal Slaver》  
  　黒赤デッキなら十分有用なので、もしこの色で確定したなら、もっと上にあげても良い。そうでなければ、対戦相手のゴブリンに脅威的な能力をつける、3マナの2/1クリーチャーになど用はない。
@@ -644,7 +644,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Fire Marshal" src="https://i.ormos.uk/32/03/3203567aa7112e4219176108c3a4cc4072406bd54026428b81985f4c6714b217.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Fire Marshal" src="https://i.ormos.uk/32/03/3203567aa7112e4219176108c3a4cc4072406bd54026428b81985f4c6714b217.jpg"></figure>
 
 《スカークの炎の司令官/Skirk Fire Marshal》  
  　このフォーマットにおいては、2/2クリーチャーのマナ・コストは3であるべきであり、5であるべきではない。確かに有用なゴブリンは増えたが、それほど増えたわけではないし、せっかくテーブルに並べたそいつらをいっぺんに全部殺してしまうのは、得策とは思えない。

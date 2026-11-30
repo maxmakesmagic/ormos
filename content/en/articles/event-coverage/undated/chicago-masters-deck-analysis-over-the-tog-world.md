@@ -1466,7 +1466,7 @@ render_recovery:
  ・小宮山秀貴 - 黒赤緑リアニメイトビートダウン  
  ・志村一郎 - 白緑ビートダウン
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《憤怒/Anger》との組み合わせはリアニメイトを変えた</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></figure><br><i>《憤怒/Anger》との組み合わせはリアニメイトを変えた</i></td>&#10;</tr>&#10;</tbody></table>
 
 特に桧垣貴生が Finals'02 で準優勝を成し遂げた黒赤緑リアニメイトビートダウンは彼ら 3 人だけでした。
 
@@ -1499,7 +1499,7 @@ render_recovery:
 
 こうしてゲートウェイからサイカトグが増員された結果、今年もまたサイカトグが一大勢力となりました。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>にやにや</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></figure><br><i>にやにや</i></td>&#10;</tr>&#10;</tbody></table>
 
 **Decktype Breakdown**
 
@@ -1567,7 +1567,7 @@ render_recovery:
  これは《サイカトグ》の枚数にも言えることで、ビートダウン全般を相手にする場合はブロッカーとしての役割も必要なために 4 枚欲しいところ-しかしフィニッシャーだけの目的ならば 3 枚で十分です。  
  この辺りの構成はメタゲームに依存するところではあります。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Compulsion" src="https://i.ormos.uk/66/89/6689ad1935c34674a29b579bb211bd188389aceeea2fbfc2c9a6183c044390bf.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>特別にアドバンテージを稼ぐわけでもないのだが</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Compulsion" src="https://i.ormos.uk/66/89/6689ad1935c34674a29b579bb211bd188389aceeea2fbfc2c9a6183c044390bf.jpg"></figure><br><i>特別にアドバンテージを稼ぐわけでもないのだが</i></td>&#10;</tr>&#10;</tbody></table>
 
 スペルの中で目立つのが全員《綿密な分析/Deep Analysis》を用意してあることと、通常重いことで避けられている 4 枚目の《堂々巡り/Circular Logic》が入れられていること。  
  これは明らかなサイカトグフィールドということでカウンターしづらいアドバンテージ材が重視されているという意味であり、またアドバンテージに極端な差がつかない限りはカウンターの量で勝負が決まってしまうミラーマッチを主眼においての選択なのです。  
@@ -1608,7 +1608,7 @@ render_recovery:
  変わったところでは《シートンの斥候/Seton's Scout》が入っていたり、《ナントゥーコの追跡者/Nantuko Tracer》が入っていたりしていました。  
  ほとんど軽量クリーチャーに大量の火力という構造で、青緑なども意識してのことか《激発/Violent Eruption》まで使われているやる気っぷりです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elephant Guide" src="https://i.ormos.uk/c4/40/c440c1c20a806f73ad79ce2a3f83a1585a495e9b2788b10afa3ec4b3400d6c26.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>3/3 ヘイストという意味でもある</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Elephant Guide" src="https://i.ormos.uk/c4/40/c440c1c20a806f73ad79ce2a3f83a1585a495e9b2788b10afa3ec4b3400d6c26.jpg"></figure><br><i>3/3 ヘイストという意味でもある</i></td>&#10;</tr>&#10;</tbody></table>
 
 前環境とは違う部分にサイカトグが《燻し/Smother》を得たということがあります。  
  ステロイドにとっては非常に厄介な話ですが、除去が満足にあるということは《排撃/Repulse》のようにキャントリップも無い《霊気の噴出/AEther Burst》が使われにくい環境であるということでもあるわけです。  
@@ -1635,7 +1635,7 @@ Finals'02 辺りで大人気だった白緑に赤を足したようなデッキ�
 これを最大限に生かすための《争乱の崖地/Contested Cliffs》。  
  さらに《生ける願い/Living Wish》が 4 枚入っているという非常に重い構成のため、これまたマナクリーチャーも全開投入です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Beast Attack" src="https://i.ormos.uk/7f/aa/7faaff02868e2e374bbf8a8d01ceb36386399be915423f3d8ccbb1f33d0579eb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>そういえばビーストでしたね</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Beast Attack" src="https://i.ormos.uk/7f/aa/7faaff02868e2e374bbf8a8d01ceb36386399be915423f3d8ccbb1f33d0579eb.jpg"></figure><br><i>そういえばビーストでしたね</i></td>&#10;</tr>&#10;</tbody></table>
 
 さてこの重戦車、見た目はクリーチャーデッキに強くてコントロールに弱そうですね。  
  Wise の出した結果もまさにその通りで、マッチアップが Brian Davis 、 Marco Blume 、 Neil Reeves 。  
@@ -1660,7 +1660,7 @@ Wise はステロイドをメタってこのデッキで出たのでしょうか
  確かに《ミラーリの目覚め》は重い上に複数はあまり必要の無いカード。  
  ましてや高速化を増すビートダウンにセットする暇が無く、サイカトグ相手にはモーションが大きすぎるとリスクはそれなりにあるため分からなくもありませんが、それにしても思い切ったことをしたものです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mirari's Wake" src="https://i.ormos.uk/06/2d/062d4a4ddfd0f7a926fe21f4fed27efaacbad292d3fb90bf3164412e1be0f8db.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>キーカードを減らす英断</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Mirari's Wake" src="https://i.ormos.uk/06/2d/062d4a4ddfd0f7a926fe21f4fed27efaacbad292d3fb90bf3164412e1be0f8db.jpg"></figure><br><i>キーカードを減らす英断</i></td>&#10;</tr>&#10;</tbody></table>
 
 代わりに用意されたのが《対抗呪文/Counterspell》と《新たな信仰/Renewed Faith》。  
  サイカトグ相手に確定カウンターが少ないのが泣き所だったので、マナベースの不安定さを無視しても《対抗呪文》を使う意味があるのは事実ですし、またステロイドが出てくることが分かっている以上ライフ回復手段は欠かせません。  
@@ -1696,7 +1696,7 @@ Ho のトレードマークとして有名な《熊人間/Werebear》。
 
 果たしてこれが Ho のキャラクターなのか、まさしく《色あせた城塞/Tarnished Citadel》が《真鍮の都/City of Brass》に置き換わったくらいにも思えるプロツアー大阪を優勝したデッキを彷彿とさせるデッキを持ち出してきたのでした。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>サイカトグだけの特権ではない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></figure><br><i>サイカトグだけの特権ではない</i></td>&#10;</tr>&#10;</tbody></table>
 
 追加されたカードの代わりに《尊大なワーム/Arrogant Wurm》が減らされているためマッドネスの爆発力は抑えられたわけですが、逆に言えばマッドネスエンジンが無い時の悲惨な展開-デッキのむらが少なくなったとも解釈できます。  
  つまり《燻し》のような器用な除去がサイカトグに加わった今、共鳴者に依存しやすい青緑は苦戦を強いられやすいわけですが Ho のタイプの青緑がその一つの解答になるかもしれません。
@@ -1721,7 +1721,7 @@ Ho のトレードマークとして有名な《熊人間/Werebear》。
 しかし何よりこのリス対立の優れていることは、補助色に黒を用意したと言うこと。  
  《燻し》という除去が重宝することはともかく、手札破壊で攻めることができるということがサイカトグにはとても効くのです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>カウンターよりある意味厄介</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></figure><br><i>カウンターよりある意味厄介</i></td>&#10;</tr>&#10;</tbody></table>
 
 多くのリス対立が《堂々巡り》を使っていました。  
  確かに《野生の雑種犬/Wild Mongrel》《マーフォークの物あさり/Merfolk Looter》という共鳴者を持ってすれば 1 マナでプレイすることが可能でありとても使い勝手の良いものですが、これは青緑マッドネスと同様に特定のパーツに依存することになってしまいます。

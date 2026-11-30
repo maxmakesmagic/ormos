@@ -87,7 +87,7 @@ render_recovery:
 
 ### 1　アフェットの駆除屋
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Aphetto Exterminator" src="https://i.ormos.uk/83/24/8324ef7b744b94b330eb1fe4bcc5bc8527e1e8875bbadd4abb3b8d66219d17b2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Aphetto Exterminator" src="https://i.ormos.uk/83/24/8324ef7b744b94b330eb1fe4bcc5bc8527e1e8875bbadd4abb3b8d66219d17b2.jpg"></figure>
 
 　除去能力着きのクリーチャーはそれだけで優秀なものです。
 
@@ -99,7 +99,7 @@ render_recovery:
 
 ### 2　梢を這うもの
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Canopy Crawler" src="https://i.ormos.uk/7a/48/7a48b97ae0227fc7722e89577685936d132bcf64714d682b39e6dcdfb0abe3e8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Canopy Crawler" src="https://i.ormos.uk/7a/48/7a48b97ae0227fc7722e89577685936d132bcf64714d682b39e6dcdfb0abe3e8.jpg"></figure>
 
 　レギオンが導入されたことにより以前と大きく変化したのは、除去呪文が減少したことがまず上げられるでしょう。以前からも除去呪文の取り合いは発生していましたが、今回からはもっと熾烈を極めます。3枚も取れていれば上出来なのではないでしょうか？
 
@@ -109,7 +109,7 @@ render_recovery:
 
 ### 3　宝石の手の焼却者
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gempalm Incinerator" src="https://i.ormos.uk/7a/a2/7aa27392120d319045e421bc69bded2f4dfc58fc388e0509acf2ce0fe94acaa0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gempalm Incinerator" src="https://i.ormos.uk/7a/a2/7aa27392120d319045e421bc69bded2f4dfc58fc388e0509acf2ce0fe94acaa0.jpg"></figure>
 
 　なんとも奇妙なクリーチャーの出現です。
 
@@ -119,7 +119,7 @@ render_recovery:
 
 ### 4　意思を曲げる者
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Willbender" src="https://i.ormos.uk/56/bf/56bfbf110afe0e73a95ff48d8d5dc92f29d29d62c9f1d24bce6c08cc1ee58725.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Willbender" src="https://i.ormos.uk/56/bf/56bfbf110afe0e73a95ff48d8d5dc92f29d29d62c9f1d24bce6c08cc1ee58725.jpg"></figure>
 
 　レギオンから新たに採用された変異が表になったときに発動する効果を持ったクリーチャーの1つ。なにより特殊なのはその効果でしょう。表返ったときに発動する効果は《干渉/Meddle》と酷似していますが、大きな違いは能力すらも跳ね返すことができるということです。
 
@@ -127,7 +127,7 @@ render_recovery:
 
 ### 5　護法スリヴァー
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Ward Sliver" src="https://i.ormos.uk/55/ad/55ad6dff2fc22a02f0714989d0a131a933ce130a24d160e011b4c4ad7f8add24.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Ward Sliver" src="https://i.ormos.uk/55/ad/55ad6dff2fc22a02f0714989d0a131a933ce130a24d160e011b4c4ad7f8add24.jpg"></figure>
 
 　ついに復活したスリヴァー軍団もここまでくれば使い勝手もかなり良くなってきています。全てのスリヴァーにプロテクションを与えるというのはスリヴァー達の中でもかなりのやりすぎではないかと思います。そのため比較的マナコストが重めに設定されていてサイズも押さえられているのです。
 
@@ -135,7 +135,7 @@ render_recovery:
 
 ### 6　ゴブリンの働き者
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Dynamo" src="https://i.ormos.uk/20/46/2046ee01785d0c8d45b66be38356e2bc6ae5f3e8170cdc320bfad9dd1df84ced.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Dynamo" src="https://i.ormos.uk/20/46/2046ee01785d0c8d45b66be38356e2bc6ae5f3e8170cdc320bfad9dd1df84ced.jpg"></figure>
 
 　マナコストも重くそれほど活躍するようには見えませんが、それでも![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)火力というものは凄まじい破壊力を秘めているのです。いつのころからか![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif)火力はコモンから姿を消しました。数値を自由に設定できて序盤から終盤いつでも使え、時間が経てば経つほど威力も上がっていきフィニッシュブローにもなります。それがどれほど強力で脅威だったのかが解ります。
 
@@ -143,7 +143,7 @@ render_recovery:
 
 ### 7　有毒グール
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Noxious Ghoul" src="https://i.ormos.uk/9b/c4/9bc4f6e4c793691ed6ee71413bb9370c4564c27452d73643873a5c0923700ce4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Noxious Ghoul" src="https://i.ormos.uk/9b/c4/9bc4f6e4c793691ed6ee71413bb9370c4564c27452d73643873a5c0923700ce4.jpg"></figure>
 
 　システムクリーチャー殺しとして大いに活躍を期待することができます。
 
@@ -153,7 +153,7 @@ render_recovery:
 
 ### 8　エイヴンの戦鷹
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Aven Warhawk" src="https://i.ormos.uk/cc/12/cc12b440e4d9f7741ca14a2f5546ff3d72f910d18b5d92007111c2452f929033.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Aven Warhawk" src="https://i.ormos.uk/cc/12/cc12b440e4d9f7741ca14a2f5546ff3d72f910d18b5d92007111c2452f929033.jpg"></figure>
 
 　なんてことはないただの飛行です。
 

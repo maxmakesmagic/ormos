@@ -365,7 +365,7 @@ render_recovery:
 
 [Last week](/en/articles/buildingonabudget/2003/04-14-building-on-a-budget-blue-green-threshold) I said that in order to make a less expensive deck, powerful cards can be substituted for two things: speed and synergistic combinations of less powerful cards. There is one more way to make a good deck that is not so pricey--one of my favorite ways: Go Rogue.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Call of the Herd" src="https://i.ormos.uk/f6/d0/f6d0e7f3bd2dde245daa5930ce7b41061d8ece55498f7a59c63c51562895ff8f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Call of the Herd" src="https://i.ormos.uk/f6/d0/f6d0e7f3bd2dde245daa5930ce7b41061d8ece55498f7a59c63c51562895ff8f.jpg"></a></figure>
 
   
 Card prices are a factor of how many copies of a card are used in a deck and how popular that deck is. This is why looking at card prices is important for predicting the metagame. In fact, any good storeowner should know roughly what makes up the metagame so he can appropriately price the cards. This is why, if Upheavals and Call of the Herd sell for nearly 20 tickets each, Tog and Red-Green are probably popular. It's simple supply and demand.
@@ -386,7 +386,7 @@ Here is one of many Rogue decks that can be built on a low ticket count but stil
 
 ### How The Deck Works
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Solitary Confinement" src="https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Solitary Confinement" src="https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg"></a></figure>
 
 Simply put, you want to keep Solitary Confinement around for an indefinite amount of time while still being able to do a little bit of other stuff, eventually winning the game with Millstone. Your goal is to have Compulsion and Solitary Confinement with a Ghastly Remains. You need three black mana, one blue mana, and one other available. This is pretty much the absolute minimum to get lockdown. You could run it earlier, but it would be on a wing and a prayer.
 
@@ -396,7 +396,7 @@ The strength of this deck is that it plays well against any aggressive creature-
 
 ### Playing The Deck
 
-*   <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ghastly Remains" src="https://i.ormos.uk/cc/6a/cc6a37ce5ceed6568ddef9b8e2f323c4b30ba87e01ede526fb9ba41457a93602.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+*   <figure class="card-frame"><a><img alt="Ghastly Remains" src="https://i.ormos.uk/cc/6a/cc6a37ce5ceed6568ddef9b8e2f323c4b30ba87e01ede526fb9ba41457a93602.jpg"></a></figure>
 
     If you can, discard an unimportant card to Solitary Confinement and wait until your opponent's end step before using Compulsion to put Ghastly Remains in your graveyard. This helps protect you against sorcery-speed graveyard removal effects (like Morningtide) and will let you Smother a newly-cast Withered Wretch before it eats your game plan.  
   
@@ -413,7 +413,7 @@ The strength of this deck is that it plays well against any aggressive creature-
 
 After sideboarding is when things get tricky. If your opponent is playing beatdown and forgot to put enchantment removal in her sideboard, well, that's Good Game. However, most players will have some sort of enchantment removal, whether it is Ray of Revelation, Naturalize, Disenchant, or Nantuko Vigilante. At this point, the key to the match rests on a race to your counterspells. You not only have to get your lock out, but you also have to stockpile countermagic before your opponent kills your Confinement. Thus, some of your sideboard should be based around protecting it.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Liquify" src="https://i.ormos.uk/8d/00/8d00fc238943d0c6975c0e812285bbd67fa81465b4ca3ff13a59c5a1ec70616d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Liquify" src="https://i.ormos.uk/8d/00/8d00fc238943d0c6975c0e812285bbd67fa81465b4ca3ff13a59c5a1ec70616d.jpg"></a></figure>
 
   
   

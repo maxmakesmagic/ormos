@@ -1055,7 +1055,7 @@ render_recovery:
 ---
 ### ■ビートダウンの隆盛
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Anurid Brushhopper" src="https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Anurid Brushhopper" src="https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg"></a></figure>
 
 とにもかくも《藪跳ねアヌーリッド/Anurid Brushhopper》が飛び交う光景がよく見られたものだった。
 
@@ -1093,7 +1093,7 @@ OBC での白緑はそれほど目立たなかったものの、やはり《極�
 
 緑系ビートダウンといえば OBC 最強だった青緑もあるが、 クリーチャーメタの昨今では共鳴者が潰されやすいのが厳しいところではある。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Living Wish" src="https://i.ormos.uk/c8/5d/c85d92de3f50e5d775e89ebb03ba1d63b87b6d2c5219406bf9a8ad9f79d4a5fb.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Living Wish" src="https://i.ormos.uk/c8/5d/c85d92de3f50e5d775e89ebb03ba1d63b87b6d2c5219406bf9a8ad9f79d4a5fb.jpg"></a></figure>
 
 それに白緑は《賛美されし天使/Exalted Angel》《貪欲なるベイロス/Ravenous Baloth》（最近流行の《争乱の崖地/Contested Cliffs》との組み合わせは最悪だ）とビートダウン対決に有利なクリーチャーを用意できるというのも大きなポイントだろう。
 
@@ -1111,7 +1111,7 @@ OBC での白緑はそれほど目立たなかったものの、やはり《極�
 
 確かに緑系ビートダウンが擁するクリーチャー群に比べるとゴブリンたちはあまりにか細い。 しかしそのゴブリンを強烈なサポートするのは《無謀なる突進/Reckless Charge》《焦熱の火猫/Blistering Firecat》の突進力と、《渋面の溶岩使い/Grim Lavamancer》《火花鍛冶/Sparksmith》というシステムクリーチャー。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Sharpshooter" src="https://i.ormos.uk/d9/d5/d9d5f2e9d34cf37a652a43615ea45b006d0d52be604a9ceb6bbae6cf2ebd7c80.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Sharpshooter" src="https://i.ormos.uk/d9/d5/d9d5f2e9d34cf37a652a43615ea45b006d0d52be604a9ceb6bbae6cf2ebd7c80.jpg"></a></figure>
 
 今の赤単は乱暴な突進力だけでなく、クリーチャーを虐殺する砲台をも駆使して登りつめてきたのだ。
 
@@ -1133,7 +1133,7 @@ OBC での白緑はそれほど目立たなかったものの、やはり《極�
 
 だがそんな中でもこのサイカトグにはクリーチャーの多い現在のスタンダードに対応した工夫がある。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Future Sight" src="https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Future Sight" src="https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg"></a></figure>
 
 まずドローサポートには《綿密な分析/Deep Analysis》ではなく《集中/Concentrate》。  
  確かにフラッシュバックまで含めればカウンターされづらい《綿密な分析/Deep Analysis》の方が上だが（もちろんサイドボードにはきちんと準備されている）、ビートダウン相手にはとてもフラッシュバックするライフもマナも無い。
@@ -1152,7 +1152,7 @@ OBC での白緑はそれほど目立たなかったものの、やはり《極�
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Astral Slide" src="https://i.ormos.uk/6e/68/6e68eec7787e054b412d9658a74c5a3509c860882854bb1302592c42a4d6e636.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Astral Slide" src="https://i.ormos.uk/6e/68/6e68eec7787e054b412d9658a74c5a3509c860882854bb1302592c42a4d6e636.jpg"></a></figure>
 
 オンスロートのメカニズムがもたらしたサイクリング。  
  他にエンチャントが使われていない今（とはいえこのデッキの存在がサイドボードのエンチャント対策を必須にしているのだが）、一度場に出てしまえば際限無くアドバンテージを稼ぎ出す《稲妻の裂け目/Lightning Rift》と《霊体の地滑り/Astral Slide》はまさに脅威的な存在だ。
@@ -1172,7 +1172,7 @@ OBC での白緑はそれほど目立たなかったものの、やはり《極�
 
 正直この手のアーキタイプが結果を残せるとは意外だったといわざるを得ない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Doomed Necromancer" src="https://i.ormos.uk/1b/46/1b46147941ebab7d7b9a1dff0ff6f28ebfa9e9b0ed3b48cfee09ba219ddfa11b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Doomed Necromancer" src="https://i.ormos.uk/1b/46/1b46147941ebab7d7b9a1dff0ff6f28ebfa9e9b0ed3b48cfee09ba219ddfa11b.jpg"></a></figure>
 
 だがフェッチランドによって確実に調達できるようになった《憤怒/Anger》と《宿命のネクロマンサー/Doomed Necromancer》のシナジーは実に驚異的で、また《生き埋め/Buried Alive》＆《起源/Genesis》 or 《定員過剰の墓地/Oversold Cemetery》により NWO を彷彿とさせる融通性まで持つ。
 
@@ -1184,7 +1184,7 @@ OBC での白緑はそれほど目立たなかったものの、やはり《極�
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Master Apothecary" src="https://i.ormos.uk/f2/22/f2220b864565c1607bfa230c1b2ddf768572e61e8533094a0b629b5415007efe.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Master Apothecary" src="https://i.ormos.uk/f2/22/f2220b864565c1607bfa230c1b2ddf768572e61e8533094a0b629b5415007efe.jpg"></a></figure>
 
 一見ファンデッキ・・・・なのだが。
 

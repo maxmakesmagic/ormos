@@ -1323,7 +1323,7 @@ Enjoy!
 
 In my column two weeks ago, I presented ten different sets of developer comments from our Multiverse card database. Armed only with the knowledge that each of the ten became a Darksteel card, I gave you the task of deciphering which card each set of comments referred to. Do you have your answers in front of you? Because here are mine:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ageless Entity" src="https://i.ormos.uk/8b/c3/8bc3ee410b9a0c16a7a3753bb0b0ca6101b7acb1720241e6a0ec886c71d04295.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ageless Entity" src="https://i.ormos.uk/8b/c3/8bc3ee410b9a0c16a7a3753bb0b0ca6101b7acb1720241e6a0ec886c71d04295.jpg"></a></figure>
 
 **Card #1**  
 “Timmy's eyes just bugged…”
@@ -1483,7 +1483,7 @@ PeRsOn,
 
 I didn't make it into a sorcery, someone else did. Sorry.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Temporal Fissure" src="https://i.ormos.uk/f0/74/f074f89d935139b0d9d7b7b8065a0ee26ada0ced560f00dba20fac2b2464a4b2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Temporal Fissure" src="https://i.ormos.uk/f0/74/f074f89d935139b0d9d7b7b8065a0ee26ada0ced560f00dba20fac2b2464a4b2.jpg"></a></figure>
 
 Actually, the reason Temporal Fissure was made into a sorcery is the same reason it ended up costing five mana: it was too disruptive as a cheap instant. Bouncing three or four of your opponent's lands at the end of his or her turn can seal the game for you in a hurry, and you don't need Mind's Desire to pull that off if the Fissure only cost two or three mana. Similarly, if it were an instant, you could easily uncommon your opponent's whole team in the middle of combat if he did as much as played a Giant Growth, making the instant version a little too “swingy” for our tastes in limited.
 
@@ -1527,7 +1527,7 @@ One more letter…
 
 An interesting letter. Mark Rosewater has addressed this topic at various different times, so I'll try to be concise.
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mycosynth Lattice" src="https://i.ormos.uk/a7/77/a777be3d9ac02cfb2dac26d02d4f08dec2f6e9825456b8569e1e7b5efbfe5aaf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Power is relative.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Mycosynth Lattice" src="https://i.ormos.uk/a7/77/a777be3d9ac02cfb2dac26d02d4f08dec2f6e9825456b8569e1e7b5efbfe5aaf.jpg"></a></figure><br><i>Power is relative.</i></td>&#10;</tr>&#10;</tbody></table>
 
 Looking at GlimmerMage's specific example… Would Mycosynth Lattice be a better card a five mana or even four? Certainly. Would it ever be as good as Arcbound Ravager or Skullclamp? No. Would it be a good card at four mana if every other marginal card in *Darksteel* was also ratcheted up a similar amount? No.
 

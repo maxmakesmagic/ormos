@@ -297,7 +297,7 @@ So what's the lesson we learn here?
 
 **Don't hold back.**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Glory" src="https://i.ormos.uk/79/25/79258423a63f9d34ecabd9026388154f1863c7c99b19176bed1e0d678ded6c1f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Glory" src="https://i.ormos.uk/79/25/79258423a63f9d34ecabd9026388154f1863c7c99b19176bed1e0d678ded6c1f.jpg"></a></figure>
 
 Stop tiptoeing around. Win like a beast. Put the 6/6 killer on the table, and steer her to victory. Cards like Akroma can technically be used in any kind of deck (including some combo and some control decks), but she works best at the end of a long line of increasingly severe monsters that opponents waste their good spells on. By the time Akroma comes, their backs should be broken.
 
@@ -353,7 +353,7 @@ Yes, it's possible to win with a 4/4 angel token that benefits from a couple of 
 
 **Style matters.**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phage the Untouchable" src="https://i.ormos.uk/9d/19/9d1917d4526f578866ddc3dee1ea7f96f2fc733519afda54e59876a43ec8097f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phage the Untouchable" src="https://i.ormos.uk/9d/19/9d1917d4526f578866ddc3dee1ea7f96f2fc733519afda54e59876a43ec8097f.jpg"></a></figure>
 
 Akroma has style. A radically enhanced angel token does not, generally speaking, have style. (That's not to say token creatures can't have style. But faceless angels don't speak to most **Magic** players the way, say, squirrel tokens might. Or bird tokens. Or snakes!)
 

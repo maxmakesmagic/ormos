@@ -873,7 +873,7 @@ One of the most successful decks I ever built was this:
 
 You have to mulligan aggressively for this deck to function, for at its heart it's a combo-style deck that relies on getting a first- or second-turn Limited Resources into play... but once I got it down, people found it almost impossible to work around it. If I went first, with the right start, some poor folks never got to lay *a* land.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Limited Resources" src="https://i.ormos.uk/49/d5/49d518aba00c9395da06d0a8251aa9ee31ff9a73020920667d4fab7349e1e811.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Limited Resources" src="https://i.ormos.uk/49/d5/49d518aba00c9395da06d0a8251aa9ee31ff9a73020920667d4fab7349e1e811.jpg"></a></figure>
 
 Thanks to my land-fetchers and Quirion Elves and so forth, I was able to function quite nicely with next to no resources. But my opponents? They had nothing. They had, foolishly, just thought that putting a land down a turn was their birthright. And oh, how they paid for that.
 
@@ -962,7 +962,7 @@ Now, *everyone* espouses cards like Propaganda and Blazing Archon, but in my exp
 3.  Everyone attacks you for a turn, knowing that this is their last, best hope for peace.
 4.  You lose.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Peacekeeper" src="https://i.ormos.uk/be/da/beda36b093cbcac6fd8369a94a09ff70485798b03de607890e889e8c364c522d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Peacekeeper" src="https://i.ormos.uk/be/da/beda36b093cbcac6fd8369a94a09ff70485798b03de607890e889e8c364c522d.jpg"></a></figure>
 
 Besides, encouraging people to attack other people isn't affecting their metagame. It's just mutating it. I'm talking taking their attack step away, like you'd yank a stick of delicious chocolate away from a kid.
 
@@ -986,7 +986,7 @@ All fun ways to shake up a metagame where people have begun emulating walls. 'Co
 
 ### It's Okay to Stockpile Cards in Hand
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mind Shatter" src="https://i.ormos.uk/7e/6b/7e6b75daf9dc4ddb3fb6bd433e850846b02f58164cd181d5a4be834945af187d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mind Shatter" src="https://i.ormos.uk/7e/6b/7e6b75daf9dc4ddb3fb6bd433e850846b02f58164cd181d5a4be834945af187d.jpg"></a></figure>
 
 This one's slightly more difficult to exploit, mainly because, well, if they have a bunch of cards in hand they're very likely to have *answers* in hand. Which makes it a little harder to punish them.
 
@@ -1004,7 +1004,7 @@ There are other multiplayer assumptions floating about —"I can win with large 
 
 I should add one caveat, though: exploiting multiplayer metagames isn't always *fun*. It serves a valuable purpose: it keeps everyone on their toes, shaking up otherwise-static groups. Without the occasional spanner in the works, your games will become as predictable as an episode of *House*. (Does the guy *ever* diagnose a disease properly in the first five minutes?) 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Torture" src="https://i.ormos.uk/3d/a1/3da15f96e98929865d401430c91d5f8390f5d2650cf2f8baf0a7a9ff712292fe.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Torture" src="https://i.ormos.uk/3d/a1/3da15f96e98929865d401430c91d5f8390f5d2650cf2f8baf0a7a9ff712292fe.jpg"></a></figure>
 
 The wins themselves, sometimes, can be *excruciating*. You're taking advantage of something your opponents can literally do nothing about, because they didn't bring the tools. The wins will involve you sitting around, shrugging, while everyone asks each other whether anyone can do anything about it. And if you've done it properly, they can't.
 

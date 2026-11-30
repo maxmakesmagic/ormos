@@ -172,7 +172,7 @@ Personally, I hate mulliganing. Part of it is that the idea of starting the game
 
 2) The Importance of Mulliganing
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kjeldoran Outpost" src="https://i.ormos.uk/14/4c/144c0b85d8d13cc0c350f0d7e2244c067f21567354ec4e81fbb38da81015da06.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kjeldoran Outpost" src="https://i.ormos.uk/14/4c/144c0b85d8d13cc0c350f0d7e2244c067f21567354ec4e81fbb38da81015da06.jpg"></a></figure>
 
 I think another reason I don’t like mulliganing is because I understand how important a decision it is to the outcome of the match, and I get overly nervous. I remember the old days when the rules forced you to keep hands with a single Kjeldoran Outpost. You’d lose horribly, but you’d be able to blame your loss on external factors. Nowadays you have to carefully weigh a hand that contains five land and two creatures, knowing that the wrong decision can sink the game right there. That’s a lot of pressure before anyone has even played a card!
 
@@ -192,7 +192,7 @@ That’s enough poorly explained science for one day.
 
 ### The Mulligan Mox
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Serum Powder" src="https://i.ormos.uk/b6/4f/b64fcd19a7d88e996bc604b0857bf7d8748004b34f9a2d083a4d0fd3c72ce196.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Serum Powder" src="https://i.ormos.uk/b6/4f/b64fcd19a7d88e996bc604b0857bf7d8748004b34f9a2d083a4d0fd3c72ce196.jpg"></a></figure>
 
 The *Darksteel* card that makes the most sense for me to talk about this week is Serum Powder, formerly known in these parts as “Mulligan Mox.” Adrian Sullivan went over some good uses for the card [on Wednesday](/en/articles/feature/2004/02-25-serum-powder), so I’ll just stick to the history lesson.
 
@@ -221,7 +221,7 @@ RB 10/7: desired functionality is that this intermingles with your other (Paris)
 
 I want to point out the concern that Paul had over the use of the word “mulligan.” Any game term that has never before appeared on a card raises a red flag in R&D because we run the risk that some segment of the players aren’t familiar with the word at all. And who knows how they’d react to it.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mirari" src="https://i.ormos.uk/cf/79/cf79e7e4417cc57d85d25c7116199d4309c158f47982cfaec5d854b4990db190.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mirari" src="https://i.ormos.uk/cf/79/cf79e7e4417cc57d85d25c7116199d4309c158f47982cfaec5d854b4990db190.jpg"></a></figure>
 
 The best example of a controversy surrounding the use of a new word on a card would be the appearance of the word “stack” for the first time ever on the Odyssey set’s Mirari. Many developers felt that the card was cool enough to cross that line, but some people in R&D resisted, saying that it isn’t worth putting the word “stack” on a card no matter what, as it will only confuse people.
 

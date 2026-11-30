@@ -640,7 +640,7 @@ The *Odyssey* booster was opened and as I stared at its contents, it was abundan
 
 ### The Most Misplayed Card I’ve Ever Seen is…
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Haunted Cadaver" src="https://i.ormos.uk/da/af/daaf8928943a2a4892a2bea056564f439b633e0140a84d10ad06a039d62b7343.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Certainly not a Mindstab Thrull.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Haunted Cadaver" src="https://i.ormos.uk/da/af/daaf8928943a2a4892a2bea056564f439b633e0140a84d10ad06a039d62b7343.jpg"></a></figure><br><i>Certainly not a Mindstab Thrull.</i></td>&#10;</tr>&#10;</tbody></table>
 
 Haunted Cadaver, and when I say that, I mean it seriously. See if this situation feels familiar: your opponent, drawing first, hasn’t done anything before their turn three, while you’ve played a two-drop and a morph. On their third turn, they cast a morph, which after you’ve cast another creature, attacks and flips over, revealing it to be the Cadaver before its sacrifice for the greater good. Your opponent has just gotten 3-for-1 card advantage. They can’t lose, right? 
 
@@ -648,7 +648,7 @@ Not so fast.
 
 Look at that table now. Sure, your opponent has a hand full of cards, but they have nothing facing your three creatures, and you get to attack and play whatever you draw before they have a chance to cast anything else, assuming they haven’t found themselves a two-casting cost creature since the end of their turn 2.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cursed Scroll" src="https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cursed Scroll" src="https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg"></a></figure>
 
 People, winning in **Magic** doesn’t come down to anything as clear and simple as card advantage. It used to, right up until the *Tempest* Prerelease, at which point Cursed Scroll introduced us to an entirely new concept that disregarded card advantage and put the onus on tempo. Now, we’ve reached a bit of an accord between the two.
 
@@ -664,7 +664,7 @@ Mana optimization, by the way, is the theory that suggests that the higher the p
 
 One advantage **Magic** Online has provided their users is the opportunity to use those cards one might not get to use otherwise. Each year, as a result of this, I seem to find one or two cards, usually rare, that other people haven’t figured out are pretty strong. I’ve made one such discovery in *Onslaught* (and no, I am not claiming myself to be the first to stumble upon the following piece of information, only that I figured it out without reading it elsewhere).
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Death Match" src="https://i.ormos.uk/f4/92/f4924aa7eed413479b472c50d6c217046c58d45aa7f71a0a277b4a8df467ef98.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Death Match" src="https://i.ormos.uk/f4/92/f4924aa7eed413479b472c50d6c217046c58d45aa7f71a0a277b4a8df467ef98.jpg"></a></figure>
 
 My card, this time around, has got to be the often-passed, seldom-played Death Match. About a month ago, I was drafting green-black in a draft with Eugene Harvey among six others, drafting a good green-black deck, when I opened Death Match in the third pack. Looking at the Match, particularly its wording ‘when a creature comes into play…’, I realized that it could make for some good gaming when combined with green-black staples like Symbiotic Elf and Nantuko Husk, passing it with the hopes it might come back. It did.
 
@@ -680,7 +680,7 @@ It’s not great if your deck isn’t built to take advantage of it. If you’re
 
 Here’s a little exercise for those of you who are drafting on **Magic** Online: go to your account and figure out through the sorter which ten cards you own the most copies of. Simple enough right? Well, the answers found within will pretty much sum you up as a drafter of the set.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cephalid Looter" src="https://i.ormos.uk/c9/9d/c99d921a561ce26f77ab3ecabba6f41845679de6f475227a3e4d20882d195dd1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cephalid Looter" src="https://i.ormos.uk/c9/9d/c99d921a561ce26f77ab3ecabba6f41845679de6f475227a3e4d20882d195dd1.jpg"></a></figure>
 
 I started doing this back in *Odyssey*, when my most picked cards were Cephalid Looter and Rites of Spring. The former reflected the fact that I preferred blue (and maybe that too many of these were being passed) and as such was almost forced to take the 2/1, while the latter reflected the fact that I had a greater appreciation for the card than most, and maybe a greater fear of it too, or more specifically, its ability to make my draft neighbors think that they could splash once it was on board.
 
@@ -688,7 +688,7 @@ The following lists aren’t an accurate portrayal of the drafter so much as a v
 
 ### Gary Wise
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skirk Commando" src="https://i.ormos.uk/6e/2a/6e2a78952e26b49b5a1b5f32a3aa5ecf0b6264b9c1aa0c5c9069330a31460b6f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skirk Commando" src="https://i.ormos.uk/6e/2a/6e2a78952e26b49b5a1b5f32a3aa5ecf0b6264b9c1aa0c5c9069330a31460b6f.jpg"></a></figure>
 
 1 Forgotten Cave  
  2 Secluded Steppe  
@@ -705,7 +705,7 @@ So what do we see about me as an *Onslaught* drafter from this selection? Well, 
 
 ### Kai Budde
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Airborne Aid" src="https://i.ormos.uk/5a/c7/5ac7655ef5bd5f0bf35515a2dd95f096083129b737ce0d538b087b9b54d48d0a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Airborne Aid" src="https://i.ormos.uk/5a/c7/5ac7655ef5bd5f0bf35515a2dd95f096083129b737ce0d538b087b9b54d48d0a.jpg"></a></figure>
 
 1 Forgotten Cave  
  2 Tranquil Thicket  
@@ -722,7 +722,7 @@ Taking advantage of the bias most drafters seem to have against blue, Kai’s li
 
 ### Patrick Mello
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aphetto Dredging" src="https://i.ormos.uk/28/70/28704af6a02f393125f5819e4ce36d61851f01ba50dbb7d8becc1a9745b61881.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aphetto Dredging" src="https://i.ormos.uk/28/70/28704af6a02f393125f5819e4ce36d61851f01ba50dbb7d8becc1a9745b61881.jpg"></a></figure>
 
 1 Forgotten Cave  
  2 Aphetto Dredging  
@@ -739,7 +739,7 @@ Interesting that Dredging and Revival, two cards that mirror one another’s abi
 
 ### Gabriel Nassif
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sparksmith" src="https://i.ormos.uk/ec/bf/ecbf5e0bc8cda58e9d61ed90d6a188e6ca01790136e2bd3111024b63471629ae.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sparksmith" src="https://i.ormos.uk/ec/bf/ecbf5e0bc8cda58e9d61ed90d6a188e6ca01790136e2bd3111024b63471629ae.jpg"></a></figure>
 
 1 Tranquil Thicket  
  2 Wirewood Elf  
@@ -756,7 +756,7 @@ So let me tell you haw Nassif drafts: he starts green, unless he opens Sparksmit
 
 ### Jens Thoren
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Husk" src="https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Husk" src="https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg"></a></figure>
 
 1 Screeching Buzzard  
  2 Symbiotic Elf  
@@ -773,7 +773,7 @@ When I sat down behind Jens for the Masters, I knew it was likely he’d draft b
 
 ### Anton Jonsson
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crown of Suspicion" src="https://i.ormos.uk/2b/31/2b31bda339454d8f1f23f0fd20b5d9c77b02f0154c7ad7502e9443c1861100b4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crown of Suspicion" src="https://i.ormos.uk/2b/31/2b31bda339454d8f1f23f0fd20b5d9c77b02f0154c7ad7502e9443c1861100b4.jpg"></a></figure>
 
 1 Riptide Biologist  
  2 Lonely Sandbar  
@@ -790,7 +790,7 @@ Anton is fond of complaining about how he always sits next to Jens, but I fail t
 
 ### Tomi Walamies
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Erratic Explosion" src="https://i.ormos.uk/64/f1/64f19f84c50fe7971954e4174460c7373fcba035c6b736e0e96ab264f5c203f3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Erratic Explosion" src="https://i.ormos.uk/64/f1/64f19f84c50fe7971954e4174460c7373fcba035c6b736e0e96ab264f5c203f3.jpg"></a></figure>
 
 1 Erratic Explosion  
  2 Charging Slateback  
@@ -807,7 +807,7 @@ If I ever go to hang out in Scandinavia, I’m drafting white (more on this next
 
 ### Tsuyoshi Fujita
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Imagecrafter" src="https://i.ormos.uk/d9/59/d959b8691e6e8430cc84b72b716acb43ac0637f05f40e1032a296109c997af6d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Imagecrafter" src="https://i.ormos.uk/d9/59/d959b8691e6e8430cc84b72b716acb43ac0637f05f40e1032a296109c997af6d.jpg"></a></figure>
 
 1 Goblin Sledder  
  2 Goblin Taskmaster  
@@ -824,7 +824,7 @@ Not one card with a casting cost higher than three. Do you see that? It doesn’
 
 ### Terry Tsang
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crown of Vigor" src="https://i.ormos.uk/2a/6d/2a6d2454fdfa38198b0a232360841ecb6a46de0ce4c0887c918745bb40ceaba9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crown of Vigor" src="https://i.ormos.uk/2a/6d/2a6d2454fdfa38198b0a232360841ecb6a46de0ce4c0887c918745bb40ceaba9.jpg"></a></figure>
 
 1 Renewed Faith  
  2 Elvish Warrior  
@@ -841,7 +841,7 @@ Terry’s list is a departure from most of the others in this grouping in a numb
 
 ### Gab Tsang
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cruel Revival" src="https://i.ormos.uk/b7/d6/b7d6a439aa6aef7207871310cfe6938c267968a8bd42084c776af0c25a342551.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cruel Revival" src="https://i.ormos.uk/b7/d6/b7d6a439aa6aef7207871310cfe6938c267968a8bd42084c776af0c25a342551.jpg"></a></figure>
 
 1 Swat  
  2 Cruel Revival  
@@ -858,7 +858,7 @@ Drawing on a larger pool of cards than anyone else on this list, Gab has really 
 
 ### Peter Szigeti
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lay Waste" src="https://i.ormos.uk/86/b6/86b6c1669c1fd44b7cc67163d3aa6a64503e84024d8d5e1458a1f1f09438c8c3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lay Waste" src="https://i.ormos.uk/86/b6/86b6c1669c1fd44b7cc67163d3aa6a64503e84024d8d5e1458a1f1f09438c8c3.jpg"></a></figure>
 
 1 Forgotten Cave  
  2 Barren Moor  
@@ -875,7 +875,7 @@ As much as I like cycling lands, Peter likes them more. Lay Waste is Peter’s p
 
 ### Dave Humphreys
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Vitality Charm" src="https://i.ormos.uk/fc/2c/fc2cded04b0ee021004c48cc62f478083a1eb3e28ca518d342b67168332e87a2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vitality Charm" src="https://i.ormos.uk/fc/2c/fc2cded04b0ee021004c48cc62f478083a1eb3e28ca518d342b67168332e87a2.jpg"></a></figure>
 
 1 Vitality Charm  
  2 Wirewood Savage  
@@ -892,7 +892,7 @@ Vitality Charm has been making its way up a lot of players’ lists of late, so 
 
 ### Rob Dougherty
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wirewood Savage" src="https://i.ormos.uk/70/ac/70acdf90fdce0248b887e64a50e504253b03e18452c46a649fb2df19f10784cc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wirewood Savage" src="https://i.ormos.uk/70/ac/70acdf90fdce0248b887e64a50e504253b03e18452c46a649fb2df19f10784cc.jpg"></a></figure>
 
 1 Wirewood Savage  
  2 Wirewood Herald  

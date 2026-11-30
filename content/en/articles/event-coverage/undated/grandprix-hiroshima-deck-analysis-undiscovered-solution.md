@@ -1919,7 +1919,7 @@ Finals's での結果から見ても、グランプリニューオーリンズ�
  特に《波止場の用心棒/Waterfront Bouncer》が 4 枚メインから用意されている辺りはさすがです。  
  他にも青緑のコンセプトとはやや外れているものの汎用性に優れた《火薬樽/Powder Keg》がきちんとサイドに準備されている上に、あまり見かけない《疾風のマングース/Blurred Mongoose》はメタで予想されたサイカトグと赤単に効果的に働いたに違いありません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blurred Mongoose" src="https://i.ormos.uk/02/db/02db14c94d7579edea13aa8a058551e1ad94d182bbc5887e19959d044d0f4acb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>なかなか面白い選択</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Blurred Mongoose" src="https://i.ormos.uk/02/db/02db14c94d7579edea13aa8a058551e1ad94d182bbc5887e19959d044d0f4acb.jpg"></figure><br><i>なかなか面白い選択</i></td>&#10;</tr>&#10;</tbody></table>
 
 なかなか理想的に構築されている青緑ですが、青緑には本質的に苦手なものがあります。  
  それはシステムクリーチャーが除去できないこと。  
@@ -1954,7 +1954,7 @@ SBJ のライブ記事には載っていませんが、英語版の方では Jos
 ただどうしても問題となるのが、やはり有効色とは思えない相性の悪さが露呈する赤とのマッチアップ。  
  実際広島での勝ち組が赤単だったわけですが、中野はどうやって赤い嵐を潜り抜けてきたのでしょうか？
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>手札破壊マジゴッド</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></figure><br><i>手札破壊マジゴッド</i></td>&#10;</tr>&#10;</tbody></table>
 
 それは恐らくサイドボードに潜んだ《疫病吐き/Plague Spitter》がキーだったと思われます。  
  さすがにバーンタイプは絶望的に相性が[悪い](/en/events/2003/gphir03/9-vs)のですが、スライ系なら《疫病吐き》がゴブリンを薙ぎ払うこともできるわけです。
@@ -1981,7 +1981,7 @@ SBJ のライブ記事には載っていませんが、英語版の方では Jos
 
 いやはや《ゴブリンの従僕》のブーストっぷりも凄いものですが、それ以上に《ゴブリンの群衆追い》の爆発力には驚かされます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ほんと除去れんとゲーム終わるし</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure><br><i>ほんと除去れんとゲーム終わるし</i></td>&#10;</tr>&#10;</tbody></table>
 
 木下のラッキースライが優秀な点は、この爆発力に対応性を組み合わせた部分です。
 
@@ -2024,7 +2024,7 @@ SBJ のライブ記事には載っていませんが、英語版の方では Jos
 《燻し/Smother》が目障りですが、それさえなんとかかわせれば《怨恨/Rancor》は 1 マナパワー 2 ヘイストクリーチャーも同義語の性能です。  
  そして《リバー・ボア/River Boa》がサイカトグ、青緑マッドネスの両者にとっては止めようも無いクロックになってしまうので、攻め手が緩むことも無いということになります。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blood Oath" src="https://i.ormos.uk/e7/54/e7546073b72a0967643b69d7e5f23b501f2091f90dd9ee90231114c2843d1654.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《嘘か真か/Fact or Fiction》で即死するのは君の方だ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Blood Oath" src="https://i.ormos.uk/e7/54/e7546073b72a0967643b69d7e5f23b501f2091f90dd9ee90231114c2843d1654.jpg"></figure><br><i>《嘘か真か/Fact or Fiction》で即死するのは君の方だ</i></td>&#10;</tr>&#10;</tbody></table>
 
 そうは言っても若干重めになってしまうことは避けられませんが、だからこそ攻め手にバリエーションを持たせることができるのも事実。
 
@@ -2057,7 +2057,7 @@ PTQヴェネチア大阪予選で突如として現れたリアニメイトコ�
 《花の壁/Wall of Blossoms》に止められてしまうのが難点ではありますが、《燻し》が多い今では 3 マナ 5/5 トランプルだろうが象トークンだろうがほとんど変わりがありません。  
  サイカトグなどのコントロールに対しては単純なアドバンテージが対戦相手を追い詰める上に、赤に対しては当然ながら《ファイレクシアの抹殺者》よりはるかに有用です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>青だけの特権では無い</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></figure><br><i>青だけの特権では無い</i></td>&#10;</tr>&#10;</tbody></table>
 
 一方の《ドルイドの誓い》。  
  Brian Kibler が[グランプリニューオーリンズ](https://web.archive.org/web/20050503053726/http://www.wizards.com/default.asp?x=x=sideboard/jpstrategy/20030115a)で使った "Oath of Beasts "のように、最近では青の入らないデッキで使われるケースも増えだしてきました。  
@@ -2085,7 +2085,7 @@ PTQヴェネチア大阪予選で突如として現れたリアニメイトコ�
  ほとんどのティンカーが 2 、 3 枚に抑えている中、やはりリセットスペルが弱いはずが無いとばかりに全開投入しています。  
  その代償としてゲームを決める手段に乏しいという難点はありますが、《激動》が 4 枚入っていれば場のリセットにためらう必要も無く、またくたびれた《からみつく鉄線/Tangle Wire》もついでに戻しておけばかなり時間を稼ぐことができるというわけです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>リセットとは名ばかりの横暴スペル</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></figure><br><i>リセットとは名ばかりの横暴スペル</i></td>&#10;</tr>&#10;</tbody></table>
 
 気になる点は土地が脆くなってしまったことでしょうか。  
  マナブーストのために無色地形を多用するティンカーにとって、青マナ 2 つを捻出することは意外に難儀な作業です。  
@@ -2104,7 +2104,7 @@ PTQヴェネチア大阪予選で突如として現れたリアニメイトコ�
 理由としては何より手札破壊が減ったこと。  
  他のコンボデッキ、例えばアングリーグールなどは一度墓地に落としてしまえば後は釣る（リアニメイトする）カードさえあればコンボが成立します-しかしアルーレンはそうはいきません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Aluren" src="https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>インスタントがずるい</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Aluren" src="https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg"></figure><br><i>インスタントがずるい</i></td>&#10;</tr>&#10;</tbody></table>
 
 理論的には《魔の魅惑/Aluren》さえセットしておけば《ワタリガラスの使い魔/Raven Familiar》のドローで《洞窟のハーピー/Cavern Harpy》を引き当てることでコンボが成立しますが、現実的にはなかなかそううまくはいかないのです。  
  つまり序盤の手札破壊で手札をすかすかにされてしまった場合、そのリカバリーが至極困難になってしまいます。  
@@ -2131,7 +2131,7 @@ Rogue Deck の代表格であったエンチャントレスが最後のエクス
 東太陽が伊藤あきつぐ（プロツアー大阪出場、グランプリ広島は 12 位）と共に作り上げたというこのデッキは 3 ターンキルも可能というとんでもない代物です。  
  確かに《繁茂/Wild Growth》と《気流の言葉》でパーマネントを戻す戦略というのはスタンダードでもあるわけですが、それが《踏査/Exploration》《大あわての捜索》と組み合わされた時ここまで爆発力のあるものだったとは思いもしませんでした。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Words of Wind" src="https://i.ormos.uk/38/21/382162a1162eedd05d5d70792e48043967e045f534f37adf3754b4411b5c3ee3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>このゴミレア、只者ではない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Words of Wind" src="https://i.ormos.uk/38/21/382162a1162eedd05d5d70792e48043967e045f534f37adf3754b4411b5c3ee3.jpg"></figure><br><i>このゴミレア、只者ではない</i></td>&#10;</tr>&#10;</tbody></table>
 
 何しろ観戦してた時に、最初は土地が 2 枚だけでした-しかし次ターン《踏査》などを含めるとパーマネントが 10 枚近く急増していたのです。  
  ターボランドも鬼回るととんとん拍子に《時間のねじれ/Time Warp》までつながってすぐにゲームを終わらせてしまうこともあるわけですが、こんなタイプ 1 クラスの展開力はさすがにありません。
@@ -2191,7 +2191,7 @@ Rogue Deck の代表格であったエンチャントレスが最後のエクス
 
 ちなみに結果は聞かないでもらえると助かります。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Might of Oaks" src="https://i.ormos.uk/bc/28/bc28ba666892f8f78f11b124d3d030407b562f53ca8f43a70d9ddfa51972841a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>夢と希望、緑の《憎悪/Hatred》</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Might of Oaks" src="https://i.ormos.uk/bc/28/bc28ba666892f8f78f11b124d3d030407b562f53ca8f43a70d9ddfa51972841a.jpg"></figure><br><i>夢と希望、緑の《憎悪/Hatred》</i></td>&#10;</tr>&#10;</tbody></table>
 
 私以外の二人が 6-1-1 で二日目に残ったものの、マルカデスに二人とも食われたりワイルドファイアという伏兵に刺さったり二日目は 2-4 と散々でした。
 

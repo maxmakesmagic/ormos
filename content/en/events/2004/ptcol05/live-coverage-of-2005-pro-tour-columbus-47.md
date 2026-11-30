@@ -277,7 +277,7 @@ Jeff took another point from a fetch land and dropped to ten. He found an Island
 
 ### Game 2
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Reanimate" src="https://i.ormos.uk/1d/46/1d466f08749d1bac5d9724175efec213e8ecb90916bb3897d0f41df0fff2aa48.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Reanimate" src="https://i.ormos.uk/1d/46/1d466f08749d1bac5d9724175efec213e8ecb90916bb3897d0f41df0fff2aa48.jpg"></a></figure>
 
 Garza brought in three Smothers, Verdant Force, and Rushing River taking out, among other things, his Duresses. Even though he was on the play this game and in a favorable match-up, Garza remained glum.  
  "I think this is supposed to be my only good match-up. I thought I wanted to play more of it but…"
@@ -298,7 +298,7 @@ Turn two Akroma awaited Shuhei as Garza played a Putrid Imp with Akroma and Exhu
 
 Nakamura began dumping his hand--Seal of Fire and Mogg Fanatics--and Jeff could only shake his head anticipating Nakamura's next turn…
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ensnaring Bridge" src="https://i.ormos.uk/b7/d5/b7d5f3fc60249580ff4cb2814511e3d9918c4be0c53cefaeeae11621c3c6de0f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ensnaring Bridge" src="https://i.ormos.uk/b7/d5/b7d5f3fc60249580ff4cb2814511e3d9918c4be0c53cefaeeae11621c3c6de0f.jpg"></a></figure>
 
 …Ensnaring Bridge.
 

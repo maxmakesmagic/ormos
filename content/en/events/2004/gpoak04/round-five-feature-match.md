@@ -1125,7 +1125,7 @@ render_recovery:
 ---
 ### Jordan Berkowitz vs. Phil Freneau
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Juggernaut" src="https://i.ormos.uk/d1/ac/d1ac171ecb0b894e5e7bbe817f36d32967d83198f9df40b038577e94c215b1cd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Juggernaut" src="https://i.ormos.uk/d1/ac/d1ac171ecb0b894e5e7bbe817f36d32967d83198f9df40b038577e94c215b1cd.jpg"></a></figure>
 
 Phil Freneau is one of what seems like an ever-increasing number of semi-retired Pros making a push to get back in the game. It may not be fair to call him semi-retired since he played in Amsterdam. He had such a good time that it reinvigorated and played in the PTQ there on Sunday. He went 7-0-2 over fifteen hours and proceeded to lose in the Top 4 of a two-slot qualifier.
 
@@ -1159,7 +1159,7 @@ Berkowitz - 0 Freneau - 1
 
 ### Game 2
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Auriok Siege-Sled" src="https://i.ormos.uk/de/75/de756464e0e9aa90a0ec3038d3780dd70c85ba9a627a202bc829072cb229a2e7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Auriok Siege-Sled" src="https://i.ormos.uk/de/75/de756464e0e9aa90a0ec3038d3780dd70c85ba9a627a202bc829072cb229a2e7.jpg"></a></figure>
 
 Jordan agonized over his one land hand even going so far as to compare himself to last game's Juggernaut. He decided to keep and was rewarded with land and Iron Myr on the second turn. He did not have land three but mustered a Krark-Clan Grunt. Phil had nothing in play and Jordan missed another drop and played a Yotian Soldier and sent his Grunt in for two. 
 

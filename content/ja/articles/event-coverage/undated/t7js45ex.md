@@ -450,7 +450,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 
 **カード評価**  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gustcloak Savior" src="https://i.ormos.uk/71/22/7122a31ebbc939646c3a8c3fbee2a9b76baee538836b7c3c81a90a4f0d362892.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gustcloak Savior" src="https://i.ormos.uk/71/22/7122a31ebbc939646c3a8c3fbee2a9b76baee538836b7c3c81a90a4f0d362892.jpg"></figure>
 
 **《賛美されし天使/Exalted Angel》**  
  こいつは酷いな。こんなカードのためにキミのデッキにスペースは作れないはずだ。…というわけでオレまでパスするように。よろしく。
@@ -464,7 +464,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《鞭縄使い/Whipcorder》**  
  キミがここ5年来のいずれかの（どれでもいい）フォーマットでドラフトをしたことがあるなら、《タッパー/Tapper》というのがいかに強力な存在であるかはご承知のことだろう。しかも、2マナ2/2というコストパフォーマンスで、さらには「来るべき瞬間」までその正体を隠しておけるというオプションまで搭載しているという徹底ぶりだ。まあ《戦慄をなす者ヴィザラ/Visara the Dreadful》みたいな極端な例はともかく、《刃の翼ロリックス/Rorix Bladewing》だって制御してしまうという素晴らしいカードであることは間違いないだろう。ともかく、2マナ帯でこれ以上のことを望むのはどうだろうか。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Pacifism" src="https://i.ormos.uk/dd/3a/dd3a74610baf097ea6882f3bf0a2f6c29c3ed2a74866340831010f6284feef56.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Pacifism" src="https://i.ormos.uk/dd/3a/dd3a74610baf097ea6882f3bf0a2f6c29c3ed2a74866340831010f6284feef56.jpg"></figure>
 
 **《平和な心/Pacifism》**  
  バウンスもゲーティングもない夢の世界。こうなると対戦相手にクリーチャー・エンチャントメントを貼りつけてやることに躊躇う必要はまったくない。エンチャント除去手段をメインボードから投入していることがほとんどないリミテッド・フォーマットでなら、相手の戦線を支えるもっとも重要なアタッカーないしブロッカーにこの《平和な心》をプレイしてやるだけでダメージレースを大きく左右することができるはずだ。たった2マナでね。
@@ -475,7 +475,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《カタパルト兵団/Catapult Squad》**  
  2マナ2/1クリーチャーというのはそれだけで合格点であるわけだが、コイツはその上でゲームをコントロールする抑止力としての機能をも備えている優れものだ。序盤においては立派なダメージソースとして活躍するし､中盤以降も仲間の助けを得ることによって盤面をコントロールすることができる。それこそ《兵士/Soldiers》が4体もいれば殺せないクリーチャーなんていない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gustcloak Harrier" src="https://i.ormos.uk/8b/73/8b73d920dc5c92e47c118e077cf4d1aa14aecc056498b79fb0b1603e6f72f6e7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gustcloak Harrier" src="https://i.ormos.uk/8b/73/8b73d920dc5c92e47c118e077cf4d1aa14aecc056498b79fb0b1603e6f72f6e7.jpg"></figure>
 
 **《疾風衣の侵略者/Gustcloak Harrier》**  
  リミテッドにおける3マナ帯の2/2飛行クリーチャーというのは常に強力な存在であるわけだが、このカードは信頼に値する追加の能力まで兼ね備えている。たしかに、この《侵略者》の色拘束の強いキャスティングコストはたまにネックとなってしまうこともあるが、カードパワーを考えるならまったく問題にはならないはずだ。デッキが白いなら、それこそ『部族』に関係なくこのカードをとれるだけとるべきだとオレは考えている。
@@ -486,7 +486,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《疾風衣の歩哨/Gustcloak Sentinel》**  
  これもパワーハウス。環境にひしめく2/2クリーチャーを考えると、4マナ3/3という立派なサイズの奮闘は期待できるだろう。また、このクリーチャーでのアタックを宣言された対戦相手は大抵の場合2体のクリーチャーでのブロックを余儀なくされるだろう。そして、そのブロッカーの顔ぶれによってはキミはコイツを戦闘からとりのぞいてもいいのだ。オレがこの手のカードをどのくらい愛しているか…キミには想像できるだろうか？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Daru Lancer" src="https://i.ormos.uk/e7/51/e751c89d60c507f9420b824b1ca9b9dd50a3469853e45b9c3b0ff1a6f0f730f6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Daru Lancer" src="https://i.ormos.uk/e7/51/e751c89d60c507f9420b824b1ca9b9dd50a3469853e45b9c3b0ff1a6f0f730f6.jpg"></figure>
 
 **《ダールの槍騎兵/Daru Lancer》**  
  もちろん、このカードの評価はもうちょっと高くてもいいわけだが…つまり、それだけこのあたりのカードパワーは拮抗しているということなのだ。正直､6マナで召喚するにはどうかというパフォーマンスだが、その《変異/Morph》トリックによるカードアドバンテージはとても魅力的だ。そう、このクリーチャーは《変異/Morph》の状態でアタックし、そして「ブロックされてこそ強い」という具合である。そして、このことを絶対に忘れないように。対戦相手を攪乱し､判断ミスを誘発させる意味でも…デッキに投入されている《変異/Morph》の種類は「多ければ多いほどいい」。というわけで、《石弾投擲兵/Gravel Slinger》とか《ダールの癒し手/Daru Healer》などもピックしておくといいだろう。
@@ -494,7 +494,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《アクローマの祝福/Akroma’s Blessing》**  
  オレは大好きなカードで、これまたもうちょっと評価は高くてもおかしくない一枚だ。これは白き《戦慄の葬送歌/Dirge of Dread》であり、白い《魔道士の悪知恵/Mage’s Guile》、そして《陽光の香油/Sunfire Balm》の代用品にもなるわけで、サイクリングできるというところも評価してやるべきだろう。そうそう、すでにクリーチャーの頭数が揃っている場合なら、優先順位も当然高くなるべき一枚だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Harsh Mercy" src="https://i.ormos.uk/f8/1f/f81f63d20c78b7a1d4ed28d1d9ccb3982a322add111cf3498bb144c46c096b34.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Harsh Mercy" src="https://i.ormos.uk/f8/1f/f81f63d20c78b7a1d4ed28d1d9ccb3982a322add111cf3498bb144c46c096b34.jpg"></figure>
 
 **《過酷な慈悲/Harsh Mercy》**  
  オレがこのカードをきらいな理由は以下の二つ。まず、オレのハンドにこのスペルがあるときに限って…対戦相手の展開しているクリーチャーは一種類の『部族』に限られている。第二、対戦相手がプレイするときに限って…本当に強い。まあ、特定の『部族』に集中したクリーチャーでデッキを構築することの多いフォーマットであるということは大前提だが、それでもクリーチャ・タイプを持たない《変異/Morph》を全滅してやれるということは覚えておくべきだろう。あと、次のようなマッチアップではサイドボードから投入すべきオプションであることを強調しておこう。キミが『部族』デッキで、相手はそうでない場合だ。
@@ -505,7 +505,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《群集の寵児/Crowd Favorites》**  
  ひとたび場に出てしまったなら、このカードは場を支配することができるだろう。しかし、さほど高く評価することはできない。色拘束がキツくないからタッチすることだって可能ではあるが…そもそも7マナ帯であるという前提が問題になる。そして、タッチ出来るには出来るが…毎ターン一回しか能力を起動できないのでは、苦労してプレイしたというのに割にあわないだろう。（召喚して即座に能力が起動できるように）11マナ展開できるのを期待するというのはどうかと思うし､3色目としてタッチするほどではない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Inspirit" src="https://i.ormos.uk/86/20/86209c6713b276990b73e809f26c2178189233e192076990294c5feb1f13d3f9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Inspirit" src="https://i.ormos.uk/86/20/86209c6713b276990b73e809f26c2178189233e192076990294c5feb1f13d3f9.jpg"></figure>
 
 **《奮起/Inspirit》**  
  このセットに含まれる最高のトリックカードの一枚だ。何せ、対戦相手の最後の2ライフを削り取ってやる場合を除けば､《奮起》はほぼ確実にクリーチャーを除去することができるわけだから。もちろん、![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif)を要求する能力を2回起動してやってもいい。素晴らしいユーティリティーカードだ。
@@ -516,7 +516,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《共同の功績/Shared Triumph》**  
  二つの気まぐれな要素がこのカードにはある。まず、デッキがどの『部族』をキーにしたものであろうと、頭数さえ揃えばまったく関係ないということ。次に､デッキがどれだけ特定の部族に固まっているかによって、このカード自体の価値が大きく変動するということ。もしも、キミが『部族』デッキではないとか、あるいは特定の部族が5枚以上投入されていないというなら、これは間違いなくサイドボード行きだ。それに、この+1/+1ボーナスは『部族』が適合すれば「対戦相手のクリーチャーにも」適用されるということは見落とさないように。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glory Seeker" src="https://i.ormos.uk/e4/e5/e4e5abdeac842a949bf14a4ec79f805cea25cc470f035c54d8c9da39ec8eeb4d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Glory Seeker" src="https://i.ormos.uk/e4/e5/e4e5abdeac842a949bf14a4ec79f805cea25cc470f035c54d8c9da39ec8eeb4d.jpg"></figure>
 
 **《栄光の探求者/Glory Seeker》**  
  評価が高すぎるんじゃないかって？　たしかに、特別な能力を持たないただの2/2クリーチャーであるかもしれないが、初手を開いたときに欲しいカードであるということは…それだけ良いカードだということさ。このフォーマットには2マナ域に十分なクリーチャーが存在していないだけに、ドラフトにおけるこのカードの優先順位は非情に高い。あ、もちろん、超絶パワーカードの群れを無視してまでこの《熊/Bear》をピックすべきだといっているわけではない。しかし、それでもマナカーヴを整備すべき場合は多少のカードパワーを犠牲としてでもドラフトすべきだろう。
@@ -524,7 +524,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《奉納/Oblation》**  
  オレがこのカードを好きだということは何度も書いてきたわけだが、まさしくこの《兵士/Soldiers》こそが最大限にこのカードを活用できるデッキであると言えるだろう。アグレッシヴな《兵士/Soldiers》たちにとって厄介なブロッカーをどかしてやって殴り勝つという明確なストラテジーもあるわけだし。ともかく、素晴らしいユーティリティーカードだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dive Bomber" src="https://i.ormos.uk/fa/d7/fad754401e24b45fb70de5b7354096c5cad9925487627cdeb0ceb6039a4bf53d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dive Bomber" src="https://i.ormos.uk/fa/d7/fad754401e24b45fb70de5b7354096c5cad9925487627cdeb0ceb6039a4bf53d.jpg"></figure>
 
 **《急降下爆撃兵/Dive Bomber》**  
  このカードの評価があまり高くなかったのは、その特殊能力がアグレッシヴなものではなかったからだ。つまるところ、この《爆撃兵》は敵陣の《切り刻まれた軍勢/Severed Legion》と相打ちをとるために必要なカードであるわけで、それは「勝つため」というよりは「負けないため」のものということになる。やはり、《虫つぶし/Swat》や《蔓延/Infest》のようなカードでアドバンテージをとられてしまうことを考えれば､素直に除去の濃いデッキとは相打ちをとれればいいだろう。ただ、赤くも黒くもないデッキとのマッチアップでは十分な活躍を見込める一枚に様変わりするわけで、攻防どちらで使うにせよ、ピックを躊躇う必要はないだろう。
@@ -532,7 +532,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《真珠槍の急使/Pearlspear Courier》**  
  ほかの色の《急使》とはちがって「攻撃に参加してもタップしない」というボーナスまで与えることのできるこのカードだが、やはり+2/+2能力というのは十分魅力的で、ゲームを大きく左右することができる能力といえるだろう。起動コストのマナさえ揃ってしまえば､まさに攻防は《急使》によって思いのままとなるのだ。もっとも、これまた《兵士/Soldiers》の頭数によって大きく強さが左右されてしまう一枚である。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sunfire Balm" src="https://i.ormos.uk/32/3b/323b71357ce54c60980be2db09b551465ab6ac88ec5c9a02f162ef42f74a1aa5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sunfire Balm" src="https://i.ormos.uk/32/3b/323b71357ce54c60980be2db09b551465ab6ac88ec5c9a02f162ef42f74a1aa5.jpg"></figure>
 
 **《陽光の香油/Sunfire Balm》**  
  とても強いトリックカードだ。どの試合でもかならずカードアドバンテージを稼ぎ出せるとは限らないカードだが、このフォーマットにおける低コストの優良《軽減/Prevent》スペルであるということは見落とせない。サイクリングボーナスを得ることが出来ないとしても、それによってこのカードが下がってしまうということはない。決して無駄カードにはならない素晴らしいカード。
@@ -546,7 +546,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《ダールの宿営地/Daru Encampment》**  
  《篤信の魔除け/Piety Charm》と比較するとこちらの方が強いという意見もあってしかるべきだろう。しかし、起動型特殊地形と軽インスタントという性質を比較した結果､やはりオレ個人としては《魔除け》を上位としたというわけだ。もちろん、それでも《宿営地》は素晴らしいカードで、マナベース云々を議論するまでも無く投入すべきカードだろう。また、例によってこのカードは《兵士/Soldiers》デッキ以外ではまったく役に立たないことも覚えておきたい。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Ironfist Crusher" src="https://i.ormos.uk/b7/9d/b79d0db3f80dcf860138646fbf654eeae435b6c19e401dc6b7ce61c9296e2602.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Ironfist Crusher" src="https://i.ormos.uk/b7/9d/b79d0db3f80dcf860138646fbf654eeae435b6c19e401dc6b7ce61c9296e2602.jpg"></figure>
 
 **《鉄拳の破壊者/Ironfist Crusher》**  
  《破壊者》は良いカードで、特別な能力こそ無いものの、間違いなくメインデッキに投入してよいだろう。また、《畏敬の冠/Crown of Awe》、《砂の皮膚/Sandskin》、《新たな夜明けの印形/Sigil of the New Dawn》といったカードと組みあわせて無敵のブロッカーに仕立てやるというのも悪くない。そうそう、純粋に《濃霧/Fog》がわりに使い捨ててダメージレースを制するという使い方でも実に強力なカードだ。
@@ -554,7 +554,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《石弾投擲兵/Gravel Slinger》**  
  はじめて見たときは、オレもこのカードを酷いカードだと考えていた。結局のところ、7版では2マナ1/1で存在したカードに4マナも払ってくれというのだから、それもそうだろう。しかし、面白いもので《変異/Morph》の有無によってゴミカードもそうでなくなってしまうのであり、これはその代表的な1枚といえるだろう。狙撃能力が強力であると言うだけでなく、「いかに戦闘を経て生き残るか」ということが重要なこのフォーマットにおいては、タフネス2と3の違いはとても大きいのだ。まあ、だからといいて慌ててピックする必要も無く､それなりの段階でまわってきた一枚をちゃんと拾ってやればいい。もちろん、デッキに入る。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Chain of Vapor" src="https://i.ormos.uk/6c/ad/6cad28b4309259fe4729dc3f0962e1552e2c9b5f8a94abed51b13bf3e469516d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Chain of Vapor" src="https://i.ormos.uk/6c/ad/6cad28b4309259fe4729dc3f0962e1552e2c9b5f8a94abed51b13bf3e469516d.jpg"></figure>
 
 **《蒸気の連鎖/Chain of Vapor》**  
  あれは、グランプリ・フィラデルフィアでのファーストドラフト。オレは実に強力な青白の《兵士/Soldiers》-《鳥/Birds》デッキを構築したのだが、そのときに多くのプロプレイヤーたちにこの未知数のカードの可能性について尋ねたものだった。そして、得られた答えを要約すると「わからない」ということになった。本当に未知数だったのだ。誰しもが答えたのは「使っても悪くはなさそうだけど､本当に役に立つかどうかは確証が持てない」ということで、このカードを実際にデッキに投入したことのあるプレイヤーもいないようだった。たしかにこれは「強そう」でもあり、そして「青」かった。ただ、このフォーマットにおけるバウンス、しかも低コストのバウンスというのはかなり貴重な存在である。もっとも、フィラデルフィアではオレもこのカードをプレイしなかったのだが、今ではデッキに投入して良いカードだと思っている。まあ、実のところ確信はもてていないのだが。
@@ -568,7 +568,7 @@ Wizardsの研究開発チームのテンプレート改正にともなって、�
 **《ダールの騎兵/Daru Cavalier》**  
  これ単体でプレイする価値は無いといって良い。支払ったマナに対して見合わないこと甚だしい。しかし、デッキに2枚入れるのは悪くないだろうし、3枚だったなら「素晴らしい」カードと言っても過言ではないものへとランクアップされる可能性も秘めている。たしかに、複数枚とれたならプレイすべきカードなのだが、かためどりすることの魅力に負けて慌ててピックすることだけはないように。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crown of Awe" src="https://i.ormos.uk/e6/ab/e6ab086feb0c0a93315ed5845e119ef031c96aacb717b753bf80d46a1cdee109.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crown of Awe" src="https://i.ormos.uk/e6/ab/e6ab086feb0c0a93315ed5845e119ef031c96aacb717b753bf80d46a1cdee109.jpg"></figure>
 
 **《畏敬の冠/Crown of Awe》**  
  素晴らしいサイドボードカード。赤と黒には《変異/Morph》クリーチャーの頭数が多いという特徴があるだけに、この《冠》をプレイされた対戦相手は無色の状態である裏返しの2/2クリーチャーのままにすることだろう。ただ、《めった切り/Slice and Dice》のようなパワーカードにさえ対抗できるという非凡なポテンシャルを秘めていることは変わりないわけで、対戦相手はこのカードを次のドラフトではピック（ないしカット）しようと考えるようになるに違いない。

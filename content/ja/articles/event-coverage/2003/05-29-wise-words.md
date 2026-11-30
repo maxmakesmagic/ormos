@@ -277,7 +277,7 @@ Mickey Hatcherは首を切り落とされたおんどりのように走り回り
 
 ### 「ファストエフェクトはあるかい？」
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Grave Servitude" src="https://i.ormos.uk/b5/8a/b58ab4c26a39de5cec210c6bd453124c2ff605abbbbdcf489aa6068f285631d5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Borerは致命的なミスをしてしまった</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Grave Servitude" src="https://i.ormos.uk/b5/8a/b58ab4c26a39de5cec210c6bd453124c2ff605abbbbdcf489aa6068f285631d5.jpg"></a></figure><br><i>Borerは致命的なミスをしてしまった</i></td>&#10;</tr>&#10;</tbody></table>
 
 歴史に名を残す他のプレイヤーと同じように才能に満ちたプレイヤーであるTerry Borerは、毎回のように大きな大会に参加し、Wizardsが発売されていないMirageのセットを使ったプロツアーでも、見たことも無いカードを華麗に駆使し成功を収めていた。Borerと世界が自分のルールに対する理解の限界を知ることとなる準決勝までは。最初のプロツアーシーズンであり、Magicのはじまりからたった3年しかたっていないときに行われたこのプロツアー。現在でもルールに関する難しい問題はあるが、そのころはルールの解釈自体に不透明な部分があった。Borerは準々決勝でDarwin Kastleと対戦。Borerは3体、Darwinは2体のクリーチャーをコントロールしており、Borerの手札には《死の隷従/Grave Servitude》。3体でアタックし通ったクリーチャーにインスタントで《死の隷従/Grave Servitude》をつければYMGの大男を倒し、マッチに勝つことが出来る状況だった。BorerはオールアタックしDarwinはそのうち2体をブロック、ここでTerryは不適切な言葉を使い質問してしまう。「ファストエフェクトはあるかい？」と。
 
@@ -285,7 +285,7 @@ Mickey Hatcherは首を切り落とされたおんどりのように走り回り
 
 ### Justiceの二重相談
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Demonic Consultation" src="https://i.ormos.uk/95/6e/956ec21791ceb7d34ece848d4f27a3aab9478c4790e1c636c1817c460c9d8357.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>不幸にも彼を守ってくれるはずのものは手札にとどまってしまった</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Demonic Consultation" src="https://i.ormos.uk/95/6e/956ec21791ceb7d34ece848d4f27a3aab9478c4790e1c636c1817c460c9d8357.jpg"></a></figure><br><i>不幸にも彼を守ってくれるはずのものは手札にとどまってしまった</i></td>&#10;</tr>&#10;</tbody></table>
 
 世界選手権でキャストできない《臨機応変/Sleight of Mind》をデッキに入れるなんてかなりのリスクだと思うのだろうが、1996年の世界チャンピオンになったTom Champhengはそう思わなかったらしい。ネクロの海に白ウィニーで突っ込んだこのオーストラリア人は、デッキに入っている多数のプロテクション（黒）のクリーチャーを《臨機応変/Sleight of Mind》によって書き換えようという魂胆だったのだが、なんとデッキリストに《アダーカー荒原/Adarkar Wastes》を書き忘れてしまうという致命的なミスを犯し、引いても意味なしの青いカードを入れる破目となったのだ。幸運にもChamphenは決勝まで進み、アメリカチャンピオンであり、当時世界最強と言われたMark Justiceに挑むこととなった。
 
@@ -301,7 +301,7 @@ Hoviが何もしないうちに、決勝の相手であるアメリカのDavid M
 
 ### 「史上最強のネズミ」
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ravenous Rats" src="https://i.ormos.uk/79/1f/791ff633146acc44c39db17eabafe873e705ed4c9348b49b29854a17be1efd7e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>こいつらは貪欲なんだぜ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Ravenous Rats" src="https://i.ormos.uk/79/1f/791ff633146acc44c39db17eabafe873e705ed4c9348b49b29854a17be1efd7e.jpg"></a></figure><br><i>こいつらは貪欲なんだぜ</i></td>&#10;</tr>&#10;</tbody></table>
 
 Mike Pustilnikはいくつものグランプリやマスターズで優勝を収めてきた。しかしもっとも偉大な彼の業績は2001年プロツアーロサンジェルスでの優勝だろう。インベンションブロックのロチェスタードラフトで行われたこのプロツアー。決勝でMikeyは新星のごとく現れた新人Kamiel Cornelissenと対戦した。Cornelissenはプロツアーシカゴで準優勝したばかりで、今回も卓の中で最強のデッキを組み上げており、誰もが彼の優勝だと口をそろえて言っていた。
 
@@ -317,7 +317,7 @@ Kai Buddeの日曜日無敗記録が果たしてどこまで伸びたのか忘�
 
 2-2で迎えた最終戦、Kaiはメインフェイズに《直観/Intuition》をプレイ、《蓄積した知識/Accumulated Knowledge》を持ってきて、そのままプレイ。Tomiがタップアウトしている隙にアドバンテージを稼いだが、これは、返しのターンでフィンランド人が《獣群の呼び声/Call of the Herd》をプレイできることを意味していた。トークンが3点ずつライフを削り始める。Kaiは、3枚、4枚とドローするが引くのはランドばかり。Tomiのスペルに対しては対抗できるが、いかんせん厄介な象さんがどうにもならず、フラッシュバックした象とあわせて殴られ、Kaiのライフは4になった。Tomiのターン終了時、Kaiは《天才のひらめき/Stroke of Genius》をX=3でキャスト。しかし、そこにも解決策は見出せなかった。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Morphling" src="https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Morphling" src="https://i.ormos.uk/40/b3/40b3cca43c57dd01cef837a9cc894192b2f689c19cc87f29db4bcd19292d570c.jpg"></a></figure>
 
 Kaiは自分のターン、《変異種/Morphling》をドロー。場には6枚の土地と《サファイアの大メダル/Sapphire Medallion》があり、これを召喚して相手の象のうち一つをブロックすることで、なんとかライフを1残すことが出来るようになった。《変異種/Morphling》が2回アタックした後、Tomiが《嘘か真か/Fact or Fiction》をプレイ、さらに《変異種/Morphling》をプレイするがKaiはそれを打ち消した。さらに二回アタックすると、もはやTomiには手札を見せ投了する以外には選択肢は無かった。
 

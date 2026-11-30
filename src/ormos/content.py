@@ -95,6 +95,7 @@ _BODY_CLEANER = nh3.Cleaner(
     },
     tag_attribute_values={
         "div": {"class": {"image-reveals"}},
+        "figure": {"class": {"card-frame"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
     },

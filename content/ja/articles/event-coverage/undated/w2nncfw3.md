@@ -407,7 +407,7 @@ render_recovery:
 
 ともかく、彼らは《汚れた契約》のためにクリーチャーの枠を割いているわけですが、もちろんそれがマイナスになっている部分もあります。「黒コン」の基本的なゲームプランとして序盤を除去呪文でしのぎ、最終的にパワークリーチャーで押し切るというストーリーがあります。しかし、序盤の事故を回避するためのカードを多くしてしまっただけ、中盤戦のコントロール能力が薄くなってしまっているのです。とくに、対戦相手がトップデッキしてきたドロー加速カードの類はつらいでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Tainted Pact" src="https://i.ormos.uk/aa/aa/aaaaeeec1c284d431921fd652010138a2af29c2beecbb6539ce1976556fe6539.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>世界選手権、勝ち組のチョイス</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Tainted Pact" src="https://i.ormos.uk/aa/aa/aaaaeeec1c284d431921fd652010138a2af29c2beecbb6539ce1976556fe6539.jpg"></figure><br><i>世界選手権、勝ち組のチョイス</i></td>&#10;</tr>&#10;</tbody></table>
 
 もちろん中盤戦もそれなりに乗り切れるよう設計されていますが、相手の攻撃が止まらずに押し切られてしまう場合が多々あるはずです。序盤の安定を得るため、中盤を耐えなければならないというわけですね。僕や Sim Han Howの使っていたようなレシピの場合、中盤戦を無視して一気に終盤戦に持ち込むように設計されているわけですが、序盤戦に不安定な感じはいなめないかもしれません。ミラーマッチを意識しすぎて中途半端な作りになってしまったことが敗因だったのでしょう。
 

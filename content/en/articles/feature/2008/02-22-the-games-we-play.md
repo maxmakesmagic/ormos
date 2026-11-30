@@ -234,7 +234,7 @@ When they finally relented, my friends and I would gather 'round for some great 
 
 That was awesome. The following year EA removed blood from the game and from then on it rotated between no bleeding or weird looking ooze. All I know is, blood on the ice was great.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Gilt-Leaf Archdruid" src="https://i.ormos.uk/bf/11/bf11fd290da401b00e84896f2972c407dba45ab195cd51d2705613b988ce7893.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gilt-Leaf Archdruid" src="https://i.ormos.uk/bf/11/bf11fd290da401b00e84896f2972c407dba45ab195cd51d2705613b988ce7893.jpg"></a></figure>
 
 Ken Nagle showed up at Wizards with a lot of **Magic** cards. He had a Cephalid deck, a Dragon deck, a Druid deck, the list goes on and on. Ken convinced me to play the Dragon deck against the Druid deck. The Druid deck won. It was pretty impressive and convoluted at the same time. Ken would play Druids that got back lands, ones that discarded land, ones that fetched land, and more. Druids were clearly masters of the land.
 
@@ -260,7 +260,7 @@ Every time I show Thebes to a new person they love everything about it, except o
 
 Looks awesome! But the fact of the matter is that the wheel isn't actually helpful. It is really just a fancy chart that is worse than an actual chart. Normally when you need to compare items on a chart you quickly scan for the best outcome. With the wheel you need to shift back and forth over and over trying to remember what the other entries were. Thebes was a great game but the wheel was a disappointment.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Stonehewer Giant" src="https://i.ormos.uk/00/5f/005f3f6980d02538fa8b9e1fea533dff7cb263900e9e78c5afc1d480c6cb9d5f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stonehewer Giant" src="https://i.ormos.uk/00/5f/005f3f6980d02538fa8b9e1fea533dff7cb263900e9e78c5afc1d480c6cb9d5f.jpg"></a></figure>
 
 Without a lot of love, patience and care Stonehewer Giant would have fallen into the category of looks great, but is a disappointment. Originally, Stonehewer Giant looked something like this:
 
@@ -316,7 +316,7 @@ Another part of me wants to smash with a hammer. I am eager to listen.
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Indomitable Ancients" src="https://i.ormos.uk/e0/29/e029fee8094b013d646f85b1803f700ed9f62add1435d8625fe982c75676da2d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Indomitable Ancients" src="https://i.ormos.uk/e0/29/e029fee8094b013d646f85b1803f700ed9f62add1435d8625fe982c75676da2d.jpg"></a></figure>
 
 Bill Rose walked into the pit one day and asked, "What's the most toughness I could get for three mana?" I responded, "I dunno, you could do at least 10."
 

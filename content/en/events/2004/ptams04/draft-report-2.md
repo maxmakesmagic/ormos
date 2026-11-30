@@ -496,7 +496,7 @@ He's currently sitting at 6-0, and some people are already predicting that he wi
 
 Nicolai busted open his first pack and saw the following playables: Wizard Replica, Electrostatic Bolt, Goblin Replica, Seat of the Synod, Annul, Tel-Jilad Archers, Blinding Beam, Looming Hoverguard, Copper Myr, Quicksilver Elemental. He selected Bolt and Bernardo took Hoverguard after him. In front of Mike, Olivier took Quicksilver Elemental, so Mike signaled Red with Goblin Replica. On the way back he took Synod Sanctum, leaving Annul for Olivier as a gesture of goodwill.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Replica" src="https://i.ormos.uk/59/fc/59fc3c33cc7d68e25a33ac0311ff95039e8a38b37cffc40671a5298d4cdb06c8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Replica" src="https://i.ormos.uk/59/fc/59fc3c33cc7d68e25a33ac0311ff95039e8a38b37cffc40671a5298d4cdb06c8.jpg"></a></figure>
 
 Out of the next pack, Olivier stayed neutral with Leonin Scimitar and Mike took Viridian Longbow over Krark-Clan Grunt. Mike was looking to wheel Disciple of the Vault but unfortunately Pascoli took it first. From the third pack, Somber Hoverguard went to Olivier, Mike picked up another Goblin Replica, and Mario seemed to be moving towards affinity with a pick of Frogmite.
 
@@ -515,7 +515,7 @@ In the rest of the first round of packs Turian drafted Fractured Loyalty, Ogre L
  7 Mario Pascoli - R/B  
  8 Justin West - G/U
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Vulshok Berserker" src="https://i.ormos.uk/74/3d/743db13e7791e4de8c5b2bb1f14409440396f4273b63018362809ee9716fa13f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vulshok Berserker" src="https://i.ormos.uk/74/3d/743db13e7791e4de8c5b2bb1f14409440396f4273b63018362809ee9716fa13f.jpg"></a></figure>
 
 Justin's second pack included a Spikeshot Goblin that he first picked despite being in Green/Blue. Mike ended up with Skyhunter Cub over Atog and Ogre Leadfoot and a Sunbeam Spellbomb on the way back.
 
@@ -536,7 +536,7 @@ By now, the draft was looking a little more complicated:
  7 Mario Pascoli - R/B  
  8 Justin West - G/u/r
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Blinding Beam" src="https://i.ormos.uk/42/e2/42e2b33b73f8aee6784fa91c89fbf481c758ad1504ffee1674ca34d20b7df3b0.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Blinding Beam" src="https://i.ormos.uk/42/e2/42e2b33b73f8aee6784fa91c89fbf481c758ad1504ffee1674ca34d20b7df3b0.jpg"></a></figure>
 
 The early packs of the final round gave him Talisman of Dominance, Scale of Chiss-Goria, Altar's Light (over Vulshok Berserker), Awe Strike, and Skyhunter Cub.
 

@@ -117,13 +117,13 @@ render_recovery:
 
 　そんなこんなで最初に発生したイベントは、第1回東京大会でした。11月27日のことです。64名によるシングル・エリミネーション・トーナメントですが、会場には200人以上の人が集まったため、参加権は抽選になりました。私は運良く抽選にあたり、準々決勝まで進出することができましたが、そこでPさんのスーパーデッキにさくっとやられてしまいました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mox Sapphire" src="https://i.ormos.uk/59/e8/59e8f57ef452b6c40abba65b95d642ac03ab028856de11da85af3e2ebd6a3f98.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mox Sapphire" src="https://i.ormos.uk/59/e8/59e8f57ef452b6c40abba65b95d642ac03ab028856de11da85af3e2ebd6a3f98.jpg"></a></figure>
 
 　ところで、この日の俺的メインイベントは午前8時に発生しました。早起きして会場前に並んでいると、そこで一緒になったPさんからトレードを持ち掛けられたのです。この日のトーナメントで使う予定だったデッキのうち、ほとんどのレアカードが借り物だった私は、もちろんOKしました。Pさんのカードを見せてもらうと、なんとこの人、『Alpha』以降の色々な絶版カードを持っていたのです。生まれて初めて絶版カードを見た私は、なんとかそれらのスーパーカードをトレードできないかと、色々持ち掛けてみました。すると、  
  「《Mox Sapphire》なら2枚あるから、1枚出せるよ」  
  　と、意味のわからないことを言うではありませんか。俄然色めき立った私は、手持ちの『Revised』を全部出して交渉を開始し、最終的に《大地のしもべ/Gaea's Liege》1枚と《砂漠の竜巻/Desert Twister》2枚で交渉が成立しました。後にも先にも、こんな不思議なトレードが成立したのは、この時だけでした。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gaea's Liege" src="https://i.ormos.uk/8e/e2/8ee27a84ffd8b30e41dbd8ee026880bebd55c43ba8fdd0839d6378d8ef817024.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gaea's Liege" src="https://i.ormos.uk/8e/e2/8ee27a84ffd8b30e41dbd8ee026880bebd55c43ba8fdd0839d6378d8ef817024.jpg"></a></figure>
 
 　さて、結局そのPさんとは準々決勝で当たって完敗してしまったわけですが、それはある意味当然なのでした。私のデッキは、当日の朝ゲットした《Mox Sapphire》を除けば、すべて『Revised』のカードだけで構成されていたのに対し、Pさんのデッキは、『Alpha』以降のあらゆるカードセットを使って構築されていたからです。この時私は「すべてのカードを手に入れなければ話にならない」と強く思い、家に帰ると早速『Legends』のフルセットをアメリカの店にオーダーしたのでした。
 

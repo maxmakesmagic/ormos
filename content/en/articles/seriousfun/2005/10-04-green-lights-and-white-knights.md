@@ -363,7 +363,7 @@ I think this will work much better for everyone. Let's get started!
 
 In thinking through new decks based in GW, I'm taking a good, hard look at three cards. In no particular order:
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Loxodon Hierarch" src="https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Loxodon Hierarch" src="https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg"></a></figure>
 
 **1\. Loxodon Hierarch**. A 4/4 for four looks good. The life gain is fine. The cleric and elephant creature types are interesting. And the potential to regenerate the rest of your army sends a strong, clear signal to would-be attackers: don't bother.
 
@@ -373,7 +373,7 @@ I am thrilled that elephant decks get more and more viable. What the type truly 
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Vitu-Ghazi, the City-Tree" src="https://i.ormos.uk/5c/64/5c645138ffac684acdea0040572f10b13aaa9a37a6e73ef86adea0ed41604738.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vitu-Ghazi, the City-Tree" src="https://i.ormos.uk/5c/64/5c645138ffac684acdea0040572f10b13aaa9a37a6e73ef86adea0ed41604738.jpg"></a></figure>
 
 **2\. Vitu-Ghazi, the City-Tree**. Lands that generate tokens are excellent in multiplayer. Very few casual decks pack anti-land cards, and a card like City-Tree will see you through some tough times while you wait for better creatures to show up.
 
@@ -381,7 +381,7 @@ One caution for players who take full advantage of excellent *Ravnica* lands lik
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Privileged Position" src="https://i.ormos.uk/f2/52/f252b2883f26229c92cfc79fe209fefe81595eb8ecf01c3c8e46377d8468465e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Privileged Position" src="https://i.ormos.uk/f2/52/f252b2883f26229c92cfc79fe209fefe81595eb8ecf01c3c8e46377d8468465e.jpg"></a></figure>
 
 **3\. Privileged Position**. What I often call "rattlesnake" cards, because they encourage opponents to go bother someone else, are often more appropriately called "tortoise" cards when they give you a protective shell this good.
 
@@ -395,7 +395,7 @@ To keep the article readable, I'll limit myself to five cards.
 
 On **top** of my list is, of all things, a utility card – but it's one of the most spectacular utility cards you'll find.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Aura Shards" src="https://i.ormos.uk/3e/f2/3ef29b2e9ccc11d163125a683e201768967d1a4317ea06f4ace3c69a7ef8fecc.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aura Shards" src="https://i.ormos.uk/3e/f2/3ef29b2e9ccc11d163125a683e201768967d1a4317ea06f4ace3c69a7ef8fecc.jpg"></a></figure>
 
 Aura Shards is, in many ways, far too good at what it does. With *Mirrodin*-style artifact decks still flying around, and a renewal of good creature enchantments in *Ravnica*, Shards has never been more likely to be relevant in your deck. It's fairly easy to get, because it's an uncommon. Its only drawback – its slightly slower speed – is more than made up for in its reusability, and the fact that it even combos with stuff like Mycosynth Lattice to do ridiculous things.
 
@@ -413,7 +413,7 @@ The Glare and the Muse are insane together. Just add snakes. (*\*Sniff.\** I mis
 
 Of course, the Muse is incredibly good with about 10,000 other cards. It's all over ***Magic** Online*. In fact, it's brushing up against the no-more-fun barrier, because you start to get that "been there, done that" feel to it no matter what you're trying. But Glare of Subdual gives the Muse a few more moments of my admiration before I shelve the card for good – or maybe just until another amazing combo comes along.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Glory" src="https://i.ormos.uk/79/25/79258423a63f9d34ecabd9026388154f1863c7c99b19176bed1e0d678ded6c1f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Glory" src="https://i.ormos.uk/79/25/79258423a63f9d34ecabd9026388154f1863c7c99b19176bed1e0d678ded6c1f.jpg"></a></figure>
 
 **Third** on my list is a "mono-white" card that, like the Muse, is really white-green. Glory is going to do great things in many newly built GW decks. It's a card that protects creatures but requires a bit of extra mana to operate. Gosh, can anyone think of a color that produces lots of creatures and mana? Anyone?
 
@@ -421,7 +421,7 @@ While there have been some decent, cheap cards to mess up graveyard strategies (
 
 We're going to dig a bit deeper than *Odyssey* block for the **fourth** card on this list: Hymn of Rebirth. The Hymn is a Zombify that works on any graveyard. *Since when does green-white get to do* that, *Mr. Alongi*, you ask. Well, since you're still asking politely, I'll tell you: since *Ice Age*. What a crazy set! And what a crazy Age. Furry elephants, big ice cubes, and color wheels frozen in silly positions.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Dual Nature" src="https://i.ormos.uk/5e/69/5e69d0630be5bc74ae7d65f7a36d136b1ed299506477d091d1ed6e033539ea3b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dual Nature" src="https://i.ormos.uk/5e/69/5e69d0630be5bc74ae7d65f7a36d136b1ed299506477d091d1ed6e033539ea3b.jpg"></a></figure>
 
 The **fifth** (and last) card we're going to look at this week is Dual Nature.
 
@@ -433,7 +433,7 @@ Also, if you think a list of five cards is going to capture your pet card every 
 
 ### What Cheap, Effective Cards Can Round Out A Multiplayer GW Deck?
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Seeds of Strength" src="https://i.ormos.uk/7e/60/7e6061f336b246ceea299584cae0d498c0221c0bda8838a305731d878a31b9cc.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Seeds of Strength" src="https://i.ormos.uk/7e/60/7e6061f336b246ceea299584cae0d498c0221c0bda8838a305731d878a31b9cc.jpg"></a></figure>
 
 We'll start with one of the latest impressive commons: Seeds of Strength. The applications in group play are numerous.
 

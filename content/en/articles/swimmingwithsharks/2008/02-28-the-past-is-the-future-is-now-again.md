@@ -1366,7 +1366,7 @@ Domain Zoo was the big winner at the PTQ level this week, scoring two blue envel
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Kird Ape" src="https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kird Ape" src="https://i.ormos.uk/a7/8c/a78c87a271e1495cc050e5d0c1b9dd3b16ae64d47ee79adbc5bc631d4336abdc.jpg"></a></figure>
 
 When you have access to every color on demand thanks to the intersection of *Onslaught* and *Ravnica* Block dual lands, you can play the best and fastest threats from each color. Therefore Domain Zoo has Kird Ape (an almost "Gruul" red card) in the one drop spot next to Isamaru, Hound of Konda, again next to both Tarmogoyf and Dark Confidant at the two. As for removal cards, the deck has both Lightning Helix and Vindicate, best of breed card crushers. The "Domain" half of the Domain Zoo name comes from Gaea's Might and Tribal Flames, *Invasion* block Legos perfectly snapped into place in this deck as 5 damage spells for very little mana.
 
@@ -1380,7 +1380,7 @@ From the other side of the metagame, philosophically, Dredge remains... *Dredge.
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Engineered Explosives" src="https://i.ormos.uk/60/61/60617e66d42ccdc1f9d3d3d1585ad1c71881d3610f1efca075ac9e7faa157577.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Engineered Explosives" src="https://i.ormos.uk/60/61/60617e66d42ccdc1f9d3d3d1585ad1c71881d3610f1efca075ac9e7faa157577.jpg"></a></figure>
 
 One of the nice additions to the blue envelope list for the season is Spire Blue. This strategy got its first look at the preseason Worlds PTQ (presuming you don't count Neil Reeves's U.S. Nationals Top 8 a few years back...). Mehran Latif's version is a little lighter on the Spire Golems and heavier on other colors.
 
@@ -1446,7 +1446,7 @@ Coale's deck removed what amounted to a major color component in Bob-Goyf Counte
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Death Cloud" src="https://i.ormos.uk/ed/38/ed38d2d23536d883e8e3af9b35419adaba212845685550688d8a832e65146503.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Death Cloud" src="https://i.ormos.uk/ed/38/ed38d2d23536d883e8e3af9b35419adaba212845685550688d8a832e65146503.jpg"></a></figure>
 
 Jason Fleurant rounded out the Top 8 with a pretty stock Death Cloud deck. This strategy runs a lot of big spells (Death Cloud being the biggest of them all), including multiple planeswalkers. The biggest incentives to this strategy are that with so many expensive spells, it is difficult to be locked by Counterbalance whereas the Death Cloud deck can create value and generate card advantage with numerous effective trades in a variety of matchups.
 

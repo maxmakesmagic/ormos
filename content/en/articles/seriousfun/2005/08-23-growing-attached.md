@@ -181,7 +181,7 @@ Today, we're going to talk about a few different ways to "bend" your format to a
 
 ### Re-Equipped Format #1: The Loan
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Cranial Plating" src="https://i.ormos.uk/b3/ac/b3acc0fb7343638cf4f5f4c1c680920738005549b76c5c120cd394afd5de700a.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cranial Plating" src="https://i.ormos.uk/b3/ac/b3acc0fb7343638cf4f5f4c1c680920738005549b76c5c120cd394afd5de700a.jpg"></a></figure>
 
 This is an "extra rule" that you should just be able to slip into most well-known sanctioned and non-sanctioned formats your group might play. Here's how it works:
 
@@ -199,7 +199,7 @@ Like the loan, this is an "extra rule" that your group may choose to adopt for (
 
 > *All equipment has the ability, "Tap: Target teammate gains control of this equipment. You may only play this ability if you controlled this equipment at the beginning of your turn."*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Lightning Greaves" src="https://i.ormos.uk/d6/31/d63153dab86b244ec774fc1c231b4591156e6a4fb8340511b55fc40e8ee50a0f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lightning Greaves" src="https://i.ormos.uk/d6/31/d63153dab86b244ec774fc1c231b4591156e6a4fb8340511b55fc40e8ee50a0f.jpg"></a></figure>
 
 At first glance, it may not seem much different from the first model. But there are significant differences.
 
@@ -215,7 +215,7 @@ So like that creature movement, the cost of doing something like this should be 
 
 This idea can get complicated, but devoted team players may want to try it. It's a full format change, rather than an add-on rule.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Skullclamp" src="https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skullclamp" src="https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg"></a></figure>
 
 We essentially warp the newly-sanctioned Two-Headed Giant rules so that control of all permanents (including equipment) is *shared*. Whenever a permanent refers to "you" (implicitly or explicitly), the team decides together which player it refers to. "You" may change with each instance of interpretation (i.e., with each announcement of an ability or spell).
 
@@ -231,7 +231,7 @@ WARNING: You *will* run into rules headaches, even if you exclude lands/mana fro
 
 ### Re-Equipped Format #4: The Shadow
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sword of Light and Shadow" src="https://i.ormos.uk/93/ef/93ef8fd2243efbaf62019b71c8710830dc0a9f258c479e48d6c73347bd4b77f1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sword of Light and Shadow" src="https://i.ormos.uk/93/ef/93ef8fd2243efbaf62019b71c8710830dc0a9f258c479e48d6c73347bd4b77f1.jpg"></a></figure>
 
 To understand what I'm trying to do here, consider the following flavor note: When an army joins with another army for a long enough campaign, it shares. Beyond force and equipment, it shares *information*. It shares training techniques, weapon-building technology, cultural habits, and so on. Before long, things only one army could do, the other army can. If the two armies work together long enough, they may become (for purposes of the battlefield) indistinguishable from one another.
 

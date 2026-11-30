@@ -1874,7 +1874,7 @@ render_recovery:
 オースの《ドルイドの誓い/Oath of Druids》や各種除去のように、コンボデッキに効きづらいカードは《悪魔の布告/Diabolic Edict》のみ。  
  他は全てドローカードとカウンター（《激動/Upheaval》《強迫/Duress》のように若干の例外はありますが） 、そしてフィニッシャーの《サイカトグ/Psychatog》。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ヒューストン時点での最強候補</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></figure><br><i>ヒューストン時点での最強候補</i></td>&#10;</tr>&#10;</tbody></table>
 
 例えばヒューストンで大勢を占めた Malka-Death 相手の場合、序盤の手札破壊のダメージを《直観/Intuition》《蓄積した知識/Accumulated Knowledge》エンジンと《嘘か真か/Fact or Fiction》で回復し、手札が万全になったところで《サイカトグ/Psychatog》御大の登場。  
  Malka-Death に欠如している部分-ダメージクロックが弱いというところが、サイカトグに余裕を与えてしまうというわけです。  
@@ -1906,7 +1906,7 @@ render_recovery:
  当然のことながらスーサイドブラックのクリーチャー群はデメリットをほとんど考慮されずに選択されているため、コストパフォーマンスでは他の追随を許しません。  
 《カーノファージ/Carnophage》《肉占い/Sarcomancy》《肉裂き怪物/Flesh Reaver》《ファイレクシアの抹殺者/Phyrexian Negator》、彼らは手札破壊で動きの鈍い対戦相手をあっという間に叩きのめしてくれます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Flesh Reaver" src="https://i.ormos.uk/7c/7c/7c7c118eb63b218c4bbec586799a49151d1502ce8e33c25f9dcbfaaf5775125b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>悠長なことは許さない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Flesh Reaver" src="https://i.ormos.uk/7c/7c/7c7c118eb63b218c4bbec586799a49151d1502ce8e33c25f9dcbfaaf5775125b.jpg"></figure><br><i>悠長なことは許さない</i></td>&#10;</tr>&#10;</tbody></table>
 
 Malka-Death の《破滅的な行為》は実に厄介な存在ではありますが、恐らく《破滅的な行為》自体か《吸血の教示者/Vampiric Tutor》をトップデッキされない限りは手札破壊でコントロールできるはずです。
 
@@ -1934,7 +1934,7 @@ Malka-Death の《破滅的な行為》は実に厄介な存在ではありま�
 つまりラッキースライという構成上、速攻で相手を圧倒するというプランには変わりませんが、 Mello のデッキは《怒り狂うゴブリン/Raging Goblin》《命知らず/Reckless Abandon》まで投入された速度を追及したバージョンで、 Caumes のものは《不毛の大地/Wasteland》《リシャーダの港/Rishadan Port》《からみつく鉄線/Tangle Wire》で相手の展開を遅らせながらビートダウンする構造になっているわけです（ただ 14 枚だけの赤マナソースには疑問が残ります）。  
  他にも、過去《投火師/Fireslinger》が赤単に入っていたことを考えれば《火花鍛冶/Sparksmith》は興味深いところです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Piledriver" src="https://i.ormos.uk/e0/28/e028bf4e23e62eaa1870bfecbadf33920c2f11fa9e833447546feb679b2ee65b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ゴブリンの群れが死神を連れてくる</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Goblin Piledriver" src="https://i.ormos.uk/e0/28/e028bf4e23e62eaa1870bfecbadf33920c2f11fa9e833447546feb679b2ee65b.jpg"></figure><br><i>ゴブリンの群れが死神を連れてくる</i></td>&#10;</tr>&#10;</tbody></table>
 
 若干デッキの趣旨と違ったカードが《溶岩の投げ矢/Lava Dart》ですが、これは《極楽鳥/Birds of Paradise》《ヤヴィマヤの古老/Yavimaya Elder》などに効果的であり、またミラーマッチでは最も効率の良い除去ということで意外に悪くありません。
 
@@ -1971,7 +1971,7 @@ Malka-Death の《破滅的な行為》は実に厄介な存在ではありま�
 
 何より白ウィニーは火力が無くストンピィのような突進力も薄いために決定力に欠けると言われていましたが、《パララクスの波》による突撃は立派にその役目を果たしているとは思いませんか？
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Parallax Wave" src="https://i.ormos.uk/bf/bd/bfbd368f6179dc56936bc7f39950af313795d9a363e13d25d2e4133aa91aaf83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>白ウィニーの最終兵器</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Parallax Wave" src="https://i.ormos.uk/bf/bd/bfbd368f6179dc56936bc7f39950af313795d9a363e13d25d2e4133aa91aaf83.jpg"></figure><br><i>白ウィニーの最終兵器</i></td>&#10;</tr>&#10;</tbody></table>
 
 また《パララクスの波》の採用以外にも、新しいカードがいくつか加わりました。  
  《鞭縄使い》《真実の信仰者/True Believer》《新星の僧侶/Nova Cleric》です。
@@ -2006,7 +2006,7 @@ Malka-Death の《破滅的な行為》は実に厄介な存在ではありま�
  ただ黒が入ったことにより《強迫》《陰謀団式療法/Cabal Therapy》といった手札破壊に《名誉回復/Vindicate》という万能パーマネント破壊というコントロール要素が追加され、さらには決定力として《ファイレクシアの抹殺者》が投入されました。  
  また Malka-Death に対してはプロテクション緑も魅力的な《幽体オオヤマネコ/Spectral Lynx》が使えるのはこの色構成ならではと言えます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spectral Lynx" src="https://i.ormos.uk/f2/fe/f2feaac81270a5122424eba69de5d2a61336dc30077c5a81b0682a80c0180194.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>多色も悪くにゃーよ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Spectral Lynx" src="https://i.ormos.uk/f2/fe/f2feaac81270a5122424eba69de5d2a61336dc30077c5a81b0682a80c0180194.jpg"></figure><br><i>多色も悪くにゃーよ</i></td>&#10;</tr>&#10;</tbody></table>
 
 さてベスト 64 のうち 4 人までがプレイしていたこのジャンク。  
  デッキの方向性としてはスーサイドブラックに非常に近いものがあります。  
@@ -2035,7 +2035,7 @@ Malka-Death の《破滅的な行為》は実に厄介な存在ではありま�
 ラッキースライに対しては火力とクリーチャーの消耗戦となり、互いのトップデッキ勝負になりやすいところをやすやすと《呪われた巻物》が全てを決してしまいます。  
  もちろん彼らのデッキのサイドボードにも《呪われた巻物》は用意されているのですが、 Mack のデッキにはそれを上回る《凶暴な火猫/Savage Firecat》までもが準備されているのです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cursed Scroll" src="https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>グランプリランスのMVP</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Cursed Scroll" src="https://i.ormos.uk/5a/fd/5afd8465282899b127d488b6283da9dc59f13fc68dfe36969dd0eabbe923c6d5.jpg"></figure><br><i>グランプリランスのMVP</i></td>&#10;</tr>&#10;</tbody></table>
 
 土地は《呪われた巻物》を生かしやすいように多めの 24 枚。  
  とはいえ《不毛の大地》《リシャーダの港》がフルに搭載されており、《渋面の溶岩使い/Grim Lavamancer》も考慮された 8 枚のフェッチランドによる圧縮も可能。  
@@ -2085,7 +2085,7 @@ Malka-Death の《破滅的な行為》は実に厄介な存在ではありま�
 日本勢オリジナルのコンボデッキ、ドラコがヨーロッパのグランプリでベスト 8 に入りました。  
  これは嬉しい知らせですね。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fire/Ice" src="https://i.ormos.uk/c8/35/c8358916da6910ceb221a05e3dc01a7436eb5b9b88ac40022aade6f1f9b106f4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>初手にあると一安心</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Fire/Ice" src="https://i.ormos.uk/c8/35/c8358916da6910ceb221a05e3dc01a7436eb5b9b88ac40022aade6f1f9b106f4.jpg"></figure><br><i>初手にあると一安心</i></td>&#10;</tr>&#10;</tbody></table>
 
 ドラコはサイカトグと同様に旧環境の Trix に酷似しているわけですが、ドラコにあってサイカトグに無い部分があります。  
  それは《火+氷/Fire+Ice》。  

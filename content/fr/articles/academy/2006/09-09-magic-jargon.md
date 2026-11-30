@@ -209,7 +209,7 @@ Ces lettres sont aussi utilisées pour les coûts, ou pour tout ce qui inclut de
 
 *GG* - Uniquement utilisé par les joueurs de langue anglaise. Prononcez 'Gigi' et non pas 'Gégé' (c'est quelqu'un d'autre), cela signifie Good Game (Bonne Partie, mais 'BP' en français, c'est de la pub), sérieusement ou de manière plus sarcastique.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Gray Ogre" src="https://i.ormos.uk/15/56/1556335afab57cc0b35feea3d7c3441fe5965e8e2131c000178efc149d058ad2.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gray Ogre" src="https://i.ormos.uk/15/56/1556335afab57cc0b35feea3d7c3441fe5965e8e2131c000178efc149d058ad2.jpg"></a></figure>
 
 *Carburant (Gas)* - Contrairement à ce qu'on pourrait penser, ce n'est pas du mana, mais des bonnes cartes. Un deck peut vraiment carburer, mais il peut aussi être à cours de carburant. 'J'ai balancé une Colère de Dieu pour déblayer la table et il me restait encore des tonnes de carburant en main, alors gagner a été plutôt facile.'
 
@@ -308,7 +308,7 @@ C'est aussi un concept avancé de Magic où vous construisez/choisissez des deck
 
 *Tech* - Technologie. Des cartes ou des informations secrètes qui aident un joueur à gagner.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img src="https://i.ormos.uk/bc/9d/bc9dd95f37687ed007ff5d71bcf9a7dc9882990b282b67b90238c580a0cbd0f8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/bc/9d/bc9dd95f37687ed007ff5d71bcf9a7dc9882990b282b67b90238c580a0cbd0f8.jpg"></a></figure>
 
 *Premier tiers (Tier One)* - Les decks qui dominent le metagame. Ils sont souvent considérés comme étant les meilleurs dans un format spécifique.
 

@@ -665,7 +665,7 @@ render_recovery:
 
 その辺からも漠然と《魔の魅惑/Aluren》に魅力を感じていました、《Force of Will》がなくなりパーミッションが衰退しそうだということ、また、｢ザ・ロック｣のようなクリーチャーコントロール主体のデッキにはめっぽう強いはずですし。まあ、単に根っからのコンボ好きだからという話もありますが。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cavern Harpy" src="https://i.ormos.uk/9f/39/9f396799a3337b6d5c813a49ab292282a26072b0929f0b91fc1d7d85d0c6ce5d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cavern Harpy" src="https://i.ormos.uk/9f/39/9f396799a3337b6d5c813a49ab292282a26072b0929f0b91fc1d7d85d0c6ce5d.jpg"></figure>
 
 そんな折、ひょんなコト（クリーチャーを部族別にソートした時）から《洞窟のハーピー/Cavern Harpy》と《ワイアウッドの野人/Wirewood Savage》という新たなエンジンを発見しました。これがどういう事かというと、ドローにライフが必要無くなったため、サイクルが途中でストップする事が無くなったということです。《ワタリガラスの使い魔/Raven Familiar》との８枚体制でコンボの確実性も高まるほか、ライフゲイン要素を最小限に抑えられることも大きな収穫と言えるでしょう。
 
@@ -679,7 +679,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Yawgmoth's Bargain" src="https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Yawgmoth's Bargain" src="https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg"></figure>
 
 懐かしの《ヨーグモスの取り引き　/Yawgmoth's Bargain(UD)》デッキです。
 
@@ -699,7 +699,7 @@ render_recovery:
 
 ただ、未完成な部分として、
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></figure>
 
 **●《アカデミーの学長/Academy Rector》からの３ターンキルが難しい  
  ●カウンターデッキ全般にかなり不利  
@@ -725,7 +725,7 @@ render_recovery:
 
 基本コンボとなるパーツは他の《魔の魅惑/Aluren》と変わらないので、このデッキ特有のカードについて少し説明します。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Academy Rector" src="https://i.ormos.uk/aa/00/aa0013cdd84ea72275608e13442a4d760c8a4c738d0dbe52a6e43d19ce6876c9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Academy Rector" src="https://i.ormos.uk/aa/00/aa0013cdd84ea72275608e13442a4d760c8a4c738d0dbe52a6e43d19ce6876c9.jpg"></figure>
 
 《アカデミーの学長/Academy Rector》 エンチャントメントをラリブラリーからサーチでき、しかも直接場に出す事のできるという、いつ見てもおかしなカード。このクリーチャーのお陰で《魔の魅惑/Aluren》が８枚入っているのと同じようなものです。また、《破滅的な行為/Pernicious Deed》や《貪欲なるベイロス/Ravenous Baloth》を《押収/Confiscate》できたりと非常に面白いです。
 
@@ -743,7 +743,7 @@ render_recovery:
 
 《生ける願い/Living Wish》にも、別の利点がたくさんあるので、願いを使う、もしくは両方使うのもいいかも知れません。
 
-### <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+### <figure class="card-frame"><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></figure>
 
 《陰謀団式療法/Cabal Therapy》
 

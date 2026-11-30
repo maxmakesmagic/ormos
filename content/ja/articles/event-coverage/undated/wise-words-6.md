@@ -630,13 +630,13 @@ render_recovery:
 
 《エルフの戦士/Elvish Warrior》はどれくらい良いカードなのだろうか？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elvish Warrior" src="https://i.ormos.uk/b4/79/b4791837a2086a77e1e2b2cb19f74f3ee83158d0e3417c281dfadea9691b9e12.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Elvish Warrior" src="https://i.ormos.uk/b4/79/b4791837a2086a77e1e2b2cb19f74f3ee83158d0e3417c281dfadea9691b9e12.jpg"></figure>
 
 十分すぎるくらい単純なようにも見える。![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)で2/3。エルフ。それがすべてだ。《野生の雑種犬/Wild Mongrel》ではない。それほどのパワーは持っていない。《灰色熊/Grizzly Bears》でもない。こいつは2/2の環境の中でタフネスを３持っている。もし君がデッキの中に８枚しか森を入れていないのであれば余りプレイするのは好ましくないが、それがこの問題を判断しがたいものにしている。今まで我々にもたらされたどんな他のカードともちょっと違うのだ。少なくともその環境という点を考えると、ちょっと違うのだ。
 
 Kenの意見はどちらかというと一般的でない意見だ。Joe Crosby、彼はKenによればおそらく世界で最も強力なマジックの理論家だそうなのだが（Joeの気分を害するために言うのではないが、彼はゲームに関する鋭い理解力と鑑賞力を持ち合わせているが、俺が思うにKenはもうちょっとBaberowskiやOrmerodと話をした方がいいな）、彼の知恵をあてにしているわけだ。Krounerは彼の記事で自分が緑を特に好きなわけではないということを認めているが、《エルフの戦士/Elvish Warrior》のテンポとマナカーブという点における利点は《クローサの大牙獣/Krosan Tusker》などのカードをさしおいて取るだけの根拠となるに十分なくらいすばらしいと主張している（しかし多くの人が誤解しているようだが、《ドラゴンの休息地/Dragon Roost》よりも上、と言っているわけではない）。Eiselはそんな風に考えているKenを基本的にマヌケ呼ばわりしているわけだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Krosan Tusker" src="https://i.ormos.uk/81/65/81653d2fd8ea2a93375ef32a30ae1cdd607bea03d66a3d93e87c4251a0021888.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Krosan Tusker" src="https://i.ormos.uk/81/65/81653d2fd8ea2a93375ef32a30ae1cdd607bea03d66a3d93e87c4251a0021888.jpg"></figure>
 
 Kenが言っている、この環境がテンポ重視で、《エルフの戦士/Elvish Warrior》は２ターン目に場に出たときにはその強力さをいかんなく発揮する、といったようないくつかのことは妥当なことだと思う。しかし俺は、一般的な状況において彼がこのカードを高いランクにおいているというのには賛成できない。俺が《クローサの大牙獣/Krosan Tusker》よりも《エルフの戦士/Elvish Warrior》を取るというような特別な場合もあるし、それはすなわち２パック目や３パック目で緑ベースのエルフをテーマとしたデッキをドラフトしているということが判明しているときなのだが、君がドラフトの最初の数手目までの間に《クローサの大牙獣/Krosan Tusker》ではなく《エルフの戦士/Elvish Warrior》を取ってしまうということは、すなわちいくつかの扉を自分で閉めてしまっていることになる。リミテッドにおいては君はそうしたくないはずだ。構築のプレイでは選択の余地がある。カードを選び、対戦するであろう相手を知り、それに応じてデッキを作ることが出来る。リミテッドでは、構築での王様は乞食になってしまい、他人から与えられた残しもので食いつないでいくしかない。デッキを少なくとも確実に妥当なレベルに仕上げていく最良の方法は選択肢を広げておくことで、ドラフトが作り出すパターンを読みとってそれにのっかっていくことだ。《クローサの大牙獣/Krosan Tusker》は選択肢を狭めないだけではなく、新しい選択肢を作り出してくれる。《エルフの戦士/Elvish Warrior》は、先手の場合２ターン目におおむね場に出せるためには10枚の《森/Forest》（もしくは《平穏な茂み/Tranquil Thicket》）を本当に必要とする（そして「おおむね」というのはどんなに良くてもまああやふやなものだ）から、君のデッキがどちらに向かっていくのか想像がつくだろう。これはそうなってしまう価値があるほど強力ではない。
 
@@ -644,7 +644,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 
 もちろん、これだけ書いたにもかかわらず、カードの右上に小さい木のマークが書いてあるカードの中には、まだまだ触れておくべきものはたくさんある。緑は、パックによっぽど激しく強要されたりしない限りは、白と組み合わせたくはないものだが、それ以外であればどんな色とでもうまく組み合わせることが出来て、だいたいは緑がそのベースとなる。これはつまり君のクリーチャーのほとんどと13～17枚のカードは《森/Forest》で使いたい、ということになるわけだ。この事と、このリストが第１手目における価値に的を絞っているということを念頭に置いた上で、この先の緑カードのランキングを読んで欲しい。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/ed/51/ed51a8af43120284e9cea44b96e76a701b6319ed85fd0fb9a0cbd9d9e15b3ad2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/ed/51/ed51a8af43120284e9cea44b96e76a701b6319ed85fd0fb9a0cbd9d9e15b3ad2.jpg"></figure>
 
 **《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》**  
  ピット・ファイターがこのリストのトップに登場するなんてなんてショッキングなことだろう！まあひいき目なしに、《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》はとんでもないカードだ。６マナで単に8/5というだけで俺はいつでも幸せだ。トランプルや再生能力なんて単純に言って美味しすぎるな。
@@ -664,7 +664,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《毒噴きブラッカス/Venomspout Brackus》**  
  変異無しで考えれば、《毒噴きブラッカス/Venomspout Brackus》はそのコストにしてはやや小さいかもしれないが、それでも場の半分に対しては非常に強力だ。変異がついたことで、今までには無かったサプライズ効果とスピードが加わっている。すばらしい。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mythic Proportions" src="https://i.ormos.uk/3e/e4/3ee4c7c15b79f05e9eb631e645ab937f863381856464d312c7096a44712fed32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mythic Proportions" src="https://i.ormos.uk/3e/e4/3ee4c7c15b79f05e9eb631e645ab937f863381856464d312c7096a44712fed32.jpg"></figure>
 
 **《神話的体形/Mythic Proportions》**  
  もしこれを使って解決されたとしたら、君はまあ勝つだろう。でもエンチャントクリーチャーというのは、もしかするとカードアドバンテージを失うかもしれないという…欠点を持ち合わせている。過去数年間で、これほど《干渉/Meddle》したいスペルは無かったと思うね。
@@ -687,7 +687,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《千足虫/Gigapede》**  
  攻撃的なデッキにおいては明らかに最良のカードではあるが、《乱打する岩角獣/Battering Craghorn》や《ダールの槍騎兵/Daru Lancer》によってその価値は限定的なものになっている。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spitting Gourna" src="https://i.ormos.uk/02/e1/02e1e315b0ff7b0246b8478a8b693883ca18f6f9eda02f65f2434e11c579d842.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Spitting Gourna" src="https://i.ormos.uk/02/e1/02e1e315b0ff7b0246b8478a8b693883ca18f6f9eda02f65f2434e11c579d842.jpg"></figure>
 
 **《毒吐きゴルナ/Spitting Gourna》**  
  ゴルナ、やっかいもの、やっかいもの、ゴルナ。《樹皮革のやっかいもの/Barkhide Mauler》の方が攻撃に関してはより優れているが、《毒吐きゴルナ/Spitting Gourna》は緑では非常に貴重な飛行に対する解決策のうちのひとつだ。それがこれの強みになっている。
@@ -707,7 +707,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《エルフの戦士/Elvish Warrior》**  
  最初の方の長々とした文章を見てくれ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Towering Baloth" src="https://i.ormos.uk/ab/fa/abfa5291c41afefac83c595433b855bf2c538998933c06522186ec018e7a71e1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Towering Baloth" src="https://i.ormos.uk/ab/fa/abfa5291c41afefac83c595433b855bf2c538998933c06522186ec018e7a71e1.jpg"></figure>
 
 **《そびえ立つベイロス/Towering Baloth》**  
  俺の意見ではこいつがおかしな大きさを持つ緑の変異クリーチャーの中で最高のカードだ。《クローサの巨像/Krosan Colossus》のように除去が困難で、《樹を跳ねるロリアン/Treespring Lorian》のように表になることを期待することも出来る。
@@ -727,7 +727,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《共生のワーム/Symbiotic Wurm》**  
  これが正しいのか本当は俺にはわからない。こいつはデカイがかなり遅いし、俺はこれをもっとリストの下の方に落とす誘惑に駆られた。《砂の皮膚/Sandskin》はかなりの打撃になるな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wellwisher" src="https://i.ormos.uk/63/b1/63b19097e6d6675184715b55678adb87bbde964b835dfc9a33cc566c8cf0645f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wellwisher" src="https://i.ormos.uk/63/b1/63b19097e6d6675184715b55678adb87bbde964b835dfc9a33cc566c8cf0645f.jpg"></figure>
 
 **《幸運を祈る者/Wellwisher》**  
  難しいカードだ。普段は取るに足らないコモンカードなのだが、時々それだけでゲームに勝ってしまったりする。結果として、誰もがこいつを止めないといけないことを知っていて、そうなるとつまりこれでゲームを勝つことは出来なくなり、そのかわり除去呪文の的になってくれる。まあ悪いものではないとは思うね。
@@ -741,7 +741,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《共生するエルフ/Symbiotic Elf》**  
  緑黒なら、もっと上にあげてほしい。そうでなければ、こいつは君が他のクリーチャーでビートダウンしている間に、10～12点のダメージを防いでくれる。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Tribal Unity" src="https://i.ormos.uk/e6/08/e608afd7b68c960becec413156fb8a7add36ac8b16ab4d740809919581b44fa2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Tribal Unity" src="https://i.ormos.uk/e6/08/e608afd7b68c960becec413156fb8a7add36ac8b16ab4d740809919581b44fa2.jpg"></figure>
 
 **《部族の団結/Tribal Unity》**  
  Eric Froelichはこれを１手目で取った。Kai Buddeはこれをプレイしなかった。これについては俺はKai派なのだが、俺は自分がドラフトでこいつを過小評価している事を知っているから、ここに入れることにした。君自身の判断に従うことだな。
@@ -755,7 +755,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《頓着無き者/Heedless One》**  
  部族カードのランキングというのはそれ自体でのメリットを判断することは出来るものの、それが本来デッキとのシナジー次第であるがゆえに、基本的には意味がないということをまず知っておいて欲しい。もし君がエルフに多くを投資しているのであれば、他の人はおそらくそうではないだろうから、こいつは１周して戻ってきてくれるだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Broodhatch Nantuko" src="https://i.ormos.uk/9c/15/9c150035556f03c2c60c8f4bb6c37b38a1e0e2c9c5c04c91111b97227a766ade.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Broodhatch Nantuko" src="https://i.ormos.uk/9c/15/9c150035556f03c2c60c8f4bb6c37b38a1e0e2c9c5c04c91111b97227a766ade.jpg"></figure>
 
 **《大群を産むナントゥーコ/Broodhatch Nantuko》**  
 《共生するエルフ/Symbiotic Elf》のようなものだが、全く同じというわけではない。思うに俺は《大群を産むナントゥーコ/Broodhatch Nantuko》の方が好きなんだろうな。こいつで確かにゲームを左右することはあるしな。大型クリーチャー群の壁に向かって裏向きで攻撃するのが良い。もし大勢でブロックしてくれたら、そこでゲームオーバーだ。
@@ -769,7 +769,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《根囲いの壁/Wall of Mulch》**  
  非常に良いカードだが、色が悪いしタイミングも悪い。緑とはどういったものかということにことごとく反している。カードそれ自体の強さで見ればベスト23には入るかもしれないが、デッキに入れる価値はあまりあるとは思えない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wirewood Pride" src="https://i.ormos.uk/67/cf/67cf3dde6363e243b14d4f35a9d9177f3d85ce784bc13e68ec07c2d92930ae50.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wirewood Pride" src="https://i.ormos.uk/67/cf/67cf3dde6363e243b14d4f35a9d9177f3d85ce784bc13e68ec07c2d92930ae50.jpg"></figure>
 
 **《ワイアウッドの誇り/Wirewood Pride》**  
  君のデッキの中にエルフの存在が確立されたのであれば、このカードの価値はかなり上になる。１マナの除去スペルは良いものだ。特に対緑のミラーマッチでは強力だ。
@@ -789,7 +789,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《頑強な決意/Steely Resolve》**  
  対青ではひどいカードになってしまうこの《頑強な決意/Steely Resolve》は、言うまでもなく特定部族に偏っているデッキにおいては非常に相手を悩ますカードだ。君が２体の《幸運を祈る者/Wellwisher》とその他５体のエルフをターゲットに出来ないとしたら、ちょっと相手を負かすのは難しいな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Naturalize" src="https://i.ormos.uk/85/bd/85bd311e3b25a7b2e9e22122732902c6ad4b76a4e975d2d4d62875a4412a084b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Naturalize" src="https://i.ormos.uk/85/bd/85bd311e3b25a7b2e9e22122732902c6ad4b76a4e975d2d4d62875a4412a084b.jpg"></figure>
 
 **《帰化/Naturalize》**  
  もし緑をやっているのであればサイドボード用にこのカードを１枚取るのは重要だと俺は思うし、もしそうでないとしても取っていいカードだ。幸運にも、一般的にこいつはメインデッキには入らないと信じられているから、これを取るのはそんなに難しくはないだろう。
@@ -815,7 +815,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《嘲るエルフ/Taunting Elf》**  
  Ken、それは違う。こいつを入れなきゃいけないなんて事はほとんどない。Laura、それは違う。こいつはシールドにおけるゲームエンド級カードでもなんでもない。その他の人、それは違う。こいつは１ターン目に出しちゃダメだ。一般的にいって、こいつは良くないカードだ。俺はこいつをドラフトしないようにしてるし、そうすれば他の人がこいつを使うというミスをしてくれる。そう、それはほとんどいつでもミスだ。おいみんな、こいつのパワーはゼロなんだぜ！
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bloodline Shaman" src="https://i.ormos.uk/1a/48/1a483022fb1d2dd978a2a65587d2eaffbd713af74ce3ad1805b4d1c8a9d9bfcc.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Bloodline Shaman" src="https://i.ormos.uk/1a/48/1a483022fb1d2dd978a2a65587d2eaffbd713af74ce3ad1805b4d1c8a9d9bfcc.jpg"></figure>
 
 **《血統のシャーマン/Bloodline Shaman》**  
  ここで簡単な算数をしてみる。もし君が運が良くてデッキに10体のビーストが入っていたとしよう。まあそれはかなりありそうもないことだけどな。そうすると、君は４ターンに１回、「余分の」カードを引くことが出来る。こいつ自体は何にもしてくれない1/1だから、つまりこいつは使えないな。《幸運を祈る者/Wellwisher》が２枚と《溶岩使いの技/Lavamancer's Skill》が２枚あればこいつを使うかもしれないが、まあそれだけのことだ。
@@ -835,7 +835,7 @@ Kenが言っている、この環境がテンポ重視で、《エルフの戦�
 **《エルフの開拓者/Elvish Pioneer》**  
  このカードは１ターン目に出せば、相手にとって悩みの種になる。しかしもし２ターン目から33ターン目のどこかで出したとすれば、君にとっての悩みの種だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Kamahl's Summons" src="https://i.ormos.uk/3f/d8/3fd8ef7a0d4f718a0e67959f8b002ea9666f4e4d6e85037d79b0d4a86ef06272.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Kamahl's Summons" src="https://i.ormos.uk/3f/d8/3fd8ef7a0d4f718a0e67959f8b002ea9666f4e4d6e85037d79b0d4a86ef06272.jpg"></figure>
 
 **《カマールの召喚術/Kamahl's Summons》**  
  対戦相手にクリーチャーを与え、相手はタダでクリーチャーを手に入れているのに、自分はカードを１枚使っている。すばらしい効果と言うにはほど遠い。ただもし対戦相手が３回マリガンする予定だったりするのなら、サイドインしても良いだろう。

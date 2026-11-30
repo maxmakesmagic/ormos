@@ -552,7 +552,7 @@ render_recovery:
 
 ### カード考察
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Quicksilver Dragon" src="https://i.ormos.uk/33/a3/33a3718f27f5bc1b31fc7ce070e38ef77900744b6cd9b5255e7f6f8ab820bdb6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Quicksilver Dragon" src="https://i.ormos.uk/33/a3/33a3718f27f5bc1b31fc7ce070e38ef77900744b6cd9b5255e7f6f8ab820bdb6.jpg"></figure>
 
 《水銀のドラゴン/Quicksilver Dragon》  
  全8種の部族のうち何を集めていようと、このドラゴンはタッチでもいいから入れたい変異なんじゃないか？まずデカイ、そして変異コストも起動能力コストも極めて手頃だ。ほとんどの場合、対戦相手をあっという間に打ちのめしてくれる。まるで殺戮マシーンだな。
@@ -563,7 +563,7 @@ render_recovery:
 《未来予知/Future Sight》  
  ひょっとするとアルカニスより強いかもしれない、けどこいつはアルカニスほど迅速ではないし、いいブロッカーになってくれるわけでもない。だからといってこれがゴッドレアじゃないと言っているわけじゃないぜ。ただ最初のパックの初手にあったとしたら、オレは下に流してしまうかもしれない。青のトリプルマナはデッキ構築にはやっかいだ。もしすでに青をやっていたり、アンコやコモンに見所がないようなら、これを取って十分に価値がある。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mistform Skyreaver" src="https://i.ormos.uk/a7/60/a760516a5534e7db545c9a66d1f226a2e33bbd1aa098301c6b4fbbda4d831e6e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mistform Skyreaver" src="https://i.ormos.uk/a7/60/a760516a5534e7db545c9a66d1f226a2e33bbd1aa098301c6b4fbbda4d831e6e.jpg"></figure>
 
 《霧衣の天空裂き/Mistform Skyreaver》  
  ７マナっていうのはなんといっても重いし展開の点で不利だ。でもな、コイツはかなり価値がある奴だぜ。《クローサの大牙獣/Krosan Tusker》はいいカードだが、それよりタフネスが１多く、飛んでるし、《残酷な蘇生/Cruel Revival》もかわせる。まあ、《火花鍛冶/Sparksmith》の方が優秀なんだろうけど。
@@ -574,7 +574,7 @@ render_recovery:
 《火花鍛冶/Sparksmith》  
  このちっちゃな鍛治屋があんまりにも強いんで、稲妻の裂け目とこいつをいっしょの文章で語ることになっちまった。たった 2 マナで先々のターンを脅かす大量破壊のスペルだ。安いよな。レギオンが入ってから、赤や黒が入らないデッキもちらほら出てきているが、そんな時このゴブリンを出してみろ。大抵2ターンでゲームエンドだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Callous Oppressor" src="https://i.ormos.uk/a2/63/a263a5ddf124b5914d797425add1df6962cc776d7fd3767920d98f9f1a6659b9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Callous Oppressor" src="https://i.ormos.uk/a2/63/a263a5ddf124b5914d797425add1df6962cc776d7fd3767920d98f9f1a6659b9.jpg"></figure>
 
 《無神経な抑圧者/Callous Oppressor》  
  マジックオンラインで、オレは《無神経な抑圧者/Callous Oppressor》を19枚も持ってるぜ。レアの中で一番多い。皆コイツの良さをわかっちゃいないんだ。この環境唯一のセファリッドなんだが、もし同じ場に《映像の造形者/Imagecrafter》がいる場合、コイツが死ななきゃ相手が死ぬぜ。キミがぶん取るクリーチャは何でもいい。対戦相手は自分のクリーチャーを１匹ずつ犠牲にする覚悟がない限り、ずっとアタックに来れないだろう。
@@ -582,7 +582,7 @@ render_recovery:
 《溶岩使いの技/Lavamancer's Skill》  
  このカードがそもそも青赤デッキが強いと考えられる根本なんだよな。ああ、もちろんイリュージョンはスミスの時と同様にいい働きをしてくれるよ。ただし、スミスは島が無くったって強いだろう？イリュージョンの効果もオマケみたいなもんだ。でもスキルは・・・。数ヶ月前、キミたちは兵士やビーストにこれを貼ったことがあるだろう？残念だがそれはクソプレイだ。その「赤い」デッキが《幸運を祈る者/Wellwisher》や《火花鍛冶/Sparksmith》を殺せない時以外は、入れる意味がない。スキルは大事にして《霧衣の壁/Mistform Wall》や《エイヴンの賢人/Sage Aven》に付けてくれ。そいつらが数ターン生き長らえればゲームに勝ったも同然だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Riptide Shapeshifter" src="https://i.ormos.uk/9a/db/9adbd8e15aa21cd420bbb81a676dd46cbec625d2a2a93a63d3d702f216c129de.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Riptide Shapeshifter" src="https://i.ormos.uk/9a/db/9adbd8e15aa21cd420bbb81a676dd46cbec625d2a2a93a63d3d702f216c129de.jpg"></figure>
 
 《激浪の多相の戦士/Riptide Shapeshifter》  
  最初に言っておこう、別にゴッドレアを持ってなくたっていいんだぜ。まあ、レジェンドとかドラゴンとか天使って言えたらいいに決まっているけどな。もともと3/3なんだし戦闘ダメージをスタックした後にライブラリーの中にいる強そうな奴、都合のよさそうな奴を場に持ってくれば充分役に立つ。もしコイツが2枚あるんだったら、気にせず色が違うゴッドクリーチャーを入れちゃうかもな。是非試してみてくれ。でも《クローサの拳カマール/Kamahl, Fist of Krosa》とかはヤメといた方がいいぜ。
@@ -596,7 +596,7 @@ render_recovery:
 《上昇するエイヴン/Ascending Aven》  
  青で一番強いコモンだ。このカードについてはすでに別の場所で語っているが、種族なんて関係無くコイツは強いってことを知っておいて欲しくてな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Riptide Entrancer" src="https://i.ormos.uk/30/63/30637ad6010c7a2c53f7eb8775968a1f8faacdb294d397e5b5b6247232403e6e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Riptide Entrancer" src="https://i.ormos.uk/30/63/30637ad6010c7a2c53f7eb8775968a1f8faacdb294d397e5b5b6247232403e6e.jpg"></figure>
 
 《激浪の幻惑者/Riptide Entrancer》  
  よく変異同士で相打ちになるな。もし対戦相手が《激浪の幻惑者/Riptide Entrancer》の攻撃をスルーしてくれたら、戦況はキミにとって非常に有利なものになるだろう。もちろん、1度表を向いて正体がバレてしまったら、それ以後の攻撃は相手に通らなくなるだろうけどな。相手のドラゴンやスペクターや天使をこの小さな1/1で横取りする、これ以上に気分のいいことはないぜ。
@@ -607,7 +607,7 @@ render_recovery:
 《霧衣の壁/Mistform Wall》  
  オーケー、EiselとKrounerの最近の論争に決着をつけよう。この壁は赤青デッキの《霧衣の夢幻/Mistform Dreamer》より強いが、《上昇するエイヴン/Ascending Aven》より弱い。もしキミが1～2枚の《溶岩使いの技/Lavamancer's Skill》を持っているとしたら、エイヴンより壁を取ってもかまわない。エンチャントメントがこのデッキの焦点になるからな。そうじゃなかったら飛行を取って、空からチクチク殴ってやれ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Ixidor, Reality Sculptor" src="https://i.ormos.uk/b6/e4/b6e4f6028155ac9b719ddb8bc48548b5592e031f87e1936bf1b91e489ab6a5a5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Ixidor, Reality Sculptor" src="https://i.ormos.uk/b6/e4/b6e4f6028155ac9b719ddb8bc48548b5592e031f87e1936bf1b91e489ab6a5a5.jpg"></figure>
 
 《現実を彫る者イクシドール/Ixidor, Reality Sculptor》  
  ウィザードのなかでは大きいほうだよな。でもスキルのターゲットには向いていないよ、変異が死ななくなっちまうからな。赤青の小粒なクリーチャー軍団の中ではデカイ方だが、コイツのために5マナ揃えるのもなかなか大変だ。《クローサの巨像/Krosan Colossus》みたいなデッカイ変異を表にする能力もあるが、同時に相手の《山麓の案内人/Foothill Guide》を《訓練されたアーモドン/Trained Armodon》  
@@ -618,7 +618,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Complicate" src="https://i.ormos.uk/c1/54/c154751d21ce712fbe34b70efebcadafb7100b35893e1c07d54912bd7f429d96.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Complicate" src="https://i.ormos.uk/c1/54/c154751d21ce712fbe34b70efebcadafb7100b35893e1c07d54912bd7f429d96.jpg"></figure>
 
 《紛糾/Complicate》  
  サイクリングにすると、カウンターされないために支払うマナの数は減るが、かわりにカードアドバンテージが得られる。《稲妻の裂け目/Lightning Rift》があるなら、カイよりいい働きをしそうだな。先手か後手かによって最も強さが変わるカードだ。もし相手が変異もキャストせずに青マナを含む３マナを立ててエンドしたら、このカードを持っている可能性が高いな。
@@ -629,7 +629,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Riptide Biologist" src="https://i.ormos.uk/07/9b/079b70ef50596d318cd34bd1259640336fb5fa3e4018ea9c8dcefb0ede0ec35a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Riptide Biologist" src="https://i.ormos.uk/07/9b/079b70ef50596d318cd34bd1259640336fb5fa3e4018ea9c8dcefb0ede0ec35a.jpg"></figure>
 
 《激浪の生物学者/Riptide Biologist》  
  一瞥すると人畜無害な、２マナ1/2のおちびさんに見える。タップして何かできるわけでもないしさ。だけど、何回かコイツをつかったことがあるなら、生物学者が持つプロテクションビーストの能力がデカイ野獣たちにとってばかばかしく思えるくらいに厄介なことがわかるはずだ。地面に丸太の檻をこしらえている間に、キミの鳥が空をビュンビュン飛んでいくぜ。種族が関係ないなら3マナ2/2の変異として、相手をビクビクさせときゃいいんだ。いつもメインデッキに入るな。
@@ -638,7 +638,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sage Aven" src="https://i.ormos.uk/8a/e1/8ae14d4e77ed61a31ae0c0bfe5e2e7b6afa58ea9e29ceb06f7ea6c4aeb6096cb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sage Aven" src="https://i.ormos.uk/8a/e1/8ae14d4e77ed61a31ae0c0bfe5e2e7b6afa58ea9e29ceb06f7ea6c4aeb6096cb.jpg"></figure>
 
 《エイヴンの賢人/Sage Aven》  
  《霧衣の壁/Mistform Wall》の代用品だ。（ただし赤青限定。それ以外では使いたくない）このエイヴンでライブラリーを操作した後、《鳴き叫ぶウミタカ/Screaming Seahawk》や《アヴァラックス/Avarax》 みたいなクリーチャーをキャストして、下に積まれた不必要なカードをドローせずにリシャッフルできるぞ。ほんとにこんなことをやるのかどうかは疑わしいけどな。
@@ -654,7 +654,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Chain of Vapor" src="https://i.ormos.uk/6c/ad/6cad28b4309259fe4729dc3f0962e1552e2c9b5f8a94abed51b13bf3e469516d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Chain of Vapor" src="https://i.ormos.uk/6c/ad/6cad28b4309259fe4729dc3f0962e1552e2c9b5f8a94abed51b13bf3e469516d.jpg"></figure>
 
 《蒸気の連鎖/Chain of Vapor》  
  2ヶ月前までは、このカードが優れてる、なんてオレが話すようになると誰も思わなかっただろうな。じわじわと評価が上がってきたカードだ。《魔道士の悪知恵/Mage's Guile》ほどの力量はないが、キミのクリーチャーを守ってくれるだろう。まあ相手のパーマネントを戻そうとするのはちょっと考えちゃうけどな。終盤でないかぎり１つ以上のターゲットも取りにくいし。
@@ -674,7 +674,7 @@ render_recovery:
 《霧衣の仮面/Mistform Mask》  
  殴れるクリーチャーが充分にいるなら、プレイする価値はない。アタッカーを減らしてスミスのお友達や他の部族カードを抜いちまうなんてバカげてる。マスクなんて入れたらキミのデッキの中に殴れるクリーチャがいなくなっちまうよ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mistform Stalker" src="https://i.ormos.uk/a4/f3/a4f3cbacd6af7daa73842aca449bfccacd4ac88d5c802403be2e5447a6cbbd7d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mistform Stalker" src="https://i.ormos.uk/a4/f3/a4f3cbacd6af7daa73842aca449bfccacd4ac88d5c802403be2e5447a6cbbd7d.jpg"></figure>
 
 《霧衣のストーカー/Mistform Stalker》  
  この辺までのカードが、ぎりぎりメインデッキに入るレベルかな。ストーカーを入れる際の問題は、こいつが活躍するようになるには時間がかかるということだ。こいつのためにマナを残して防御に徹していると、相手はその間どんどん戦線を固めていってしまうぞ。あんまり賢い方法じゃないな。メインデッキに入ることもある。でもドキドキするようなカードじゃない。
@@ -683,7 +683,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Annex" src="https://i.ormos.uk/c1/61/c161d03bed7307050a16617012bd226f10538b4ef2cfc0d99f449a660f43b6e5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Annex" src="https://i.ormos.uk/c1/61/c161d03bed7307050a16617012bd226f10538b4ef2cfc0d99f449a660f43b6e5.jpg"></figure>
 
 《併合/Annex》  
  驚いた！このカードは使えるレベルにあって、別に《争乱の崖地/Contested Cliffs》対策専用ってわけじゃないんだ。《併合/Annex》は相手の展開を遅くし自分のを早め、かつ多角的なマナをもたらしてくれる。7マナスペルがわんさかあったり、3色デッキだったとしたら投入する選択も悪くない。
@@ -702,7 +702,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Information Dealer" src="https://i.ormos.uk/45/06/450653e3f937e5090372fb7ebd9c72b75792013d011e7838bafeb49d2c96eaa3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Information Dealer" src="https://i.ormos.uk/45/06/450653e3f937e5090372fb7ebd9c72b75792013d011e7838bafeb49d2c96eaa3.jpg"></figure>
 
 《情報屋/Information Dealer》  
  上級プレイヤーが《情報屋/Information Dealer》を使っているところを何回か目にしたが、オレは好みじゃないね。真に役に立つくらいの数のウィザードを集めるのは困難だ。他の有用な奴が場ににたくさんいたら、こいつは長い間突っ立っているだけだろう。イリュージョンの能力をこんなちっぽけな奴につかうより、別のことをした方がよさそうだ。
@@ -717,7 +717,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Artificial Evolution" src="https://i.ormos.uk/04/e2/04e26310ea01cb71c8e47c9740374437d901f15ab3885e3db55b6cb752e72356.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Artificial Evolution" src="https://i.ormos.uk/04/e2/04e26310ea01cb71c8e47c9740374437d901f15ab3885e3db55b6cb752e72356.jpg"></figure>
 
 《人工進化/Artificial Evolution》  
  相手が部族に関するスペルをいっぱい持っていた場合、ちょっとはまともな効果が得られるかな。だけど《干渉/Meddle》や《魔道士の悪知恵/Mage's Guile》が同じような状況をどうにかできるのはわかってるだろ。この進化はその際に部族に関するスペル限定という制限があるのさ。
@@ -733,7 +733,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Standardize" src="https://i.ormos.uk/da/84/da84d3e40eed0b88a23adcf468c5f7849943c0f581ad5298862f8f8e7ec6204a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Standardize" src="https://i.ormos.uk/da/84/da84d3e40eed0b88a23adcf468c5f7849943c0f581ad5298862f8f8e7ec6204a.jpg"></figure>
 
 《標準化/Standardize》  
  対戦相手を《腐敗を導く者/Shepherd of Rot》や《火花鍛冶/Sparksmith》で殺す楽しい方法があるが、そのためにそんな捨て鉢にならない方がいいぜ。《恍惚の精神/Psychic Trance》といっしょに使って何でもカウンターしてやるのもいいな。なーんて、冗談さ。試したりするなよ。

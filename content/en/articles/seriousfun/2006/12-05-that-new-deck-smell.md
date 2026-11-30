@@ -520,7 +520,7 @@ By the time I was done, I had a large pile of red and black cards lying on the t
 
 “Such as?”
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mogg Fanatic" src="https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mogg Fanatic" src="https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg"></a></figure>
 
 “Mogg Fanatic,” I said, sliding the pile of four Moggs off to one side. “He's a 1/1, and even though I can pop him to kill something else that's small, he's too fragile to give me the early defense I need.”
 
@@ -558,7 +558,7 @@ He looked furtively from side to side. “Counterspells,” he said guiltily.
 
 I slapped my hand down on the table, revealing the next card to him. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Penumbra Bobcat" src="https://i.ormos.uk/66/db/66db5cade01d8f8ca18814f21874c55f1a06d0ae5e27429ef37731f64a9f2681.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Penumbra Bobcat" src="https://i.ormos.uk/66/db/66db5cade01d8f8ca18814f21874c55f1a06d0ae5e27429ef37731f64a9f2681.jpg"></a></figure>
 
 “…this Penumbra Bobcat! Our group is always killing creatures anyway, so we'll choose cards where we don't care if they die!”
 
@@ -586,7 +586,7 @@ I was stunned. Up until now, I'd been telling Dmitri what to do. How dare he con
 
 “No red,” Dmitri said, and I swear he *pushed me away* to bend over to look at the cards he assembled. “Instead, I'll have Hurricane. It takes out multiple players once I've weakened them with my undying onslaught!”
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img src="https://i.ormos.uk/9a/c8/9ac831e5d61beceec190393342248b6eecc2f05aef784844d1c28dcd4258d62a.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/9a/c8/9ac831e5d61beceec190393342248b6eecc2f05aef784844d1c28dcd4258d62a.jpg"></a></figure>
 
 “Hurricane will kill you more often than not,” I said, finding myself on the losing end of this argument. “It's *a* finisher, but what if you're low on life? You'll be trapped!”
 
@@ -612,7 +612,7 @@ I was also riotously wrong about the Viridian Longbow. It made old, useless Elve
 
 Furthermore, the Centaur Glade was an absolute *house* – it wasn't the kind of thing we felt good about Naturalizing, but left untended it began to overwhelm the game in short order. Jeff and I Wrathed and Pyroclasmed and weaseled our way to try to destroy all of D's creatures… But just as we had designed it to do, the deck rebounded from all of the global destruction and kept plugging away in a war of attrition it was designed to win. He usually won by stalling for time until he could plop a Mythic Proportions on something and then attack for a boatload. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Centaur Glade" src="https://i.ormos.uk/a0/17/a017ad8351a416781e960121b44026fa23ada62433a80cb5c858210717da803c.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Centaur Glade" src="https://i.ormos.uk/a0/17/a017ad8351a416781e960121b44026fa23ada62433a80cb5c858210717da803c.jpg"></a></figure>
 
 The deck was stronger than my Ferrett-fu would have indicated, and Dmitri stood triumphant at the end of the day, having dominated the afternoon with style and grace.
 

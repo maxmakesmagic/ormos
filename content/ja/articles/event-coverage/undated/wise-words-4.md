@@ -514,7 +514,7 @@ render_recovery:
 
 このセットがやってきたときのこと。黒、赤、緑、そして白が、それぞれこのフォーマットで最強の色だと信じてはばからない連中がいた。そのうち 75% は、当然間違っていたわけだ。赤こそが、オンスロートで最強の色だ。環境最強のコモン、アンコモン、そして3枚のレアのうち2枚が入っている以上、この件について討論するのは自分の無知をひけらかすことになるからお勧めしない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></figure>
 
 《火花鍛冶/Sparksmith》は壊れてる。最初のパックで、これより優先して取るべきアンコモンは 2 つしか存在しない。《稲妻の裂け目/Lightning Rift》と《めった切り/Slice and Dice》で、どちらも赤だ。《めった切り》と《稲妻の裂け目》もまたぶっ壊れていて、最初のパックでこいつらより先に取らなければいけないレアは、一握りしか存在しない。プロ連中に「開封したパックに一番入っていて欲しいカードは？」とアンケートをとってみたら、3 分の 2 は《刃の翼ロリックス/Rorix Bladewing》か《星の嵐/Starstorm》と答えるだろう。残りは《戦慄をなす者ヴィザラ/Visara the Dreadful》だ。《ヴィザラ》は最強のカードだが、赤をドラフトすることで得られるボーナスってやつは、無視できないくらい多いんだ。
 
@@ -522,7 +522,7 @@ render_recovery:
 
 ### カード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></figure>
 
 《刃の翼ロリックス/Rorix Bladewing》  
  デカくて、堅くて、火を吹き、空を飛び、速攻持ち。キミがコイツを引き当てたときには、ゲームに勝たせてくれる。間違いない。何を引き当てたいかってプロに聞いたら、けっこうな人数がコイツの名を挙げる。しかし、コイツの息吹といったらひどいもんだ。仲良くやるには《ロリックス》は選ぶのは危険だな。かわりにオレがもらってやるよ。
@@ -533,7 +533,7 @@ render_recovery:
 《めった切り/Slice and Dice》  
  大量除去の《めった切り》は、《ゴブリンの名手/Goblin Sharpshooter》より上だ。なにしろ、あのゴブリンをあっさり殺すことができるし、これを唱えればゲームに勝ったようなもんだから。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Sharpshooter" src="https://i.ormos.uk/ea/f6/eaf66533dbb5619867f0435b2dd88177b15282f2c22f9195e9be0d25d640ed07.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Sharpshooter" src="https://i.ormos.uk/ea/f6/eaf66533dbb5619867f0435b2dd88177b15282f2c22f9195e9be0d25d640ed07.jpg"></figure>
 
 《ゴブリンの名手/Goblin Sharpshooter》  
  そう。コイツは《火花鍛冶》よりも上だ。マジだぜ。というわけで、絶対このカードを人に渡しちゃダメだ。《ゴブリンの名手》のコストならタッチで入れることができるわけだし、こんなパワーカードを使える機会を見逃すなんて、それ自体がプレイミスだ。コイツはテーブルを支配するんだから。
@@ -546,7 +546,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Butcher Orgg" src="https://i.ormos.uk/a8/27/a827f5ed963e0d808271c58a0766d5c4a8dc4230d08fc103ec9f403220a8d2ee.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Butcher Orgg" src="https://i.ormos.uk/a8/27/a827f5ed963e0d808271c58a0766d5c4a8dc4230d08fc103ec9f403220a8d2ee.jpg"></figure>
 
 《解体するオーグ/Butcher Orgg》  
  《めった切り》と《ゴブリンの名手》の話と同様に、《火花鍛冶》は死ぬし、《オーグ》は死なない。死ななければ、ゲームに勝つ。そう、確かにコストは重いが、7 マナの価値は十分ある。
@@ -559,7 +559,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dragon Roost" src="https://i.ormos.uk/b3/b9/b3b93e8ad604c9b6288323cd787cba15c4ce15dae936a247877b04adc99cb1f7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dragon Roost" src="https://i.ormos.uk/b3/b9/b3b93e8ad604c9b6288323cd787cba15c4ce15dae936a247877b04adc99cb1f7.jpg"></figure>
 
 《ドラゴンの休息地/Dragon Roost》  
  爆弾カモーン！　《ドラゴンの休息地》は、最初のトークンを産みだすためには 13 マナと、《暴動》よりさらにコストが高いわけだが、二つ目のトークンのために 20 マナをつぎ込めば、そのゲームは勝ちだ。それでも、かろうじて 10 番目だ！
@@ -567,7 +567,7 @@ render_recovery:
 《テフラダーム/Tephraderm》  
  ただのデカいビーストだって？　いいかい、あわてるな。そもそもコイツは 5 マナ 4/5 というナイスなクリーチャーで、コイツを殺すためにやってきた2、3 体の防御クリーチャーは、自分も巻き添えになっていくんだ。タッチで入れてもキャスティングコストを払うのは簡単で、コストパフォーマンスのいいカードを手に入れられるって寸法だ。コイツが場にいるときは《めった切り》を使うなよ。確かに生き残るが、傷だらけだ。ああ、そんなことは忘れとけ。痛みなんかもらっとけ。《めった切り》した後の 4/5 は、かなりやり手だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></figure>
 
 《ショック/Shock》  
  安上がりに、効果的に倒すこと。この環境でいいデッキと悪いデッキとを分けるポイントはそこにあり、致命的だったりする。2 ターン目にクリーチャー、3ターン目に変異クリーチャー、4ターン目は変異クリーチャーを出して《ショック》を撃てるマナを残す、というプレイができれば、まず負けることはないだろう。同じターンに他のスペルと同時にプレイできることが《ショック》を強くしている。
@@ -578,7 +578,7 @@ render_recovery:
 《溶岩使いの技/Lavamancer's Skill》  
  キミが青赤なら、《溶岩使いの技》はコモンの中では《火花鍛冶》に匹敵する良いカードだ。決め打ちで青赤に行くというプレイヤーもいるんだが、他のデッキじゃ《溶岩使いの技》はそれほど強くないし、オレはいろいろ選択肢を残しておくのが好きなんだ。危険度は、リストのこのあたりだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gratuitous Violence" src="https://i.ormos.uk/64/ec/64ec1f1ea540fcbc789cd14b82afc62a7dbaa5d5bc36a0ba67251657eff78183.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gratuitous Violence" src="https://i.ormos.uk/64/ec/64ec1f1ea540fcbc789cd14b82afc62a7dbaa5d5bc36a0ba67251657eff78183.jpg"></figure>
 
 《理由なき暴力/Gratuitous Violence》  
  とても強いカードだ。とにかく重いスペルで、キミのクリーチャー頼みってところもある。それが、軽いスペルやクリーチャーより下位にランクしている理由だ。飛行かデカブツなら、ダメージレースで勝ちやすくなるな。そうそう、《ゴブリンの名手》と組み合わせると楽しそうだな。
@@ -592,7 +592,7 @@ render_recovery:
 《思考繋ぎのプライモック/Thoughtbound Primoc》  
  青いプレイヤーと当たったときはかなりダメだが（彼らとやるときには、サイドボード行きすることをお勧めする）、それ以外の色に対しては良いカードだ。コストパフォーマンスは見ての通り。赤で始めたのであれば、青と組み合わせる良い機会ってことだ。もし《プライモック》を手に入れたら、かなり本気で狙ってみよう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></figure>
 
 《スカークの猛士/Skirk Commando》  
  いいや、《乱打する岩角獣/Battering Craghorn》は良くないよ。みんながみんな、いつでもブロックするわけじゃないが、ブロックされないにしたって、能力が使えない方法なんかいくらでもある。《火花鍛冶》のためにゴブリンをくれてやったら、ヤツなしでカードアドバンテージをゲットできたって考えれば、悪くないよな？
@@ -603,7 +603,7 @@ render_recovery:
 《うつろう爆発/Erratic Explosion》  
  ドラフトしているときに頭を使うんだ。すでにプレイのプランがあるなら、隣に渡してしまえばいい。2 枚目を入手して、しかも効果的に使いたいなら、キャスティングコストの高いスペルを選ぶことだ。一番良いのは赤緑だな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></figure>
 
 《焦熱の火猫/Blistering Firecat》  
  《火猫》はリミテッドじゃ良くないってみんな言ってるらしいが、笑っちゃうね。どこが悪いって？　4 マナの《焼けつく肉体/Searing Flesh》効果を忘れてて、やたらデカブツや、やたら小さいのとトレードしちゃうわけだ。オレはラッキーだけど。
@@ -616,7 +616,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Avarax" src="https://i.ormos.uk/e1/80/e1809a36887df54ee1231b427570502d5afda9e0ae0500cb5a34ac55be504708.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Avarax" src="https://i.ormos.uk/e1/80/e1809a36887df54ee1231b427570502d5afda9e0ae0500cb5a34ac55be504708.jpg"></figure>
 
 《アヴァラックス/Avarax》  
  レギオンが参入したことで若干価値が落ちてしまったし、オンスロートの 3 番目のパックが出ればさらに下がるだろう。とはいえ《アヴァラックス》はまだ固いヤツだ。速攻は強い能力で、一ターン早く場に出たのと同等の価値がある。もしこのビーストが場に出たときに、たまたま場がきれいだったりしたら、もうそれはヒドイもんだ。
@@ -632,7 +632,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skittish Valesk" src="https://i.ormos.uk/fc/c6/fcc6c177658e1a60e2ce8ff6ba308c69b7b2117d9b6bbdc5ac4557a1fb13cbfb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skittish Valesk" src="https://i.ormos.uk/fc/c6/fcc6c177658e1a60e2ce8ff6ba308c69b7b2117d9b6bbdc5ac4557a1fb13cbfb.jpg"></figure>
 
 《物怖じするヴァレスク/Skittish Valesk》  
  重量級が乏しい青赤においては、《ヴァレスク》は、その弱点を補ってくれるんでやや点数が高い。赤緑で使うのはやめておけ。いちいち元に戻らない変異にマナを使った方がいい。
@@ -651,7 +651,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Thunder of Hooves" src="https://i.ormos.uk/00/fb/00fb784a64303e0ace679dbcab07c297845d7a626dfe5c53964faf396f6d0746.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Thunder of Hooves" src="https://i.ormos.uk/00/fb/00fb784a64303e0ace679dbcab07c297845d7a626dfe5c53964faf396f6d0746.jpg"></figure>
 
 《とどろく蹄音/Thunder of Hooves》  
  コイツの評価はもう少しあげたほうがよいだろう。赤緑ではたいてい自動的にメインに入れているくらいだ。 3、4 体のタフネス 1 がいるときに使ってみると、理由がわかるよ。3 点以上では、めったにキャストしないな。
@@ -661,7 +661,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wave of Indifference" src="https://i.ormos.uk/af/0e/af0e4a85417ada538ff4075004c5f78719a3da2bfa9ae74126db3e6fc79e3393.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wave of Indifference" src="https://i.ormos.uk/af/0e/af0e4a85417ada538ff4075004c5f78719a3da2bfa9ae74126db3e6fc79e3393.jpg"></figure>
 
 《無頓着の波/Wave of Indifference》  
  このカードを抱えている連中がいるけど、オレはそんな連中を踏み潰す方が好きだな。もちろん、《スカークの猛士》と《噛みつくスラッグ》がデッキに入っているときは、話が別だ。
@@ -672,7 +672,7 @@ render_recovery:
 《ゴブリンの群衆追い/Goblin Piledriver》  
  いい知らせがあるよ。コイツは、Magic Online のチケット 3 枚で売れるんだ。悪い知らせは、構築でだけいい仕事をするってこと。1/2クリーチャーなんてテーブルになんの脅威も与えないし、他のゴブリンと攻撃しようとしたって、相手の変異と交換するのがオチさ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spitfire Handler" src="https://i.ormos.uk/2a/15/2a15cd71687f9ef38bf36ab45ca27eb951b2a355ff4c7f3071798907e181bb08.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Spitfire Handler" src="https://i.ormos.uk/2a/15/2a15cd71687f9ef38bf36ab45ca27eb951b2a355ff4c7f3071798907e181bb08.jpg"></figure>
 
 《火吹き使い/Spitfire Handler》  
  殺すのは簡単で、防御の時には効果がない。《火吹き使い》をプレイすることはできるが、頭が良いとはいえないな。《火花鍛冶》がいて他にゴブリンがいなかったら？　それでも、もっといいデッキを作るためにコイツを捨てるね。
@@ -694,7 +694,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crown of Fury" src="https://i.ormos.uk/69/2b/692b25598d1e25dcf35da8fbf2c4ddbb3ba801c266e291c628e67122d2230166.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crown of Fury" src="https://i.ormos.uk/69/2b/692b25598d1e25dcf35da8fbf2c4ddbb3ba801c266e291c628e67122d2230166.jpg"></figure>
 
 《憤怒の冠/Crown of Fury》  
  最初は冠が好きだったんだが、時間が経ち、再評価してみると、カードアドバンテージを失うし、無駄なカードだったという結果になった。まだ白赤なら選ぶ余地があるが、冠をかぶるのは《スカークの猛士》、《噛みつくスラッグ》、それに《解体するオーグ》だ。ここ重要。《解体するオーグ》がデッキに入っているんだ。
@@ -710,7 +710,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nosy Goblin" src="https://i.ormos.uk/1e/85/1e851370cd5463e35873f342463b34aaef1a72692e514a44c3dbed6f978c50ae.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Nosy Goblin" src="https://i.ormos.uk/1e/85/1e851370cd5463e35873f342463b34aaef1a72692e514a44c3dbed6f978c50ae.jpg"></figure>
 
 《詮索好きなゴブリン/Nosy Goblin》  
  みんな、相手が変異をコントロールしていて、アンタップの土地が 18 もある状態で、適当に《詮索好きなゴブリン》を起動したらダメだぞ。何度壁に頭を打ち付ける羽目になったことか。痛いぜ。
@@ -727,7 +727,7 @@ render_recovery:
 《スカークの炎の司令官/Skirk Fire Marshal》  
  《炎の司令官》ビルはいいやつだが、リミテッド向きのカードではないんだ。《めった切り》が 5、6 枚あるんなら話は別だけど。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Grand Melee" src="https://i.ormos.uk/5b/c9/5bc9133609fb5bdbaa8cbf521584dfe983f8e8ddf3772d0a50eb27661e2d38fe.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Grand Melee" src="https://i.ormos.uk/5b/c9/5bc9133609fb5bdbaa8cbf521584dfe983f8e8ddf3772d0a50eb27661e2d38fe.jpg"></figure>
 
 《大会戦/Grand Melee》  
  強そうに見えるけど、オレは一度も動かせなかった。ここでのアドバンテージは、最初に対戦相手が効果に従わなければならないってことくらいだ。

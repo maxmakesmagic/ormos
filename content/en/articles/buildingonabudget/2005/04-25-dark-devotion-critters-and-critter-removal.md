@@ -1119,7 +1119,7 @@ As you know from last week, I still wonder about the inclusion of four Bloodthir
 
 Incidentally, thanks to all of you who sent me e-mail or posted on the Message Boards saying how much you like the game-log sections of these articles. The game logs are staying for the foreseeable future.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Blood Speaker" src="https://i.ormos.uk/c0/e1/c0e17205bd96c060eeffa994f8ee0f281ed4a677d2bd8b9a70bcf5ea826e5ae3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Blood Speaker" src="https://i.ormos.uk/c0/e1/c0e17205bd96c060eeffa994f8ee0f281ed4a677d2bd8b9a70bcf5ea826e5ae3.jpg"></a></figure>
 
 *Game 11: Blue-black Ninjas*
 
@@ -1133,7 +1133,7 @@ You know when Call for Blood is really useless? When you are facing a bunch of c
 
 His deck was weird, but not in a bad way. He had Diabolic Tutors to find Sword of Fire and Ice and Sword of Light and Shadow, along with Lightning Greaves. His creatures consisted of Sakura-Tribe Elder, Tangle Asp, Grimclaw Bats, and -- the kicker -- Seizan, Perverter of Truth. I guess he used at least one copy of Bloodscent, too. Anyway, two Hearth Kami killed both of his Tutored-for Swords while a Bloodthirsty Ogre with two devotion counters kept his creatures in check thanks to the presence of Painwracker Oni. My Oni and Seizan killed each other, but Scourge of Numai joined the table and I was eventually able to power through his defenses with two Takenuma Bleeders and the Scourge. I had Mark of the Oni in hand ready to use, but apparently he had Naturalize in hand so it wouldn't have mattered.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Heartless Hidetsugu" src="https://i.ormos.uk/f1/e8/f1e8f832f26fc01315073e70950b54d284526fd28723892427557e80c0d338d2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Heartless Hidetsugu" src="https://i.ormos.uk/f1/e8/f1e8f832f26fc01315073e70950b54d284526fd28723892427557e80c0d338d2.jpg"></a></figure>
 
 *Game 14: Red-green Kiki-Jiki Fecundity*
 
@@ -1149,7 +1149,7 @@ The deck is still performing pretty well, it seems. As I said last week, though,
 
 Here are, I think, the reasonable choices for creature removal in Standard today for a black-red deck. As you can see, there are a lot of choices:
 
-*   <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Shrapnel Blast" src="https://i.ormos.uk/dd/07/dd076574034f6b2ae357cb5e984256bf01dc369ec2c135149cb78e0134ecb528.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+*   <figure class="card-frame"><a><img alt="Shrapnel Blast" src="https://i.ormos.uk/dd/07/dd076574034f6b2ae357cb5e984256bf01dc369ec2c135149cb78e0134ecb528.jpg"></a></figure>
 
     **One mana**: Electrostatic Bolt; Pyrite Spellbomb; Shock.
 *   **Two mana**: Devour in Shadow; Echoing Decay; First Volley; Glacial Ray; Guerrilla Tactics; Magma Jet; Pyroclasm; Shrapnel Blast; Terror; Vicious Hunger; Volcanic Hammer.
@@ -1166,7 +1166,7 @@ Second, I'm going to say that any removal either needs to kill the creature outr
 
 Third, I'm going to rule out cards with double mana (either double-black or double-red) in their cost. I know I'm being a bit of purist here, but I want to minimize the mana issues my two-color deck encounters as much as possible. Once the decklist becomes more stable and I know my mana base, I will reconsider this rule. For now, though, single-colored mana costs only.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rend Spirit" src="https://i.ormos.uk/56/b5/56b5ec71578e32358991c2a9768cf635ebb654ea84842faf695ce1f17c0e320f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rend Spirit" src="https://i.ormos.uk/56/b5/56b5ec71578e32358991c2a9768cf635ebb654ea84842faf695ce1f17c0e320f.jpg"></a></figure>
 
 That leaves:
 
@@ -1200,7 +1200,7 @@ After this round of culling, I have...
 
 These cards each kill most of the creatures I've faced so far, although only Fireball kills them all (needing six mana to kill Seizan). I'm willing to say that any of these are acceptable to use in the six slots I currently have set aside for creature removal. What I do know is this...
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Call for Blood" src="https://i.ormos.uk/90/5a/905a12f5d007832f4e3623495c90ce202e778a35cb84c45fce09b7a62dec3451.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Call for Blood" src="https://i.ormos.uk/90/5a/905a12f5d007832f4e3623495c90ce202e778a35cb84c45fce09b7a62dec3451.jpg"></a></figure>
 
 *OUT*: 2 Call for Blood
 
@@ -1238,7 +1238,7 @@ Here we are:
 
 I had a Wayfarer's Bauble, allowing a third-turn Blood Speaker. The Speaker hit once while I played Heartless Hidetsugu. Etched Oracle showed up to block for my opponent, equipped with Lightning Greaves. I sacrificed my Speaker to find Yukora. He played Sakura-Tribe Elder. I used Hidetsugu's ability once, twice, and then aimed a Fireball right to my opponent's face for five damage to end the game. Yay Fireball!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Zo-Zu the Punisher" src="https://i.ormos.uk/4c/61/4c61127ccf8fbe3b37458dd7bb0dda8b9d888ec22cba6bb4e593311c4e80c530.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Zo-Zu the Punisher" src="https://i.ormos.uk/4c/61/4c61127ccf8fbe3b37458dd7bb0dda8b9d888ec22cba6bb4e593311c4e80c530.jpg"></a></figure>
 
 *Game 17: Monored*
 
@@ -1262,7 +1262,7 @@ Again, the deck isn't performing badly. I seem to be in that middle ground where
 
 Can you feel it? Can you feel the pull to make the deck monoblack? A lot of people on the Message Boards have suggested it, and it's worth wondering aloud whether red adds anything to the deck. Now is the time I would start drifting monoblack if I was going to drift that way, but even when eyeballing the Dark Devotion decklist, before playing a single game, I felt like one card -- a red card -- was a foregone conclusion...
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ogre Recluse" src="https://i.ormos.uk/01/dd/01dd7b5a77dd825c481e878b392f98cd1493e003575f921ed492032584fd7bd4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ogre Recluse" src="https://i.ormos.uk/01/dd/01dd7b5a77dd825c481e878b392f98cd1493e003575f921ed492032584fd7bd4.jpg"></a></figure>
 
 *IN*: 4 Ogre Recluse
 
@@ -1290,7 +1290,7 @@ Those changes are fairly straightforward, but there is another tweak I want to m
 
 Painwracker Oni is the last “self-sacrifice” card left in the deck. As I've said, I find myself hating self-sacrifice cards without a clear way to abuse them in my deck. I didn't mention it, but in Game 20 my opponent got an easy 2-for-1 by killing my Bloodthirsty Ogre and waiting for Painwracker Oni to kill itself. I don't doubt Painwracker's ability to win games if he has an Ogre accomplice, but I think if I had to choose between him and Gutwrencher Oni that I would choose Gutwrencher. My deck doesn't mind the discard overly much, and trample isn't a terrible step down from fear. Instead of Gutwrencher Oni, however, I would rather have another copy of Yukora, the Prisoner.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Yukora, the Prisoner" src="https://i.ormos.uk/b6/cd/b6cd08d867757d63c6e27f63f62e81e056b12beb221d6a96afff2deaa87bbb90.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Yukora, the Prisoner" src="https://i.ormos.uk/b6/cd/b6cd08d867757d63c6e27f63f62e81e056b12beb221d6a96afff2deaa87bbb90.jpg"></a></figure>
 
 *IN*: 1 Yukora, the Prisoner
 
@@ -1310,7 +1310,7 @@ Let's see what happens...
 
 Unfortunately for my opponent, the only reason I know he had red in his deck is because he showed me his hand afterwards. All he played was Forests, Vine Trellis, and Horned Troll. A Lure dropped onto the Troll, and my opponent had three Predator's Strikes in hand. Still, I had a Bloodthirsty Ogre with devotion counters, a Scourge of Numai and Ogre Recluse smashing face, and eventually a Blood Speaker to search out Yukora, the Prisoner. That was too much beef even for a regenerating Troll (who eventually succumbed to Bloodthirsty Ogre, anyway). His hand showed Blaze and Spikeshot Goblin.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Takenuma Bleeder" src="https://i.ormos.uk/0a/1f/0a1fa88e9ae15ed388bc9fee6781115cc083cd1553142a8045e7a038a4bfe930.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Takenuma Bleeder" src="https://i.ormos.uk/0a/1f/0a1fa88e9ae15ed388bc9fee6781115cc083cd1553142a8045e7a038a4bfe930.jpg"></a></figure>
 
 *Game 22: White Weenie*
 
@@ -1324,7 +1324,7 @@ He had a gaggle of Snakes, including Orochi Sustainer, Sakura-Tribe Elder, Sakur
 
 I'm not entirely sure what was going on with my opponent's deck except that he used Sakura-Tribe Elders, Spawning Pit, Grafted Wargear, Kodama's Reach, and two Honden. Whatever the case, he double-Wargeared two different Elders, but I had Rend Flesh for both which allowed my Yukora, the Prisoner (summoned via Blood Speaker) to attack unhindered. I had about a hundred different ways to win the game in hand (Mark of the Oni, Fireball, Scourge of Numai, my third Rend Flesh), but Yukora and an attacking Bloodthirsty Ogre was all I needed. I had a slow start mana-wise this game, stuck on two Mountains for a turn until a Wayfarer's Bauble saved me.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kuro, Pitlord" src="https://i.ormos.uk/e4/9a/e49a0937b20a3aa259a7131729087c024712f725d0d2f682b223e2bf0258b186.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kuro, Pitlord" src="https://i.ormos.uk/e4/9a/e49a0937b20a3aa259a7131729087c024712f725d0d2f682b223e2bf0258b186.jpg"></a></figure>
 
 *Game 25: Black-green Demons*
 

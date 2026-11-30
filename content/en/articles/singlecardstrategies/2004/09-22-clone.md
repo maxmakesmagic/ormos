@@ -487,7 +487,7 @@ And then I realized I could play a card that would make it happen any time my op
 
 ### The same matter can't occupy the same space…
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Clone" src="https://i.ormos.uk/23/a7/23a703acb63d8531115eaac37ab98f7e4680812dee8b356385d760372c7b7c99.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Clone" src="https://i.ormos.uk/23/a7/23a703acb63d8531115eaac37ab98f7e4680812dee8b356385d760372c7b7c99.jpg"></a></figure>
 
 If you look at a picture of Clone, you see the old classic image staring back at you. Two soldiers in yellow stare each other down. What's new is the legends rule…
 
@@ -515,7 +515,7 @@ Oh, but you can.
 
 ### Breakin' the law, breakin' the law
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Autumn Willow" src="https://i.ormos.uk/0c/bf/0cbfaf9f49160e5301e67143d1f29a8a7cb55867d3dc4fea9ae833808da76c0b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Untargetable? No problem!</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Autumn Willow" src="https://i.ormos.uk/0c/bf/0cbfaf9f49160e5301e67143d1f29a8a7cb55867d3dc4fea9ae833808da76c0b.jpg"></a></figure><br><i>Untargetable? No problem!</i></td>&#10;</tr>&#10;</tbody></table>
 
 One of the fun, fun things about Clone is that you can use it to copy anything that is in play when you are casting it. “Choosing” a card isn't the same thing as targeting it. Other than purely untargetable creatures like Autumn Willow, a lot of other cards can help make things untargetable. A Tooth and Nail can easily fetch a huge Darksteel Colossus (How are you going to be able to answer him?!) and then a Leonin Abunas (and now you can't even bounce him!!) With the power of Clone, your opponent can't hide behind untargetable to keep you from copying his guys. Besides being able to nab untargetable guys, there is other fun to be had as well.
 

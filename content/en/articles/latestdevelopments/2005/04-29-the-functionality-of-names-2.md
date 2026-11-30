@@ -248,7 +248,7 @@ We've done blocks based around cards' color, card type, and creature type, and h
 
 Here are some broad categories of cards that refer to other cards by name:
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Screaming Seahawk" src="https://i.ormos.uk/dc/62/dc6217cf5e8773afb6f15de4b99499105e14e12439e76496bf1f03647e925080.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Screaming Seahawk" src="https://i.ormos.uk/dc/62/dc6217cf5e8773afb6f15de4b99499105e14e12439e76496bf1f03647e925080.jpg"></a></figure>
 
 **1) Self-Referential**
 
@@ -266,7 +266,7 @@ Cards like these use names to “look” for additional copies of themselves. It
 
 In the examples above, the “named” card is different than the card the ability is printed on. Each of these cards refers to one or more specific other cards that its ability affects. Using the cards' names is the only way to limit the abilities this precisely.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Booby Trap" src="https://i.ormos.uk/9c/49/9c49571635d345fd7390497facb6c9c64a89f76ff446d97f35b3d51813f5856d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Booby Trap" src="https://i.ormos.uk/9c/49/9c49571635d345fd7390497facb6c9c64a89f76ff446d97f35b3d51813f5856d.jpg"></a></figure>
 
 **3) “Name a Card”**
 
@@ -292,7 +292,7 @@ For instance, let's say we had planned long in advance to make a fourth piece of
 
 > *“Equipment with the word 'Kaldra' in their name are indestructible.”*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Helm of Kaldra" src="https://i.ormos.uk/e2/ee/e2eeecb3c0879e75bff9d856b65b9a0a01e4ac2fb8e4b80b9eee4e758e3b75ab.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Helm of Kaldra" src="https://i.ormos.uk/e2/ee/e2eeecb3c0879e75bff9d856b65b9a0a01e4ac2fb8e4b80b9eee4e758e3b75ab.jpg"></a></figure>
 
 There are a few problems with doing it this way, and I won't pretend to understand them all. (That's what Rules Managers and editors are for.) One probably involves putting a great deal of strain on our translators to make sure that they are using words for things like 'Kaldra' that don't appear anywhere else in card title in their languages. Another is that we don't need to open this particular can of worms if we can solve the problem in another way. Imagine, for example, that the Kaldra pieces were given their own subtype so that their type line was “Legendary Artifact – Kaldra Equipment.” Then we could have just said “Kaldra Equipment are indestructible,” and if we made another Kaldra piece in the future, it would work just fine.
 
@@ -304,7 +304,7 @@ As an example, Hisoka could have had an ability like this:
 
 > *“When Hisoka, Minamo Sensei comes into play, you may search your library for a card with the word 'Hisoka's' in its name, reveal it, and put it into your hand. If you do, shuffle your library.”*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Hisoka, Minamo Sensei" src="https://i.ormos.uk/25/01/250102bacbfee4fd9291831450150a38be16f36d2b2974ff0d815e0a2e6e2017.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hisoka, Minamo Sensei" src="https://i.ormos.uk/25/01/250102bacbfee4fd9291831450150a38be16f36d2b2974ff0d815e0a2e6e2017.jpg"></a></figure>
 
 With this ability, you cold tutor for either the instant Hisoka's Defiance or the creature Hisoka's Guard.
 
@@ -335,7 +335,7 @@ Click here for the answers.
 
 1.   Possessed Portal is an artifact from *Fifth Dawn*. The others are a four-card cycle of rare creatures from *Torment* that turn “evil” when threshold is achieved.
 2.   Dauthi Embrace is a global enchantment from *Tempest* that can give creatures shadow. The others are parts of a cycle of creature enchantments from *Urza's Saga*. The lack of an apostrophe makes Dauthi Embrace stick out like a sore thumb, I know.
-3.   <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Quarum Trench Gnomes" src="https://i.ormos.uk/07/2c/072c123baed55c6fdda1468aefae8ab2c809962a28c83b92c11ed07f2dfdf734.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+3.   <figure class="card-frame"><a><img alt="Quarum Trench Gnomes" src="https://i.ormos.uk/07/2c/072c123baed55c6fdda1468aefae8ab2c809962a28c83b92c11ed07f2dfdf734.jpg"></a></figure>
 
      Although from the same block as the others, the blue Phantom Whelp does not share the same mechanic as the green and white Phantom creatures from *Judgment*.
 4.   Puppet Master is a goofy enchant creature card from *Legends*. The other four are all creatures that you are free to put Puppet Master onto.

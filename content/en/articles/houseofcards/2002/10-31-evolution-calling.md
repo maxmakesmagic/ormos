@@ -832,7 +832,7 @@ render_recovery:
 
 Some prerequisite reading is needed for today's article. First, check out Bennie Smith's *Onslaught* [preview](/en/articles/singlecardstrategies/2002/09-27-scs-artificial-evolution) of Artificial Evolution. Bennie's article is an excellent foundation for the fun tricks involved with Artificial Evolution. When you're done there, read the results from [Deck Challenge 3](/en/articles/houseofcards/2002/10-17-an-onslaught-of-decks). Then, you'll know why I'm discussing Artificial Evolution today, and why I'm featuring decks made by readers. It'll take some time to plow through both of those articles, but I'll be waiting here for you when you're finished.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></figure>
 
 *\[whistles a little tune\]*
 
@@ -844,7 +844,7 @@ If you are wondering how you might use those few Artificial Evolutions you picke
 
 If today's article doesn't amaze you and put a smile on your face, then you and I play **Magic** for veeeeery different reasons. Put simply, these decks serve as a banner for why I have so much fun with the *Onslaught* set. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rotlung Reanimator" src="https://i.ormos.uk/4d/f1/4df11f0f0c3efad2dee9ea8cf34df468f7887bb1cf2e3eed258dc72765837649.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rotlung Reanimator" src="https://i.ormos.uk/4d/f1/4df11f0f0c3efad2dee9ea8cf34df468f7887bb1cf2e3eed258dc72765837649.jpg"></a></figure>
 
 ### ZOMBIE to CLERIC
 

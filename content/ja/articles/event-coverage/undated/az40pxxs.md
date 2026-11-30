@@ -236,13 +236,13 @@ PTQシカゴも終わり、オンスロートリミテッドシーズンも一�
 
 **“部族"をドラフトする事への考察**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 オンスロートブロックリミテッドのテーマの一つとして、“部族"があります。オンスロートには、クリーチャーの部族を限定するカードや能力が数多く含まれていて、自分のデックの中にその部族が何体存在するかで、カードの強さが大きく変わってきたりします。例えば、《不敬の祈り/Profane Prayers》はクレリック主体の黒白デックではそこそこがんばるものの、他のデックでは役に立ちません。強力カードと名高い《火花鍛冶/Sparksmith》でさえ、デックの中にゴブリンの数が少ないと、その真価を発揮できないものです。
 
 こういった“部族"がもたらす恩恵が判明してきた最近では、ドラフトにおいても自然と“部族"を重視したカードピックがなされています。出来上がったデックにも、“白黒クレリック"やら“赤緑ビースト"といった呼称がつき始めています。確かに“部族"にこだわったデックは、さまざまなカードがシナジーを生み、とても強いものです。ですから、このドラフト論理の風潮はとても自然に思えますし、賛同できるのですが・・・。でもそうすると、“部族"が揃っていないデックは“良くない"デックなのでしょうか？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gustcloak Harrier" src="https://i.ormos.uk/8b/73/8b73d920dc5c92e47c118e077cf4d1aa14aecc056498b79fb0b1603e6f72f6e7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gustcloak Harrier" src="https://i.ormos.uk/8b/73/8b73d920dc5c92e47c118e077cf4d1aa14aecc056498b79fb0b1603e6f72f6e7.jpg"></figure>
 
 例えば、《疾風衣の侵略者/Gustcloak Harrier》は白のエースです。このカードは優秀なソルジャーで、手早く相手を殴り倒すデック、例えば赤白の必須パーツといえます。しかし、白黒ゾンビクレリックデックでは弱いのかというと、そんなことはぜんぜん無く、やはり優秀なアタッカーとして序盤から終盤までがんばってくれます。つまり、白黒をドラフトしている人が侵略者を流す可能性は低いわけです。この場合、この人は“部族"にはこだわっていません。  
  また、同じく白黒をドラフトしている人が、序盤で《蔓延/Infest》を取れたとしましょう。その時は、自分のデックに《蔓延/Infest》で死なないクリーチャーが多いほうが良いわけです。強さに大きな差の無いカード同士であれば、タフネスが３以上のクリーチャーを優先してドラフトするでしょう。例えば《切り刻まれた軍勢/Severed Legion》と《卑劣なアヌーリッド/Wretched Anurid》で、後者を取る選択肢だって生じるわけです。そしてこの場合も、この人は“部族"にはこだわっていません。
@@ -257,7 +257,7 @@ PTQシカゴも終わり、オンスロートリミテッドシーズンも一�
 
 デックに一枚入っているカードを引く確率は、1/40 です。《刃の翼ロリックス/Rorix Bladewing》でも、《疾風衣の走り手/Gustcloak Runner》でもこれは変わりません。しかし、“圧縮"と呼ばれるいくつかの手法を用いることで、この確率を高めることができます。終盤土地を引く確率を少しでも下げ、 《刃の翼ロリックス/Rorix Bladewing》を引く確率を少しでも上げる。そんな“圧縮"の有用性・実用性について、少し考えてみたいと思います。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Explosive Vegetation" src="https://i.ormos.uk/c0/e5/c0e5600b48018de4c563d58d022b7ef033287e373ec722de3db6b3eeb35496e5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Explosive Vegetation" src="https://i.ormos.uk/c0/e5/c0e5600b48018de4c563d58d022b7ef033287e373ec722de3db6b3eeb35496e5.jpg"></figure>
 
 《爆発的植生/Explosive Vegetation》は優秀なランドサーチカードです。緑お得意の、重たくでかいクリーチャーを容易に呼べるようになりますし、２色目・３色目のダブルシンボルもこの一枚でサポートできます。しかし、このカードのもう一つのすばらしい点は、スペルを引く確率を格段に高めてくれる“圧縮"能力にあります。  
  先手４ターン目に《爆発的植生/Explosive Vegetation》を打った場合を考えてみましょう。デックに入っているランドを17 枚として、4 ターン目までにランドを4 枚しか引いていないと仮定します。《爆発的植生/Explosive Vegetation》を打たないで、次ターンにランド以外のスペルを引く確率は17/30、約57％です。対して《爆発的植生/Explosive Vegetation》を打った場合には17/28で約61％、その差は4％もあります。毎ターン4％違うわけですから、後々のゲーム進行にはかなりの違いが生じるでしょう。  
@@ -277,7 +277,7 @@ PTQシカゴも終わり、オンスロートリミテッドシーズンも一�
 
 ・青くないウィザード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bloodline Shaman" src="https://i.ormos.uk/1a/48/1a483022fb1d2dd978a2a65587d2eaffbd713af74ce3ad1805b4d1c8a9d9bfcc.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Bloodline Shaman" src="https://i.ormos.uk/1a/48/1a483022fb1d2dd978a2a65587d2eaffbd713af74ce3ad1805b4d1c8a9d9bfcc.jpg"></figure>
 
 《血統のシャーマン/Bloodline Shaman》の予報的中確率は、デックにもよりますが、いいとこ1/4くらいでしか無く、あんまり喜んでデックに入れるカードではありません。しかしこのカード、なんとウィザードだという特長があります。ウィザードといえば《溶岩使いの技/Lavamancer's Skill》。赤緑でも、2点ティム体勢を作ることができるのです。しかも、《ワイアウッドの番小屋/Wirewood Lodge》で起こすとなんと4点モードに！  
  ・・・リミテッドでやりすぎは禁物です。
@@ -287,7 +287,7 @@ PTQシカゴも終わり、オンスロートリミテッドシーズンも一�
 
 ・《霊体の地滑り/Astral Slide》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Astral Slide" src="https://i.ormos.uk/20/ba/20ba139485fcd22eb699138d236ea992aead615f7ede72ea7e7a3435704c037a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Astral Slide" src="https://i.ormos.uk/20/ba/20ba139485fcd22eb699138d236ea992aead615f7ede72ea7e7a3435704c037a.jpg"></figure>
 
 スタンダードで、サイクリングデックがお目見えしてから、ジャッジの方々にはこのカードに関する質問が数多く寄せられるようになったそうです。オンスロートリミテッドでは、187クリーチャー（場に出た時に効果を及ぼすクリーチャー）はほとんどいないため、スタンダードのような芸当はできません。それでも、なかなかに使い道は有るのです。  
  例えば、ごく普通に相手のアタッカーやブロッカーを一時しのぎに排除できます。相手のエンチャントクリーチャーをはがせます。ターン終了時のチェックの後に発動すると、1ターン丸々クリーチャーを消すことができます。また、クリーチャー戦闘において、ダメージをスタックした後自分のクリーチャーを消せば、相手を一方的に倒せます。  
@@ -295,7 +295,7 @@ PTQシカゴも終わり、オンスロートリミテッドシーズンも一�
 
 ・《砂の皮膚/Sandskin》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sandskin" src="https://i.ormos.uk/08/4f/084fd032bfbf32f17d21f59a4ddd4c559e3fead5927c67579e7d625e4418fea6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sandskin" src="https://i.ormos.uk/08/4f/084fd032bfbf32f17d21f59a4ddd4c559e3fead5927c67579e7d625e4418fea6.jpg"></figure>
 
 このカード、相手につければ無敵のブロッカーが誕生しますし、自分につけても、除去られた時には目も当てられません。使いづらいのはまちがいありません。しかし、自分のデックに飛行や畏怖が多い時は《平和な心/Pacifism》同様に使っていけます。凶悪な《悪辣な精霊シルヴォス/Silvos,Rogue Elemental》や《刃の翼ロリックス/Rorix Bladewing》を、とりあえずですが黙らせることもできます。ちょっと試してみる価値はあるカードです。  
  また、このカードは、《嘲るエルフ/Taunting Elf》や《鉄拳の破壊者/Ironfist Crusher》とコンボになったりします。もし、ドラフトが緑白になってしまったら、この無敵のルアーと無敵の壁をお試しください。  
@@ -303,14 +303,14 @@ PTQシカゴも終わり、オンスロートリミテッドシーズンも一�
 
 ・《激浪の多相の戦士/Riptide Shapeshifter》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Riptide Shapeshifter" src="https://i.ormos.uk/9a/db/9adbd8e15aa21cd420bbb81a676dd46cbec625d2a2a93a63d3d702f216c129de.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Riptide Shapeshifter" src="https://i.ormos.uk/9a/db/9adbd8e15aa21cd420bbb81a676dd46cbec625d2a2a93a63d3d702f216c129de.jpg"></figure>
 
 このカードは一回だけ、《ドルイドの誓い/Oath of Druids》を発動できる強力なクリーチャーです。このカードを使う際は、デックの中に入っている種族は全て暗記する必要があります。そして、種族をうまく宣言することで、好きなクリーチャーを出せるようにするのがベストです。  
  また、色が合っていないクリーチャーでも場に出すことができる事にも着目してください。例えば、赤青をプレイしている時に、相手が黒であったならば、ゾンビである《アヌーリッドの濁り水潜り/Anurid Murkdiver》をサイドインすることができるのです。さらに、もしドラフト中にレジェンドや天使といった種族にめぐり合えたならばチャンスです。どんどんデックに入れてしまいましょう。ただし、その色違いカードをドローしないようにがんばらなくてはいけませんが・・・。
 
 ・《権利争い/Custody Battle》と《脅しつけ/Threaten》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Threaten" src="https://i.ormos.uk/38/2e/382eb7b95a9bc805da36d6260af4e0ade83a6ae3700e2f03bf5a3adc291f3b6a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Threaten" src="https://i.ormos.uk/38/2e/382eb7b95a9bc805da36d6260af4e0ade83a6ae3700e2f03bf5a3adc291f3b6a.jpg"></figure>
 
 この2枚のカードは、普通には使いづらいものの、特定のクリーチャーの対策になるカードです。この2枚は《火花鍛冶/Sparksmith》と《ナントゥーコの鞘虫/Nantuko Husk》を封じることができるのです。どちらも強力なコモンですから、安易に対策できるのは良いことです。ちなみに、脅しつけは《戦慄をなす者ヴィザラ/Visara the Dreadful》の対策にもなります。他にもこの2枚で対策できるクリーチャーはたくさんいます、利用してみて下さい。
 
@@ -318,7 +318,7 @@ PTQシカゴも終わり、オンスロートリミテッドシーズンも一�
 
 ・《影の息/Shade's Breath》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shade's Breath" src="https://i.ormos.uk/d2/64/d264934e204dcfd76fbb87675abee91142805303dfe7b88b81b4a22995211daf.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Shade's Breath" src="https://i.ormos.uk/d2/64/d264934e204dcfd76fbb87675abee91142805303dfe7b88b81b4a22995211daf.jpg"></figure>
 
 このカードは、一般にごみ扱いをされていますが、一つだけ使い道があります。それは《戦慄の葬送歌/Dirge of Dread》をかわせる点です。緑黒のミラーマッチなどで、サイドインの可能性があります。
 

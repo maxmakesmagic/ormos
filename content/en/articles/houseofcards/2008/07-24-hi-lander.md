@@ -1237,7 +1237,7 @@ Sho’ ‘nuff, easy ‘nuff! But what happens when we go completely and utterly
 
 ### Layer Four: Single-Set Alphabet Soup Legacy Highlander!
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Tropical Island" src="https://i.ormos.uk/d7/a6/d7a6f0d83ac05399286310818bf73e6eeb1f0e077b0c23720edfe757cd57c1b8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tropical Island" src="https://i.ormos.uk/d7/a6/d7a6f0d83ac05399286310818bf73e6eeb1f0e077b0c23720edfe757cd57c1b8.jpg"></a></figure>
 
 Dip me in honey and call me your bear! This ain’t your grandpaw’s Highlander deck anymore. THIS IS SPARTA! No more than one of any card (except Island), no more than two of any letter (all 26 letters must be used exactly twice), Legacy format (multiple banned cards), and each **Magic** set can only appear a single time in the deck list. IS SUCH A DECK EVEN POSSIBLE? No cheating! If you choose to play with Tropical Island as your Alpha card, you better show up with an Alpha Tropical Island! (But remember, Alpha and Beta are one set!)
 
@@ -1267,7 +1267,7 @@ Alpha / Beta: Island #4
 *Betrayers of Kamigawa*: Umezawa’s Jitte  
  FIGHT! Umezawa’s Jitte wins!
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sensei's Divining Top" src="https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sensei's Divining Top" src="https://i.ormos.uk/c9/c0/c9c00111fe764de82f74d249700846e3ad45d072fa78ec5b6452b1be20f70452.jpg"></a></figure>
 
 *Champions of Kamigawa*: Gifts Ungiven  
 *Champions of Kamigawa*: Hinder  
@@ -1311,7 +1311,7 @@ Alpha / Beta: Island #4
 
 *Odyssey*: Island #6
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Quicksilver Dragon" src="https://i.ormos.uk/17/18/17185ee2977eff8e7a099f916cdec597563e59eabe0d40d3f0b95e08732e3629.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Quicksilver Dragon" src="https://i.ormos.uk/17/18/17185ee2977eff8e7a099f916cdec597563e59eabe0d40d3f0b95e08732e3629.jpg"></a></figure>
 
 *Onslaught*: Lonely Sandbar  
 *Onslaught*: Quicksilver Dragon  

@@ -330,7 +330,7 @@ He then drew a line about chest high, “Now say everything else is around here.
 
 He then drew a line in the air about eye level, “Even if my mistakes lower the deck's power to about here, it is still very good. Which is good because in the finals I think I made a mistake once a turn.”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Energy Flux" src="https://i.ormos.uk/c6/59/c6596954af08077227f14bab84d34b8d304ad778450e7d462ce830b4e27eac8b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Energy Flux" src="https://i.ormos.uk/c6/59/c6596954af08077227f14bab84d34b8d304ad778450e7d462ce830b4e27eac8b.jpg"></a></figure>
 
 Canali did not think that Affinity would be the dominant deck in the PTQ season because people are expecting the deck and can prepare appropriately. During the Swiss rounds, the French player had to deal with an Energy Flux in play seven separate games and he won four of them.
 

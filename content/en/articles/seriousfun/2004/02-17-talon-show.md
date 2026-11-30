@@ -790,7 +790,7 @@ These are in no particular order.
 
 ### The “Signature” Card
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Darksteel Colossus" src="https://i.ormos.uk/1f/ee/1fee9066fa4471923665e8c989c07e2042b96b59dea0e411dec56ef7e75029b7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Darksteel Colossus" src="https://i.ormos.uk/1f/ee/1fee9066fa4471923665e8c989c07e2042b96b59dea0e411dec56ef7e75029b7.jpg"></a></figure>
 
 When casual players look back four or five years from now at *Mirrodin* block, they're going to remember cards simply because they embodied the “flavor” of the set. *Darksteel's* overriding flavor is the introduction of indestructible artifacts at sky-high prices, and the king of them all is Darksteel Colossus.
 
@@ -839,7 +839,7 @@ Beast of Burden: 4.12*
 
 ### The “New Angel”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pristine Angel" src="https://i.ormos.uk/25/cf/25cf0a6e9285793fcfa925bd139bcdac5a77f317df286e733390eef9cb8c0cf4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pristine Angel" src="https://i.ormos.uk/25/cf/25cf0a6e9285793fcfa925bd139bcdac5a77f317df286e733390eef9cb8c0cf4.jpg"></a></figure>
 
 Every block seems to have a new variant on a white 4/4 (or 4/5) flying house. *Darksteel* brings us an intriguing tweak – something that can untap at instant speed and protect itself from all sorts of silliness.
 
@@ -882,7 +882,7 @@ I can't possibly build every deck I create for an article; but this one's singin
 
 ### Something Borrowed, Something “Blue”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Memnarch" src="https://i.ormos.uk/78/e5/78e50105352347c2be8983008a5029d14888a4ad83877745c5b5cbaa2bb6d1d2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Memnarch" src="https://i.ormos.uk/78/e5/78e50105352347c2be8983008a5029d14888a4ad83877745c5b5cbaa2bb6d1d2.jpg"></a></figure>
 
 A couple of weeks ago, I spent a parentheses or two digressing on this card. Memnarch borders on insanity, given its ability to steal things permanently, at instant speed, over and over again. Not even lands are immune.
 
@@ -927,7 +927,7 @@ It's very easy to get caught up in these big, powerful creatures and assume that
 
 Well, as subtle as threatening direct damage can be.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Talon of Pain" src="https://i.ormos.uk/d3/b4/d3b4044a8e18951773c0eaf25c4fbdeb53653ef2ba7a801eebd418df77b7c941.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Talon of Pain" src="https://i.ormos.uk/d3/b4/d3b4044a8e18951773c0eaf25c4fbdeb53653ef2ba7a801eebd418df77b7c941.jpg"></a></figure>
 
 First, what I don't like about the card: it feels a bit like a “win more” card – it only works if you hit a player, and it only *really* works if you hit a player multiple times. I also don't like that you only get a single charge counter when your Phyrexian Dreadnought smashes through – the same number you get if you hit with a Mons's Goblin Raiders (or if you tap your amazing Coretapper, for that matter). And it's unfair you have to regrow the charge counters, even after you've hit for damage through other means and paid X and everything. So it's not a perfect card, no.
 

@@ -118,7 +118,7 @@ Last week's question:
 
 *What artifact creature was originally banned in Extended when the format first debuted*?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Juggernaut" src="https://i.ormos.uk/d1/ac/d1ac171ecb0b894e5e7bbe817f36d32967d83198f9df40b038577e94c215b1cd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Juggernaut" src="https://i.ormos.uk/d1/ac/d1ac171ecb0b894e5e7bbe817f36d32967d83198f9df40b038577e94c215b1cd.jpg"></a></figure>
 
 Juggernaut. Juggernaut and Kird Ape were among the cards deemed "too good" for Extended when the format was first introduced. Ironically, Hypnotic Specter and Hymn to Tourach were allowed.
 
@@ -146,7 +146,7 @@ I knew I was going to use Steve Jarvis's play at U.S. Nationals for this portion
 
 Courtesy of Max Mai:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Book Burning" src="https://i.ormos.uk/69/56/695657a7eb6570dd7c678d67c99a3759b3503282b9abb5b0b3e1166d12b124e3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Book Burning" src="https://i.ormos.uk/69/56/695657a7eb6570dd7c678d67c99a3759b3503282b9abb5b0b3e1166d12b124e3.jpg"></a></figure>
 
 Two players were battling in a *Odyssey*-*Torment*-*Judgment* booster draft. One of them was at three life points and had only five cards remaining in his library, but made a comeback in midgame and had a significant creature advantage. His opponent had just one turn remaining to draw something, and he topdecked... Book Burning! He could win the game right there and then by targeting his opponent with the card – but did not realize it and instead cast it on himself, to no good effect whatsoever. His opponent untapped and attacked with all of his creatures to win the game.
 

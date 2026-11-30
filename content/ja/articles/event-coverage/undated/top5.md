@@ -409,7 +409,7 @@ render_recovery:
 《永遠のドラゴン/Eternal Dragon》  
  5/5フライングといえばリミテッドで最高クラスのクリーチャーだろう。そのためのマナコストが7マナなのもうなずける。しかしこれはそれだけでなく、平地サイクリングというマナベースを確保する能力を有し、さらに墓地から手札に回収できるというとんでもない特典がついているのだ。まさに永遠と呼ぶにふさわしい。初手ピックで文句なし。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Eternal Dragon" src="https://i.ormos.uk/5a/12/5a123533e7f4fe376414a02141fb201b4f22205d4f7733dce724222cc1cba08a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>圧倒的制空権</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Eternal Dragon" src="https://i.ormos.uk/5a/12/5a123533e7f4fe376414a02141fb201b4f22205d4f7733dce724222cc1cba08a.jpg"></figure><br><i>圧倒的制空権</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《老いざる歩哨/Ageless Sentinels》  
@@ -435,7 +435,7 @@ render_recovery:
 《ドラゴンの日/Day of the Dragons》  
  自分のコントロールするクリーチャーを全てドラゴンに変身させてしまうカード。5/5の飛行クリーチャーなんて１匹で手一杯なのに、何匹も出てきたら手に負えないのは《ドラゴンの休息地/Dragon Roost》でも証明済み。しかもその何倍も早く複数体のドラゴンが出てきてしまうのだ！しかもこのカードが壊されても元のクリーチャーが戻ってくるだけでペナルティもない。むしろ嫌なエンチャントが外れたり、6マナ以上のクリーチャーがいればドラゴンエンチャントがくっついたりといいことずくめ。見たら取ろう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Day of the Dragons" src="https://i.ormos.uk/29/b5/29b58e6dafa79818c972ad5913a77381884e899059436346b61e3266ba1e7ede.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>内なるドラゴンを呼び覚ませ！</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Day of the Dragons" src="https://i.ormos.uk/29/b5/29b58e6dafa79818c972ad5913a77381884e899059436346b61e3266ba1e7ede.jpg"></figure><br><i>内なるドラゴンを呼び覚ませ！</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《もみ消し/Stifle》  
@@ -461,7 +461,7 @@ render_recovery:
 《苦痛の命令/Decree of Pain》  
 《神の怒り/Wrath of God》はそれだけでも強力なカードである。それに加え、《集団潜在意識/Collective Unconscious》の効果をさらに強力にして追加したカード。さすがにコストは８マナと高めだが、それでも《疫病風/Plague Wind》より軽く、この環境の全体除去が平均6マナなことを考えれば十分使用可能なマナ域である。さらにサイクリングで使えばインスタントの《蔓延/Infest》となり、どちらで使っても決定的なアドバンテージを得ることが出来る。見たら即取りのカード。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Decree of Pain" src="https://i.ormos.uk/f5/a0/f5a0072612f9f5e9b96968cfb90111d8e158e5a398ba32540b7306aa810a7c4a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>アドバンテージの塊</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Decree of Pain" src="https://i.ormos.uk/f5/a0/f5a0072612f9f5e9b96968cfb90111d8e158e5a398ba32540b7306aa810a7c4a.jpg"></figure><br><i>アドバンテージの塊</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《墓への呼び声/Call to the Grave》  
@@ -487,7 +487,7 @@ render_recovery:
 《包囲攻撃の司令官/Siege-Gang Commander》  
 《センギアの従臣/Sengir Autocrat》と１マナ違うだけでこんなに強化されていいものだろうか？5マナで3体の1/1ゴブリンと1体の2/2ゴブリン、それに加えて《ゴブリンの砲撃/Goblin Bombardment》の能力といいことづくめ。過去の《ゴブリンの司令官/Goblin Marshal》がなんだったのかと思わせるアドバンテージの塊である。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Siege-Gang Commander" src="https://i.ormos.uk/5d/98/5d98d12d10853ea06f2171d6de40c36e033e0aaa9c082612dfec508beae18f63.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>赤の希望の星</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Siege-Gang Commander" src="https://i.ormos.uk/5d/98/5d98d12d10853ea06f2171d6de40c36e033e0aaa9c082612dfec508beae18f63.jpg"></figure><br><i>赤の希望の星</i></td>&#10;</tr>&#10;</tbody></table>
 
 2位  
 《ドラゴン変化/Form of the Dragon》  
@@ -513,7 +513,7 @@ render_recovery:
 《忘れられた古霊/Forgotten Ancient》  
  当初は序盤で引かないと役に立たないかと思っていたが、+1/+1カウンターが乗る行為自体がそれを無視するほど強力である。そもそも《語られざる印/Unspeakable Symbol》で3ライフを要求される行為がスペル1枚のプレイごとに行われ、克つほかのクリーチャーに振り分け可能とあっては弱いわけがない。さすがに世界のマジックプレイヤーの夢が詰まったカードである。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Forgotten Ancient" src="https://i.ormos.uk/8f/b0/8fb0c3fa16dd43d10ed359e5bfb82891d2ab3dcde901f7d89b8df079c6ae0208.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>世界のプレイヤーの夢</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Forgotten Ancient" src="https://i.ormos.uk/8f/b0/8fb0c3fa16dd43d10ed359e5bfb82891d2ab3dcde901f7d89b8df079c6ae0208.jpg"></figure><br><i>世界のプレイヤーの夢</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《原始的刻印/Primitive Etchings》  

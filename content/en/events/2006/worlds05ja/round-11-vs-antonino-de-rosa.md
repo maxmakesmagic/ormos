@@ -424,7 +424,7 @@ render_recovery:
 
 やっとこさ、これでトークンには苦しめられずに済む、と思った矢先にDe Rosaが見せたのは。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Overwhelm" src="https://i.ormos.uk/b0/bc/b0bce51dfb0e1462d40969c025fa89576879d98d8f193bcc16f9caad73e0cc42.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Overwhelm" src="https://i.ormos.uk/b0/bc/b0bce51dfb0e1462d40969c025fa89576879d98d8f193bcc16f9caad73e0cc42.jpg"></a></figure>
 
 《圧倒/Overwhelm》
 
@@ -460,7 +460,7 @@ render_recovery:
 
 De Rosaは少し考えるが、仕方がないといった表情でこれを受け入れ、ついに《黄昏の群れ操り/Twilight Drover》に4つのカウンターが載る。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Twilight Drover" src="https://i.ormos.uk/81/80/8180ccebb3330f3f330a3726268949b0781dbaeb2bec62730368217e0507d781.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Twilight Drover" src="https://i.ormos.uk/81/80/8180ccebb3330f3f330a3726268949b0781dbaeb2bec62730368217e0507d781.jpg"></a></figure>
 
 とりあえず、という感じでDe Rosaは《金切り声のグリフィン》で攻撃、そして2体目の《セレズニアの福音者》。
 

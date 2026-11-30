@@ -536,14 +536,14 @@ render_recovery:
 
 　
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Piledriver" src="https://i.ormos.uk/e0/28/e028bf4e23e62eaa1870bfecbadf33920c2f11fa9e833447546feb679b2ee65b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Piledriver" src="https://i.ormos.uk/e0/28/e028bf4e23e62eaa1870bfecbadf33920c2f11fa9e833447546feb679b2ee65b.jpg"></figure>
 
 　今日はプロツアーの受付とマスターズ予選の日。レギュレーションはエクステンデット遊び心満載のゴブリンデッキを持ち込みトライ。これがなんと、とんとん拍子で決勝に！　決勝はこれ以上無いだろ～といった青緑マッドネスの鬼周りに敗北…惜しくも最後のマスターズ（今回で打ち切り）の参加権を逃す（涙）前回のマスターズ予選も決勝で敗れた後PTベニスで惨敗をしたため、ほんのちょっぴり明日からのPTが不安になるが、明るくいこうと気分を変える。  
  準決勝で当たった方と次の賞金を山分けしてもらった分を山分けしようと（Wスプリット！）約束したため、2000ドルの四分の一の500ドルをゲッツ！！（飛行機代浮いたぜ！）受付を済ませ寝る。
 
 ### ■　金曜日（PT本選１日目）
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 　いよいよ緊張高まるPT１日目。今回の狙いは赤青のコンビネーション。決め打ちといった訳ではないのだが、一番ゴッドカード無しでも勝てるコンビネーションだと練習で感じていたので積極的に狙って行くつもり、最強カードの《火花鍛冶/Sparksmith》を取ったときゴブリンを集めなくてもOKだしね！　贅沢な願いだが《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》や《獅子面のタイタン、ジャレス/Jareth, Leonine Titan》なんかは出ないでと願い卓に着く、知った顔はパトリックサリヴァンとかエドフィアーと言ったところかな。　さー運命のファーストパック。最初のドラフトは4回戦なのでこのドラフトは超重要、祈りを込めた１パック目は！…初手候補は《火花鍛冶/Sparksmith》と《残酷な蘇生/Cruel Revival》の2枚、なんてドラフトしやすいパック何だと喜んで《火花鍛冶/Sparksmith》をピック、次のパックを取るとまたもや《火花鍛冶/Sparksmith》と《残酷な蘇生/Cruel Revival》が！？　下は絶対黒確定だ～と喜んで《火花鍛冶/Sparksmith》を２枚ゲッツ！！その後は丁寧に青のカードを取っていくと青の独占体制が完成したらしく《霧衣の壁/Mistform Wall》が7手目で取れたり2パック目に下から《無神経な抑圧者/Callous Oppressor》が流れてきたり3パック目初手で《金属殻のカニ/Chromeshell Crab》を引いたりと背筋の寒くなるほどの幸運！！　出来たのがこのデッキ。
 
@@ -602,7 +602,7 @@ render_recovery:
 
 わわわわ積み間違えたよー相手も？？？？といった表情。5点入って相手ライフあと2、次のターン《逃げ出したプライモック/Primoc Escapee》キャスト、しかし挑発つきの4/1ビーストに殺される、そこから相手の猛反撃開始、《魂を見つめるエイヴン/Aven Soulgazer》にどんどん殴られる。《精油スリヴァー/Essence Sliver》にも殴られて（俺のブロッカーと相打ちに取った）相手のライフは5に。あと2ターンで殴りきられるといった場面で俺は今引いた変異をキャスト｢GO！｣相手はブロッカーに《ゴブリンの乱伐者/Goblin Clearcutter》3/3を残しフルアタック俺のライフは3。次のターン《魂を見つめるエイヴン/Aven Soulgazer》に殴られ死ぬといった場面。最終ターン変異でアタック、相手3/3ゴブリンでブロック…
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Unstable Hulk" src="https://i.ormos.uk/a2/c7/a2c738c051b91b29aaf93596180ae732755b1313bbdf625251f5723b8658579b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Unstable Hulk" src="https://i.ormos.uk/a2/c7/a2c738c051b91b29aaf93596180ae732755b1313bbdf625251f5723b8658579b.jpg"></figure>
 
 　変異は《不定の大男/Unstable Hulk》でした～！5点トランプル抜けて勝ち！《魂を見つめるエイヴン/Aven Soulgazer》で覗くの忘れたのね！  
  　2本目は《星の嵐/Starstorm》が刺さり圧勝　あ～危なかった　　

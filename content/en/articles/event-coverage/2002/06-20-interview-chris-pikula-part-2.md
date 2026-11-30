@@ -80,7 +80,7 @@ render_recovery:
 
 **Wachter:** On the topic of Invitationals, what made you decide to create Meddling Mage?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Meddling Mage" src="https://i.ormos.uk/ff/f4/fff414a078a085728a8bff07905edd034a8d9fb64ac2475ec74442c3aa72c25a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Meddling Mage" src="https://i.ormos.uk/ff/f4/fff414a078a085728a8bff07905edd034a8d9fb64ac2475ec74442c3aa72c25a.jpg"></a></figure>
 
 **Pikula:** The card I actually submitted was terrible, but that was partly because I wanted to submit a card, I wanted to submit a creature that a blue deck could get down on the table against a combo deck and just start an early clock that wouldn't destroy you that turn you cast it. I basically wanted to create a creature that when you get him into play, he's going to be able to stop them from doing something.
 

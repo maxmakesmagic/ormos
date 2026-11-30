@@ -331,7 +331,7 @@ Ruel brought in three Duress, three Cranial Extraction, and Meltdown from his si
 
 "I'm lucky, otherwise I wouldn't be here," said Ruel, as he chose to keep a one-land hand with a Bloodstained Mire, Duress, Prospector, Cranial Extraction, Goblin Ringleader, and Goblin Piledriver. The hand was obviously gassy, but Olivier would need to draw at least one, and probably two or three more land in order to have a chance to impede Oiso's combo.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Piledriver" src="https://i.ormos.uk/ce/c3/cec312c5a1f5a39c178338e3ae6e91805ffba066ddd7705d27a854ed302bb980.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Piledriver" src="https://i.ormos.uk/ce/c3/cec312c5a1f5a39c178338e3ae6e91805ffba066ddd7705d27a854ed302bb980.jpg"></a></figure>
 
 Of course, Ruel turned out to be right, as he topdecked a Sulfurous Springs exactly when he needed it, and cast the Piledriver, which Oiso Condescended for one.
 

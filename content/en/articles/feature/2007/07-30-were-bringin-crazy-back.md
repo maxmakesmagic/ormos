@@ -217,11 +217,11 @@ Hotness. Sold!
 
 FINAL!
 
-<table><tbody><tr><td><a><img alt="Stronghold_Discipline_420" src="https://i.ormos.uk/45/3d/453d5c902ff845b04df3aaf7938f98757b4fe323a25203ae36a1d219e9c886c8.jpg"></a></td>&#10;<td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Stronghold Discipline" src="https://i.ormos.uk/fe/cf/fecf32b4890ba3a69414fc4c8e98b5bbd48e583f1deca42348f480000b23e274.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a><img alt="Stronghold_Discipline_420" src="https://i.ormos.uk/45/3d/453d5c902ff845b04df3aaf7938f98757b4fe323a25203ae36a1d219e9c886c8.jpg"></a></td>&#10;<td><figure class="card-frame"><a><img alt="Stronghold Discipline" src="https://i.ormos.uk/fe/cf/fecf32b4890ba3a69414fc4c8e98b5bbd48e583f1deca42348f480000b23e274.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Nomad Mythmaker
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/2d/91/2d916a11322e6ec0b8c01adc900e7188cf27cf16f10843e23d8417857c309262.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/2d/91/2d916a11322e6ec0b8c01adc900e7188cf27cf16f10843e23d8417857c309262.jpg"></figure>
 
 Too "not fantasy" for my taste. It works, but a guy in robes telling stories, excitably or not, just isn't cuttin' it for me.
 
@@ -239,11 +239,11 @@ I dunno where Darrell got the busted stature head idea, but I dug it. Kind of an
 
 FINAL!
 
-<table><tbody><tr><td><a><img alt="Nomad_Mythmaker_420" src="https://i.ormos.uk/14/e8/14e8123f2791f63dcd3f3be887ddfbdd226aa7bb64de0254c0cbf5a5c9f25416.jpg"></a></td>&#10;<td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nomad Mythmaker" src="https://i.ormos.uk/4a/d6/4ad64dc56b4578067c98f58fe0f45b32a8e3fc81fd6e6e0ac7f82e9fc6028a51.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a><img alt="Nomad_Mythmaker_420" src="https://i.ormos.uk/14/e8/14e8123f2791f63dcd3f3be887ddfbdd226aa7bb64de0254c0cbf5a5c9f25416.jpg"></a></td>&#10;<td><figure class="card-frame"><a><img alt="Nomad Mythmaker" src="https://i.ormos.uk/4a/d6/4ad64dc56b4578067c98f58fe0f45b32a8e3fc81fd6e6e0ac7f82e9fc6028a51.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Evacuation
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/0a/87/0a876ce1258f23113d9799e170d00845099acded549d56239aa7e6582cdd094e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/0a/87/0a876ce1258f23113d9799e170d00845099acded549d56239aa7e6582cdd094e.jpg"></figure>
 
 This just isn't blue to me. Fire chasing dudes out of the woods? Its pretty much everything BUT blue. Where's blue's mastermind-ing and magic and manipulation?
 
@@ -274,11 +274,11 @@ There we go!
 
 FINAL!
 
-<table><tbody><tr><td><a><img alt="Evacuation_420" src="https://i.ormos.uk/a8/f0/a8f01db5d31fce9e001107318593f38ff935471344065a70cd5fcf1afe416db2.jpg"></a></td>&#10;<td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Evacuation" src="https://i.ormos.uk/0a/87/0a876ce1258f23113d9799e170d00845099acded549d56239aa7e6582cdd094e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a><img alt="Evacuation_420" src="https://i.ormos.uk/a8/f0/a8f01db5d31fce9e001107318593f38ff935471344065a70cd5fcf1afe416db2.jpg"></a></td>&#10;<td><figure class="card-frame"><a><img alt="Evacuation" src="https://i.ormos.uk/0a/87/0a876ce1258f23113d9799e170d00845099acded549d56239aa7e6582cdd094e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Manabarbs
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/de/39/de396201c48fd88d1f1a637674062a851843ee24ab0cc273c702baccb0a60771.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/de/39/de396201c48fd88d1f1a637674062a851843ee24ab0cc273c702baccb0a60771.jpg"></figure>
 
 Wanted something more evocative.
 
@@ -296,11 +296,11 @@ Nailed it.
 
 FINAL!
 
-<table><tbody><tr><td><a><img alt="Manabarbs_420" src="https://i.ormos.uk/67/50/675045bb92a14755e36b4ae1fff68863bbe9b6d7a00edd5426f9233cd4778e0d.jpg"></a></td>&#10;<td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Manabarbs" src="https://i.ormos.uk/b3/43/b343a51966e7f674eab7f3a487654fc125c0f07df85af46d21d2e0d4756b50a5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a><img alt="Manabarbs_420" src="https://i.ormos.uk/67/50/675045bb92a14755e36b4ae1fff68863bbe9b6d7a00edd5426f9233cd4778e0d.jpg"></a></td>&#10;<td><figure class="card-frame"><a><img alt="Manabarbs" src="https://i.ormos.uk/b3/43/b343a51966e7f674eab7f3a487654fc125c0f07df85af46d21d2e0d4756b50a5.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Angelic Chorus
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/a3/0f/a30fb7a5b02be45f71faeafd693f0de72e19c84095d9d8b0f4d91e03fa0828de.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/a3/0f/a30fb7a5b02be45f71faeafd693f0de72e19c84095d9d8b0f4d91e03fa0828de.jpg"></figure>
 
 This looks like a straight-up creature card. If we were going to print a 12/12 angel, this is what it would be concepted as ... a multi-angel posse.
 
@@ -318,11 +318,11 @@ Hells yeah!
 
 FINAL!
 
-<table><tbody><tr><td><a><img alt="Angelic_Chorus_420" src="https://i.ormos.uk/20/38/2038630e527fc89755a0ea652a1c63e9226fde5f51c3b3f71c0788a8103366e1.jpg"></a></td>&#10;<td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Angelic Chorus" src="https://i.ormos.uk/7b/04/7b044d242cd9f0169b0ce81c073979ffdf3bfd992d24b86a775bc02ccfd6ce4d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a><img alt="Angelic_Chorus_420" src="https://i.ormos.uk/20/38/2038630e527fc89755a0ea652a1c63e9226fde5f51c3b3f71c0788a8103366e1.jpg"></a></td>&#10;<td><figure class="card-frame"><a><img alt="Angelic Chorus" src="https://i.ormos.uk/7b/04/7b044d242cd9f0169b0ce81c073979ffdf3bfd992d24b86a775bc02ccfd6ce4d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 ### Upwelling
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/17/28/172805184bbdb0b4620c58255cdd87ad5296c5033d541c636894cf5995681a2c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/17/28/172805184bbdb0b4620c58255cdd87ad5296c5033d541c636894cf5995681a2c.jpg"></figure>
 
 Kamahl's arm? Really? No way.
 
@@ -357,7 +357,7 @@ YES! But just looks like treetops, we're losing the "ivy growing on clouds" gag,
 
 FINAL!
 
-<table><tbody><tr><td><a><img alt="Upwelling_420" src="https://i.ormos.uk/b5/cb/b5cbe8cc3df7ef1544c31dee8360adfd43374c6213f1558443c348aca46abd05.jpg"></a></td>&#10;<td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Upwelling" src="https://i.ormos.uk/17/28/172805184bbdb0b4620c58255cdd87ad5296c5033d541c636894cf5995681a2c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a><img alt="Upwelling_420" src="https://i.ormos.uk/b5/cb/b5cbe8cc3df7ef1544c31dee8360adfd43374c6213f1558443c348aca46abd05.jpg"></a></td>&#10;<td><figure class="card-frame"><a><img alt="Upwelling" src="https://i.ormos.uk/17/28/172805184bbdb0b4620c58255cdd87ad5296c5033d541c636894cf5995681a2c.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 Stoopid hot. I love this! Take THAT, Kamahl's arm!
 
@@ -386,7 +386,7 @@ On the nose!
 
 FINAL!
 
-<table><tbody><tr><td><a><img alt="Terror_420" src="https://i.ormos.uk/ee/1c/ee1cf800c83b9afc66104239e0337d2f62a95b26b785c27fcd863272fce544ac.jpg"></a></td>&#10;<td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Terror" src="https://i.ormos.uk/bc/51/bc51b3e7e1ce477a52c044a9be7628a873286e8abb66c09725bced9719131036.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a><img alt="Terror_420" src="https://i.ormos.uk/ee/1c/ee1cf800c83b9afc66104239e0337d2f62a95b26b785c27fcd863272fce544ac.jpg"></a></td>&#10;<td><figure class="card-frame"><a><img alt="Terror" src="https://i.ormos.uk/bc/51/bc51b3e7e1ce477a52c044a9be7628a873286e8abb66c09725bced9719131036.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 What is there to say?!
 

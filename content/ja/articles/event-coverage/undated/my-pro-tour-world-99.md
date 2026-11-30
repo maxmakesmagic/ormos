@@ -220,7 +220,7 @@ render_recovery:
 　こうしてなし崩し的にスタンダードのデッキは決まったのですが、もちろんワールドと言えば前年の時にも書いたとおり三科目レギュレーションです。ただスタンダードだけやっていればいいというものでは有りません。  
  　しかもこの時のもう一つの構築レギュレーションは当時の日本人には鬼門とされていたエクステンドです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Scent of Cinder" src="https://i.ormos.uk/5f/09/5f095e8c20a57ae0bc41b35aebda79bb765b41713e06df16b86f3de32697a362.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Scent of Cinder" src="https://i.ormos.uk/5f/09/5f095e8c20a57ae0bc41b35aebda79bb765b41713e06df16b86f3de32697a362.jpg"></figure>
 
 　正直メタも何も分からない環境に莫大な時間を費やす気は毛頭無かった私はまず適当に青単色の《知恵の蛇/Ophidian》と《泥棒カササギ/Thieving Magpie》を全力投入したフルカウンターデッキを作り、その後大阪の藤田剛史氏と冗談交じりに《稲妻/Lightning Bolt》から果ては《火炎噴流/Flame Jet》や《燃えがらの匂い/Scent of Cinder》まで火力呪文総出演な通称「匂いバーン」を作ってそれ以後はエクステンドにはまるでノータッチでした。
 
@@ -239,7 +239,7 @@ render_recovery:
 一回戦：  
  　相手は当時流行りの黒コンでしたがこれは辛くも勝利。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Living Death" src="https://i.ormos.uk/df/5d/df5dbdf598214957763b4ff657ccfdc42a3aa4b131d4ea6ceeb13d31c4808462.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Living Death" src="https://i.ormos.uk/df/5d/df5dbdf598214957763b4ff657ccfdc42a3aa4b131d4ea6ceeb13d31c4808462.jpg"></figure>
 
 二回戦：  
  　対戦相手はマイ**心のオアシス**、マルコ・ブルーム、当時のドイツチャンピオンです。  
@@ -325,7 +325,7 @@ render_recovery:
 
 　さあいよいよ最期のレギュレーションであるエクステンドとなったわけですが、デッキは前述のとおりの青単色のカウンターデッキです。すでにかなり言い様の無い不安に苛まれているような状態でしたが今更変更する当ても無かったのでそのまま突貫する事に相成ったのでしたとさ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Pox" src="https://i.ormos.uk/d3/b9/d3b9239a3091397e3da36ac9cf351b1157024f0b78c7f4e728181aeb6705d353.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Pox" src="https://i.ormos.uk/d3/b9/d3b9239a3091397e3da36ac9cf351b1157024f0b78c7f4e728181aeb6705d353.jpg"></figure>
 
 十三回戦：  
  　相手のデッキは《悪疫/Pox》デッキだったのですが相手のプレイが極限的に遅く、あえなく時間切れ。
@@ -333,7 +333,7 @@ render_recovery:
 十四回戦～十七回戦：  
  　おおゆうしゃよ、**しんでしまうとはなさけない**。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Demonic Consultation" src="https://i.ormos.uk/95/6e/956ec21791ceb7d34ece848d4f27a3aab9478c4790e1c636c1817c460c9d8357.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Demonic Consultation" src="https://i.ormos.uk/95/6e/956ec21791ceb7d34ece848d4f27a3aab9478c4790e1c636c1817c460c9d8357.jpg"></figure>
 
 十八回戦：  
  　またもや相手は《悪疫/Pox》デッキ。しかし既にどん底気分の私を対戦相手は遥かに上回っており、残りライブラリーが50枚近い状況で撃った《Demonic Consultation 》でライブラリーアウトという離れ業を決めて敗れ去っていきました。初勝利。

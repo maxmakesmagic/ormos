@@ -809,7 +809,7 @@ round 4 Budde, Kai \[DEU\]緑黒：ジャイグロいっぱい
 １：また２ターン目《火花鍛冶/Sparksmith》、そのまま勝ち。せこいにも程がありますね。  
  ２：４デュエル連続二ターン目《火花鍛冶/Sparksmith》。しかし、《針撃ちゴルナ/Needleshot Gourna》が出たとこから、クリーチャーが突っ込む　→　ゴルナブロック　→　《火花鍛冶/Sparksmith》で撃つ　→　ジャイグロでかわされる × 3でライフが減りまくり、迂闊に《火花鍛冶/Sparksmith》で撃てなくなる。一瞬相手の手札が 0 になり、《戦慄の葬送歌/Dirge of Dread》が無いことを確認して《火花鍛冶/Sparksmith》起動しまくって攻めにいったらすぐ《戦慄の葬送歌/Dirge of Dread》打たれて死亡。  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Noxious Ghoul" src="https://i.ormos.uk/9b/c4/9bc4f6e4c793691ed6ee71413bb9370c4564c27452d73643873a5c0923700ce4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Noxious Ghoul" src="https://i.ormos.uk/9b/c4/9bc4f6e4c793691ed6ee71413bb9370c4564c27452d73643873a5c0923700ce4.jpg"></figure>
 
   
  ３：こちらの場に攻撃した《霧衣のウミツバメ/Mistform Seaswift》と《きらめく翼の発動者/Glintwing Invoker》がいる状態で、《ワイアウッドの野人/Wirewood Savage》と変異一体での攻撃。《野生の守護人/Patron of the Wild》だと思って変異ブロックしたら《有毒グール/Noxious Ghoul》出てきてこっち全滅。《霧衣の壁/Mistform Wall》と《溶岩使いの技/Lavamancer's Skill》があり、《ゴブリンの闘士/Goblin Grappler》とでグールは除去出来たけど、その間に《部族の団結/Tribal Unity》打たれてライフ１。ようやく《溶岩使いの技/Lavamancer's Skill》の力でなんとかなったと思ったら、タフネス 3 の《暴食するゾンビ/Gluttonous Zombie》登場！　手札に何もなく、とりあえずドローしてみたらなんと一番かみ合っている《猛士の襲撃/Commando Raid》をトップデック！！　ゾンビ除去して勝ち。
@@ -879,7 +879,7 @@ round 10 Caumes, Benjamin \[FRA\] 緑赤：エルフいっぱい、《森林の�
 相手：《クローサのむさぼり獣/Krosan Vorine》× 2、変異１体、《岩石樹の発動者/Stonewood Invoker》、《幸運を祈る者/Wellwisher》、表《スカークの匪賊/Skirk Marauder》  
  自分：《炎波の発動者/Flamewave Invoker》、《ゴブリンの乱伐者/Goblin Clearcutter》、《戦場の衛生兵/Battlefield Medic》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Searing Flesh" src="https://i.ormos.uk/6d/50/6d50430ed0cf1b53f174323e3eb30a45d39a5c76a8e2b53eff69665c4c6eb649.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Searing Flesh" src="https://i.ormos.uk/6d/50/6d50430ed0cf1b53f174323e3eb30a45d39a5c76a8e2b53eff69665c4c6eb649.jpg"></figure>
 
 となり、相手の土地は7枚。発動者生き残ったらすぐ死ぬので、相手に8マナそろって発動してフルタップしてから打つつもりで《ショック/Shock》を手札に持っている状態。ここで、相手が《幸運を祈る者/Wellwisher》も含めて全軍アタック！　《野生の守護人/Patron of the Wild》を見ていたため変異はこれだと思い、挑発された《クローサのむさぼり獣/Krosan Vorine》二体をブロック、《ショック/Shock》打たず。ここで相手が変異オープン、《毒吐きゴルナ/Spitting Gourna》に変わる。ここで、やっちゃいました。何故かダメージ前の優先権放棄、そのままダメージを受けライフが7。  
  次のターン、ドラフト中に流れているのを見た《焼けつく肉体/Searing Flesh》で負けました。相手の突然の総攻撃に対してもっと考えればいいのに、雑なプレイで負けてしまってすんごいへこむ。
@@ -956,7 +956,7 @@ Finals　Jorstedt, Mattias \[SWE\]赤黒：《ショック/Shock》×２、《�
  ２：二ターン目の《火花鍛冶/Sparksmith》が除去できず、そのまま負け。  
  ３：二ターン目の《火花鍛冶/Sparksmith》が除去できず、そのまま負け。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 というわけで、最後は自分が《火花鍛冶/Sparksmith》にはまって死にました。
 

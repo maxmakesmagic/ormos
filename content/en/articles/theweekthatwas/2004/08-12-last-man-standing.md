@@ -473,7 +473,7 @@ He played the deck because he had experience with it from the *Mirrodin* Block C
 
 “Personally, I hate Affinity, so when I started making decks, I naturally went for Tooth and Nail.”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Triskelion" src="https://i.ormos.uk/38/64/38645d028df0a2c73a98e37c1ceb5197021d06cb9dda3e716c2b6c362f13261a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Triskelion" src="https://i.ormos.uk/38/64/38645d028df0a2c73a98e37c1ceb5197021d06cb9dda3e716c2b6c362f13261a.jpg"></a></figure>
 
 While many of the Block Constructed versions of Tooth and Nail have sideboarded the Mephidross Vampire/Triskelion combo, Shigehara felt it was a mandatory main deck inclusion in the Standard version.
 
@@ -485,7 +485,7 @@ With Eternal Slide decks becoming such a popular metagame choice, Shigehara felt
 
 I asked him to describe his Top 8 matchups and share some sideboarding tech. He broke down all three matchups and gave very specific sideboard strategies.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mephidross Vampire" src="https://i.ormos.uk/10/20/102004cd52845c6dc9553aae540e70599b4096effab572c16390214f8751ab93.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mephidross Vampire" src="https://i.ormos.uk/10/20/102004cd52845c6dc9553aae540e70599b4096effab572c16390214f8751ab93.jpg"></a></figure>
 
 “In the first round of the finals, I was paired up against another mono-green Tooth and Nail deck," he said. "We were basically evenly paired in the matchup."
 
@@ -503,7 +503,7 @@ Here's how he sideboarded:
 
 “Of course, the Xantid Swarm -- which I got out with Tooth and Nail -- ended up not being much help (heh).
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mindslaver" src="https://i.ormos.uk/90/d1/90d1148877b6ec1ac407d8853d7c02bf60c9d7242871d442c1d99df810cfb663.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mindslaver" src="https://i.ormos.uk/90/d1/90d1148877b6ec1ac407d8853d7c02bf60c9d7242871d442c1d99df810cfb663.jpg"></a></figure>
 
 “My opponent in the finals was playing Affinity," said Shigehara. "To tell the truth, I was really nervous once I knew what he was playing. Since he got off to a slow start, I was able to get a Mindslaver out, which basically let me win. When I used Mindslaver, he had one Shrapnel Blast, and then I (he) drew another. At that point, my opponent conceded. I was lucky.”
 
@@ -540,7 +540,7 @@ Ben was reading the coverage and was inspired to build his own version of the de
 
 (The Reanimator deck that Ben referred to was his Angry Pete deck from the Gateway of the Chicago Masters in 2003.)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rude Awakening" src="https://i.ormos.uk/51/c7/51c7e1c3eb6d7210f0863256756243a213a33740e68fafb316f05c56f57b5422.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rude Awakening" src="https://i.ormos.uk/51/c7/51c7e1c3eb6d7210f0863256756243a213a33740e68fafb316f05c56f57b5422.jpg"></a></figure>
 
 The biggest difference between Ben's build and Pulperm's is the inclusion of Rude Awakening. The deck develops so much mana between the Wood Elves/Wirewood Symbiote action that it is a very logical addition that gives the deck what Jon Becker likes to call "greater threat diversity."
 
@@ -582,7 +582,7 @@ The Grand Prix in Kuala Lumpur and the MTGO World Championship Qualifier have ma
 
 I played in a PTQ two weekends ago -- the one Mike wrote about in his column this week -- and I have to nominate my experience there as the Bad Beat of the Week. I sat down to play against Damien Mancuso and he recognized me from my SwS column. He laughed as we started to play and it became apparent that we were both playing Vial Affinity. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Somber Hoverguard" src="https://i.ormos.uk/96/09/9609b566bd43fb7e9ff39613b40be3c143ad7d6b0a8c316f7c9a08139b40138e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Somber Hoverguard" src="https://i.ormos.uk/96/09/9609b566bd43fb7e9ff39613b40be3c143ad7d6b0a8c316f7c9a08139b40138e.jpg"></a></figure>
 
 He won the first game after I double-mulliganed and was facing off against two Somber Hoverguards and a Cranial Plating on turn three. I fought as valiantly as one can under those circumstances but eventually succumbed. As we sideboarded for the second game I was startled by how many cards he was bringing in -- it looked like 12 or 13 cards -- and I said "Wow, you're bringing in a lot of cards for me there.”
 

@@ -510,7 +510,7 @@ Once I get settled there, I’ll turn this column’s focus to the revoked Maste
 
 While low on the bombs, black is high on the kill and with the introduction of *Legions* to the Limited formats, that always-valued commodity is more precious now than ever before. Black’s kill is not as coveted as red’s due to the latter’s strength in *Onslaught*, and before *Legions*’ introduction, that was black’s weakness: with everyone feeling they must have one or the other when the two colors split evenly, the red decks were just going to be better than black ones.
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skinthinner" src="https://i.ormos.uk/db/04/db049d396de47a3a4b320269a5c7ebc476d813f1460f4026a946e8f63db9131f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i> Take advantage of all that zombie recursion.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Skinthinner" src="https://i.ormos.uk/db/04/db049d396de47a3a4b320269a5c7ebc476d813f1460f4026a946e8f63db9131f.jpg"></a></figure><br><i> Take advantage of all that zombie recursion.</i></td>&#10;</tr>&#10;</tbody></table>
 
 Now though, things have changed a bit. I’m still learning, but it feels like in *Legions*, black is better than red, while all those red first picks still exist in *Onslaught* and people are more open to drafting decks in the white-blue-green realm, which means fewer black drafters. If three people draft black instead of four, that means a third more of the kill and evasion coming to you. Seems like a good thing when you get the bonus of cards like Skinthinner, Aphetto Exterminator and Corpse Harvester.
 
@@ -520,7 +520,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Visara, the Dreadful" src="https://i.ormos.uk/d6/3e/d63e4a554c1a91dd0cda0cde4fb759407dcc3cc5b7302f1a2c607f1bde5cc294.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Visara, the Dreadful" src="https://i.ormos.uk/d6/3e/d63e4a554c1a91dd0cda0cde4fb759407dcc3cc5b7302f1a2c607f1bde5cc294.jpg"></a></figure>
 
 **Visara, the Dreadful**  
  I’ve heard a couple people suggest one should take Sparksmith over Visara. I’ve also heard people insist that Elvis is alive and well. The latter is more likely correct.
@@ -537,7 +537,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 **Cruel Revival**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  The second most important common in the format.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Death Pulse" src="https://i.ormos.uk/6b/2d/6b2dc7698c766659340851c697d0fad618b8eedd624e7515e339a1d6d0c6b786.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Death Pulse" src="https://i.ormos.uk/6b/2d/6b2dc7698c766659340851c697d0fad618b8eedd624e7515e339a1d6d0c6b786.jpg"></a></figure>
 
 **Death Pulse**  
  If it killed Rorix or Visara, it would probably get the nod over Revival.
@@ -550,7 +550,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Husk" src="https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Husk" src="https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg"></a></figure>
 
 **Nantuko Husk**  
  It really hurts to put the Husk below Smother because it really is just so good, but it’s a creature, and there’s just not enough kill to make that pick unless you’re already stocked up.
@@ -567,7 +567,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 **Entrails Feaster**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  More creatures means more dead creatures, so this guy gets even easier to fuel. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gluttonous Zombie" src="https://i.ormos.uk/2c/ee/2cee1c6b8f44180e23263f2b937a1e458557bdc2269e726d0f77b6df1294d21c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gluttonous Zombie" src="https://i.ormos.uk/2c/ee/2cee1c6b8f44180e23263f2b937a1e458557bdc2269e726d0f77b6df1294d21c.jpg"></a></figure>
 
 **Gluttonous Zombie**  
  It’s amazing what +1/+1 can do, even at the cost of two mana. While Severed Legion’s value continues to fall in my appraisal, this hungry zombie is still great and far more mortal in light of the environment’s creature kill methods.
@@ -581,7 +581,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 **Screeching Buzzard**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  Combine the finer qualities of card advantage and evasion and you’re going to have a good card. Even I can appreciate the value of your better 2/2 flyers for four.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dirge of Dread" src="https://i.ormos.uk/6e/87/6e87e993bdc85d470d1078f6f40b6af7ee49ce4e7e5d06181396903615ad5d50.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dirge of Dread" src="https://i.ormos.uk/6e/87/6e87e993bdc85d470d1078f6f40b6af7ee49ce4e7e5d06181396903615ad5d50.jpg"></a></figure>
 
 **Dirge of Dread**  
  Notice that I haven’t gotten to Severed Legion yet? That over-hyped Grey Ogre has now officially dropped below Dirge and I mean way below.
@@ -594,7 +594,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Doomed Necromancer" src="https://i.ormos.uk/1b/46/1b46147941ebab7d7b9a1dff0ff6f28ebfa9e9b0ed3b48cfee09ba219ddfa11b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Doomed Necromancer" src="https://i.ormos.uk/1b/46/1b46147941ebab7d7b9a1dff0ff6f28ebfa9e9b0ed3b48cfee09ba219ddfa11b.jpg"></a></figure>
 
 **Doomed Necromancer**  
  If worse comes to worse, it trades for creature kill. If best comes to best, your opponent attacks, you cycle Krosan Tusker, active this little guy and pummel his face in.
@@ -607,7 +607,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cabal Archon" src="https://i.ormos.uk/3e/68/3e686a84e43bfcd650734d179e459404cd2c01f9f508879d94d86011e6a131cf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cabal Archon" src="https://i.ormos.uk/3e/68/3e686a84e43bfcd650734d179e459404cd2c01f9f508879d94d86011e6a131cf.jpg"></a></figure>
 
 **Cabal Archon**  
  A solid but unspectacular card on its own merits, the Archon can move up with Rotlung Reanimator, a basic cleric theme or Imagecrafter in your possession.
@@ -621,7 +621,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 **Shepherd of Rot**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  Few cards in the environment alter the tempo of a game more.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crown of Suspicion" src="https://i.ormos.uk/2b/31/2b31bda339454d8f1f23f0fd20b5d9c77b02f0154c7ad7502e9443c1861100b4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crown of Suspicion" src="https://i.ormos.uk/2b/31/2b31bda339454d8f1f23f0fd20b5d9c77b02f0154c7ad7502e9443c1861100b4.jpg"></a></figure>
 
 **Crown of Suspicion**  
  May be a little too low, with all-new ready-to-die creatures like Mistform Seaswift out there, but two-toughness is still the measuring stick.
@@ -641,7 +641,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 **Haunted Cadaver**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  I still have opponents activating them on turn four when I play first. I still win those games.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fallen Cleric" src="https://i.ormos.uk/d2/97/d297ab47471fd38ee6d26e74bd2596b21a2ce6fbe9725efef9c137a1263f6d5c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fallen Cleric" src="https://i.ormos.uk/d2/97/d297ab47471fd38ee6d26e74bd2596b21a2ce6fbe9725efef9c137a1263f6d5c.jpg"></a></figure>
 
 **Fallen Cleric**  
  I actually like the cleric a bit more than the Cadaver, but it comes around so much later that I feel I have to rank it lower. Not too many black creatures will trade with Treespring Lorian or Barkhide Mauler.
@@ -661,7 +661,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 **Aphetto Vulture**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  It may be a little better now with Skinthinner around, but not enough that I’ve noticed a difference thus far. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Spined Basher" src="https://i.ormos.uk/23/7a/237a29a68c83e8f5265550be82fec66e56150cd99adcc20938598b8b34f0777a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spined Basher" src="https://i.ormos.uk/23/7a/237a29a68c83e8f5265550be82fec66e56150cd99adcc20938598b8b34f0777a.jpg"></a></figure>
 
 **Spined Basher**  
  This one says zombie and beast. That can be pretty good with two Savages and a Cruel Revival.
@@ -678,7 +678,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 **Ebonblade Reaper**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  The morph ability almost never comes into play and when it does, it nullifies the card for the rest of the game. Still better than off color though.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Misery Charm" src="https://i.ormos.uk/74/e3/74e321aebb9afd734682979845c854abd40c9f0f54bb1c282b80df57791655dd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Misery Charm" src="https://i.ormos.uk/74/e3/74e321aebb9afd734682979845c854abd40c9f0f54bb1c282b80df57791655dd.jpg"></a></figure>
 
 **Misery Charm**  
  Possibly the best sideboard card in the format. The black deck usually has a cleric or few anyways and when you kill a Glarecaster…
@@ -698,7 +698,7 @@ Keep all that and the increased creature counts of *Onslaught-Legions* decks in 
 **Endemic Plague**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  It seldom shows itself to be an option, but once in a long while it’s good.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="False Cure" src="https://i.ormos.uk/b3/3e/b33e564bb7b55c25ef8839f1f5fa542d3d4e40a583f19db0294e0abeffba9277.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="False Cure" src="https://i.ormos.uk/b3/3e/b33e564bb7b55c25ef8839f1f5fa542d3d4e40a583f19db0294e0abeffba9277.jpg"></a></figure>
 
 **False Cure**  
  If your opponent shows you a Convalescent Care you don’t feel you can comfortably circumvent, this could be your desperate solution.

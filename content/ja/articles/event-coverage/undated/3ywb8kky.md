@@ -400,7 +400,7 @@ render_recovery:
 
 　 　 　
 
-<table><tbody><tr><td> 　<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bladewing the Risen" src="https://i.ormos.uk/6a/82/6a82a3f653a8b7c942ca6159c92ff4b2f91d047fc30ddd164811d6e23f513de6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br> 　<i>スカージの登場がまさに災難となるのであろうか？</i> 　</td>&#10;</tr></tbody></table>
+<table><tbody><tr><td> 　<figure class="card-frame"><img alt="Bladewing the Risen" src="https://i.ormos.uk/6a/82/6a82a3f653a8b7c942ca6159c92ff4b2f91d047fc30ddd164811d6e23f513de6.jpg"></figure><br> 　<i>スカージの登場がまさに災難となるのであろうか？</i> 　</td>&#10;</tr></tbody></table>
 
 ### スカージで新たに導入されたカード
 
@@ -411,7 +411,7 @@ render_recovery:
   
  　 　 　
 
-<table><tbody><tr><td> 　<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Eternal Dragon" src="https://i.ormos.uk/5a/12/5a123533e7f4fe376414a02141fb201b4f22205d4f7733dce724222cc1cba08a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br> 　<i>土地サイクリングがドラフトに新たな境地を開く</i> 　</td>&#10;</tr></tbody></table>
+<table><tbody><tr><td> 　<figure class="card-frame"><img alt="Eternal Dragon" src="https://i.ormos.uk/5a/12/5a123533e7f4fe376414a02141fb201b4f22205d4f7733dce724222cc1cba08a.jpg"></figure><br> 　<i>土地サイクリングがドラフトに新たな境地を開く</i> 　</td>&#10;</tr></tbody></table>
 
 二つ目はドラゴンの～シリーズ。それぞれに各色独特の能力と、6マナ以上のクリーチャーが場に出たときに、墓地からそれについて戻ってくる能力を持っている。しかし、実際に6マナ以上のクリーチャーを十分に有するのは緑であり、相性も緑との組み合わせが一番しっくり来る。
 
@@ -420,7 +420,7 @@ render_recovery:
 　  
  　 　
 
-<table><tbody><tr><td> 　<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rush of Knowledge" src="https://i.ormos.uk/58/68/5868f8e2e274f7703c072238df09e149cd47d632b3b768c93557fda313780674.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br> 　<i>最も危険なカード候補</i> 　</td>&#10;</tr></tbody></table>
+<table><tbody><tr><td> 　<figure class="card-frame"><img alt="Rush of Knowledge" src="https://i.ormos.uk/58/68/5868f8e2e274f7703c072238df09e149cd47d632b3b768c93557fda313780674.jpg"></figure><br> 　<i>最も危険なカード候補</i> 　</td>&#10;</tr></tbody></table>
 
 ### パックバランスの変化
 
@@ -551,7 +551,7 @@ render_recovery:
 
 　 　
 
-<table><tbody><tr><td> 　<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dragon Shadow" src="https://i.ormos.uk/1f/75/1f7575b837682874ef4abb20acae73467d02cbf5d719838735dd816409e6f3b5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br> 　<i>このカードがあらゆるクリーチャーを恐怖に変える</i> 　</td>&#10;</tr></tbody></table>
+<table><tbody><tr><td> 　<figure class="card-frame"><img alt="Dragon Shadow" src="https://i.ormos.uk/1f/75/1f7575b837682874ef4abb20acae73467d02cbf5d719838735dd816409e6f3b5.jpg"></figure><br> 　<i>このカードがあらゆるクリーチャーを恐怖に変える</i> 　</td>&#10;</tr></tbody></table>
 
 **黒青**  
  青の回避能力と黒の除去を組み合わせたアドバンテージの塊のような色。アドバンテージを稼げる色の組み合わせだけに、そればかりに頭がいってしまって時間がかかりすぎるのが難点。序盤で失ったアドバンテージは後半取り戻せるので最初のうちはバンバン相打ちをとっていってしまってよい。

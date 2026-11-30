@@ -298,7 +298,7 @@ Here's a lengthy cast of characters you'll encounter in the Multiverse comments.
 
 I started with an easy one. There's more than enough information here to figure out which enemy-color *Eventide* card these comments match. Are you thinking of your answer? Click here to reveal the card.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Crag Puca" src="https://i.ormos.uk/e4/a6/e4a6abb9b1db53692ce3e29be6b96bd7f828ddc6880c012629cb8e7d53d88c60.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crag Puca" src="https://i.ormos.uk/e4/a6/e4a6abb9b1db53692ce3e29be6b96bd7f828ddc6880c012629cb8e7d53d88c60.jpg"></a></figure>
 
 If you know *Eventide* well, then once you know the card is a blue-red creature that swaps power/toughness, there's only one it can be: Crag Puca.
 
@@ -323,7 +323,7 @@ I also enjoy that early in the comments I alluded to Rosewater's dark presence l
 
 There are tons of clues to this mystery card in these comments, as well as some good development notes, a few card changes, and a couple of wisecracks. In other words: your typical Multiverse comments field. Ok, time to guess. Can you figure out what this card is from the Multiverse comments before you click to reveal what it is? Last chance to guess before it gets revealed. Click here to show the answer.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Fire at Will" src="https://i.ormos.uk/7f/2b/7f2b6ff3f39eddf0c5ee212d16fad7a4b314c6df81754ffb2183e7924d4cdbd7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fire at Will" src="https://i.ormos.uk/7f/2b/7f2b6ff3f39eddf0c5ee212d16fad7a4b314c6df81754ffb2183e7924d4cdbd7.jpg"></a></figure>
 
 Ken Nagle made his joking "Tribal Instant – Archer" crack because Ken just loves Archers in **Magic**. What else would you expect from the designer who designed *Morningtide*'s Greatbow Doyen? 
 
@@ -341,7 +341,7 @@ The card's title reveals the source of Aaron Forsythe's faux-compassionate words
 
 Can you guess the card from these clues? Once you have your guess, click here.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Batwing Brume" src="https://i.ormos.uk/7a/47/7a470796c24740e2d480f5aa57404497c3d80b879dc5989ae5027ada585d1dfe.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Batwing Brume" src="https://i.ormos.uk/7a/47/7a470796c24740e2d480f5aa57404497c3d80b879dc5989ae5027ada585d1dfe.jpg"></a></figure>
 
 How many cards in the set can punish someone for attacking with eight creatures at once? 
 
@@ -368,7 +368,7 @@ This card creates a lot of fun moments, which led the development team to reduce
 
 What card are we talking about here? Once you have your guess in mind, click here to reveal it:
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Rise of the Hobgoblins" src="https://i.ormos.uk/83/31/8331f97a6279d0dd98b1e4bbedba121b57466b7851021b2c6cd77b064b40367e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rise of the Hobgoblins" src="https://i.ormos.uk/83/31/8331f97a6279d0dd98b1e4bbedba121b57466b7851021b2c6cd77b064b40367e.jpg"></a></figure>
 
 I never thought I would see Hobgoblins in **Magic**... until they *rose*. Ken Nagle's right that this card has come a long way forward from *Urza's Saga*'s Goblin Offensive.
 
@@ -390,7 +390,7 @@ After Rosheen has helped you crank out nine Goblin tokens, the Rise of the Hobgo
 
 This one might not be obvious right away, but there are enough clues there to guess it if you are careful. Once you have your guess, click here to reveal the answer:
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Double Cleave" src="https://i.ormos.uk/2c/b0/2cb0adce0f5d56622d7d11ef353d79b00219d5d81b52b5bcadea62945e58d076.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Double Cleave" src="https://i.ormos.uk/2c/b0/2cb0adce0f5d56622d7d11ef353d79b00219d5d81b52b5bcadea62945e58d076.jpg"></a></figure>
 
 Ken Nagle saying "in response, I gain 2 with my white Pupil" is a hint that this is a partially white instant spell. He's talking about triggering Apothecary Initiate. DS means double strike.
 
@@ -412,7 +412,7 @@ Eventually, enough designers and developers requested that the attacking restric
 
 The final mystery. This one may be the most difficult to guess, because I'm giving you the least to go on. In fact, I'm only giving you one Multiverse comment from which to make your guess. This is not an easy mystery, but there is indeed enough information in that one comment to determine the answer, if you are careful and clever. Once you have your guess, click here to reveal the answer.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Clout of the Dominus" src="https://i.ormos.uk/64/ae/64aead59a1ab462623f69f17b95531fce199daba214ad273d586361a98ede00d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Clout of the Dominus" src="https://i.ormos.uk/64/ae/64aead59a1ab462623f69f17b95531fce199daba214ad273d586361a98ede00d.jpg"></a></figure>
 
 What kinds of cards can you "put on your creature" as Ken writes in his comment? Auras and Equipment are the best answer. Of all the Auras and Equipment in *Eventide*, which one can't you put two of on your creature? Clout of the Dominus. If you put it on a blue-red creature like you are "supposed to," the first Clout gives your blue-red creature shroud, so you can't play a second Clout on the same creature. To get two Clout of the Dominus on the same permanent, you would have to get fancy with tricks like Swirling Spriggan in response or *Planar Chaos*' Retether (yup, Retether works).
 

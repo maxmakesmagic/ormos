@@ -579,7 +579,7 @@ Richard Hoaen というプレイヤーがいる。世界最高のリミテッド
 
 **■Pack 1**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lightning Axe" src="https://i.ormos.uk/6c/18/6c186e6f8fe29cb0a885ebbe9e9e82145160736d3d39355134ba27c0ad392d68.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lightning Axe" src="https://i.ormos.uk/6c/18/6c186e6f8fe29cb0a885ebbe9e9e82145160736d3d39355134ba27c0ad392d68.jpg"></a></figure>
 
 **一手目**　**《稲妻の斧/Lightning Axe》**  
 **《**大いなるガルガドン/Greater Gargadon》《よじれた嫌悪者/Twisted Abomination》《雲を追うケストレル/Cloudchaser Kestrel》
@@ -600,7 +600,7 @@ Richard Hoaen というプレイヤーがいる。世界最高のリミテッド
 
 **■Pack 2**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Corpulent Corpse" src="https://i.ormos.uk/79/2b/792b50ece0c10fc4eb6cf2ff18bc7aee2a31f70ad72fde0376726e2f69f6f87d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Corpulent Corpse" src="https://i.ormos.uk/79/2b/792b50ece0c10fc4eb6cf2ff18bc7aee2a31f70ad72fde0376726e2f69f6f87d.jpg"></a></figure>
 
 **一手目　《肥満死体/Corpulent Corpse》**  
  《魔力の篭手/Gauntlet of Power》
@@ -626,7 +626,7 @@ Richard Hoaen というプレイヤーがいる。世界最高のリミテッド
 
 **■Pack 3**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sulfurous Blast" src="https://i.ormos.uk/81/37/813714bf6ba31dbb4c7c48c4d83aa3eecb02dcc6be7ad4f80d01adef18011d62.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sulfurous Blast" src="https://i.ormos.uk/81/37/813714bf6ba31dbb4c7c48c4d83aa3eecb02dcc6be7ad4f80d01adef18011d62.jpg"></a></figure>
 
 **一手目　《運命の盗人/Fortune Thief》**  
  《ゴルゴンの世捨て/Gorgon Recluse》《ファイレクシアのトーテム像/Phyrexian Totem》
@@ -650,7 +650,7 @@ Richard Hoaen というプレイヤーがいる。世界最高のリミテッド
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Twisted Abomination" src="https://i.ormos.uk/c1/93/c193772361eeeeb2bfed1b1ee2745f36233737cc06addc42de13d21876c6f0f6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Twisted Abomination" src="https://i.ormos.uk/c1/93/c193772361eeeeb2bfed1b1ee2745f36233737cc06addc42de13d21876c6f0f6.jpg"></a></figure>
 
 タイムシフト1、アンコモン5。流石はリッチーらしい燻し銀デッキである。特にこの「時のらせん」というレア祭り環境にあって、入っているレア＆タイムシフトカードが《よじれた嫌悪者/Twisted Abomination》一枚だっていうのが素晴らしい。
 

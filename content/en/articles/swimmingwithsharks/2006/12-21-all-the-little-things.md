@@ -1116,7 +1116,7 @@ Definitely Howling Mine is a streaky card. It isn't always good, and in some met
 
 ### Everything's a Strip Mine
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ghost Quarter" src="https://i.ormos.uk/37/ff/37ff1c01ef8739ab15f11bb66adc5483699200d0fd75c2eefeab2416a46252cc.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ghost Quarter" src="https://i.ormos.uk/37/ff/37ff1c01ef8739ab15f11bb66adc5483699200d0fd75c2eefeab2416a46252cc.jpg"></a></figure>
 
 Even before we got the amazing *Ravnica* Block lands, the twenty dollar Steam Vents and all-star common Orzhov Basilicas, mana and non-basic lands in general were already a hot button issue. How many basics? How many Centers to this particular Sea?
 
@@ -1162,7 +1162,7 @@ Why exactly is it that you would *want* to have all even damage again? Well a fe
 
 For Hidetsugu's Second Rite to work, and by "work" we mean "completely annihilate the opponent," he has to be on exactly ten life. When you have some even and some odd damage sources, it can be very difficult to put the opponent to exactly ten. Pat's "unthinkable" strategy just made it less difficult for him to sculpt the game state where he could successfully fire for ten.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Hidetsugu's Second Rite" src="https://i.ormos.uk/22/8b/228b6071f76051eaa7dff2d2757d7ac06690dee7700fd12549315b5828a0d7af.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hidetsugu's Second Rite" src="https://i.ormos.uk/22/8b/228b6071f76051eaa7dff2d2757d7ac06690dee7700fd12549315b5828a0d7af.jpg"></a></figure>
 
 Why is Hidetsugu's Second Rite Good? Think of Hidetsugu's Second Rite as a Red Fact or Fiction. Scratch that. Think of it as *two* copies of Fact or Fiction.
 

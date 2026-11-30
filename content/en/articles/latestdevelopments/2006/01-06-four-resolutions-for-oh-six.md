@@ -175,7 +175,7 @@ Speaking of years, we've just started a new one—one that will include four fan
 
 **Resolution**: Do not stop paying attention to a set after it is out of my realm of responsibility.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></figure>
 
 I wasn't on any of the design or development teams for the *Kamigawa* sets; instead, I was mainly just a playtester. *Betrayers*, for all the good that is in it, will always be remembered for this mistake that is Umezawa's Jitte.
 
@@ -191,7 +191,7 @@ I'd like to think there are no Jittes in *Ravnica* block.
 
 **Resolution**: Don't always force the cute answer.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sasaya, Orochi Ascendant" src="https://i.ormos.uk/9d/04/9d045780320dd62f28e8d2d0673f0b78445c33482512c997df677c176a9ec785.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sasaya, Orochi Ascendant" src="https://i.ormos.uk/9d/04/9d045780320dd62f28e8d2d0673f0b78445c33482512c997df677c176a9ec785.jpg"></a></figure>
 
 This one isn't a big deal, but a nice little lesson for me in any event. While I was reading through the card file for *Saviors* a while back, I came across Sasaya, Orochi Ascendant—one of the rare legendary flip creatures that become enchantments. When flipped, it became a kind of Coat of Arms for lands, and its flip condition (at the time) was, “T: Reveal your hand. If you have seven or more land cards in your hand, CARDNAME.”
 
@@ -219,7 +219,7 @@ The moral to me is, once we've gone through and implemented all the changes and 
 
 **Resolution**: Don't fall in love with my own ideas.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mark of Eviction" src="https://i.ormos.uk/f2/81/f281512a475b63312d3a2d910ddf89cea8cc37cf575eef7400fecd91940c2b11.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mark of Eviction" src="https://i.ormos.uk/f2/81/f281512a475b63312d3a2d910ddf89cea8cc37cf575eef7400fecd91940c2b11.jpg"></a></figure>
 
 As a designer *and* a developer, I get put into a few awkward situations from time to time, like, for instance, when a set's lead developer asks me point-blank if I think a card I designed is poorly made. What am I supposed to say? Of course, wearing both hats also puts me in a unique position of being able to defend my own ideas when I think other people aren't seeing the big picture of what my cards are capable of.
 

@@ -519,7 +519,7 @@ render_recovery:
 ---
 * * *
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Power Conduit" src="https://i.ormos.uk/90/bf/90bf0a68ef54d3d031e8753adfeb9ea1ebb6cade7bc4adcad328908c9150f6a7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Power Conduit" src="https://i.ormos.uk/90/bf/90bf0a68ef54d3d031e8753adfeb9ea1ebb6cade7bc4adcad328908c9150f6a7.jpg"></a></figure>
 
 No, not counters -- *counters*.
 
@@ -533,7 +533,7 @@ Since the Conduit moves counters so efficiently, it's prime for a counter-centri
 *   **Banshee's Blade** - A recipe for a fat creature, or a renewable source of counters.
 *   **Battlegrowth** - Basic, but cost-effective.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Carrion Feeder" src="https://i.ormos.uk/40/74/4074d300ba2df63b4d6c80c094e13ee4c85e0c60a6d163efff009dd99a78b27f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Carrion Feeder" src="https://i.ormos.uk/40/74/4074d300ba2df63b4d6c80c094e13ee4c85e0c60a6d163efff009dd99a78b27f.jpg"></a></figure>
 
 *   **Canopy Crawler**
 *   **Carrion Feeder** - An extremely tricky counter-happy creature.
@@ -547,7 +547,7 @@ Since the Conduit moves counters so efficiently, it's prime for a counter-centri
 *   **Decree of Savagery** - This creates either a huge pile of counters to manipulate, or a LOT of huge piles of counters.
 *   **Decree of Silence** - Sadly you can't recharge this Decree, since it runs on depletion counters, not charge counters. But it's a source of counters nonetheless.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Dragon Blood" src="http://www.wizards.com/global/images/magic/general/Dragon_Blood.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dragon Blood" src="http://www.wizards.com/global/images/magic/general/Dragon_Blood.jpg"></a></figure>
 
 *   **Dragon Blood** - A quintessential combo with the Power Conduit.
 *   **Elvish Vanguard** - The Vanguard is happy when other elves come into play, and the other elves are happy when the Vanguard shares his +1/+1's.
@@ -573,7 +573,7 @@ Since the Conduit moves counters so efficiently, it's prime for a counter-centri
 *   **Oblivion Stone** - There are better uses for the Stone than to convert Fate counters into +1/+1's or charge counters. But then again, if there's nothing to blow up in the meantime...
 *   **Pentavus** - He only comes with five +1/+1 counters? Use the Conduit to build yourself a Hexavus! Or an Octavus! Or a Dodecavus! (It would still make Pentavite tokens, though.)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Quicksilver Fountain" src="https://i.ormos.uk/9a/a0/9aa08d8678859b3ca34335dcac2f2a42877a56755adda3c02ce7306928dafafb.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Quicksilver Fountain" src="https://i.ormos.uk/9a/a0/9aa08d8678859b3ca34335dcac2f2a42877a56755adda3c02ce7306928dafafb.jpg"></a></figure>
 
 *   **Quicksilver Fountain** - You can convert the flood counters your lands receive into beneficial +1/+1's, thereby maintaining the Fountain while your opponent keeps getting flooded.
 *   **Riptide Replicator** - When you cast it for ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif), it only made 0/0 red Nameless-Race tokens. But after moving some counters around, now you can make 4/4s!

@@ -1866,7 +1866,7 @@ Combat tricks can often act as cheaper situational removal and they too benefit 
 
 Before rushing to pick 2/2s for two mana early, it's critical to check whether the set has the appropriate creature tools to design an aggressive deck. And perhaps more importantly, you need to make sure the defensive options are limited or surmountable.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gray Ogre" src="https://i.ormos.uk/15/56/1556335afab57cc0b35feea3d7c3441fe5965e8e2131c000178efc149d058ad2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gray Ogre" src="https://i.ormos.uk/15/56/1556335afab57cc0b35feea3d7c3441fe5965e8e2131c000178efc149d058ad2.jpg"></a></figure>
 
 The generic creature is the "Gray Ogre" – a 2/2 for three mana. As a rule of thumb, independent of specific abilities or hindrances, any creature with a power equal to or greater than its casting cost such as Wretched Anurid is efficiently aggressive and any creature with a toughness strictly greater than it's casting cost such as Angelic Wall is efficiently defensive. The creatures that bleed into both groups or have a high combined power and toughness such as Ember Beast are generally excellent overall and can function either way, depending on their abilities. Generally a minimum power of 2 is required for a creature to be considered aggressive though exceptions can be made for 1-power creatures with aggressive abilities such as Slith Firewalker.
 
@@ -1894,7 +1894,7 @@ Are there enough efficient creatures in the set to consistently build a draft de
 
 **ChK** - If there aren't any big creatures then by default there must be a bunch of small ones, but are they efficient? In a word, yes. There are nine 2/1 or 2/2 non-rare creatures for two mana. While *Odyssey* block had similar numbers, most of those creatures came with significant disadvantages. Phantom Whelp and Mad Dog are no Wicked Akuba or Hearth Kami, and Crypt Keeper is definitely no Nezumi Cutthroat. There are also the Zuberas and even some playable 1/1s with evasion such as Soratami Cloudskater. And not only are they aggressive, they often have abilities that make them useful in the late game. They can destroy artifacts or enchantments, turn land into cards, or pump up for extra damage when they get through. This alleviates the risk of playing smaller creatures as they retain usefulness in the late game.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ronin Houndmaster" src="https://i.ormos.uk/76/7f/767f246d28a7b33a683c0521e1ecbe66c39d5196ce1960989c68fd632112b90c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ronin Houndmaster" src="https://i.ormos.uk/76/7f/767f246d28a7b33a683c0521e1ecbe66c39d5196ce1960989c68fd632112b90c.jpg"></a></figure>
 
 ### Aggressive Tone
 
@@ -1950,7 +1950,7 @@ I'm going to summarize some of the best aggressive common and uncommon cards tha
 
 ### Black Creatures
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wicked Akuba" src="https://i.ormos.uk/1a/f9/1af9a36878941a4ad2f27594c173db856e7f1d43d58fd4cef99c16631c2de1a1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wicked Akuba" src="https://i.ormos.uk/1a/f9/1af9a36878941a4ad2f27594c173db856e7f1d43d58fd4cef99c16631c2de1a1.jpg"></a></figure>
 
 Bloodthirsty Ogre, Cruel Deceiver, Kami of the Waning Moon, Gutwrencher Oni, Nezumi Cutthroat, Nezumi Graverobber, Nezumi Ronin, Thief of Hope, Villainous Ogre, Wicked Akuba
 
@@ -1980,7 +1980,7 @@ Notice the very small number of aggressive blue cards. There's a reason just ove
 
 ### Green Creatures
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sosuke, Son of Seshiro" src="https://i.ormos.uk/e8/5f/e85f17f1bb15dc142939d78f2f040a3d3b062f9e492b077b3395ceab0947ebdf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sosuke, Son of Seshiro" src="https://i.ormos.uk/e8/5f/e85f17f1bb15dc142939d78f2f040a3d3b062f9e492b077b3395ceab0947ebdf.jpg"></a></figure>
 
 Humble Budoka, Kami of the Hunt, Kashi Tribe-Reaver, Order of the Sacred Bell, Orochi Ranger, Soilshaper, Sosuke, Son of Seshiro
 
@@ -2008,7 +2008,7 @@ Honorable mention goes to the rare Soulblast, the ultimate all or nothing finish
 
 ### White Creatures
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Samurai of the Pale Curtain" src="https://i.ormos.uk/34/0e/340ebf5d0e46a500cc9a184f2de5b530730d31e396f7c88f9a013659909b6605.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Samurai of the Pale Curtain" src="https://i.ormos.uk/34/0e/340ebf5d0e46a500cc9a184f2de5b530730d31e396f7c88f9a013659909b6605.jpg"></a></figure>
 
 Kabuto Moth, Kami of Ancient Law, Kitsune Blademaster, Kitsune Diviner, Nagao, Bound by Honor, Samurai of the Pale Curtain
 

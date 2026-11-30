@@ -202,7 +202,7 @@ render_recovery:
 
 ### ■　コモン
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Daunting Defender" src="https://i.ormos.uk/37/76/377641aecc2c5bef5289904ffaf505273e1feaef921ae736943b7bf798dd305c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Daunting Defender" src="https://i.ormos.uk/37/76/377641aecc2c5bef5289904ffaf505273e1feaef921ae736943b7bf798dd305c.jpg"></figure>
 
 **《圧倒する防衛者/Daunting Defender》**  
 黒田：　普通にカードリストの一番上からいくとこいつからやね。これはどう？俺はかなり好きなんやけど、小宮はデッキに入らないとか言ってるやんね。  
@@ -219,7 +219,7 @@ render_recovery:
 黒田：　2 マナのクリーチャーとしてはかなり優秀やね。この環境では、普通 2/2 が出てくるのは 3 ターン目だし。そいつらと相打ちできるならそれで十分。  
 森田：　兵士やから《篤信の魔除け/Piety Charm》が打てるのもいいっすね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gustcloak Harrier" src="https://i.ormos.uk/8b/73/8b73d920dc5c92e47c118e077cf4d1aa14aecc056498b79fb0b1603e6f72f6e7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gustcloak Harrier" src="https://i.ormos.uk/8b/73/8b73d920dc5c92e47c118e077cf4d1aa14aecc056498b79fb0b1603e6f72f6e7.jpg"></figure>
 
 **《疾風衣の侵略者/Gustcloak Harrier》**  
 黒田：　こいつほんまに強くないか？  
@@ -234,7 +234,7 @@ render_recovery:
 森田：　地味っすね。なんか重い気がする。自分が攻めるときに嬉しくない能力やからかなー。  
 黒田：　デッキには入れるけど、そんなに喜んで取るほどでもないカードやな。フライングクリーチャーってのは殴りにいかなあかんくせに、こいつの能力は守りに向いてるからなんか違うのかも。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Unified Strike" src="https://i.ormos.uk/e1/7c/e17caf6c135b4943fd8a9d9048ee2d6b8de88d7bec6cda65b020996e23158789.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Unified Strike" src="https://i.ormos.uk/e1/7c/e17caf6c135b4943fd8a9d9048ee2d6b8de88d7bec6cda65b020996e23158789.jpg"></figure>
 
 **《共同の一撃/Unified Strike》**  
 森田：　こいつは使われたら腹立つくせに、自分で使うときは弱くて腹立つカード、でも兵士がたくさんいたらそこそこ使えそう。青白だと特に強いのかな。黒田：　白同士の対戦とかで、サイドから入ってくることは多いね。
@@ -256,7 +256,7 @@ render_recovery:
 森田：　こいつはタフネス 3 が頼もしいですね。裏向きどうしで戦闘ダメージをスタックに乗せたあとに表返すとお得。  
 黒田：　普通に 4 ターン目に召喚しても気軽にブロックできるしね。変異の中ではなかなか使える方ちゃうかな。見た目弱そうなんやけどね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Battlefield Medic" src="https://i.ormos.uk/be/f0/bef0e8ee1fa5a81c1653101c67f4bc4e9d26c48cb9e5ea96d02f0e6efc174ca2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Battlefield Medic" src="https://i.ormos.uk/be/f0/bef0e8ee1fa5a81c1653101c67f4bc4e9d26c48cb9e5ea96d02f0e6efc174ca2.jpg"></figure>
 
 **《戦場の衛生兵/Battlefield Medic》**  
 森田：　見た目は地味なんですけど、2マナなのはかなり高評価です。次のターンから出てくる裏向きクリーチャーで、相手の裏向きクリーチャーを気軽にブロックできるようになる。というよりも、相手はまず殴って来れない。  
@@ -280,7 +280,7 @@ render_recovery:
 
 **《篤信の魔除け/Piety Charm》**森田：　白いくせにクリーチャーをパンプできてかなり強いし、たまにエンチャントも割れていい感じのカード。特に《平和な心/Pacifism》が割れると嬉しい。黒田：　3 つ目の能力は忘れていいけどね(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Pacifism" src="https://i.ormos.uk/dd/3a/dd3a74610baf097ea6882f3bf0a2f6c29c3ed2a74866340831010f6284feef56.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Pacifism" src="https://i.ormos.uk/dd/3a/dd3a74610baf097ea6882f3bf0a2f6c29c3ed2a74866340831010f6284feef56.jpg"></figure>
 
 **《平和な心/Pacifism》**  
 黒田：　きた、白の最強コモン。  
@@ -305,7 +305,7 @@ render_recovery:
 森田：　ナイスサイクリングカード(笑)。  
 黒田：　能力はあってもなくても同じやね。気にしてない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gustcloak Skirmisher" src="https://i.ormos.uk/5d/3f/5d3fb3c278345906c9b08650f08bb34a8a3a60b50faa89a0c9e86054cb6fd832.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gustcloak Skirmisher" src="https://i.ormos.uk/5d/3f/5d3fb3c278345906c9b08650f08bb34a8a3a60b50faa89a0c9e86054cb6fd832.jpg"></figure>
 
 **《疾風衣の散兵/Gustcloak Skirmisher》**  
 黒田：　このカードは強すぎ。コモンの 2/2 でも十分やのに、タフネスが 1 上がると手がつけられない。  
@@ -324,7 +324,7 @@ render_recovery:
 黒田：　これは森田に使われて腹立った、2/2でもかなり嫌な気分やったな。  
 森田：　《魂の絆/Spirit Link (7E)》の能力はかなり侮れない、そんなにでかくはならないけど十分活躍してくれるって分かりましたよ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crowd Favorites" src="https://i.ormos.uk/f9/be/f9be7de483b7c05a4db8128f38476d3e0eca0fd2de7276649d4a2d7533460ebd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crowd Favorites" src="https://i.ormos.uk/f9/be/f9be7de483b7c05a4db8128f38476d3e0eca0fd2de7276649d4a2d7533460ebd.jpg"></figure>
 
 **《群集の寵児/Crowd Favorites》**  
 黒田：　こいつは重いけど強い！宇都宮でも真木さんが土地ばっかり引いてて、あーこれは死んだなって思ってたときにこれを引いて、[そのままこれ1枚で勝っちゃった](/ja/events/2002/gputs02/10-vs)(笑)。  
@@ -338,7 +338,7 @@ render_recovery:
 **《新星の僧侶/Nova Cleric》**  
 黒田：　これは普通使わないカードやな。戦闘要員にならないし、この環境でエンチャントを複数割ることもなかなかないから《啓蒙》の方がまし。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Righteous Cause" src="https://i.ormos.uk/c7/a5/c7a59705f28bd43853d092c50bd023989ebdebbd46b8f79664bc7f3d88b7ed76.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Righteous Cause" src="https://i.ormos.uk/c7/a5/c7a59705f28bd43853d092c50bd023989ebdebbd46b8f79664bc7f3d88b7ed76.jpg"></figure>
 
 **《正義の理由/Righteous Cause》**  
 森田：　相手に使われて 20 点は回復された。後ろ向きなカードやけどかなり強いっすね。  
@@ -356,7 +356,7 @@ render_recovery:
 黒田：　これは単体でおっても大したことないけど、《砂の皮膚》や《畏敬の冠》と組合わさるとえらいことになるね。  
 森田：　逆に言うと、そうならなかったらただの 2/4 なんですけどね(笑)。これで複数のクリーチャーをブロックしたらまず間違いなくこいつが死んでまう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crude Rampart" src="https://i.ormos.uk/de/dd/dedd72ea4e0999ee0e8c32ee82210475eb13057ea390e28d63ed5239bb24cfa3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crude Rampart" src="https://i.ormos.uk/de/dd/dedd72ea4e0999ee0e8c32ee82210475eb13057ea390e28d63ed5239bb24cfa3.jpg"></figure>
 
 **《天然の城塞/Crude Rampart》**  
 森田：　こいつがいるだけで地上がやる気をなくすでかい奴。変異コストが重たいし普通に召喚してる方がいいかも。  
@@ -371,7 +371,7 @@ render_recovery:
 森田：　聞いた話やと 6 ターン目にこいつが出て赤緑が投了したとか。どうでもいいですけど、これ2枚並べたらどっちの能力も使えますね(笑)。  
 黒田：　ほんまにどうでもいいな(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Improvised Armor" src="https://i.ormos.uk/a8/d9/a8d9f776a98c1a85ce854044ad05a24eec2ba5b62635f49576f102762e445e97.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Improvised Armor" src="https://i.ormos.uk/a8/d9/a8d9f776a98c1a85ce854044ad05a24eec2ba5b62635f49576f102762e445e97.jpg"></figure>
 
 **《間に合わせの鎧/Improvised Armor》**  
 森田：　タフネス 5 は上がりすぎ、サイクリングも付いててかなりいい感じ。  
@@ -400,7 +400,7 @@ render_recovery:
 森田：　なんか、どのカードも「強すぎ、何考えてんの」とかいうコメントになっちゃいそう(笑)。  
 黒田：　とりあえずコメントしていってみよっか(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Akroma's Vengeance" src="https://i.ormos.uk/a7/7b/a77be6c25f8895f80b4912cccc96e0924011357916b8f2925ef27ef53c1ca555.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Akroma's Vengeance" src="https://i.ormos.uk/a7/7b/a77be6c25f8895f80b4912cccc96e0924011357916b8f2925ef27ef53c1ca555.jpg"></figure>
 
 **《アクローマの復讐/Akroma's Vengeance》**  
 黒田：　うーん、強い(笑)。  
@@ -422,7 +422,7 @@ render_recovery:
 黒田：　最初見たときはどういう状況で活躍するか実感がわかなかったんやけど、強いねー。  
 森田：　パワーが 2～3 の、畏怖や飛行が付いたクリーチャーって結構うざいんですけど、このカード1枚で何とでもなる。割れにくいから 1 戦目は特に強いと思いますね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glarecaster" src="https://i.ormos.uk/97/ec/97ec5681a5a0a8d787b3a284376d671b3bde420ea1a39577e747d90029bae5ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Glarecaster" src="https://i.ormos.uk/97/ec/97ec5681a5a0a8d787b3a284376d671b3bde420ea1a39577e747d90029bae5ff.jpg"></figure>
 
 **《輝きを放つ者/Glarecaster》**  
 黒田：　なあ、やっぱり俺「強い」しか言ってないで(笑)。  
@@ -432,7 +432,7 @@ render_recovery:
 
 **《過酷な慈悲/Harsh Mercy》**森田：　やっと大したことないカードに巡り会えましたね(笑)。黒田：　ほんまや(笑)。これは使いにくくてたまらんね。裏向きのカードをまとめて除去するのには使えるけど、大抵は《無垢の血/Innocent Blood(OD)》みたいになっちゃう。シールドのときはまだましやけど、ドラフトやと種族が固まるからもっと弱いよねー。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gustcloak Savior" src="https://i.ormos.uk/71/22/7122a31ebbc939646c3a8c3fbee2a9b76baee538836b7c3c81a90a4f0d362892.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gustcloak Savior" src="https://i.ormos.uk/71/22/7122a31ebbc939646c3a8c3fbee2a9b76baee538836b7c3c81a90a4f0d362892.jpg"></figure>
 
 **《疾風衣の救済者/Gustcloak Savior》**  
 黒田：　ちょっと落ち着いたのに、またこれだ(笑)。  
@@ -448,7 +448,7 @@ render_recovery:
 黒田：　白いカードである以上、指定するタイプは兵士かクレリックになるのかな。  
 森田：　兵士が理想的っすね。「疾風衣」シリーズが強化されると手が付けられないんで。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></figure>
 
 **《賛美されし天使/Exalted Angel》**  
 黒田：　はい、ご苦労様でした(笑)。  
@@ -475,7 +475,7 @@ render_recovery:
 黒田：　こいつも大したことないな。《カタパルトの達人》は条件を満たせばゲームに勝てるけど、こいつは条件を満たしてもゲームに勝てない。  
 森田：　ただライフが増えるだけで場の解決にはならないですもんね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mobilization" src="https://i.ormos.uk/c5/0a/c50a798c9be5cec4b1dc1ee3d9315fbab8574f6df866142b909838b86c3fc4d0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mobilization" src="https://i.ormos.uk/c5/0a/c50a798c9be5cec4b1dc1ee3d9315fbab8574f6df866142b909838b86c3fc4d0.jpg"></figure>
 
 **《動員令/Mobilization》**  
 黒田：　これは軽いよねー。さすがレア。森田：　兵士が攻撃してもタップしないってのが、地味に強い。さっきも話がでたけど、《急降下爆撃兵》とか《草原の十字軍》がむちゃ強くなる。そしてトークンは出まくる。やばいっすね。

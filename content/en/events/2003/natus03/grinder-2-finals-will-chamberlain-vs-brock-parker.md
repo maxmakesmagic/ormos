@@ -1165,7 +1165,7 @@ render_recovery:
   - Uncontrolled Infestation
   occurrences: 1
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wellwisher" src="https://i.ormos.uk/3d/3e/3d3e1de2ca5f17e9bc2bebcfa991837075f5f28127efbaa80b97368565df79d8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wellwisher" src="https://i.ormos.uk/3d/3e/3d3e1de2ca5f17e9bc2bebcfa991837075f5f28127efbaa80b97368565df79d8.jpg"></a></figure>
 
 "Whoa, getting featured! This is a first." – Will Chamberlain
 
@@ -1179,7 +1179,7 @@ Parker led with Wellwisher, and Chamberlain attempted to answer with Gempalm Str
 
 With his two black mana he set up a Crypt Sliver. Parker made a morph. Chamberlain came back with Severed Legion. Parker had another morph and hit for two. Chamberlain returned the favor and played his Strider. Parker's morphs charged in. Chamberlain put his Sliver in front of one, and his Strider on the other. He chose well, as Parker put his Skirk Commando in the graveyard. He added a Wirewood Herald, and was done. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Twisted Abomination" src="https://i.ormos.uk/c1/93/c193772361eeeeb2bfed1b1ee2745f36233737cc06addc42de13d21876c6f0f6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Twisted Abomination" src="https://i.ormos.uk/c1/93/c193772361eeeeb2bfed1b1ee2745f36233737cc06addc42de13d21876c6f0f6.jpg"></a></figure>
 
 Chamberlain swung back and sat on his Cruel Revival. Parker cycled Hundroog at end of turn, then bashed again. Chamberlain took two to kill the Herald. Parker fetched Birchlore Rangers, which gave him the black mana he needed to cast Twisted Abomination. Chamberlain had a Lorian on his next turn, but Parker had drawn a swamp. He swung in. The Lorian blocked the morph, and the Sliver blocked the Abomination. Parker unmorphed Brackus to trade.
 
@@ -1197,7 +1197,7 @@ Parker 1 – Chamberlain 0
 
 Parker was under early pressure from Stonewood Invoker and Severed Legion. Fortunately, he had the Birchlore Rangers, Wellwisher opening to slow the beats. He added a morph and passed it back. Chamberlain's creatures hit for four, and he made a morph of his own. Parker's Wellwisher kept him healthy.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gempalm Strider" src="https://i.ormos.uk/a2/e0/a2e0845b60c618ae9f8f949f3e0f9c19674d2c004934e2b8b00b0070d3c0dc99.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gempalm Strider" src="https://i.ormos.uk/a2/e0/a2e0845b60c618ae9f8f949f3e0f9c19674d2c004934e2b8b00b0070d3c0dc99.jpg"></a></figure>
 
 Parker played Gempalm Strider and swung in with his morph. Chamberlain thought, and then let it through. Parker showed him the Skirk Commando to take down his morph, a Treespring Lorian. Chamberlain made a Screeching Buzzard and traded it for the Commando, taking two from the Strider. Parker pitched his Dirge of Dread and made a morph .
 

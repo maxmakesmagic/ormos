@@ -742,7 +742,7 @@ render_recovery:
 
 [Last time](/en/articles/uncategorised/2003/04-10-prismatic-treasures-1) I talked about card-drawers and deck-searchers, the cards that fatten your hand with morsels of Prismatic deliciousness. But just what are those morsels? This time I close my discussion of the gems of the Prismatic format with those power cards for which you'll want to draw and tutor. Again, for each card or group of cards, I'll suggest some analogues (cards that serve as good stand-ins or runners-up for the same role). And again, these cards may not form the core theme of your deck, but they're the bread and butter that round out a complete Prismatic meal. They're presented in no particular order. Here we go!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Genesis" src="https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Genesis" src="https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg"></a></figure>
 
 ### Genesis And Other Graveyard-Active Cards
 
@@ -756,7 +756,7 @@ So your graveyard is generally a cozy, safe place for all kinds of trickiness. P
 
 Nothing else is an exact analogue of the Incarnations, but there are other undying friends you'll enjoy. Pyre Zombie and Undead Gladiator are utility creatures that keep on giving, and Gigapede is the big bug that won't fall down. Fetch them with Entomb or Buried Alive.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Vindicate" src="https://i.ormos.uk/43/20/43209367b3938a9ed37ee06bd08de476ecc362746df21d65a434d4f57bc3106a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vindicate" src="https://i.ormos.uk/43/20/43209367b3938a9ed37ee06bd08de476ecc362746df21d65a434d4f57bc3106a.jpg"></a></figure>
 
 ### Vindicate And Other Gold Goodies
 
@@ -768,7 +768,7 @@ Let's talk about flexibility. I can't stress this enough--of the 250 cards in yo
 
 There are more multicolored goodies, from flexible modal spells such as the *Invasion* dragon charms (Treva's Charm, Dromar's Charm, Crosis's Charm, Darigaaz's Charm, Rith's Charm) to the 2-mana “gold bears” from the *Invasion* and *Apocalypse* sets. Terminate, Prophetic Bolt, and Orim's Thunder all deal with the board efficiently and with style.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fire/Ice" src="https://i.ormos.uk/6f/66/6f6669b8c22e590527016a4f33cf1b129b979a8d234cbd0a074c29dc6577556e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fire/Ice" src="https://i.ormos.uk/6f/66/6f6669b8c22e590527016a4f33cf1b129b979a8d234cbd0a074c29dc6577556e.jpg"></a></figure>
 
 ### Fire/Ice And Other Split Cards
 
@@ -776,7 +776,7 @@ All that is multicolor is not gold, however. One of *Invasion* block's kookiest 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></a></figure>
 
 ### Flametongue Kavu And Other Comes-Into-Play Effect Creatures
 
@@ -788,7 +788,7 @@ Pardic Arsonist's comes-into-play ability takes a bit more work to pull off with
 
 Dozens of other creatures have comes-into-play effects, and all are worthy of consideration for your Prismatic deck. Recover lost resources with Gravedigger, Anarchist, or Cartographer. Dig deeper in your deck with Phyrexian Rager, Vodalian Merchant, or Jungle Barrier. Take out naughty permanents with Cloudchaser Eagle, Petravark, or Verduran Emissary. The sky (and your collection) is the limit.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wild Mongrel" src="https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wild Mongrel" src="https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg"></a></figure>
 
 ### Wild Mongrel And Other Multitalented Weenies
 
@@ -796,7 +796,7 @@ Mongrel: sickening. What, this critter is common? Hard to kill with burn and pot
 
 While Wild Mongrel holds the heavyweight title when it comes to lots of useful abilities for a small price, there are other creatures that do a good job at mimicking some of its talents. Aquamoeba, Patrol Hound, and Merfolk Looter do well as both madness outlets and threshold-getters. Spectral Lynx, Undead Gladiator, Mystic Crusader, Call of the Herd, Nimble Mongoose, and Wretched Anurid are worth a look as efficient beaters that stand up to some punishment and/or frustrate your opponent's attempts to remove them. And check out Grizzly Bears for...well, check out what green *used* to get for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif).
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Erhnam Djinn" src="https://i.ormos.uk/76/60/7660cbc3cc3f44c8baebc99338d44c16707f1c478cc58f3dad64e85a54fa3dce.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Erhnam Djinn" src="https://i.ormos.uk/76/60/7660cbc3cc3f44c8baebc99338d44c16707f1c478cc58f3dad64e85a54fa3dce.jpg"></a></figure>
 
 ### Erhnam Djinn And Other Efficient Fatties
 
@@ -804,7 +804,7 @@ Beef--it's what's for Prismatic. But assuming you're not on the Buried Alive/Zom
 
 About the only big requirement for selecting a Prismatic fatty is that your large friend's mana costs don't have too much of a color commitment. If in doubt, go multicolored. In my experience, a creature of more than one color is easier to cast than one with a double-mana requirement of a single color, and you usually get more bang for your buck with a multicolored card anyway.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Akroma's Vengeance" src="https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Akroma's Vengeance" src="https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg"></a></figure>
 
 ### Akroma's Vengeance And Other Mass Removal
 

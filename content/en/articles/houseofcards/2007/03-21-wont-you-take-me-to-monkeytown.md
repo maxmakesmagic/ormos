@@ -513,7 +513,7 @@ Rumour has it that St. Patrick's main claim to fame is that he banished all the 
 
 "Now," I hear you asking, "where am I supposed to get all these asp-munching apes, Mr. Millar? They don't grow on trees, you know."
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pongify" src="https://i.ormos.uk/a1/5d/a15de672e80ab40d15a3771b896456b81376ebc4218a99ef71d37b8a26405fad.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pongify" src="https://i.ormos.uk/a1/5d/a15de672e80ab40d15a3771b896456b81376ebc4218a99ef71d37b8a26405fad.jpg"></a></figure>
 
 Er, actually, they do. But more importantly, they spring forth, burly-protector-style, from what The Ferrett deemed [the funnest most fun multiplayer card in *Planar Chaos*](/en/articles/seriousfun/2007/03-06-the-howling-mine-effect):
 
@@ -553,7 +553,7 @@ But, hey, whatever floats your boat. I'm no connoisseur of boat-floating, but I 
 
 "Ink-Treader Nephilim, Swords to Monkeyshares (Pongify), then Brand. Seriously, turning everything into monkeys, then gaining control of them = FUN!"
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ink-Treader Nephilim" src="https://i.ormos.uk/15/06/1506f0df1d1569416042f4b80ad47e4a3d0d8d367ee03c9d6849344f076aa199.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ink-Treader Nephilim" src="https://i.ormos.uk/15/06/1506f0df1d1569416042f4b80ad47e4a3d0d8d367ee03c9d6849344f076aa199.jpg"></a></figure>
 
 Now there's an Ink-Treader Nephilim combo I can get behind! Unfortunately, Brand isn't available on MTGO – where all the best screen shots are found – so I figured I'd try the next best thing (which is actually nowhere near as good): Peer Pressure. I wouldn't have thought that Apes were vulnerable to peer pressure, but I guess that explains how all those poor chimps end up smoking cigarettes. Or not.
 

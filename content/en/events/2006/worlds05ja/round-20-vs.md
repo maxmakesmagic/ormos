@@ -397,7 +397,7 @@ render_recovery:
 
 **Marcio 2-1 大礒**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Moroii" src="https://i.ormos.uk/bf/3e/bf3e4e2850f887f751ca68f4e511d15da42aad3cabd90f9e565784e2b740be9c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Moroii" src="https://i.ormos.uk/bf/3e/bf3e4e2850f887f751ca68f4e511d15da42aad3cabd90f9e565784e2b740be9c.jpg"></a></figure>
 
 大礒のデッキは《ヴィダルケンの放逐者/Vedalken Dismisser》が２枚入っていて、《立ち退きの印/Mark of Eviction》とのコンビネーションで相手に半ロックをかけられるのだが、《ヴィダルケンの放逐者/Vedalken Dismisser》を引かずにバウンスだけを４枚引いてしまい、多少噛み合わない引きをしてしまったせいで負けた。
 
@@ -419,7 +419,7 @@ render_recovery:
 
 **諸藤 2-1 Igor**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sunhome Enforcer" src="https://i.ormos.uk/37/99/3799ead923cd20d32e9ebafecfb0abc186acb74cbe55c535918a9f81cbe1c534.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sunhome Enforcer" src="https://i.ormos.uk/37/99/3799ead923cd20d32e9ebafecfb0abc186acb74cbe55c535918a9f81cbe1c534.jpg"></a></figure>
 
 ### Table A
 
@@ -441,7 +441,7 @@ Andreは《始原の賢者/Primordial Sage》をキャストし、志村は《�
 
 志村はついにトークンを生産する《光と成す者/Transluminant》を引き、相手のエンドステップに１/１飛行トークンを４体生産。《黄昏の群れ操り/Twilight Drover》が２体いるので、マナがあるだけトークンが増え続ける。しかも、トークンが死ぬと《戦利品狩り/Trophy Hunter》が成長するというスーパーコンボだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Twilight Drover" src="https://i.ormos.uk/81/80/8180ccebb3330f3f330a3726268949b0781dbaeb2bec62730368217e0507d781.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Twilight Drover" src="https://i.ormos.uk/81/80/8180ccebb3330f3f330a3726268949b0781dbaeb2bec62730368217e0507d781.jpg"></a></figure>
 
 飛行トークンを増やし続けて、次のターンに志村の１/１飛行がAndreのライフを０にできるという状況になった。そこでAndreは深く考え込んだあと、《冥界生まれの密集軍/Netherborn Phalanx》をキャスト。ライフ１７でクリーチャーを１２体コントロールしている志村は少し考えた後にトークンを１体生贄に捧げ、１１ダメージを受けた。さらにAndreは《根の血族の同盟者/Root-Kin Ally》に《鉄の樹の拳/Fists of Ironwood》をエンチャントし、４体で攻撃を加える。
 

@@ -706,7 +706,7 @@ render_recovery:
 
 　このデッキに決めた理由はこうだ。確かにカードプールの持っている力から言えば最強のデッキではないかもしれないが、２ターン目の《鞭縄使い/Whipcorder》なり《戦場の衛生兵/Battlefield Medic》なりから赤クリーチャーに進んでいくことは、２ターン目からの強力なマナ・カーブを形成していくし、何よりも首尾一貫している。クリーチャー13体に呪文10枚は別に世界最悪というわけでもないし、２色デッキであることは、最高のプレイヤーすらも落ち込ませるマナ事故の恐怖をやわらげてくれるだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Slice and Dice" src="https://i.ormos.uk/aa/1c/aa1c0c1366e3456193d30b90b54196f12a6ce028d122a9818e1237c28db60f10.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Slice and Dice" src="https://i.ormos.uk/aa/1c/aa1c0c1366e3456193d30b90b54196f12a6ce028d122a9818e1237c28db60f10.jpg"></figure>
 
 　このデッキの問題点は、最強と呼べる４枚のカードのうち、《沈黙の死霊/Silent Specter》《蔓延/Infest》《ヒストロドン/Hystrodon》の３枚もがデッキに入っていないという事実だ（残り１枚は《めった切り/Slice and Dice》）。緑を選ぶ問題点は、使いたいと思わせるカードが９～10枚しかないため、そのままでは赤と組み合わせられないことだ。初日は3-2でいいということであれば、いずれにせよ強いデッキになるのなら、マナ事故の起こらないやつで行きたいとオレは考えた。もっとも何人かの友人によれば、そいつは見当違いだとのことだったが。
 
@@ -741,7 +741,7 @@ render_recovery:
 
 　ボブは《篤信の魔除け/Piety Charm》《夜明けの浄化者/Dawning Purist》《圧倒する防衛者/Daunting Defender》《憤怒の冠/Crown of Fury》といったところを緑のカードと交換してより攻撃的なデッキに変えてきた。クリーチャー14体、呪文９枚、土地17枚で、より攻め手に豊富なこっちの方が、オレの作った“ドラフトっぽい"デッキよりはよりシールド的だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Hystrodon" src="https://i.ormos.uk/af/c4/afc4d431421f70044a7cdd90e45f042920b0b6431b93bc86ec3585cbf9e6135b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Hystrodon" src="https://i.ormos.uk/af/c4/afc4d431421f70044a7cdd90e45f042920b0b6431b93bc86ec3585cbf9e6135b.jpg"></figure>
 
 　オレが異議を立てるとすれば、とりあえずこの作りだと土地が１枚足りないように思う点だが、それでもなお、ボブのデッキは後半戦に突入した際にも威力を発揮し、さらに、実際に最高の威力を発揮するかどうかはともかく、オレのデッキよりも１つ多くの爆弾（《ヒストロドン/Hystrodon》）が投入されている（うまいこと４ターン目に表になれることを祈るんだな）。もう一つ、このデッキを使う理由があるとすれば、もちろんボブがこう作ったという事実だ。あいつが後半戦でミスることなんかありえないからな。
 
@@ -768,7 +768,7 @@ render_recovery:
 《めった切り/Slice and Dice》  
 《陽光の突風/Solar Blast》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wirewood Savage" src="https://i.ormos.uk/f0/04/f00422a7f6cac24b2c822311628c4f10e03e36764f86d96552b607437d716f81.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wirewood Savage" src="https://i.ormos.uk/f0/04/f00422a7f6cac24b2c822311628c4f10e03e36764f86d96552b607437d716f81.jpg"></figure>
 
 　マイクはマナの配分については指定がなかったが、オレの見たところ《平地/Plains》が３枚に《森/Forest》と《山/Mountain》が合わせて15枚といったところだろう。このバージョンは、ボブのよりは《ヒストロドン/Hystrodon》と《ワイアウッドの野人/Wirewood Savage》をうまいこと使える分より攻撃的だが、代わりに回避部隊の《急降下爆撃兵/Dive Bomber》と白のトリックを失っている。マイクもボブも強力なデッキを追い求めた結果、ボブは相手を上回る可能性を追求したのに対し、マイクは相手を叩き潰すチャンスに賭けたわけだ。そして、これまでとはまったく対極のところに、デイヴ・ハンフリーのデッキが登場する。
 
@@ -795,13 +795,13 @@ render_recovery:
 《沼/Swamp》×７  
 《平地/Plains》×４
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Infest" src="https://i.ormos.uk/bf/d7/bfd7590a64ba3849ccc5f0f49461e7b0941c130e9b32d14ca5ee7ca1e79534f5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Infest" src="https://i.ormos.uk/bf/d7/bfd7590a64ba3849ccc5f0f49461e7b0941c130e9b32d14ca5ee7ca1e79534f5.jpg"></figure>
 
 　こいつはまさしく“ハンフリー式"そのものだ。ここ数年のハンフリー氏のデッキ選択に関して何も知らない人のために言うなら、彼がここのところのプロツアーにおいて攻撃型だったためしは無いはずだ。ハンフリーは単純明快なコントロール・プレイヤーで、このデッキもそれをはっきり反映している。強力な呪文を搭載する代わりに、メイアーやチュリアンのバージョンよりは結果的にクリーチャー・ベースが劣るってやつだ。このデッキで最も興味深いカードは《石弾投擲兵/Gravel Slinger》だろう。こいつはさして強力という訳ではないが、このデッキの基本コンセプトはカード・アドバンテージを稼いでそれをキープすることであり、緑のデカブツが無い状況では、《蔓延/Infest》の中を生き延びられるクリーチャーはわずかだ。となれば、そこに《石弾投擲兵/Gravel Slinger》がうまく収まるって寸法だ。
 
 　ハンフリーのデッキは、このゲームの昔からのルールにきっちり従っている。「カード・アドバンテージは勝利」ってやつだ。デイヴは《憤怒の冠/Crown of Fury》あたりのカード・アドバンテージを失うような物は入れず、《蔓延/Infest》や《めった切り/Slice and Dice》や《沈黙の死霊/Silent Specter》あたりが止めを刺してくれるまで、ひたすら一対一交換を続けていこうとする。オレのデッキと比べればやっぱりマナの問題を抱えてるし、特に赤に大量にあるダブルシンボルは悩みの種だが、状況が整うまでは変異経由の怪しいやり方でマナの問題を回避していけるだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wretched Anurid" src="https://i.ormos.uk/55/74/5574d9166a4206a79a0da93149b52a167db430abbd8e9b40cc4ac06dc4990eb9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wretched Anurid" src="https://i.ormos.uk/55/74/5574d9166a4206a79a0da93149b52a167db430abbd8e9b40cc4ac06dc4990eb9.jpg"></figure>
 
 　リーヴスとパスティルニックのデッキはハンフリーのによく似ている。ニールは《石弾投擲兵/Gravel Slinger》を外してタッチカラーを絞り、《平地/Plains》を２枚にして赤や黒の呪文のためのマナを確実に引けるようにした。一方マイキー・Ｐは、《石弾投擲兵/Gravel Slinger》の代わりに《卑劣なアヌーリッド/Wretched Anurid》を入れたが、土地バランスはデイヴの物と同じ《平地/Plains》４枚バージョンだ。
 

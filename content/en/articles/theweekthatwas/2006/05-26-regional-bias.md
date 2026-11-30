@@ -867,7 +867,7 @@ I chose Magnivore because in the current environment it's really hard to predict
 
 ***BDM**: What* Dissension *cards were influential in your assessment of the metagame and in building your deck?*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Spell Snare" src="https://i.ormos.uk/45/96/45961d8e8f0d06152cfb9ea52bbda52b7a8fc45153c6c06a4a39a661d9e42132.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spell Snare" src="https://i.ormos.uk/45/96/45961d8e8f0d06152cfb9ea52bbda52b7a8fc45153c6c06a4a39a661d9e42132.jpg"></a></figure>
 
 **Joe Waller**: The discard-based decks worried me a bit so I added a Grave-Shell Scarab to my sideboard. I was also worried about the Early Harvest combo deck. For that I added Ivory Mask to the board and kept Nightmare Void. For black-white Husk decks I put Condemn and Hideous Laughter in the sideboard.
 
@@ -905,7 +905,7 @@ I played against one black-white-green Greater Good deck, which was very much th
 
 **Albert Ruskey**: Honestly I don't know. I wouldn't make any changes as it ran that smoothly for me at the event. I haven't actually picked up the deck since my win though, so I'm not sure.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Descendant of Kiyomaro" src="https://i.ormos.uk/72/49/7249c2c4db1a78c4d67c02221f0e1e34b29e3e5f462b2389c8fa65445253f86c.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Descendant of Kiyomaro" src="https://i.ormos.uk/72/49/7249c2c4db1a78c4d67c02221f0e1e34b29e3e5f462b2389c8fa65445253f86c.jpg"></a></figure>
 
 **Conrad Kolos**: No idea. Looking at my infinite one-ofs, I obviously had no idea what I was doing before the tournament – and I still don't. So many cards seem fine for the deck. Four Descendant of Kiyomaro might be right ... as might four Arena ... as might Ravenous Rats ... I have no idea.
 
@@ -937,7 +937,7 @@ I played against one black-white-green Greater Good deck, which was very much th
 
 **Joe Waller**: I was impressed with a mono-black discard deck that showed up, as well as a blue-green aggro control deck that was piloted by a new player.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Footsteps of the Goryo" src="https://i.ormos.uk/64/12/6412f0b19709cbe2cd82aa6b14e7f859e377aae2bfcc803ce9f0bb7435cae66b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Footsteps of the Goryo" src="https://i.ormos.uk/64/12/6412f0b19709cbe2cd82aa6b14e7f859e377aae2bfcc803ce9f0bb7435cae66b.jpg"></a></figure>
 
 **Albert Ruskey**: I saw one deck that I quite liked this weekend. It involved Protean Hulk and Footsteps of the Goryo to bring out large dragons on turn three. I spent most of my time between rounds reading *1984* though, so I didn't do much scouting around.
 

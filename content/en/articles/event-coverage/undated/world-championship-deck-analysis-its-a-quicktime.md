@@ -1061,7 +1061,7 @@ render_recovery:
 ---
 《ゴブリンの戦長/Goblin Warchief》や《包囲攻撃の司令官/Siege-Gang Commander》が加わってさらに加速したゴブリン。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Warchief" src="https://i.ormos.uk/ec/37/ec37b536eb3b186d773875cd3bfc7bd57b6e07b5b5f65a4dcae1cb3f4120772e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Warchief" src="https://i.ormos.uk/ec/37/ec37b536eb3b186d773875cd3bfc7bd57b6e07b5b5f65a4dcae1cb3f4120772e.jpg"></figure>
 
 かたや Trix や High Tide のような動きを見せつける《精神の願望/Mind's Desire》。
 
@@ -1107,7 +1107,7 @@ Your Move Games によって華々しいデビューを遂げたのが一昨年�
 
 それにしてもドイツ勢は《のたうつウンパス/Thrashing Wumpus》が好きなようです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Entomb" src="https://i.ormos.uk/ad/27/ad27eb78e7ee9d9bc2e81cd2981dce5e1dacc1ceddcbd2fff73cab0301b59518.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>これもまた《教示者/Tutor》</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Entomb" src="https://i.ormos.uk/ad/27/ad27eb78e7ee9d9bc2e81cd2981dce5e1dacc1ceddcbd2fff73cab0301b59518.jpg"></figure><br><i>これもまた《教示者/Tutor》</i></td>&#10;</tr>&#10;</tbody></table>
 
 個人的には《隆盛なるエヴィンカー/Ascendant Evincar》で良いような気もするわけですが。
 
@@ -1135,7 +1135,7 @@ Your Move Games によって華々しいデビューを遂げたのが一昨年�
 
 最速ターンで決めることが正義なのであれば、アングリーグールは全くもって最適の選択と言えます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Hermit Druid" src="https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>起動≒勝利</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Hermit Druid" src="https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg"></figure><br><i>起動≒勝利</i></td>&#10;</tr>&#10;</tbody></table>
 
 ではこのデッキが最強ではない理由は何なのか？
 
@@ -1191,7 +1191,7 @@ Your Move Games によって華々しいデビューを遂げたのが一昨年�
 
 ゴブリンの充実といえば、何しろ横浜マスターズでは使われていた《火花鍛冶/Sparksmith》《ゴブリンのうすのろ/Goblin Goon》が既に見当たらないほどで、これほど魅力的なゴブリンが勢揃いでは Jeff Cunningham が赤単を選んでも全然不思議じゃないのかもしれませんね。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Pyrostatic Pillar" src="https://i.ormos.uk/b5/4e/b54e15a0e71483279d9f1260bfc0acc2af2186c82931e43586bfba6d5e4fa78b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>環境に合致したサイドカード</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Pyrostatic Pillar" src="https://i.ormos.uk/b5/4e/b54e15a0e71483279d9f1260bfc0acc2af2186c82931e43586bfba6d5e4fa78b.jpg"></figure><br><i>環境に合致したサイドカード</i></td>&#10;</tr>&#10;</tbody></table>
 
 ちなみに赤という色には狂った突進力だけではなく、《紅蓮光電の柱/Pyrostatic Pillar》という重要なパーツも追加されました。
 
@@ -1223,7 +1223,7 @@ Your Move Games によって華々しいデビューを遂げたのが一昨年�
 
 これも横浜マスターズの優勝などで、仮想敵としてかなり警戒されていることなのでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Metalworker" src="http://www.wizards.com/global/images/magicjp/general/Metalworker.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>謎にがっちり？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Metalworker" src="http://www.wizards.com/global/images/magicjp/general/Metalworker.jpg"></figure><br><i>謎にがっちり？</i></td>&#10;</tr>&#10;</tbody></table>
 
 ちなみに《金属細工師》、《隠遁ドルイド》ほどでは無くとも、除去できなければかなり危険なクリーチャーなのは皆さんご存知の通り。
 

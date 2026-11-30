@@ -382,7 +382,7 @@ render_recovery:
 
 《ゴブリンのそり乗り/Goblin Sledder》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Sledder" src="https://i.ormos.uk/79/7e/797e14006008d42155e798126cdd146eeca7206196080dd05b8446c9cfd7bb69.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Sledder" src="https://i.ormos.uk/79/7e/797e14006008d42155e798126cdd146eeca7206196080dd05b8446c9cfd7bb69.jpg"></figure>
 
 　これまた![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)で1/1の優秀なゴブリン。このゴブリンの優秀な所は、能力の起動にマナが掛からないという訳。ただ単純に考えると《ゴブリンの監督官》の方が優れている様に見えるけど、スライというデッキの性質を考慮に入れると《ゴブリンのそり乗り》の方が相性がいいと思います。スライにとってカード1枚の価値はあまり高くなく、それよりもテンポよくダメージを与えて行くことの方が重要なんです。それに除去呪文にもやや耐性があるのが、嬉しい所でもあります。
 
@@ -396,7 +396,7 @@ render_recovery:
 
 《焦熱の火猫/Blistering Firecat》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Blistering Firecat" src="https://i.ormos.uk/f9/fc/f9fcda2b21fa42bd025a8d2174fff7eecc74934d88b097a095121009b0127b0e.jpg"></figure>
 
 　さて、今までのゴブリン集団と一風変わって最近目立ってきたのが《焦熱の火猫》です。![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)なので比較的スライに合わないような気がしますが、そのばかにならないダメージ量と《チェイナーの布告/Chainer's Edict》などのソーサリー除去や最近人気の《燻し/Smother》などに耐性があるため、近頃使い始めた人が増えています。しかし、![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)は中々安定して出すことができませんが、そこで変異が活躍するという訳です。イラストもカッコイイし1度使ってみてはどうでしょう？
 
@@ -410,7 +410,7 @@ render_recovery:
 
 《ゴブリンの穴ぐら／Goblin Burrows》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Burrows" src="http://www.wizards.com/global/images/magicjp/general/Goblin_Burrows.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Burrows" src="http://www.wizards.com/global/images/magicjp/general/Goblin_Burrows.jpg"></figure>
 
 　使ってみた感じ予想よりかなり使えそうです。![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)とランド1枚が必要なのは中々良いバランスで+2点は優秀だと思います。あまりたくさん入れなければ無色マナもそんなに気にならないし、デッキのパワーアップになるのではないでしょうか？　サイドボードなどにもランドを忍ばせる予定があるならばおすすめです。
 
@@ -424,7 +424,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fledgling Dragon" src="https://i.ormos.uk/45/fb/45fb0632181e997f0f751808688cc2d541c0caaf9f33f8f8cf6e70e99994773e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Fledgling Dragon" src="https://i.ormos.uk/45/fb/45fb0632181e997f0f751808688cc2d541c0caaf9f33f8f8cf6e70e99994773e.jpg"></figure>
 
 　最近流行のスタイルをそのまま再現しています。特徴的なのはランド構成でしょう。8枚のフェッチランドで内部圧縮を掛けつつグレイブヤードを肥すことができます。こうすることで《蛮族のリング/Barbarian Ring》や《渋面の溶岩使い/Grim Lavamancer》が使いやすくなりますし、ドローにも期待が掛かります。問題点としては少し痛すぎることでしょうか？　コントロールデッキには気にならないと思いますが、同じスライデッキや他の速攻デッキに当たった時に響いてくることになります。そのことを考慮してか《巣立つドラゴン/Fledgling Dragon》がサイドに用意されています。スライデッキに非常に良く効きますし、スレショルドに関してはこのデッキならば問題ないでしょう。やや重くなることも追加のランドを加えることで解消できます。面白いのは《ゴブリンの名手/Goblin Sharpshooter》ですね。《ゴブリンのそり乗り》なんかが居ると凄いことになっちゃいます。
 
@@ -443,7 +443,7 @@ render_recovery:
 
 　スライデッキには様々な構築理論が要求されます。それはマナカーブであったりテンポアドバンテージであったり。ただ単にコピーしてデッキを作るのではなく、なぜこの様に構築されているのか考えることが重要です。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bloodstained Mire" src="https://i.ormos.uk/db/98/db9885dea880736ae0e137a6347614262b15e7987803149dce9407da35eb2352.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Bloodstained Mire" src="https://i.ormos.uk/db/98/db9885dea880736ae0e137a6347614262b15e7987803149dce9407da35eb2352.jpg"></figure>
 
 　個人的見解では《焦熱の火猫》を使用するにあたり、ランド20枚では足りないと考えています。20枚ということは60枚デッキの1/3にあたります。3枚に1枚の割合でランドが引けると単純に考えると、先行3ターン目までは確立どうりセットできますが、4枚目はいつになるかわかりません。しかし、たった4枚の《焦熱の火猫》のために、確率的に4ターン目に4枚目が置けるようなランド枚数にするのもナンセンスです。そこで考えたのが、21.2枚のランドにして増やす分は特殊ランドにします。さらに8枚のフェッチランドを投入して引きすぎないような配慮をしつつ、序盤に出遅れない安全ラインに引き上げました。そしてこんな感じになりました。
 

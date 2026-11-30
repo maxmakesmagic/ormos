@@ -212,7 +212,7 @@ render_recovery:
 
 　そんなニューヨークのレギュレーションはテンペスト×2 ＆ ストロングホールドのブースタードラフト。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rolling Thunder" src="https://i.ormos.uk/ce/6f/ce6fc62475d45608067a324444ba78713b4fff24d87d2c5548c446db3804bdff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rolling Thunder" src="https://i.ormos.uk/ce/6f/ce6fc62475d45608067a324444ba78713b4fff24d87d2c5548c446db3804bdff.jpg"></figure>
 
 　テンペストと言えばリミテッド史上最もぶっ壊れた環境と名高いスーパーエキスパンションなのですが、それもそのはずスペルには大抵キャントリップが付いているわ、シャドウはわんさかいるわ、赤にはそんじょそこらのレアなんか及びもしない超Ｘ火力である《とどろく雷鳴/Rolling Thunder》を始めとして《電撃破/Lightning Blast》《焚きつけ/Kindle》といった優良な火力が存在しているわで通常のリミテッド環境とは全く次元の違う環境となっていたのです。
 
@@ -250,7 +250,7 @@ render_recovery:
 
 ### □ファーストドラフト
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Reckless Spite" src="https://i.ormos.uk/c7/22/c722e68b06efd27effe9f07575a6f8433379b869f83384b56fe5218241e28e61.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Reckless Spite" src="https://i.ormos.uk/c7/22/c722e68b06efd27effe9f07575a6f8433379b869f83384b56fe5218241e28e61.jpg"></figure>
 
 　初手を《無謀な悪意/Reckless Spite》からスタートして後は流れてくる緑のカードをひたすら取り続けほぼ緑単色デッキが完成、たしか黒いスペルは《無謀な悪意/Reckless Spite》《要塞の監督官/Stronghold Taskmaster》《魂飲み/Souldrinker》だけだったような・・・。  
  　さすがにただひたすらにでかいだけあって二回戦目にフジケンと当たってIDをした以外は全勝、やはり緑はいいなー等と思いつつ次のドラフトへ。
@@ -263,7 +263,7 @@ render_recovery:
 
 ### □サードドラフト
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Hammerhead Shark" src="https://i.ormos.uk/8d/70/8d707cc806b2bb70dadbfbd1005dd3ea40335ab5e7044824976b0e856b7d50df.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Hammerhead Shark" src="https://i.ormos.uk/8d/70/8d707cc806b2bb70dadbfbd1005dd3ea40335ab5e7044824976b0e856b7d50df.jpg"></figure>
 
 　セカンドドラフトのあまりの惨敗っぷりから早くも緑決め打ち作戦は個人的に終了。　そういうわけで早速を初手《電撃破/Lightning Blast》からスタートして《あおり立て/Fanning the Flames》や《ショック/Shock》と言った各種火力を搭載した無難な赤青デッキを作る事に、セカンドドラフトのデッキとは雲泥の出来です。
 
@@ -275,7 +275,7 @@ render_recovery:
 
 　さてさてその結果はといいますと…、一回目の相手のデッキは赤黒《とどろく雷鳴/Rolling Thunder》×２《焚きつけ/Kindle》×２《電撃破/Lightning Blast》《闇への追放/Dark Banishing》《弱体化/Enfeeblement》《無謀な悪意/Reckless Spite》という超除去満載デッキ、この超強力デッキを《ちらつき護法印/Flickering Ward》一枚で凌ぎきり次の試合にも勝利してさあこれに勝ったら…という所で当たったのは一つ上に座っていた人でした。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Avenging Angel" src="https://i.ormos.uk/fe/b7/feb7ec7b78ec83966f225281189ffa58e6ab79e9227ae5a4ab7d3aae65bd7454.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Avenging Angel" src="https://i.ormos.uk/fe/b7/feb7ec7b78ec83966f225281189ffa58e6ab79e9227ae5a4ab7d3aae65bd7454.jpg"></figure>
 
 　一体何色なのかと思っていたらセット《平地/Plains》、セット《沼/Swamp》と全くの同色。  
  　個人的には全く色が被っていないと思っていたのでこれには驚愕です、それもそのはず相手のデッキには《スカイシュラウドの吸血鬼/Skyshroud Vampire》や《復讐する天使/Avenging Angel》といった明らかにこっちのデッキに入っているカードを一回り強くしたようなカードばかり入っていたのです。

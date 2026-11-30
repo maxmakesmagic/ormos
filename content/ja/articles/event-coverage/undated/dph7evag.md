@@ -454,7 +454,7 @@ render_recovery:
 
 　このカードが強いとゆうことは周知の事実ですね。実際《燻し》が効かないクリーチャーが出てくるころには、おそらく場のコントロールが出来ていると思われるので問題無くなっているでしょう。ただ問題としては、黒コンに入るレベルの除去カードが多すぎることです。《もぎとり/Mutilate》《チェイナーの布告/Chainer's Edict》はアドバンテージに長けるため外すことは出来ません。そこで差し替えるのならば《無垢の血/Innocent Blood》が適切でしょう。自分がクリーチャーを使っているのであれば、なおさら《燻し》の重要性が上がることになると思います。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Undead Gladiator" src="https://i.ormos.uk/b3/17/b317fd2148c47d0a1d530f57c73a7f2634ead98bda439a782fb79a23561a7b33.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Undead Gladiator" src="https://i.ormos.uk/b3/17/b317fd2148c47d0a1d530f57c73a7f2634ead98bda439a782fb79a23561a7b33.jpg"></figure>
 
 《アンデッドの剣闘士/Undead Gladiator》
 
@@ -480,7 +480,7 @@ render_recovery:
 
 　召喚コストとサイズが比例してない強力なクリーチャー。だといいなぁ。そのアップキープコストのせいで評価しづらくなってるのが問題です。おそらく短期決戦を挑まなければならなくなった時のサイドボード要員として、候補に上がるのでは無いでしょうか？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Riptide Replicator" src="https://i.ormos.uk/3d/e3/3de391cb69a199d116c485282bb9824fb580d09127c1a79eda088f4f1fd8b26e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Riptide Replicator" src="https://i.ormos.uk/3d/e3/3de391cb69a199d116c485282bb9824fb580d09127c1a79eda088f4f1fd8b26e.jpg"></figure>
 
 《激浪の複製機/Riptide Replicator》
 

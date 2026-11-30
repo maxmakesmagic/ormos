@@ -406,7 +406,7 @@ I was in a meeting a long, long time ago—they called it 2004, if you can imagi
 
 I feel like a proud parent for my role in the Azorius-Rakdos-Simic chapter of the illustrious Ravnica Block. Let's crack open the leatherbound tome of memory and look at some of the individual cards I worked on. Along the way I'll let you in on more of those details that go into making **Magic** cards from my perspective. The first time the flavor text writer sees the cards, they're designed, concepted, and mostly developed, but still not-quite-congealed into a unique element of the Ravnica setting - and it's our job to take it the rest of the way.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Dread Slag" src="https://i.ormos.uk/a7/bb/a7bbec34046e6765389014b24f3cfb94af3016c0939dd9f8a8484328da215f98.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dread Slag" src="https://i.ormos.uk/a7/bb/a7bbec34046e6765389014b24f3cfb94af3016c0939dd9f8a8484328da215f98.jpg"></a></figure>
 
 ### Dread Slag
 
@@ -443,7 +443,7 @@ To my mind, his flavor text had to express not just how cool he was, but how *Az
 
 Of course, in the timeline of *Dissension*, the living world of Ravnica gets so messy that our perfect conduit of justice goes a little bonkers. It happens.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Haazda Exonerator" src="https://i.ormos.uk/6a/2b/6a2bf2e9df3fe16c94fcc00945f134dc1e07c0ffbe70ae66e847fd9c5a13a7b8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Haazda Exonerator" src="https://i.ormos.uk/6a/2b/6a2bf2e9df3fe16c94fcc00945f134dc1e07c0ffbe70ae66e847fd9c5a13a7b8.jpg"></a></figure>
 
 ### Haazda Exonerator
 

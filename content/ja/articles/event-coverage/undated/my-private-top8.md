@@ -118,7 +118,7 @@ render_recovery:
 
 ### 1　《スカークの匪賊/Skirk Marauder》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Marauder" src="https://i.ormos.uk/33/e4/33e4ffd532fd7496420ea417958f126fda664cfcbcd016087842a410bfa8c879.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Marauder" src="https://i.ormos.uk/33/e4/33e4ffd532fd7496420ea417958f126fda664cfcbcd016087842a410bfa8c879.jpg"></figure>
 
 　実に解りやすい能力と変異コストの安さも影響してのトップバッター。
 
@@ -132,7 +132,7 @@ render_recovery:
 
 ### 2　《鞭草の絡め手/Whipgrass Entangler》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Whipgrass Entangler" src="https://i.ormos.uk/8c/80/8c8099f10b7147ed2e795826b52894532ed59f43ab649e7f62e5616b2e6f6262.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Whipgrass Entangler" src="https://i.ormos.uk/8c/80/8c8099f10b7147ed2e795826b52894532ed59f43ab649e7f62e5616b2e6f6262.jpg"></figure>
 
 　こいつはクレリック。クレリックと言えば守りが堅い。守りが堅いとなればクリーチャーはたくさん並ぶ。ということは《鞭草の絡め手》の能力も上がるということだ。
 
@@ -142,7 +142,7 @@ render_recovery:
 
 ### 3　《森林守りのエルフ/Timberwatch Elf》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Timberwatch Elf" src="https://i.ormos.uk/eb/6e/eb6ed0842f66d0a551f7d3e0491c03f0ac7e625f28e7a597d42fb7e88ee8ceae.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Timberwatch Elf" src="https://i.ormos.uk/eb/6e/eb6ed0842f66d0a551f7d3e0491c03f0ac7e625f28e7a597d42fb7e88ee8ceae.jpg"></figure>
 
 　これはヤバイ。
 
@@ -164,7 +164,7 @@ render_recovery:
 
 ### 5　《残響の追跡者/Echo Tracer》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Echo Tracer" src="https://i.ormos.uk/71/35/71356f955be133770e243eeec051e82230fe4827ffd232318b5340f45644de88.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Echo Tracer" src="https://i.ormos.uk/71/35/71356f955be133770e243eeec051e82230fe4827ffd232318b5340f45644de88.jpg"></figure>
 
 　やっと青らしいというか、様々なことをできるクリーチャーが登場したものだ。
 
@@ -184,7 +184,7 @@ render_recovery:
 
 ### 7　《クローサのむさぼり獣/Krosan Vorine》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Krosan Vorine" src="https://i.ormos.uk/63/95/6395e657bb1dc31892d9ca4a5792b6eb0bf8aff878708acbe156df15e4713685.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Krosan Vorine" src="https://i.ormos.uk/63/95/6395e657bb1dc31892d9ca4a5792b6eb0bf8aff878708acbe156df15e4713685.jpg"></figure>
 
 　レギオンから新たに加わった挑発。その能力を持ったクリーチャーの中でも一際いやらしいのが《クローサのむさぼり獣》。
 

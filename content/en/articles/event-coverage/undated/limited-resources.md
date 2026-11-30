@@ -1061,7 +1061,7 @@ render_recovery:
 とにもかくも《火花鍛冶/Sparksmith》に始まり豊富な火力を有する赤を中心に始まったのがオンスロート。  
  何にしろ 1 ターン目ゴブリン、 2 ターン目《火花鍛冶》というハメパターンがある限り、除去の無い組み合わせにとってこの環境は絶望的です。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 まあ他にも、青「バウンス、カウンター無し」や白「軽減、プロテクション無し」なんて事情もあったりします。
 
@@ -1128,7 +1128,7 @@ Gary Wise はマスターズ準優勝という自身の結果で除去の無い�
  最もテンポに優れた組み合わせ。  
  序盤の攻撃力はもとより、圧倒的な量の飛行クリーチャーが《篤信の魔除け/Piety Charm》をサポートにして攻め立てる。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Ascending Aven" src="https://i.ormos.uk/ca/3d/ca3d9a6416eebc9b6ac7badaffb165485362bb880bc6d238b788a108838ccbda.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Ascending Aven" src="https://i.ormos.uk/ca/3d/ca3d9a6416eebc9b6ac7badaffb165485362bb880bc6d238b788a108838ccbda.jpg"></figure>
 
 ：欠点  
  除去が無いのはスミスに弱いー。  
@@ -1195,7 +1195,7 @@ Gary Wise はマスターズ準優勝という自身の結果で除去の無い�
 白黒はどちらかと言えば白赤の延長線上のデッキといった感じで、白のテンポ戦略＋αの部分に黒といった感じで。  
  赤をやりたいのは確かなんですがそうならない場合もあるわけで、その場合《残酷な蘇生》や《虫つぶし/Swat》を使うわけです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cruel Revival" src="https://i.ormos.uk/e5/35/e53581b6c63b1c1769a56fab71747b50d3ab588e930a0d1c764d2fe083466dcb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cruel Revival" src="https://i.ormos.uk/e5/35/e53581b6c63b1c1769a56fab71747b50d3ab588e930a0d1c764d2fe083466dcb.jpg"></figure>
 
 黒赤は大抵卓がぬるい時。  
  いつものように赤で始めると《残酷な蘇生》や《ナントゥーコの鞘虫/Nantuko Husk》が流れてくる・・・・  
@@ -1229,7 +1229,7 @@ Gary Wise はマスターズ準優勝という自身の結果で除去の無い�
  白い兵士、クレリックが弱いわけではありませんが、それでもこれらの色の代わりに選ぶには相当駒が揃ってなければなりません。  
  白が使い物になるならそれこそ黒赤緑のどれかが優秀な方がいいに決まっていますし。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/e2/ca/e2caf9c25cfa975b97c4d97eb1b023fa77eba2a84fd90ac43f323c9d62994a05.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/e2/ca/e2caf9c25cfa975b97c4d97eb1b023fa77eba2a84fd90ac43f323c9d62994a05.jpg"></figure>
 
 さすがに全勝するだけあって強いレアは結構入っています。  
  Rubin が《岩片の精霊/Rockshard Elemental》《神話的体形/Mythic Proportions》、 Wagener 《疾風衣の救済者/Gustcloak Savior》《怒りの天使アクローマ/Akroma, Angel of Wrath》、 Romao 《闇の末裔/Scion of Darkness》（これはゴッドというにはちょっと物足りませんが）。  
@@ -1243,7 +1243,7 @@ Gary Wise はマスターズ準優勝という自身の結果で除去の無い�
 またドラフトではその重さ（サイクリングコスト含む）から敬遠されがちな《鎚鉾尾のヒストロドン/Macetail Hystrodon》《ハンドルーグ/Hundroog》が入っているのも重要なポイント。  
  シールドならではのスローペースではこれらも十分に力を発揮できるということです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Macetail Hystrodon" src="https://i.ormos.uk/8e/42/8e429cef4d849a75253c144555afa5531b02906460a43c21da4a9a79b5514e14.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Macetail Hystrodon" src="https://i.ormos.uk/8e/42/8e429cef4d849a75253c144555afa5531b02906460a43c21da4a9a79b5514e14.jpg"></figure>
 
 他のシールド構築の指針としてはこれらが参考になります。
 

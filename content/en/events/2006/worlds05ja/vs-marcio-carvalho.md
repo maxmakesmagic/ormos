@@ -528,7 +528,7 @@ Game１に続き、浅原の初手には《すべてを護るもの、母聖樹/
 
 こうしてカウンターに対する備えを用意した浅原は駄目押しに《すべてを護るもの、母聖樹/Boseiju, Who Shelters All》をセット。あとはマナをそろえて《不朽の理想/Enduring Ideal》をひくだけである。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Boseiju, Who Shelters All" src="https://i.ormos.uk/24/6c/246c43b90086a933cd88dbcc9bae7c54b7f1f50118fd4fa31f5433ee15fa8664.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Boseiju, Who Shelters All" src="https://i.ormos.uk/24/6c/246c43b90086a933cd88dbcc9bae7c54b7f1f50118fd4fa31f5433ee15fa8664.jpg"></a></figure>
 
 一方のCarvalhoは土地を引き続けることができず、セットランドができない。仕方なく《呪師の弟子/Jushi Apprentice》をキャスト。
 

@@ -797,7 +797,7 @@ When in doubt, put it in the third pile. Here's Katsuhiro Mori's deck broken dow
 *   4 Temple Garden
 *   1 Plains
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Arashi, the Sky Asunder" src="https://i.ormos.uk/e2/1d/e21d8d05a7b87c1c0d5f88b67391ea1c12a499e8694e93b5492ff8a9c343e19a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Arashi, the Sky Asunder" src="https://i.ormos.uk/e2/1d/e21d8d05a7b87c1c0d5f88b67391ea1c12a499e8694e93b5492ff8a9c343e19a.jpg"></a></figure>
 
 *Critical victory path cards (22):*
 
@@ -886,7 +886,7 @@ There are two ways you can go with replacements. First, you can try to keep the 
 
 Sakura-Tribe Elder is a favorite among multiplayer enthusiasts (and, I know, tournament players as well). In group play, it serves as a "Seal of Chump Block and Get the Land I Need", which is good for a couple of turns of peace and quiet if you can afford to leave it out there. That, plus the more aggressive mana needs of most multiplayer decks, makes this switch smart – we don't lose mana capacity, but we gain flexibility.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Vindicate" src="https://i.ormos.uk/43/20/43209367b3938a9ed37ee06bd08de476ecc362746df21d65a434d4f57bc3106a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vindicate" src="https://i.ormos.uk/43/20/43209367b3938a9ed37ee06bd08de476ecc362746df21d65a434d4f57bc3106a.jpg"></a></figure>
 
 The second kind of replacement is when you just make space for a theme more important to the deck. To wit:
 
@@ -914,7 +914,7 @@ Here, we gladly sacrifice efficiency for durability – and in the case of the G
  +3 Seizan, Perverter of Truth  
  +1 Swamp
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Seizan, Perverter of Truth" src="https://i.ormos.uk/66/d6/66d6d729aff269e08c3066359cf43ac1b5b857fe92a3dc37b60f7d5d9f92a3a4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Seizan, Perverter of Truth" src="https://i.ormos.uk/66/d6/66d6d729aff269e08c3066359cf43ac1b5b857fe92a3dc37b60f7d5d9f92a3a4.jpg"></a></figure>
 
 This replacement is just fun – sure, everyone else can benefit; but then again, you should benefit more, shouldn't you? You keep the flavor of life loss in return for extra cards. Multiplayer decks are pretty expensive (we just switched out two mana for five mana!), so we can't get by with 22 lands anymore. Going up to 24 is still very much a possibility; a cycling land like Barren Moor might be an option in the right format.
 

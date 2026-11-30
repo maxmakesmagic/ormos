@@ -73,7 +73,7 @@ render_recovery:
 
 I never realized phasing was so popular in the early days of **Magic**.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Tawnos's Coffin" src="https://i.ormos.uk/9d/25/9d25ebe7410e8ab64b7781fca8ebad9f416868d6f93bfa4b00144def7ab6c49d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tawnos's Coffin" src="https://i.ormos.uk/9d/25/9d25ebe7410e8ab64b7781fca8ebad9f416868d6f93bfa4b00144def7ab6c49d.jpg"></a></figure>
 
 Just like [Oubliette](/en/articles/arcana/2002/08-09-old-cards-new-words-2) before it, *Antiquities'* Tawnos's Coffin was created as a way to remove a creature from the game temporarily. The creature could let out of the coffin at which point it would return to play in tact, complete with counters, enchantments, and so on.
 

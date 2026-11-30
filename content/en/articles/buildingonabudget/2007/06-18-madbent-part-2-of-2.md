@@ -850,7 +850,7 @@ In addition, Phyrexian Arena runs around four tickets on **Magic Online**. Dark 
 
 Enough preamble. On to the games!
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Reckless Wurm" src="https://i.ormos.uk/d8/f6/d8f6f8dcaf6402006f4639e896e9bad9cd762e8f0dcb80b2948f1e5a0c7d7201.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Reckless Wurm" src="https://i.ormos.uk/d8/f6/d8f6f8dcaf6402006f4639e896e9bad9cd762e8f0dcb80b2948f1e5a0c7d7201.jpg"></a></figure>
 
 ### Match 1: Silee (Black/White Weenie)
 
@@ -868,7 +868,7 @@ Record: 1-0
 
 ### Match 2: TeetopND (Mono-Red Burn)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Gathan Raiders" src="https://i.ormos.uk/e7/d3/e7d3e46ba045c9a952177dd175643bdd68e9e98a5e9eb2c1505ca6bd3afce839.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gathan Raiders" src="https://i.ormos.uk/e7/d3/e7d3e46ba045c9a952177dd175643bdd68e9e98a5e9eb2c1505ca6bd3afce839.jpg"></a></figure>
 
 Game 1: TeetopND is playing a ton of weenies and burn spells. I stabilize early against his creatures by trading at every opportunity (Rakdos Guildmage for Karplusan Wolverine, Mindlash Sliver for Scorched Rusalka). I have more creatures than him in my deck, but he has a ton more removal. He burns me down to two, and kills most of my creatures, but a Hellbent Gathan Raiders proves too much for him to handle. I draw 8+ cards off of Phyrexian Arena this game, giving me enough threats to divert his burn spells away from my head.
 
@@ -882,7 +882,7 @@ Record: 2-0
 
 ### Match 3: Jcmmcl (Mono-Black Control)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Korlash, Heir to Blackblade" src="https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Korlash, Heir to Blackblade" src="https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg"></a></figure>
 
 Game 1: I smash him down, and have a board with Gathan Raiders, Rakdos Guildmage and Reckless Wurm. He casts Damnation, and then casts Tendrils of Corruption on Deepcavern Imp on my next turn. This boost of life puts him out of killing range, and his 8/8 Korlash finishes the games shortly thereafter.
 
@@ -907,7 +907,7 @@ Out: 1 Phyrexian Arena, 3 Phyrexian Totem
 
 ### Match 4: Bigslick90 (R/W/G Dredge)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Stormbind" src="https://i.ormos.uk/91/ac/91ac1bc02faaab91827bc30e52fec16a6fc1b64860937d1ffa14cce2cf750d00.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stormbind" src="https://i.ormos.uk/91/ac/91ac1bc02faaab91827bc30e52fec16a6fc1b64860937d1ffa14cce2cf750d00.jpg"></a></figure>
 
 Game 1: This match is hard for me, because I have few creatures that can survive Stormbind, and he can constantly gain life from many of his spells. He gets Life from the Loam/Stormbind going, plays a couple of Loxodon Hierarchs, and proceeds to smash my face in.
 
@@ -929,7 +929,7 @@ Game 1: I run him over with fast creatures - the only spell he plays is Diabolic
 
 ### Match 6: Ratao69 (U/W Pickles)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Vesuvan Shapeshifter" src="https://i.ormos.uk/b0/d2/b0d295d0c2e0d831cb46080ee4b270c68c7bbaecd6fcc846262de2a338a2a8fe.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vesuvan Shapeshifter" src="https://i.ormos.uk/b0/d2/b0d295d0c2e0d831cb46080ee4b270c68c7bbaecd6fcc846262de2a338a2a8fe.jpg"></a></figure>
 
 Game 1: This is a long, long, LOOOOOOOOOOOOOOOOOONG game, lasting 25+ turns. He counters almost all of my early spells, and begins dropping morph creatures to the board. I land a Rakdos Guildmage, and it stares down a board of Fathom Seer (face up) and two morphs. He attacks his morphs into my guy, and I block and then give that one morph -2/-2. He flips it up to reveal Vesuvan Shapeshifter, and draws two cards by copying Fathom Seer. His Shapeshifter dies, and I figure his other morph is a Shapeshifter as well.
 
@@ -959,7 +959,7 @@ Out: 4 Mindlash Sliver
 
 ### Match 8: Geo0 (U/R Storm)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Empty the Warrens" src="https://i.ormos.uk/16/f0/16f0d30152bc25e3d589fe4b2598b757b0a1057a57a0f04f59ca2cae234315b2.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Empty the Warrens" src="https://i.ormos.uk/16/f0/16f0d30152bc25e3d589fe4b2598b757b0a1057a57a0f04f59ca2cae234315b2.jpg"></a></figure>
 
 Game 1: I get comboed out with Empty the Warrens - he makes sixteen Goblins on turn four, and I don't have enough blockers or creature kill to stem the tide of his attack.
 
@@ -977,7 +977,7 @@ Game 3: I get a quick start with creatures, and he has a draw that contains trip
 
 Record: 6-2
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Phyrexian Arena" src="https://i.ormos.uk/3e/26/3e26828e468628913f670b16a43bbec560a7ea8d700918137b08197080b44cf6.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phyrexian Arena" src="https://i.ormos.uk/3e/26/3e26828e468628913f670b16a43bbec560a7ea8d700918137b08197080b44cf6.jpg"></a></figure>
 
 Strangely enough, I haven't really needed to draw or play Phyrexian Arena to win games. Several games against aggressive decks or combo decks have been too much of a race to allow time to cast the Arena - it's either been stabilize, or die. In other games, I've curved out with creatures and spells every turn, never needed extra cards, and won the game on turn 6-7 making full use of my mana the whole game.
 
@@ -996,7 +996,7 @@ Out: 3 Phyrexian Arena, 3 Call to the Netherworld
 
 ### Match 9: Airproductsandchemicals (B/R/W Control)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Persecute" src="https://i.ormos.uk/f6/cc/f6cc10e9a82f8b2f3435983c817e9e13687963d9e931d19e333c41fc79903285.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Persecute" src="https://i.ormos.uk/f6/cc/f6cc10e9a82f8b2f3435983c817e9e13687963d9e931d19e333c41fc79903285.jpg"></a></figure>
 
 Game 1: I beat him down with little guys, and Persecute out most of his hand on turn four, getting Demonfire and Firemane Angel. He drops down Peace of Mind and casts Mortify on a Gathan Raiders, but I have four+ creatures on the board (double Shadow Guildmage, double Rakdos Guildmage) and beat him down over the course of a few turns.
 
@@ -1012,7 +1012,7 @@ Record: 7-2
 
 ### Match 10: wyerleader (Mono-Green Aggro)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Timbermare" src="https://i.ormos.uk/72/8e/728e27ee54b34218217e5d7486ee2d35ea2ea4056d5bf26963b92fb67b5f46f8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Timbermare" src="https://i.ormos.uk/72/8e/728e27ee54b34218217e5d7486ee2d35ea2ea4056d5bf26963b92fb67b5f46f8.jpg"></a></figure>
 
 Game 1: I get stuck on 2 lands and get beat down by a horde of Elves, Moldervine Cloaks, and Timbermare.
 

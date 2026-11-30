@@ -824,7 +824,7 @@ render_recovery:
 ---
 * * *
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Lightning Greaves" src="https://i.ormos.uk/d6/31/d63153dab86b244ec774fc1c231b4591156e6a4fb8340511b55fc40e8ee50a0f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lightning Greaves" src="https://i.ormos.uk/d6/31/d63153dab86b244ec774fc1c231b4591156e6a4fb8340511b55fc40e8ee50a0f.jpg"></a></figure>
 
 Immunity to "summoning sickness" can mean more for your friendly neighborhood monster than just attacking immediately. It can also mean performing some neat tapping tricks on that turn, which could pay off for you, the tap-happy wizard, big-time.
 
@@ -834,7 +834,7 @@ Cards like Battle Rampart, Reckless Charge, and more recently, Dragon Breath, ha
 *   **Angelic Page** - Tons of white creatures have offensive or defensive benefits via tapping.
 *   **Aphetto Alchemist** - The Alchemist can brew lots of trouble by untapping Gilded Lotus -- or any creature on this list.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Arcanis the Omnipotent" src="https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Arcanis the Omnipotent" src="https://i.ormos.uk/b0/48/b048385549af936ba517da751c86680b6e9a6d27512c8f637b1846cc31ea3693.jpg"></a></figure>
 
 *   **Arcanis the Omnipotent** - There's nothing worse than an Arcanis that doesn't get to give you cards before it dies. Why not build in a little insurance?
 *   **Archivist** - This library gopher gets a lot better at his job with untargetability and haste.
@@ -850,7 +850,7 @@ Cards like Battle Rampart, Reckless Charge, and more recently, Dragon Breath, ha
 *   **Callous Oppressor** - A hasted Oppressor seems like an even cheaper Control Magic.
 *   **Canopy Crawler**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Dwarven Blastminer" src="https://i.ormos.uk/53/e1/53e12620a5023629e803b6f9fa8a747326805496b68a50f9df2c82d99ab356cd.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dwarven Blastminer" src="https://i.ormos.uk/53/e1/53e12620a5023629e803b6f9fa8a747326805496b68a50f9df2c82d99ab356cd.jpg"></a></figure>
 
 *   **Crafty Pathmage** - Hasted utility creatures become like sorceries that you can cast next turn for free.
 *   **Crossbow Infantry**
@@ -916,7 +916,7 @@ Cards like Battle Rampart, Reckless Charge, and more recently, Dragon Breath, ha
 *   **Vine Trellis** - Hasted mana creatures recoup part of their own cost investment, just like a Talisman.
 *   **Viridian Joiner**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Weathered Wayfarer" src="https://i.ormos.uk/8d/5a/8d5af2ec6c5705501ce46a7f879a867f118a33e9de33f7c6dc8749d6fc44ab8d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Weathered Wayfarer" src="https://i.ormos.uk/8d/5a/8d5af2ec6c5705501ce46a7f879a867f118a33e9de33f7c6dc8749d6fc44ab8d.jpg"></a></figure>
 
 *   **Visara the Dreadful** - If Timberwatch Elf is a Wirewood Pride on legs, hasty Visara is *(\*shudder\*)* a Terminate on legs.
 *   **Walking Desecration**

@@ -767,19 +767,19 @@ Each year, as the new draft set in question lays itself out before us, patterns 
 
 While the ‘which color is best?’ patterns make themselves obvious after a short time, the question as to which is the best color to draft is more difficult to answer. More often than not, the answer to that lies within each individual drafter, with their styles and tastes required to make the archetypes work. With each person only possessed of so many ideas and temperaments, the first try is obviously not always going to be a match.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mountain" src="https://i.ormos.uk/5b/6b/5b6b474c3848b5501b6e27203310f273e33eb6e46df2ee70ff9d2af41277d7d2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mountain" src="https://i.ormos.uk/5b/6b/5b6b474c3848b5501b6e27203310f273e33eb6e46df2ee70ff9d2af41277d7d2.jpg"></a></figure>
 
 While red is almost universally considered the set’s strongest color, if last article’s top 10 lists showed us anything, it’s that red is not the only color worth drafting. Some of our samples showed leanings towards blue-red or red in general, sure, but some of the others more or less told us that some of the finest players in the world had seen fit to make sharp departures from those coveted mountains. The thing is, none of those roads leading away head towards the plains.
 
 With all of the negative press blue has gotten over the last couple of months, *Onslaught* Limited’s red-headed step child seems to have found its place in one of the format’s most popular color combinations, alongside red. That means that while blue is still the weakest color in the set card-for-card, it may not be the most avoided. Watch any Pro Tour draft and you’ll find two players, usually on opposite sides of the table, grabbing blue and not looking back. Who’s grabbing white?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pacifism" src="https://i.ormos.uk/5b/9f/5b9f2cf6e578539f5c5e57f44faef913ca466e832a4c39e4c23f269e71d92e06.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pacifism" src="https://i.ormos.uk/5b/9f/5b9f2cf6e578539f5c5e57f44faef913ca466e832a4c39e4c23f269e71d92e06.jpg"></a></figure>
 
 White has a lot going for it. The depth is ridiculous, to the point where Brian Kibler has stated he’d rather open Pacifism then Sparksmith so he’d have the excuse to draft it. White has the best flyers in the set, strong morphs, good defensive ground creatures, enchantment kill, creature control and a lot of good tricks. So why is it not being drafted?
 
 The theory I’ve been telling those who’ll bother to listen is that the lack of white drafters exists because of the lack of a marquee common. Red has Sparksmith, Shock and Solar Blast, luring people in from the first pick onwards. You open the pack, look immediately at the rare and uncommons, and if there’s nothing there, you look immediately for the red cards (unless you’re Jens Thoren, who takes the Nantuko Husk even if the rare’s a good one). Likewise, black offers the answer of all answers, Cruel Revival, as well as the Husk, which seems to grow more important to every deck it gets played in with each passing day. Green offers the ridiculous Snarling Undorak and the cornerstone Wirewood Savage (and due to misrepresentation, Krosan Tusker. I’m not a huge fan). Those cards, plus a number of uncommon bombs like Centaur Glade, Slice and Dice and Death Pulse, give players plenty of opportunities to get roped into those colors. So why not white?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cavern Harpy" src="https://i.ormos.uk/9f/39/9f396799a3337b6d5c813a49ab292282a26072b0929f0b91fc1d7d85d0c6ce5d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cavern Harpy" src="https://i.ormos.uk/9f/39/9f396799a3337b6d5c813a49ab292282a26072b0929f0b91fc1d7d85d0c6ce5d.jpg"></a></figure>
 
 Well, it’s strange. Pacifism is as good as most of the commons listed last paragraph, but it gets a bad rap. Because of the blue Wormfangs in *Judgment* and the gating creatures in *Planeshift*, the two Limited environments that have dominated the hearts and minds of all gamers for the last couple of years, have shown that enchanting opposing creatures can be a somewhat futile strategy. While that isn’t true of *Onslaught* Limited, where there’s no common bounce and relatively little main deck enchantment kill (Piety Charm is the only Pacifism removal being played with regularity), the residual memories of crushed hopes and broken dreams seems to have dulled Pacifism’s value in the minds of most drafters.
 
@@ -787,19 +787,19 @@ With white’s primary common dulled in value by so many, the color lacks a marq
 
 The thing that makes white so attractive to me is its depth. In the soldiers installment of my *Onslaught* Limited Review, I found only one card I considered to be unplayable, Gustcloak Runner, and then days later, while talking to Dirk Baberowski (admittedly a lover of 1/1 guys), found that ‘Juggernaut II’ loved the Runner. When an entire tribe avoids flaw, you know you have something good.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Grassland Crusader" src="https://i.ormos.uk/25/61/25612817ee64c819298a111d8c7aad488aa3a9aa35bbb689fd71c3f18c60842f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Grassland Crusader" src="https://i.ormos.uk/25/61/25612817ee64c819298a111d8c7aad488aa3a9aa35bbb689fd71c3f18c60842f.jpg"></a></figure>
 
 White’s depth allows you to draft cycle lands with more emphasis due to the security of knowing you’re going to get your twenty-three cards, which in turn makes for a more cohesive deck, be it the aggressive soldiers (best with red), the more control-based clerics (best with black) or some hybrid of the two (do what you want). With fewer drafters concentrated on the color, it makes tribal drafting a lot easier with cards like Piety Charm, Grassland Crusader, Shieldmage Elder and sideboard-worthy Unified Strike proving ripe for the picking around 10th, 11th, or later.
 
 Still not convinced? I was looking over the Grand Prix coverage for last season hoping to pick up a tidbit or two to help me in my quest for success in Chicago when I stumbled across this nice little article by Josh Bennett in the GP-LA coverage called *The 3-0’s Speak*. While Robert ‘Brightstone’ Bayardo’s deck isn’t listed, of the seven that are, five were running plains. Time and again, I’ve been hearing stories of players playing white and facing ‘the other white player’ at the table in the finals. The color can support four drafters. If there are only going to be two at a table, I definitely want to be one of them.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Catapult Squad" src="https://i.ormos.uk/49/c2/49c2a76bb358102f7d91663ffa493d90c9808c151a90b245b5d7b0c05074eb7a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Catapult Squad" src="https://i.ormos.uk/49/c2/49c2a76bb358102f7d91663ffa493d90c9808c151a90b245b5d7b0c05074eb7a.jpg"></a></figure>
 
 With the Limited review focusing on the tribes, I thought it prudent to take a look at white as a whole and rank the cards with a few comments. In the following weeks, you’ll find some similar lists for the other colors in this space. The list assumes your deck isn’t entirely tribal while at the same time recognizing that there are elements of tribal in every deck. The point I’m trying to make is this: you shouldn’t necessarily be forcing white, but right now it’s the most underdrafted color in the set. If you get a third-pick Pacifism, Catapult Squad or Exalted Angel (okay, that’s a bit unrealistic), it’s a signal that those player passing to you likely aren’t running the plains. If that’s the case, don’t you think you should? The cards…
 
 Exalted Angel – Absolutely ridiculous. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Jareth, Leonine Titan" src="https://i.ormos.uk/ed/0b/ed0b4b660f01256a45ef9691428060f52c03b028504b3eb71738cc578798fb26.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Jareth, Leonine Titan" src="https://i.ormos.uk/ed/0b/ed0b4b660f01256a45ef9691428060f52c03b028504b3eb71738cc578798fb26.jpg"></a></figure>
 
 Jareth, Leonine Titan – To show you how insane the pit fighters are, this is one of the weaker ones and it’s essentially an Iridescent Angel.
 
@@ -811,7 +811,7 @@ Gustcloak Savior – So easy to cast, considering how powerful it is.
 
 Aven Brigadier – You’re bound to play against another white player at some point in the draft.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Improvised Armor" src="https://i.ormos.uk/b8/20/b8209a7e966f061005ec0f09821743818269703f8b0ed9de9b0278bacbb880f4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Improvised Armor" src="https://i.ormos.uk/b8/20/b8209a7e966f061005ec0f09821743818269703f8b0ed9de9b0278bacbb880f4.jpg"></a></figure>
 
 Improvised Armor – If they don’t have Cruel Revival, this is usually game over.
 
@@ -821,7 +821,7 @@ Pacifism – I think I’ve said enough.
 
 Catapult Squad – A nice little beater that occasionally wins games by itself.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aven Soulgazer" src="https://i.ormos.uk/80/d7/80d76bbf87c562e8a510ee216a91a0772f4540a5def434e6acf7e75cde93eb7e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aven Soulgazer" src="https://i.ormos.uk/80/d7/80d76bbf87c562e8a510ee216a91a0772f4540a5def434e6acf7e75cde93eb7e.jpg"></a></figure>
 
 Aven Soulgazer – Still not a huge fan, but 3/3 flyers are 3/3 flyers.
 
@@ -829,7 +829,7 @@ Gustcloak Harrier – A great tempo card.
 
 Daru Lancer – If they block, it’s almost always card advantage. The residual 3/4 first striker is nice too.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Inspirit" src="https://i.ormos.uk/95/03/9503bc759bbee896a2db45027ff39e6f681e20d0834f0b650ffe6f2ebdc1512b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Inspirit" src="https://i.ormos.uk/95/03/9503bc759bbee896a2db45027ff39e6f681e20d0834f0b650ffe6f2ebdc1512b.jpg"></a></figure>
 
 Inspirit – Very strong trick. Great with Grassland Crusader.
 
@@ -839,7 +839,7 @@ Glory Seeker – The single most important card for the soldier deck to get.
 
 Shared Triumph – Value fluctuates due to your draft.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crowd Favorites" src="https://i.ormos.uk/ea/13/ea13a15a5fccb76a4dc91cb011e4e89bf107c3a3b0130d9acc321db0d5f4feaf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crowd Favorites" src="https://i.ormos.uk/ea/13/ea13a15a5fccb76a4dc91cb011e4e89bf107c3a3b0130d9acc321db0d5f4feaf.jpg"></a></figure>
 
 Crowd Favorites – May go lower if you already have the high casting cost bombs, but it’ll win you games.
 
@@ -849,7 +849,7 @@ Gustcloak Sentinel – A total house. If they aren’t playing green, this guy o
 
 Dive Bomber – Loses out to the Skirmisher because of its defensive nature.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Daunting Defender" src="https://i.ormos.uk/86/8d/868dd747ae6ec54c22bb16c5d9f35ef17aec44810f089541c9af944462d8c176.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Daunting Defender" src="https://i.ormos.uk/86/8d/868dd747ae6ec54c22bb16c5d9f35ef17aec44810f089541c9af944462d8c176.jpg"></a></figure>
 
 Daunting Defender – The Defender is actually solid in any white deck because of how hard it is to kill. Get two or three and they become insane. Did anyone notice that Grassland Crusader is a cleric?
 
@@ -865,7 +865,7 @@ True Believer – Clerics shouldn’t beat. This one does.
 
 Crude Rampart – It really is just huge. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Oblation" src="https://i.ormos.uk/32/05/3205dac2b3b8463fd0ac61fdb35b488cbe4fb163ea586398efbcc5abca06666b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oblation" src="https://i.ormos.uk/32/05/3205dac2b3b8463fd0ac61fdb35b488cbe4fb163ea586398efbcc5abca06666b.jpg"></a></figure>
 
 Oblation – The answer to every problem, but there’s a cost…
 
@@ -877,7 +877,7 @@ Sunfire Balm – A nice little trick that can really foul up your opponent’s p
 
 Sigil of the New Dawn – Again, higher in the cleric deck. Takes a long time for it to really kick in.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pearlspear Courier" src="https://i.ormos.uk/b0/ef/b0efe50ccf3d12445f623241cf105a22451744a276b10920d0fcff23086e6d42.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pearlspear Courier" src="https://i.ormos.uk/b0/ef/b0efe50ccf3d12445f623241cf105a22451744a276b10920d0fcff23086e6d42.jpg"></a></figure>
 
 Pearlspear Courier – The ability is so powerful, maybe the best of the five, but its one toughness is just asking to give your opponent card advantage.
 
@@ -885,7 +885,7 @@ Mobilization – Still way down here. Try playing it against another soldier dec
 
 Catapult Master – Obviously moves up a bit once you’ve started putting soldiers in your pile.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Doubtless One" src="https://i.ormos.uk/05/47/0547322b836484f903f439df18ffc665bc0673819b5af45cb0fc449da2e7621a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Doubtless One" src="https://i.ormos.uk/05/47/0547322b836484f903f439df18ffc665bc0673819b5af45cb0fc449da2e7621a.jpg"></a></figure>
 
 Doubtless One – Obviously moves up A LOT once you’ve started putting clerics in your pile.
 
@@ -895,7 +895,7 @@ Battlefield Medic – A very solid card that can make the cut in the soldier dec
 
 Ancestor’s Prophet – I’ve activated this thing once, and I have done an insane number of *Onslaught* drafts.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Renewed Faith" src="https://i.ormos.uk/65/e2/65e2f922498f43fcfb95be6aabaab89cd755561b3428f2c60a4beac3674047f4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Renewed Faith" src="https://i.ormos.uk/65/e2/65e2f922498f43fcfb95be6aabaab89cd755561b3428f2c60a4beac3674047f4.jpg"></a></figure>
 
 Renewed Faith – Should always make your main deck. Some people are drafting it a lot higher.
 
@@ -903,7 +903,7 @@ Daru Healer – Solid filler for any deck.
 
 Shieldmage Elder – Once you’re invested in clerics, this becomes a powerhouse. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ironfist Crusher" src="https://i.ormos.uk/d6/c8/d6c86f8b1f2ba07f6b56aa0320163a2280f32a21249cfbc795e8dd4df88320f5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ironfist Crusher" src="https://i.ormos.uk/d6/c8/d6c86f8b1f2ba07f6b56aa0320163a2280f32a21249cfbc795e8dd4df88320f5.jpg"></a></figure>
 
 Ironfist Crusher – I rate this a little higher than most, but only because its surprise value has won me a few games.
 
@@ -917,7 +917,7 @@ Dawning Purist – Morphs are always solid, and when they kill Aurification…
 
 Crown of Awe – A very strong sideboard option. Don’t main deck it unless you’re white-green. Oh, by the way, don’t draft white-green.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sandskin" src="https://i.ormos.uk/d4/dd/d4ddb23ff7e590cbae8a95b25a4562dc9b1d399d8bd6fdd6286f4436edcb4ff9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sandskin" src="https://i.ormos.uk/d4/dd/d4ddb23ff7e590cbae8a95b25a4562dc9b1d399d8bd6fdd6286f4436edcb4ff9.jpg"></a></figure>
 
 Sandskin – If you have Pacifism, you don’t need this, but they’re good to have in the board for fear creatures and the like and are certainly main deck playable.
 
@@ -925,7 +925,7 @@ Circle of Solace – Righteous Cause does pretty much the same thing without nee
 
 Demystify – It’s very important that you get one for your sideboard.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Disciple of Grace" src="https://i.ormos.uk/10/54/105418f0c0197a0d2f5d13a6799c10a6512c6c40c90dcb8ca55e5a29434fe175.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Disciple of Grace" src="https://i.ormos.uk/10/54/105418f0c0197a0d2f5d13a6799c10a6512c6c40c90dcb8ca55e5a29434fe175.jpg"></a></figure>
 
 Disciple of Grace – The best of the ‘I’ll play this because of Lightning Rift’ cyclers, because of its ability to lock Wretched Anurid down.
 
@@ -939,7 +939,7 @@ Nova Cleric – If you need enchantment destruction, you want it to work the tur
 
 Words of Worship – This isn’t even tradable. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gustcloak Runner" src="https://i.ormos.uk/a7/c5/a7c5df559e4fb21d7099434a6b449082ffe3686cf0726473c20aeeee7bdbcad9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gustcloak Runner" src="https://i.ormos.uk/a7/c5/a7c5df559e4fb21d7099434a6b449082ffe3686cf0726473c20aeeee7bdbcad9.jpg"></a></figure>
 
 Gustcloak Runner – The littlest soldier is only THIS low because you’ll get them 14th.
 

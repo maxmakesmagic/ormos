@@ -914,7 +914,7 @@ Gary Wiseのカナダ選手権のプレビューは[ここ](/en/events/2002/ww/w
 
 ２年前は、アルゼンチンはプロマジックの勢力図上には無いも同然だった。今やこの国はさながら才能のわき出る泉で、Ostrovich、Barbero、そしてOstrovich Maher Jr.などを輩出している。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Shade" src="https://i.ormos.uk/ba/71/ba71d140bd2ff1b8e63e2ce5c40f104688efae4179b778581514ea04548c9951.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Shade" src="https://i.ormos.uk/ba/71/ba71d140bd2ff1b8e63e2ce5c40f104688efae4179b778581514ea04548c9951.jpg"></a></figure>
 
 このトーナメントは今やかなり時代遅れとなってしまった、６回戦のロチェスタードラフトの後に６回戦のスタンダードという形で行われた。
 
@@ -934,7 +934,7 @@ Gary Wiseのカナダ選手権のプレビューは[ここ](/en/events/2002/ww/w
 
 ### ウルグアイ選手権
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Jeska, Warrior Adept" src="https://i.ormos.uk/a9/a1/a9a17c0c4f5f859cbc2ae83eb709a6d789afaeb5a902d30fad31ff2d0c8856c3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Jeska, Warrior Adept" src="https://i.ormos.uk/a9/a1/a9a17c0c4f5f859cbc2ae83eb709a6d789afaeb5a902d30fad31ff2d0c8856c3.jpg"></a></figure>
 
 ウルグアイ選手権は先週の日曜に行われ、参加権を持つ45人のプレイヤーのうち29人が参加した。このトーナメントではロチェスタードラフト３回戦の後にスタンダードが３回戦行われた。青緑マッドネスは会場に３人しかいなかった。３人だ。つまり国内選手権のデッキ全部をあわせても《入念な研究/Careful Study》はわずか12枚しか無かったということだ。
 
@@ -1087,7 +1087,7 @@ Richard Hoaen、「今週の名プレイ」受賞おめでとう！
 
 「今週の迷プレイ」は先々週のカナダ選手権で行われたグランプリ・デトロイト・トライアルで起こったことだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Complicate" src="https://i.ormos.uk/d3/0d/d30da4288ffeb1587386c9989cbe48dc370ff6f654ef1aefc374a8cdc8b85284.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Complicate" src="https://i.ormos.uk/d3/0d/d30da4288ffeb1587386c9989cbe48dc370ff6f654ef1aefc374a8cdc8b85284.jpg"></a></figure>
 
 Paul Pieczonka（タッチ青のスライドデッキ）はTony Paschos（スライドデッキ）と戦っていた。Pieczonkaは場に《稲妻の裂け目/Lightning Rift》を出して有利な立場になっており、Paschosのライフは危なっかしいことに10点しかなかった。Paschosは事態に一刻の猶予もないということを知っており、そしてデッキの上を拳でポンと叩いた……そしてカードを注意深くドローし、そしてそれこそが彼が求めていたものだったのだ！それは８枚目の土地で、それによって彼は《怒りの天使アクローマ/Akroma, Angel of Wrath》を出すことが出来るのだった。Pieczonkaは参ってしまった。彼は６点のダメージを受け、そしてターン終了ステップにはっきりと「君はなんて幸運なんだろうな、俺はなにか対処法を掘り出して来なきゃならないよ」と言いながら《紛糾/Complicate》をサイクリングしたのだ。もう一度言おう。彼は《紛糾/Complicate》をサイクリングしたのだ。彼はこのゲームに負け、そしてマッチに負け、そして結局９位になったのだ。
 

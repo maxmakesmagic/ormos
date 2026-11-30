@@ -620,7 +620,7 @@ render_recovery:
  マジックを始めて 1 年ぐらいは《ダウスィーの殺害者/Dauthi Slayer》入りの 5 CB を使ってましたし。  
  だから[ブレイズ](https://web.archive.org/web/20041230160141/http://www.wizards.com/default.asp?x=x=sideboard/jpstrategy/20021128a)はお気に入りのデッキです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dauthi Slayer" src="https://i.ormos.uk/be/31/be31a5d8914a6a8a7db698495b443ef13f15dc944f877c06b0c476cf66842276.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>お気に入りでした</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Dauthi Slayer" src="https://i.ormos.uk/be/31/be31a5d8914a6a8a7db698495b443ef13f15dc944f877c06b0c476cf66842276.jpg"></figure><br><i>お気に入りでした</i></td>&#10;</tr>&#10;</tbody></table>
 
 しかし残念なことに黒いデッキにとっては問題になるカードが現環境に多すぎるのが困りもの。
 
@@ -658,7 +658,7 @@ render_recovery:
 冒頭で問題として挙げたインカネーション：《不可思議》《栄光》に対する解答になるだけでなく、フラッシュバックスペルも根こそぎ根絶することが可能。  
  《サイカトグ》も墓地が空ならただのエイトグに成り下がります。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Withered Wretch" src="https://i.ormos.uk/83/bf/83bf6a738bb3c9560695792210b8993f0176f1ca1a2adeaf91384ca146d4792f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>OD ブロックのコンセプトを破壊する</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Withered Wretch" src="https://i.ormos.uk/83/bf/83bf6a738bb3c9560695792210b8993f0176f1ca1a2adeaf91384ca146d4792f.jpg"></figure><br><i>OD ブロックのコンセプトを破壊する</i></td>&#10;</tr>&#10;</tbody></table>
 
 これまでも《棺の追放/Coffin Purge》などの墓地除去がありましたが、必要な時以外は無駄になりやすいという欠点を持っていました。  
 《解呪/Disenchant》系スペルと同じくサイドボードに用意されても、メインで使われるほどでは無かったのです。
@@ -680,7 +680,7 @@ render_recovery:
 
 結論から言えば、**「強い」**カードでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Wizards にはネクロ教信者でもいるのだろうか？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></figure><br><i>Wizards にはネクロ教信者でもいるのだろうか？</i></td>&#10;</tr>&#10;</tbody></table>
 
 ただしいくつかの難点があります。
 
@@ -702,7 +702,7 @@ render_recovery:
 もともとゾンビの多いデッキなので《墓生まれの詩神》はかなりのドロー能力が期待できます。  
  つまり序盤の手札破壊からクリーチャーを並べ、それを除去でサポートする - といった戦略をスムーズに行うため、つまりは息切れを防ぐエンジンとしてはうってつけというわけです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ライフはいらんから手札をくれ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></figure><br><i>ライフはいらんから手札をくれ</i></td>&#10;</tr>&#10;</tbody></table>
 
 そもそもネクロも当初の使われ方は《黒騎士/Black Knight》《Order of the Ebon Hand》《ストロームガルドの騎士/Knight of Stromgald》などの黒ウィニーをベースにしたものでした。  
  当時は《暗黒の儀式/Dark Ritual》や《Lake of the Dead》があったため《生命吸収/Drain Life》を使うことも容易でしたが、残念ながらそれらの黒魔術はすでに失われています。

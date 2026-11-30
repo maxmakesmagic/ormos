@@ -451,7 +451,7 @@ render_recovery:
 
 対する石田格は開幕ターンに《入念な研究/Careful Study》から《戦慄をなす者ヴィザラ/Visara the Dreadful》と《幻影のニショーバ/Phantom Nishoba》をディスカードというたちあがりで、はやくも観客からため息と歓声があがる。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="mogg fanatic" src="https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="mogg fanatic" src="https://i.ormos.uk/9d/b7/9db77fe89f00b9dc6c57401ee9f5968665cad7e9442ff63a42f32e3a8028e163.jpg"></a></figure>
 
 石田いわく「久々に負けてしまったダイスロール」とのことで、さらにマリガンスタートというちょっとした不運が重なっている。とはいえ、やはり予選ラウンドを独走してきた石田の圧倒的なパフォーマンスは健在ということだろうか。
 
@@ -473,7 +473,7 @@ render_recovery:
 
 そしてセット《血染めのぬかるみ/Bloodstained Mire》。ここで《包囲攻撃の司令官/Siege-Gang Commander》をプレイグラウンドに送り込み、現在4/4というサイズの《幻影のニショーバ/Phantom Nishoba》を対処するための十分なブロッカーをそろえる事が出来たのだった。これによって石田の攻勢は水をさされてしまうことになり、その静寂を狙いすまして若き挑戦者は《火花鍛冶/Sparksmith》、《モグの狂信者/Mogg Fanatic》を戦線に追加する。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phantom Nishoba" src="https://i.ormos.uk/78/b1/78b127d0629a5c3ad87ac0e5d3224b468e5dbefb368ad20897822dc63ddc69d8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phantom Nishoba" src="https://i.ormos.uk/78/b1/78b127d0629a5c3ad87ac0e5d3224b468e5dbefb368ad20897822dc63ddc69d8.jpg"></a></figure>
 
 志岐の残りライフはわずか6点というところまで削り落とされていたのだが、石田は《朽ちゆくインプ/Putrid Imp》を追加することくらいしか出来ない。そのため、ここにきてイニシアティヴが若き挑戦者の手に渡ってしまう。
 
@@ -516,7 +516,7 @@ render_recovery:
 
 ### Game 3
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Vampiric Tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vampiric Tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></a></figure>
 
 再度志岐に先攻がうつっての最終戦。泣いても笑ってもグランプリ岡山はこのデュエルで終幕となる。そして石田格はここでも後手マリガン。卓上には重苦しい沈黙が続き、石田は6枚になったハンドをキープすることになった。
 

@@ -526,7 +526,7 @@ render_recovery:
 
 ### カード評価
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Jareth, Leonine Titan" src="https://i.ormos.uk/9c/12/9c125149db553d38764b781198fd178985dfe88caff6f8c9436ce675142422f3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Jareth, Leonine Titan" src="https://i.ormos.uk/9c/12/9c125149db553d38764b781198fd178985dfe88caff6f8c9436ce675142422f3.jpg"></figure>
 
 **《獅子面のタイタン、ジャレス/Jareth, Leonine Titan》**  
 単純明快、狂った強さだ。７マナ８マナあたりまえというこのフォーマットにおいて、このピットファイター君は並み居るモンスター軍団以上の活躍をより少ないマナコストでやってのけてくれる。一度《ジャレス》が出てしまったなら、対戦相手はライフゲインか《踏み荒らし/Overrun》でもしないことには５ターン後の死を免れられないわけで、このフィニッシャーとしての決定力が彼を《クレリック》セクションへと分類させた。正直なところ､《平地/Plains》が２枚以上デッキに投入される予定だったなら…これこそ君のファーストピック（初手どり）だ。
@@ -534,7 +534,7 @@ render_recovery:
 **《アクローマの復讐/Akroma’s Vengeance》**  
 解き放たれた怒りは絶対的な力ですべてを無にかえしてしてしまう。そう、このセット全体を見渡しても､この《アクローマの復讐/Akroma’s Vengeance》よりも盤上のコントロール能力で優るカードというのは見つからない。リソースを少し温存した状態でこのスペルをプレイすることによって、あわれな対戦相手を文字通り圧倒する機会を得ることが出来るだろう。それこそ自暴自棄ななりたくなるような劣勢のときにプレイしてやるスペルとしてもなかなか良いだろうし、おかげでサイクリングする機会はほとんどないだろうな。これぞ、残る14枚のカードを確認せずにピックしてもかまわない王様レア。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Silent Specter" src="https://i.ormos.uk/ad/d2/add2fca578eaff13eca7d9ecab6617431a981e513e6738b4a7582a07573e2558.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Silent Specter" src="https://i.ormos.uk/ad/d2/add2fca578eaff13eca7d9ecab6617431a981e513e6738b4a7582a07573e2558.jpg"></figure>
 
 **《沈黙の死霊/Silent Specter》**  
 これはいつものプレリリースのおまけFOILカードとは一味違う。4/4フライングという文句のないパフォーマンスだけでなく、その特殊効果が発動すればそれだけでゲームに勝ててしまうことも少なくないだろうという化け物ぶりだ。《沈黙の死霊/Silent Specter》以上に強いカードがパックに潜んでいることは滅多にないだろう。
@@ -545,7 +545,7 @@ render_recovery:
 **《新たな夜明けの印形/Sigil of the New Dawn》**  
 ゲーム序盤ではこれといったパフォーマンスをみせてくれないが、終盤における強さは尋常じゃない。考えてみて欲しい：何も死ななくなるんだ。そうなると君はたった一枚の脅威となるカードを用意できればいい。なんせ、たった一枚でもそいつは決して死なないわけで、何度も何度も対戦相手に襲い掛かることができるんだから。対戦相手が万策尽きるまでそのプロセスを繰り返してやればいいわけで、そういう場合になればこのカードはかなり強い。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gangrenous Goliath" src="https://i.ormos.uk/63/04/63049edcc2c457c4b83db2129142e6b59a7d5a5db34361818d6b390c0eed29f4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gangrenous Goliath" src="https://i.ormos.uk/63/04/63049edcc2c457c4b83db2129142e6b59a7d5a5db34361818d6b390c0eed29f4.jpg"></figure>
 
 **《壊疽の大巨人/Gangrenous Goliath》**  
 ようやく除去できた4/4クリーチャーがすぐさま帰ってきてしまうというのはいただけないだろう。ほかの多くの自己再生型クリーチャーとは違って､この《壊疽の大巨人/Gangrenous Goliath》は復活をとげるための条件がかなり甘い。「アップキープのあいだに」というような制約もないし、《クレリック》３体を展開するのはそれほど難しいことではないだろう。この環境ではさほど4/4というサイズは目立たないような気がしてるそこの君、とりあえずオレを信じてみなよ。コイツは強いぜ。
@@ -553,7 +553,7 @@ render_recovery:
 **《アクローマの祝福/Akroma’s Blessing》**  
 オレがこのカードを大好きな理由は沢山あるわけなんだが、とりあえずこれだけは書いておこう：特定の色のブロッカーをすべてすりぬけてダメージを与えられるようになるフィニッシャー・カードだからだ。ちなみに、万が一いらない場合もサイクリングできるし、戦闘で自分のクリーチャーを護ってもいい。コストが安くてプレイしやすく、得られる効果も素晴らしい。そうなると早めにピックすべきだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rotlung Reanimator" src="https://i.ormos.uk/9d/13/9d13bc355eb151c9fddfcdbaa853131f151b377ae396739efe983155ba7b8a1b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rotlung Reanimator" src="https://i.ormos.uk/9d/13/9d13bc355eb151c9fddfcdbaa853131f151b377ae396739efe983155ba7b8a1b.jpg"></figure>
 
 **《腐れ肺の再生術師/Rotlung Reanimator》**  
 一般に３マナ2/2というのは王道ともいえるサイズで、このクリーチャーに関して言うとプラスアルファが凄い。かつての《暗影のボブキャット/Penumbra Bobcat》がこのカードと似たような動きをしたわけだが、いくら《ボブキャット》でも自分以外のクリーチャーが死んだときにクリーチャーを作り出すような横暴はしなかった。しかし、コイツはそれをやってのけている。とりあえず、一度でもこのクリーチャーを対戦相手の前でプレイしてみてくれれば話は早い。
@@ -561,7 +561,7 @@ render_recovery:
 **《間に合わせの鎧/Improvised Armor》**  
 「パンツ」はより巨力になった。この「パンツ」というのはパワーとタフネスを増強するエンチャント・クリーチャーをさすここ数年来の用語なのだが､今回の「パンツ」はそのなかでも最高の強さを誇っているといえるだろう。なぜなら、このフォーマットにはコモンにバウンスカードが存在せず､また火力を見渡しても強化後のクリーチャーを焼き殺せるものはみあたらないからだ。これまではカードアドバンテージ的な面でエンチャント・クリーチャーをリスキーな存在だと考えるのが一般的だったが､今回はちょっと様相が異なっている。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></figure>
 
 **《宿命のネクロマンサー/Doomed Necromancer》**  
 これまたパワーハウスそのもの。一見して《宿命のネクロマンサー/Doomed Necromancer》自体はそれほどの存在には思えないかもしれないが、尋常ならざるサイズのクリーチャーを含んだフォーマットであるだけに、墓地に送り込んだファッティをリアニメイトして破壊の限りをつくしてやればいいだけのことだ。スタックを駆使したトリックによってカードアドバンテージを獲得できることと、対戦相手は君の墓地にあるクリーチャーのすべてを警戒し続けなければならないということを考えれば､こいつは十分な致命打にもなりうる。
@@ -569,7 +569,7 @@ render_recovery:
 **《魂を見つめるエイヴン/Aven Soulgazer》**  
 3/3飛行クリーチャーともあろうものがこんなに低く評価されていて驚いた？　でも、もちろんそれにはちゃんとワケがある。このオンスロートのようにマナというマナを目一杯に使用するフォーマットでは、展開されるクリーチャーのサイズはほかのフォーマットよりもはるかに大きなサイズになる。したがって3/3フライヤーというサイズはそれまでほどの美点ではなくなってしまうのだ。ただ、それでも誤解しないでほしいのは、このカードはそうはいっても十分に良いカードであるのだということ。まあ、オデッセイで《エイヴンの風読み/Aven Windreader》を初手ないし二手目でとったときほどのインパクトはないものの、それでも４、５番目にとるカードとしては文句のつけようがない。きっと、この《エイヴン》を出した返しのターンにとてつもないファッティを召喚されたとき…オレがいっていることのニュアンスをわかってくれるんじゃないかな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Daunting Defender" src="https://i.ormos.uk/37/76/377641aecc2c5bef5289904ffaf505273e1feaef921ae736943b7bf798dd305c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Daunting Defender" src="https://i.ormos.uk/37/76/377641aecc2c5bef5289904ffaf505273e1feaef921ae736943b7bf798dd305c.jpg"></figure>
 
 **《圧倒する防衛者/Daunting Defender》**  
 ５マナのカードではあるもの、オレはこのカードがすごく気に入っている。この《防衛者》は《クレリック》の軍隊をより除去しずらくブロックもしにくい存在へとパワーアップさせてくれるわけで、特に1/1クリーチャーなんかによる複数のブロックを完全に無力化してしまう。さらに《火花鍛冶/Sparksmith》や《ショック/Shock》といった火力による除去への耐性がつくことに関しては言うまでもない。もちろん、５マナで3/3というのはお買い得なサイズとはいえないが、コイツに関してはまったく問題ない。品質本位。
@@ -580,7 +580,7 @@ render_recovery:
 **《病みあがりの介護/Convalescent Care》**  
 これまた強力なカードだが、残りライフ５という条件を満たすのは安全とは言いがたい状況かもしれない。言い換えるなら､ライフトータルをきっちりとコントロールできるデッキにおいて、このカードはすさまじいアドバンテージを稼ぎ出すことができるものなのだ。このカードは場合によっては勝利に直結しうるし、逆に､まったくの紙クズになってしまうこともあるだろう。まあ、場合によってはマナバーンすることでライフトータルを調整することも視野にいれておくように。少なくとも､このカードをプレイした対戦相手にとどめをさすのは厄介だとは断言できる。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Battlefield Medic" src="https://i.ormos.uk/be/f0/bef0e8ee1fa5a81c1653101c67f4bc4e9d26c48cb9e5ea96d02f0e6efc174ca2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Battlefield Medic" src="https://i.ormos.uk/be/f0/bef0e8ee1fa5a81c1653101c67f4bc4e9d26c48cb9e5ea96d02f0e6efc174ca2.jpg"></figure>
 
 **《戦場の衛生兵/Battlefield Medic》**  
 このカードはたしかに強いが、そこまでピックをあせる必要はないだろう。《火花鍛冶/Sparksmith》と同じように、同族のカードが増えれば増えるほど威力が増すというタイプのカードではあるが、こちらはダメージを与える側ではなくて軽減する側である。また繰り返しになるが､このカードは《クレリック》デッキをドラフトしているものにとっては強力な存在だが､ほかのプレイヤーにとってはそれほどのものではない。つまり、もっと普通に強いカードがピックの候補であるのなら、ここではコイツをパスするというのも考えていい。
@@ -594,7 +594,7 @@ render_recovery:
 **《真実の信仰者/True Believer》**  
 応酬されるスペルのほとんどがプレイヤーではなくクリーチャーを対象としたものになるわけだから、このカードは構築向きのカードだといえるだろう。まあ、そうはいっても![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)というコストで2/2クリーチャーというのはマナカーヴを考えると素晴らしい存在だし、それに…もしかしたら対戦相手がハンドに《焼けつく肉体/Searing Flesh》を３枚抱えているかもしれないし。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Doubtless One" src="https://i.ormos.uk/bf/32/bf32d7ee8e8a3ff059dd26b50671f6f025ff049c23efa374b211a03be717fa24.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Doubtless One" src="https://i.ormos.uk/bf/32/bf32d7ee8e8a3ff059dd26b50671f6f025ff049c23efa374b211a03be717fa24.jpg"></figure>
 
 **《疑念無き者/Doubtless One》**  
 まったくもって、このシリーズのカードの強さは君が行ったドラフトの内容に大きく依存したものとなる。正直なところ､この手のカードからピックしはじめて『部族』決め打ちドラフトというのはいただけないと思うのだが､ドラフトを進める過程で君の選択した『部族』と噛みあったタイプにものがみつけられたなら、それは喜んでピックすべきものだろう。《クレリック》という『部族』は特にゲームを長引かせる能力に特化しているわけだから、《疑念無き者/Doubtless One》は実に巨大なサイズに膨れ上がってくれることを期待していい。ほかの《クレリック》たちにささえられた状況なら、コイツは実に素晴らしいカードとなる。
@@ -602,7 +602,7 @@ render_recovery:
 **《雨ざらしの旅人/Weathered Wayfarer》**  
 「有能なる新生《土地税/Land Tax》」このカードの第一印象をみんなこう語っていたものだが、不幸にもこのカードはそこまで騒ぎ立てるほど壊れてはいない。…もちろんいいカードだけど。ちょっと考えてみてほしいんだが､《雨ざらしの旅人/Weathered Wayfarer》をプレイするということは対戦相手に２マナ分のリードを許すことを意味するのだということに気がついてもらえるだろうか。そう…まず、能力起動条件を満たすためには１マナ少ない状況である必要があって、さらに起動コスト自体が１マナ要求されるというわけだ。結局､ちっぽけなカードアドバンテージにはこだわっていられないことが多いだろうと思う。もちろん、オレはこのカードをプレイしたいと思っているわけだが､そんなに早い段階で無理してピックするもんじゃないと考えている。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Oblation" src="https://i.ormos.uk/c6/81/c6813341c22624b5efea8848f64045d433fee3a251be09dd7fd2c5aa7a53aac5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Oblation" src="https://i.ormos.uk/c6/81/c6813341c22624b5efea8848f64045d433fee3a251be09dd7fd2c5aa7a53aac5.jpg"></figure>
 
 **《奉納/Oblation》**  
 オレはこのカードが結構気に入ってたりする。なぜなら、不必要になったクリーチャーをカードアドバンテージに変換してくれるし、除去されてしまいそうになっているクリーチャーを救うこともできるからだ。また、対戦相手のブロッカーをどけてとどめをさしてやるために使うことだってできる。オレにとっての《奉納/Oblation》はまさに対面のプレイヤーが開封したパックなんかに入っていて欲しいカードというわけで、５手目にこれがとれたら嬉しいかな。
@@ -613,7 +613,7 @@ render_recovery:
 **《祖神の預言者/Ancestor’s Prophet》**  
 いわゆる《ロード》シリーズの中ではもっとも魅力に欠ける存在だろう。《クレリック》デッキを組む以上、起動コストを満たすことが厳しすぎるとは言わないが…ライフを得るだけでは、そもそも問題を解決したことにはならないし、対戦相手を打ち負かす手段でもない。ましてや、４３枚デッキをプレイしてライブラリーアウトを狙うというのも違うだろう。まあ、《クレリック》デッキのパーツとして機能してくれるだろうが、２手目とか３手目というのではなく、６番目か７番目あたりにとりたいカードだと思っている。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Headhunter" src="https://i.ormos.uk/e3/fe/e3fe55149825e7fb055abb5b16f73404c3f6b14812944bca29c0f7af1966e975.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Headhunter" src="https://i.ormos.uk/e3/fe/e3fe55149825e7fb055abb5b16f73404c3f6b14812944bca29c0f7af1966e975.jpg"></figure>
 
 **《首を狩る者/Headhunter》**  
 このちいさなハンターは興味深い一枚で､やはりこれは「変異」の能力をもっているというだけでゴミカードには決してならないだろう。デッキが不安定なリミテッド・フォーマットでは４ターン目までスペルをとなえられないということもしばしばで、そんなゲームでの第２ターン目に《首を狩る者/Headhunter》が登場したらかなり厄介なことになるだろう。
@@ -621,7 +621,7 @@ render_recovery:
 **《堕ちたる僧侶/Fallen Cleric》**  
 これまた「変異」クリーチャーで、とくにミラーマッチにおけるポテンシャルはちょっとしたものだ。ただ、自軍の《クレリック》によるダメージ軽減などの対象にもならないカードであるということは忘れないように。したがって、そんなに慌ててとるカードではない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Daru Healer" src="https://i.ormos.uk/9d/30/9d30b6eb67a41ddfb3db38c4217a6715ba032c74c3378b466508a7849be4d06b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Daru Healer" src="https://i.ormos.uk/9d/30/9d30b6eb67a41ddfb3db38c4217a6715ba032c74c3378b466508a7849be4d06b.jpg"></figure>
 
 **《ダールの癒し手/Daru Healer》**  
 無害な2/2クリーチャーが表を向くと､ある意味では面白くもなんともない能力が姿をあらわすことになる。この《癒し手》の「変異」コストは実に手軽なもので、デカブツを戦闘から無傷で護ってくれるだろう。相手の不意をつくことで得られるアドバンテージが実に魅力的であるため、個人的には表向きではなく「変異」クリーチャーとしてプレイしたいことが多いだろうと思っている。
@@ -632,7 +632,7 @@ render_recovery:
 **《闇の覆い/Cover of Darkness》**  
 《畏怖/Fear》はとても強力な回避能力である。《クレリック》デッキはゲームの展開スピードをとにかく遅らせるわけだから、そんな膠着した状況からの《闇の覆い/Cover of Darkness》はまさしくエンドカードとして最適だろうということでこのカードはこのカテゴリーで紹介した。《戦慄の葬送歌/Dirge of Dread》のないフォーマットではもっと高く評価されるであろうカードだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Ebonblade Reaper" src="https://i.ormos.uk/41/e8/41e87d0d83c85d573bd87e3895bbefad230f46a4281f65e6299fa76ea0345294.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Ebonblade Reaper" src="https://i.ormos.uk/41/e8/41e87d0d83c85d573bd87e3895bbefad230f46a4281f65e6299fa76ea0345294.jpg"></figure>
 
 **《漆黒の刃の死神/Ebonblade Reaper》**  
 《首を狩る者/Headhunter》と同様に、このカードは序盤において対戦相手を破壊してやろうという一枚であるわけだが…やはり２マナと３マナの違いは非情に大きい。正直なところ「変異」のクリーチャー同士で相打ちをとるという展開がもっとも多くなるカードだと思うが､ブロックされなかったなら８～１０点規模の大ダメージを一気に与えることができるわけだ。もちろん、その一撃のためには５マナ必要なのだが…
@@ -640,7 +640,7 @@ render_recovery:
 **《陰謀団の処刑人/Cabal Executioner》**  
 これまた《漆黒の刃の死神/Ebonblade Reaper》と同カテゴリーの一枚だが、明らかにまったく異なったカードであるといえる。まず、クリーチャーそのものとしてのコストパフォーマンス（パワー/タフネス）には優れず、一方で「戦闘ダメージを与えるとき」の能力は強力、そして･･･伏せたままにしておくには「変異」コストが高すぎるクリーチャーである。先述した《死神》はプレイヤー本体を殺すための能力で、こちらは対戦相手のクリーチャーを除去する能力と言うわけだ。オレの下した判定の結果としては、《漆黒の刃の死神/Ebonblade Reaper》のほうが優勢勝ち。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dawning Purist" src="https://i.ormos.uk/92/d8/92d836e1ff3fb6fa4492dc07ad72ae9573b12ee31249854839299ad3a5a8416c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dawning Purist" src="https://i.ormos.uk/92/d8/92d836e1ff3fb6fa4492dc07ad72ae9573b12ee31249854839299ad3a5a8416c.jpg"></figure>
 
 **《夜明けの浄化者/Dawning Purist》**  
 コイツの能力を起動したくなるようなエンチャントメントはさほど多くはないフォーマットであるわけだが、なにはともあれ「変異」であることは素晴らしい美点で、《ショック/Shock》の立派な的になってくれるだろう。どんなカードであれ、早い段階でピックされるようなパワーカードとの一対一交換をもたらしてくれるカードは優秀だ。この《夜明けの浄化者/Dawning Purist》はエンチャントメント破壊能力と言うボーナスまでもっているわけだから、なお良いだろう。
@@ -657,7 +657,7 @@ render_recovery:
 **《敵意の信奉者/Disciple of Malice》**  
 やはり、《信奉者》は本来の能力でプレイされるよりも無色マナによるサイクリング・カードとして使用されていることが多いようだ。もっとも、このカードは《兵士/Soldier》デッキにはかなり効くんだけれど。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Starlit Sanctum" src="https://i.ormos.uk/58/10/58101c85cef6bd2f1856585cacb4ed8541c27c51f04b65513fd641dfe2481d68.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Starlit Sanctum" src="https://i.ormos.uk/58/10/58101c85cef6bd2f1856585cacb4ed8541c27c51f04b65513fd641dfe2481d68.jpg"></figure>
 
 **《星明りの聖域/Starlit Sanctum》**  
 二つある能力はともに有能だが、特に黒い能力が評価されている。《クレリック》を生贄にささげて対戦相手のライフを減らすというこの能力は､いわゆるスタック・トリックと組みあわせると非情に強力だからだ。対戦相手のライフを十分に削り落としてあるならこのカードによる射撃だけで決着をつけてしまうという作戦にうってでることも可能だが､･･･このカードの真価は君のライフトータルを任意の方向へ操作できることにもあり、対戦相手の計算を狂わせることができるというわけだ。忘れてちゃならないのは､この手のカードは君以外にとってはまったく何の役にも立たないのだということ。だから、３手目か４手目でこのカードを見つけても､それを下家へパスすることをおそれることはない。
@@ -668,7 +668,7 @@ render_recovery:
 **《優雅の信奉者/Disciple of Grace》**  
 一般的に、このフォーマットで黒と赤のどちらも含まないデッキはクリーチャー・コントロール能力に問題があると言われているわけだから､このクリーチャーは全体の半数にあたるデッキにたいしての有効カードということになるのだろうか？　･･･もちろん、そうはいかない。無色の「変異」クリーチャーが存在し、多くのクリーチャーが《畏怖/Fear》能力をもっているこのフォーマットでは、思ったほどこの《信奉者》がブロッカーとして活躍できることは少ないだろうからだ。もちろん、サイクリングできるカードであることは評価できるが、だからといってこれがドラフトできて大喜びってこともない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Renewed Faith" src="https://i.ormos.uk/2c/99/2c994a8bf279a8386bfe27bfca53b6bf34a63cf7ece821e97b56420dff6495ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Renewed Faith" src="https://i.ormos.uk/2c/99/2c994a8bf279a8386bfe27bfca53b6bf34a63cf7ece821e97b56420dff6495ba.jpg"></figure>
 
 **《新たな信仰/Renewed Faith》**  
 サイクリングはいいものだ。この特殊能力がついている段階で完全なクソカードというのは存在しなくなるわけで、中でもコイツにはボーナスまでついてくる。２ライフというのはたしかに大騒ぎするようなものではないかもしれないけれど、２マナでサイクリングしたおまけでついてくるのだから文句のつけようがない。６点のライフを得ることでダメージレースを逆転することもあるだろうし、それほ優先順位の高いカードではないわけだが、このカードはおそらく君が考えている以上に強いはずだ。
@@ -679,7 +679,7 @@ render_recovery:
 **《啓蒙/Demystify》**  
 サイドボードのために用意するカードとしては素晴らしい一枚だが､このフォーマットではこのカードをメインデッキに投入する理由はみあたらないだろう。一枚ピックしておいて、適当な対象をみつけたらサイドインしてくれ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Head Games" src="https://i.ormos.uk/04/25/0425205b4c94aa9e12e68609f435005768fab441a8a11c1fb5ae3c09a85fef4f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Head Games" src="https://i.ormos.uk/04/25/0425205b4c94aa9e12e68609f435005768fab441a8a11c1fb5ae3c09a85fef4f.jpg"></figure>
 
 **《頭脳いじり/Head Games》**  
 このスペルをいつも５ターン目にキャストできて、対戦相手のハンドから４マナ、５マナ、６のクリーチャーをディスカードできるなら･･･オレはこのスペルのことをもうちょっと好きになれたんだろうな。しかし、そういったシチュエーションを想定しない限り､このカードは割に合わない。
@@ -696,7 +696,7 @@ render_recovery:
 **《苦難の魔除け/Misery Charm》**  
 この《魔除け》は３つの能力で構成されている。一つはゴミクズで、残りは《クレリック》デッキでならまあ許容範囲という能力、そして《クレリック》デッキ「対策」ともいうべき能力だ。メインに投入するべきカードではないし、そもそも新しい《魔除け》シリーズではもっとも弱い一枚だろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nova Cleric" src="https://i.ormos.uk/16/5e/165e0838aa9eaa6e33b3dc8906941acef9a115ce3f493ee0d0f57343f1319613.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Nova Cleric" src="https://i.ormos.uk/16/5e/165e0838aa9eaa6e33b3dc8906941acef9a115ce3f493ee0d0f57343f1319613.jpg"></figure>
 
 **《新星の僧侶/Nova Cleric》**  
 サイドボードカードであるわけだが、どうせなら《啓蒙/Demystify》のほうがいいだろう。しかし、もちろん、残り数枚の段階で残っていたなら拾っておこう。その段階で《啓蒙/Demystify》が残っていることもないだろうし。

@@ -403,7 +403,7 @@ Game 3: Ravitz vs. Malka
 
 Josh kept a slow hand that put a third-turn Kitsune Diviner into play while Sol's first turn Frostling nibbled around the edges of Josh's life total. He added a Brutal Deceiver and Josh's Ronin Houndmaster stayed back to watch the gates. Frostling took out the Diviner end-of-turn and there was no attack from Sol, who sculpted a Jade Idol. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sokenzan Bruiser" src="https://i.ormos.uk/f5/75/f575c28701759ed5239f7f3c7e5f4edad54a9be595bd7eace76076c4874c7d38.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sokenzan Bruiser" src="https://i.ormos.uk/f5/75/f575c28701759ed5239f7f3c7e5f4edad54a9be595bd7eace76076c4874c7d38.jpg"></a></figure>
 
 Josh -- hand to forehead in agony -- Cage of Hands-ed the Deceiver. Sift through Sands got the Idol in for four but did not find Sol a fifth land -- he discarded Higure, the Still Wind. Josh played the Kami of Tattered Shoji from his opening grip. 
 

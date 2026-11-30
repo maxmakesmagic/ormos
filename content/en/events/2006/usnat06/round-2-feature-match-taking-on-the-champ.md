@@ -216,7 +216,7 @@ Just in time: De Rosa untapped and dropped Glare of Subdual, sitting on a board 
 
 Eisel now faced the Predator/Glare problem as the enchantment-eating Predator was tapped down in his attack step. He charged the Red Zone with North Tree anyway, and it crashed into four power worth of Watchwolf and the remaining untapped saproling. He dropped a second Predator, seeing an opportunity to have more Predators than De Rosa had tappers.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Arashi the Sky Asunder" src="https://i.ormos.uk/e2/1d/e21d8d05a7b87c1c0d5f88b67391ea1c12a499e8694e93b5492ff8a9c343e19a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Arashi the Sky Asunder" src="https://i.ormos.uk/e2/1d/e21d8d05a7b87c1c0d5f88b67391ea1c12a499e8694e93b5492ff8a9c343e19a.jpg"></a></figure>
 
 De Rosa had other plans, dropping a very large, flyer-killing Arashi, the Sky Asunder - into play, not channeled.
 
@@ -233,7 +233,7 @@ Now it was De Rosa's turn to peruse the board. He looked at his drawn card and s
 
 "I have to activate it for four, right?" joked the defending National Champion. "I've actually never activated that in my life."
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Yosei the Morning Star" src="https://i.ormos.uk/a5/f0/a5f0617b267ad2176883b73bc50fa43270aabffff6c5090f686c4967a84958e7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Yosei the Morning Star" src="https://i.ormos.uk/a5/f0/a5f0617b267ad2176883b73bc50fa43270aabffff6c5090f686c4967a84958e7.jpg"></a></figure>
 
 Eisel made three illusions in response, and binned the legend. He untapped, swung in with the illusions and two Llanowar Elves after his Predators were tapped down, and had De Rosa on the ropes at 4. To top it off he made another Predator.
 

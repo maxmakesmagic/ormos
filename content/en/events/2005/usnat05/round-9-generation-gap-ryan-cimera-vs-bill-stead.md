@@ -343,7 +343,7 @@ Cannily, Ryan brought with just the Leafcaller.
 
 "I'll take the bait," said Bill, who put his Floodbringer in harm's way. The young rookie shrugged his shoulders and summoned Frostling. Frostling's being a Spirit triggered Elder Pine of Jukai before the sacrificial one-drop pointed itself at the wounded Moonfolk Wizard.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Otherworldly Journey" src="https://i.ormos.uk/0c/4b/0c4b53bfe4a3da3e9e217b29b03b919738c8d7564cb72382e846a80872f5ab62.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Otherworldly Journey" src="https://i.ormos.uk/0c/4b/0c4b53bfe4a3da3e9e217b29b03b919738c8d7564cb72382e846a80872f5ab62.jpg"></a></figure>
 
 "This time I *did* get ya," commented the veteran. Floodbringer took an Otherworldly Journey and came back a 2/3.
 
@@ -381,7 +381,7 @@ Bill had been doing a lot of work but had only reduced Ryan to maybe 14 life. On
 
 The now lordly landed Cimera summoned quite a five on his turn eight: Kashi-Tribe Warriors. Stead couldn't suppress a chuckle. "I never said my deck was good," smiled Cimera. Good or no, the game had started to slip from Bill.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kashi-Tribe Warriors" src="https://i.ormos.uk/bc/d1/bcd1ff22423ee31d8c10a7a0c89343928cd3fdb19522d25237e62a053d8653ca.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kashi-Tribe Warriors" src="https://i.ormos.uk/bc/d1/bcd1ff22423ee31d8c10a7a0c89343928cd3fdb19522d25237e62a053d8653ca.jpg"></a></figure>
 
 Over the next couple of turns, both mages started to accumulate more creatures. A Scaled Hulk netted Ryan Forest, Forest, Mountain, which finally put a smile on his face. Bill deployed Kami of the Honored Dead; at the end of Ryan's turn, he tried to figure out where to aim his Consuming Vortex.
 

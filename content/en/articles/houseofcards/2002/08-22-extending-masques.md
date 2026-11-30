@@ -866,7 +866,7 @@ Now it's time to leave your annoying Rebel decks, Rishadan Ports, Nether Spirits
 
 ### Food Chain
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Food Chain" src="https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Food Chain" src="https://i.ormos.uk/86/9e/869ed5a4839e79e9c08ed1e1dd8135bbe1d3670fdca5d60e39e02dd15215c921.jpg"></a></figure>
 
 The appeal of Food Chain is pretty obvious. With the Chain, you can transform your little creatures into big creatures. For example, imagine a scenario in which you play a turn-one Llanowar Elves, a turn-two Vine Trellis and another Elves, and then a turn-three Food Chain. On turn four, you can calmly drop a fourth forest, tap your critters, sacrifice everything to Food Chain, and then play a whopping *13/13 Ivy Elemental of seething green fury!!!!*Woo hoo! Sign me up!
 
@@ -888,7 +888,7 @@ The deck below operates on a few Food Chain tenets:
 
 ### Kyren Negotiations
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kyren Negotiations" src="https://i.ormos.uk/28/06/2806b6f4abf440bdc73bbf1917f6b80e5fff63c494ebc1a49a526adeaea5a728.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kyren Negotiations" src="https://i.ormos.uk/28/06/2806b6f4abf440bdc73bbf1917f6b80e5fff63c494ebc1a49a526adeaea5a728.jpg"></a></figure>
 
 I find two features of Kyren Negotiations particularly attractive. First, it promotes a deck with lots and lots of creatures. Second, it provides a win condition on the off-chance those creatures can't attack because of a superior opposing defense, such as Teferi's Moat, Orim's Chant, Web of Inertia, and so on. The fact that your creatures can damage your opponent the turn they come into play is nice, too.
 
@@ -904,7 +904,7 @@ Of course, you can always try both ideas in the same deck . . . .
 
 ### Delraich
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Delraich" src="https://i.ormos.uk/35/65/356591848aefd6c63f12c937cb2833528ffa2ca95b4c8fb44a9336db78198ac3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Delraich" src="https://i.ormos.uk/35/65/356591848aefd6c63f12c937cb2833528ffa2ca95b4c8fb44a9336db78198ac3.jpg"></a></figure>
 
 Okay, hands up: Who honestly hasn't tried to use Delraich in a deck with Sengir Autocrat?
 
@@ -918,7 +918,7 @@ But back to Sengir Autocrat for a moment. Have you noticed that it is a Minion? 
 
 ### Avatar of Hope
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Avatar of Hope" src="https://i.ormos.uk/49/94/499450d94eb1345ddd7a745e0d060fbaa119d1c5fe9cfd1d36cd9dbef224d1d4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Avatar of Hope" src="https://i.ormos.uk/49/94/499450d94eb1345ddd7a745e0d060fbaa119d1c5fe9cfd1d36cd9dbef224d1d4.jpg"></a></figure>
 
 All of the Avatars are great fun, but somehow Avatar of Hope is most often left alone. This avoidance is understandable. After all, although few people would scoff at a 4/9 flier for ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif), it possesses by far the most dangerous and difficult-to-create Avatar "condition." In fact, the ways you can lose with 3 or fewer life, even with a 4/7 flier on the table, are too numerous to mention.
 

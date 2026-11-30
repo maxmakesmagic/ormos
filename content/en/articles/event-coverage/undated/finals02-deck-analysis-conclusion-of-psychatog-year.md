@@ -1241,7 +1241,7 @@ render_recovery:
 
 確かにスペルを防ぐ手段を一切持たないものの、《神の怒り/Wrath of God》などは大抵《藪跳ねアヌーリッド/Anurid Brushhopper》が解決してくれるはずです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Anurid Brushhopper" src="https://i.ormos.uk/13/97/1397f3fc03b2fc348eb44cba694769a3a64e5da2f9be40806d9b15bd31d5e0c5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>異常なパフォーマンス</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Anurid Brushhopper" src="https://i.ormos.uk/13/97/1397f3fc03b2fc348eb44cba694769a3a64e5da2f9be40806d9b15bd31d5e0c5.jpg"></figure><br><i>異常なパフォーマンス</i></td>&#10;</tr>&#10;</tbody></table>
 
 対ビートダウンで威力を発揮する《賛美されし天使/Exalted Angel》、メインからの《崇拝/Worship》とメタゲームは間違っていなかったと思えるこの白緑ですがやや誤算がありました。  
  初日で好成績を出したビートダウンプレイヤーの大半が 2 日目のエクステンデッドで落ちていってしまったため、コントロールに包囲される形になってしまったのです。
@@ -1272,7 +1272,7 @@ render_recovery:
 
 （西村のものは[The Finals 2002](/ja/articles/event-coverage/2003/01-10-the-finals-2002)内の[Standard Metagame](/en/events/2003/jpfin02/standard-metagame)で紹介しているため省略）
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nantuko Monastery" src="https://i.ormos.uk/f5/20/f52078421d867410bfdf4c49a0e83d3e623691cf109f52ccc69412098f092e82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>多目の土地にばっちりフィット</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Nantuko Monastery" src="https://i.ormos.uk/f5/20/f52078421d867410bfdf4c49a0e83d3e623691cf109f52ccc69412098f092e82.jpg"></figure><br><i>多目の土地にばっちりフィット</i></td>&#10;</tr>&#10;</tbody></table>
 
 さて初日のスタンダードだけ見ると好成績を叩き出したサイクリングですが、ベスト 8 に残りつつも 2 人とも初戦で敗れてしまいました。
 
@@ -1306,7 +1306,7 @@ render_recovery:
  クロックが弱いために《未来予知》の余裕があり、しかも《激動》のようにタップアウトしたところで危険なスペルはほとんど限られているというわけです。  
  特にサイクリングにとって《未来予知》は致命的とも言えます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Standstill" src="http://www.wizards.com/global/images/magicjp/general/Standstill.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>除去と組み合わせれば手軽なアドバンテージ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Standstill" src="http://www.wizards.com/global/images/magicjp/general/Standstill.jpg"></figure><br><i>除去と組み合わせれば手軽なアドバンテージ</i></td>&#10;</tr>&#10;</tbody></table>
 
 野道のサイカトグは Zevatog を思い出させるような《霊気の噴出/Aether Burst》《行き詰まり》セットが用意されており、非常に対クリーチャーを意識した構成です。  
  コントロール相手にも《行き詰まり》が活用しやすいように《ゾンビの横行/Zombie Infestation》まで入っており、《行き詰まり》を無駄カードにしにくい心遣いに好感が持てますね。  
@@ -1330,7 +1330,7 @@ render_recovery:
 
 それになにより《野生の雑種犬》と《貪欲なるベイロス/Ravenous Baloth》による早期のクロックは頼もしい限りで、場合によっては《憤怒/Anger》などでリアニメイト戦略以外での決着もありえるわけです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wild Mongrel" src="https://i.ormos.uk/80/81/8081557898e706d1e6803499840a4d8a3177a50196caada3c1817f0a777d08ca.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>嫌になるくらい万能</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Wild Mongrel" src="https://i.ormos.uk/80/81/8081557898e706d1e6803499840a4d8a3177a50196caada3c1817f0a777d08ca.jpg"></figure><br><i>嫌になるくらい万能</i></td>&#10;</tr>&#10;</tbody></table>
 
 とまあ緑を足すことによって得られるメリットは多いわけなのですが、反面スペースの都合で手札破壊が入っていません。  
  ダメージクロックと手札破壊のどちらがコントロールに対する答えになるかは、ほとんど好みの問題でしょう。  
@@ -1352,7 +1352,7 @@ render_recovery:
 Finals'02 の優勝を果たしたこの黒コンですが、初日は 3-2 という結果だったので一概に最強デッキということはできません。  
  確かにアーティファクトがレアな環境下での《罠の橋》はとても強力な存在ではありますが、対コントロールを意識して構築されたデッキのため《無垢の血/Innocent Blood》などが削られており、《罠の橋》を引けずに押し切られてしまうこともしばしばあるように見受けられます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Undead Gladiator" src="https://i.ormos.uk/b3/17/b317fd2148c47d0a1d530f57c73a7f2634ead98bda439a782fb79a23561a7b33.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>まず高速回転させるところから始まる</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Undead Gladiator" src="https://i.ormos.uk/b3/17/b317fd2148c47d0a1d530f57c73a7f2634ead98bda439a782fb79a23561a7b33.jpg"></figure><br><i>まず高速回転させるところから始まる</i></td>&#10;</tr>&#10;</tbody></table>
 
 ただ言い換えればメタゲームの読み次第でいくらでも構成しなおすことができるわけであり、それこそ《占骨術/Skeletal Scrying》の枚数を減らしたり《陰謀団式療法/Cabal Therapy》を抜いたりして《無垢の血》を足すこともできますし、対コントロールには《未来予知》並みに危険な《ミラーリ/Mirari》をメインに投入することも選択できるというわけです。
 
@@ -1373,7 +1373,7 @@ Finals'02 の優勝を果たしたこの黒コンですが、初日は 3-2 と�
 
 ただやはり除去が多すぎるためかクリーチャー以外のコントロールデッキは苦手なようでした。 まあ黒コントロールにおける《アンデッドの剣闘士》のようなカードが無いからそれも当然と言えば当然なのですが。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Akroma's Vengeance" src="https://i.ormos.uk/a7/7b/a77be6c25f8895f80b4912cccc96e0924011357916b8f2925ef27ef53c1ca555.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>誰も想定しない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Akroma's Vengeance" src="https://i.ormos.uk/a7/7b/a77be6c25f8895f80b4912cccc96e0924011357916b8f2925ef27ef53c1ca555.jpg"></figure><br><i>誰も想定しない</i></td>&#10;</tr>&#10;</tbody></table>
 
 このデッキの中で面白いのは《アクローマの復讐》。  
  メインでエンチャント破壊が取りづらい環境の中で《神の怒り》と《浄化/Purify》を併せ持つこのカード、無警戒なサイクリングプレイヤーを仰天させること間違い無しです。

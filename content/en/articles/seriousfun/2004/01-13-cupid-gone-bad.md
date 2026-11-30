@@ -524,11 +524,11 @@ Which only begs the question: who’s the someone picking this thing up and chuc
 
 Lessee, a smart-lookin’ creature for eight mana that doesn’t tap to attack and has loads of other abilities…where have I seen that before?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/79/c9/79c929d47152852dc871a1a20343b95232462a0d812cb760b96b926acbdf091b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/79/c9/79c929d47152852dc871a1a20343b95232462a0d812cb760b96b926acbdf091b.jpg"></a></figure>
 
 And for those of you who prefer less beefy, perhaps furrier heroes, we can do this at the three mana slot as well:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mirri, Cat Warrior" src="https://i.ormos.uk/aa/95/aa95c60e80c4ac542c083473a57d8a48e4ae43d1f874c8907bde23154c69692f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mirri, Cat Warrior" src="https://i.ormos.uk/aa/95/aa95c60e80c4ac542c083473a57d8a48e4ae43d1f874c8907bde23154c69692f.jpg"></a></figure>
 
 Whadda team! Let’s go right to the deck.
 
@@ -536,7 +536,7 @@ Whadda team! Let’s go right to the deck.
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Stalking Stones" src="https://i.ormos.uk/b4/65/b46536d997d48a767e749e1f839ecc918360602283fd73b17d0822e5c6228755.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stalking Stones" src="https://i.ormos.uk/b4/65/b46536d997d48a767e749e1f839ecc918360602283fd73b17d0822e5c6228755.jpg"></a></figure>
 
 All of the equipment has been tailored to this very specific curve – no creatures on turns four, five, or nine. That means some of the equipment, like Slagwurm Armor, will come out and attach on the same turn. Others (like the Scythe) may come out on turn two, and will attach during the “dead” turn four.
 
@@ -558,7 +558,7 @@ No, the color that loves this the most is green – which coincidentally, also d
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Seedborn Muse" src="https://i.ormos.uk/c5/75/c575c6b017a1378663397dcac088d5da66ecd6a64015c634651b262a6eab024b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Seedborn Muse" src="https://i.ormos.uk/c5/75/c575c6b017a1378663397dcac088d5da66ecd6a64015c634651b262a6eab024b.jpg"></a></figure>
 
 The idea here is to use the Heartseeker on the Birds of Paradise, so that you have some killer toucans just waxing creatures relentlessly. If you don’t have any Birds of Paradise, fear not: you now have an excuse to include those Katabatic Winds you’ve been dying to use. Or, I suppose, Whirlwind.
 

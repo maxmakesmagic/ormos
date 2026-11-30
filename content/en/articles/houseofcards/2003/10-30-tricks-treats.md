@@ -1164,7 +1164,7 @@ Ever since Alpha, one of the elements that set **Magic** apart from other games 
 
 **Ashen Ghoul** - Is it ickier if that's its own blood or someone else's?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Bloodcurdler" src="https://i.ormos.uk/2b/bb/2bbb32884409a7d74237e0cf853cd5553d795c51670cec2bc05c2075fef205ec.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bloodcurdler" src="https://i.ormos.uk/2b/bb/2bbb32884409a7d74237e0cf853cd5553d795c51670cec2bc05c2075fef205ec.jpg"></a></figure>
 
 **Bloodcurdler** - Freaks me out no end. Can you believe this came in for a *blue* card (Pulsating Illusion)?
 
@@ -1184,7 +1184,7 @@ Ever since Alpha, one of the elements that set **Magic** apart from other games 
 
 **Contagion** - The thing that always got me about this piece is that the cat-the haunted, death-possessed cat-seems scared too.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cosmic Horror" src="https://i.ormos.uk/98/37/98373b4f29747d762872ca75fba8d5a14956e660fec534c8932cdb78aabb5d60.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cosmic Horror" src="https://i.ormos.uk/98/37/98373b4f29747d762872ca75fba8d5a14956e660fec534c8932cdb78aabb5d60.jpg"></a></figure>
 
 **Corpse Dance** - Nice that it keeps an active social life.
 
@@ -1202,7 +1202,7 @@ Ever since Alpha, one of the elements that set **Magic** apart from other games 
 
 **Lake of the Dead** - Everyone out of the pool.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Juzam Djinn" src="https://i.ormos.uk/82/24/8224b00bac6033ce32d54391ee46aed3e28b27fcb700316c5253d3346034449b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Juzam Djinn" src="https://i.ormos.uk/82/24/8224b00bac6033ce32d54391ee46aed3e28b27fcb700316c5253d3346034449b.jpg"></a></figure>
 
 **Lhurgoyf** - I still remember the visceral reaction I had when I figured out the monster's tube-like maw was slurping down a whole frozen corpse.
 
@@ -1218,7 +1218,7 @@ Ever since Alpha, one of the elements that set **Magic** apart from other games 
 
 **Mindstab Thrull** - The arm bone's connected to the arm bone; the arm bone's connected to the arm bone...
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mutilate" src="https://i.ormos.uk/0a/5c/0a5cc4e9f71125d215553e9391a5f93cd42742abac37539378ae53bd6b017736.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mutilate" src="https://i.ormos.uk/0a/5c/0a5cc4e9f71125d215553e9391a5f93cd42742abac37539378ae53bd6b017736.jpg"></a></figure>
 
 **Mutilate** - Creepiest art ever. I can't look at this picture for more than 15 seconds without needing to look away.
 

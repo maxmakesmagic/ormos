@@ -165,7 +165,7 @@ render_recovery:
 
 注意して世界選手権の記事を見ている人なら、本当に問題があるデッキは存在しなかったことにお気づきかもしれません。場は多様化していて、スタンダードを支配した《ミラーリの目覚め/Mirari's Wake》デッキのように成績上位を支配したデッキは一つもありませんでした。それでも禁止に？　よく考えると、やはり必要でしょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Lackey" src="https://i.ormos.uk/02/b7/02b7213450a9cfc370794e84f0a22c9d8ebff6e47edfb1c21ac34177142fb83a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Lackey" src="https://i.ormos.uk/02/b7/02b7213450a9cfc370794e84f0a22c9d8ebff6e47edfb1c21ac34177142fb83a.jpg"></a></figure>
 
 日本人プレイヤーたちが《ゴブリンの従僕》《ゴブリン徴募兵/Goblin Recruiter》というゴブリン操作テクを加えてエクステンデッドへと移植した彼らのゴブリン召集デッキは、世界選手権で十分な働きをしました。もし今回禁止措置にならなかったとすれば、ニューオーリンズで主要なアーキタイプになっていただろうと確信しています。このフォーマットにおいて、いまだ赤単は現役ですが、2 ターン目の《包囲攻撃の司令官/Siege-Gang Commander》や《ゴブリンのうすのろ/Goblin Goon》というばかげた事態はもはや起きることはありません。
 
@@ -207,7 +207,7 @@ Meridian Magic が恋しい人向けに、新しいサイトを紹介しまし�
 
 ### 今週の好プレイ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Carrion Feeder" src="https://i.ormos.uk/40/74/4074d300ba2df63b4d6c80c094e13ee4c85e0c60a6d163efff009dd99a78b27f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Carrion Feeder" src="https://i.ormos.uk/40/74/4074d300ba2df63b4d6c80c094e13ee4c85e0c60a6d163efff009dd99a78b27f.jpg"></a></figure>
 
 ジェイソン・ルビンフェルドは Magic Online でドラフトの対戦をしていました。彼は多数のゾンビと 2 枚の《復讐に燃えた死者/Vengeful Dead》が入った黒単色デッキをドラフトしました。対戦相手のコントロールデッキは、早々に場をコントロールしていました。しかしながら、ジェイソンは 2 対の《復讐に燃えた死者》はもちろん、《屍肉喰らい/Carrion Feeder》と数体のゾンビを召還していました。どちらのプレイヤーも戦闘ダメージを通すことはできませんでしたが、それでもジェイソンはゲームに勝つ機会を手にしたのです。ジェイソンは対戦相手（彼のライフは 19 点で、かなり前に《復讐に燃えた死者》によってダメージを 1 点受けていました）のターン終了時にゾンビを大量に《屍肉喰らい》でサクって 2 点ずつ対戦相手のライフを削ってから、《冥府の世話人/Infernal Caretaker》を表にしたのです！　ジェイソンのターンになり、彼はゾンビをプレイし直して、ふたたび彼らをサクり、残された 19 点のライフをぴったり削りきったのです。こうして、彼は一度も戦闘ダメージを与えることなくゲームに勝利したのでした。
 

@@ -211,7 +211,7 @@ Week in Reviewへようこそ。
 
 ベスト8に入ったのは赤緑デッキが３つ、それと《霊体の地滑り/Astral Slide》デッキ、サイカトグデッキ、《ミラーリの目覚め/Mirari’s Wake》デッキ、黒単コントロール、そしてエルフデッキがそれぞれ１つだった。決勝でDaniel Canavesi（赤緑）がFabio Saviori（《霊体の地滑り/Astral Slide》デッキ）に勝ち、タイトルを手にした。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wild Mongrel" src="https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wild Mongrel" src="https://i.ormos.uk/a4/66/a4662692f3afa80eeff7f490ee71b304fa3ed34e3ba37073f1d18a90fdcef4f8.jpg"></a></figure>
 
 優勝デッキのデッキリストはまだ入手していない。ここでKaiがイタリア選手権についての記事を明日に書くだろうから、それを楽しみにしておいて欲しい。
 
@@ -259,7 +259,7 @@ Neil Reeves、優勝おめでとう。
 
 ### 元通り：《焼けつく肉体/Searing Flesh》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Searing Flesh" src="https://i.ormos.uk/60/13/6013a47c64ebe5543350ad88771422c8bad3dacff975d0719b3fc9d030669988.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Searing Flesh" src="https://i.ormos.uk/60/13/6013a47c64ebe5543350ad88771422c8bad3dacff975d0719b3fc9d030669988.jpg"></a></figure>
 
 今や、Peter Szigetiの悪名高き「世界に轟く《焼けつく肉体/Searing Flesh》」については誰もが知っている。しかし、もし君が聞いたことがないのであれば、ここでざっとまとめておこう：「プロツアーのろくでなし」であるPeter Szigetiは、引けば勝ちだった《焼けつく肉体/Searing Flesh》をトップデッキしたときに、そのカードで自分のケツを拭き、そしてそれをビックリしている彼の対戦相手に見せたのだ。その後Szigetiは非紳士的行為でマッチの敗北という裁定を受け、このせいで彼は数百ドルと多くのプライドを失うことになった。
 
@@ -275,7 +275,7 @@ Neil Reeves、優勝おめでとう。
 
 今年のポーランド選手権の決勝で、Ola RogulaはRadoslaw Gromkoとそのタイトルをかけて戦っていた。Rogulaは青緑マッドネスを、Gromkoは黒単コントロールを使っていた。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Quiet Speculation" src="https://i.ormos.uk/b3/7d/b37d05f61e59fdf528195d7504cd357e366c5ec6108ba63b9ff151829fffaa95.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《Ancestral Recall》をも圧倒する威力。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Quiet Speculation" src="https://i.ormos.uk/b3/7d/b37d05f61e59fdf528195d7504cd357e366c5ec6108ba63b9ff151829fffaa95.jpg"></a></figure><br><i>《Ancestral Recall》をも圧倒する威力。</i></td>&#10;</tr>&#10;</tbody></table>
 
 最終ゲームとなり、Gromkoが有利な場を構成していてさらにライフも15点あるものの、その一方でRolulaは《たい肥/Compost》を4つ（！）、そして今出したばかりの《野生の雑種犬/Wild Mongrel》が場にある状況だった。不幸にも、彼女は手札を１枚も持っていなかった。Gromkoは限界までパンプアップした《ナントゥーコの影/Nantuko Shade》でRogulaを攻撃して、彼女のライフを8にしてターンを終了した。
 
@@ -285,7 +285,7 @@ Ola Rogula、今週の名プレイ受賞おめでとう！
 
 ### 今週の迷プレイ：Mainzでの災難
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Whipgrass Entangler" src="https://i.ormos.uk/9a/53/9a53e37ed33cbb058823a4732e94564a87e9ba522876d9516fb98602343acba9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>いや、これは変異を持っていない。たとえ君が世界で最強のプレイヤーだとしても。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Whipgrass Entangler" src="https://i.ormos.uk/9a/53/9a53e37ed33cbb058823a4732e94564a87e9ba522876d9516fb98602343acba9.jpg"></a></figure><br><i>いや、これは変異を持っていない。たとえ君が世界で最強のプレイヤーだとしても。</i></td>&#10;</tr>&#10;</tbody></table>
 
 「先週、Mainzでドイツ選手権が行われました。このトーナメントではFrank AdlerやPeer Krogerなどドイツの古豪プロのすべてがすでに脱落していました。しかし、もうヘトヘト状態の第11回戦、Kai Buddeのベスト8の座は約束されているようなものでした。彼は帰ってきたチャンピオンというだけではなく、大変な人気者だったのです。あとわずか2回戦を残し、誰もがこのジャーマン・ジャガーノートがその王座を維持し、彼がアメリカを占領し続けるという点について疑問をほとんど抱いていなかったのです。第11回戦の3試合目、Andre Mullerは試合に負けて自分のカードをたたみました。Kaiはいつも通り、握手をし、結果登録用紙にサインをし、そして義務である変異の公開を行いました。Kaiは《ダールの奉納者/Daru Sanctifier》を見せたのですが、ここでただ問題だったのは、それが実は《鞭草の絡め手/Whipgrass Entangler》だったということです！Kaiにとっては不幸なことに（そしてアメリカチームにとっては非常に幸運なことに）、ゲームのどこかの時点で彼は間違えてプレイしてしまったのです。Kaiはゲームの敗北の裁定を受け、ベスト8を逃しました。アラブ首長国連邦は近いうちにベルリンにおいてタイトルを手にする有力候補になることでしょう。」
 

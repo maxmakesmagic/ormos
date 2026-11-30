@@ -327,7 +327,7 @@ Flying works well in **Magic** because of its own history—there are plenty of 
 
 Vintage player I@n DeGraff sent me a message regarding some *Portal* cards the DCI should be cautious of, but then continued with some comments on the Trinisphere banning (and a postscript on Sway of the Stars, of all things).
 
-> <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Trinisphere" src="https://i.ormos.uk/91/ec/91ec4ec9fef380e76ff6f6c798de1b47e9fe9b770a7d755e98b1f7e6365bbdae.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Trinisphere" src="https://i.ormos.uk/91/ec/91ec4ec9fef380e76ff6f6c798de1b47e9fe9b770a7d755e98b1f7e6365bbdae.jpg"></a></figure>
 > 
 > \[...\]As for Trinisphere being gone, the vast amount of players in this area are happy; the players with the most play skill aren't happy. They view the restricting as unnecessary and if anything most believe it \[Trinisphere\] made Vintage healthier. In the end though, I believe it will be a good thing, as Trinisphere was lowering the turnout for our Type 1 events. Thanks for continuing to support Type 1.
 > 
@@ -344,7 +344,7 @@ Now some bad beats for development:
 
 \[Regarding "[Eight Plus One](/en/articles/feature/2005/03-04-eight-plus-one)":\]
 
-> <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Skullclamp" src="https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Skullclamp" src="https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg"></a></figure>
 > 
 > I forget who (it was a while ago) exactly wrote on this site that the problem \[with Affinity in Standard\] was the artifact lands. The problem was lousy development. Raffinity could have been made a reasonable deck if the development team had taken a good look at the deck. Barring the Skullclamp debacle, any number of cards should have been whacked hard before printing. If Ravager had "1, sac an artifact:.." and disciple didn't cause loss of life, and Cranial \[Plating\]'s equip cost was reasonable, the whole deck moves towards good, but not broken.
 > 
@@ -387,7 +387,7 @@ Moving on...
 
 \[Regarding "[The Tale of Two Formats](/en/articles/latestdevelopments/2005/02-11-the-tale-of-two-formats)":\]
 
-> <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Shuko" src="https://i.ormos.uk/8a/d4/8ad45279299b797206884e52b050d8f27fb28dad52701638710eb2c89979579a.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Shuko" src="https://i.ormos.uk/8a/d4/8ad45279299b797206884e52b050d8f27fb28dad52701638710eb2c89979579a.jpg"></a></figure>
 > 
 > I'm surprised by your statement, *"These weird cases are why R&D doesn't tend to make targeted activated abilities with a cost of 0 any more."*
 > 
@@ -464,7 +464,7 @@ That was a screw-up on my part. Matsu-Tribe Sniper has the normal Snake "stun" t
 
 Here's on I've been getting a lot recently —- concerns over Umezawa's Jitte:
 
-> <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></figure>
 > 
 > I would definitely keep an eye on this card in block. If you've been following the CHK block tournaments on ***Magic** Online*, you'll start to notice things like 5 out of 8 in top 8 people running at least 3 Jittes, and 3 out of the top 4 in another. Not Skullclamp numbers, but high. It's a creature combat intensive block - don't let this card ruin the upcoming season.
 > 

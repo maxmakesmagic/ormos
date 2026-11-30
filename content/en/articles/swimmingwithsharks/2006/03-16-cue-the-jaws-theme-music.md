@@ -685,7 +685,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Oath of Ghouls" src="https://i.ormos.uk/fd/ea/fdea60bafcf8101050e6e5059c7c7170d344a6c984ce68de7945e57fadceb907.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oath of Ghouls" src="https://i.ormos.uk/fd/ea/fdea60bafcf8101050e6e5059c7c7170d344a6c984ce68de7945e57fadceb907.jpg"></a></figure>
 
 While we may not be as Shark infested as Flores's New York City (*New York City!?*), Virginia has had its share of Pro Tour predators and I've rubbed up against a few. I've recurred Spike Feeder every turn with Oath of Ghouls against Kyle Rose's Sligh deck. I've Plowed Under Pete Lieher's Hoodwink deck into oblivion, and I've Aura Mutated Donnie Gallitz's Parallax Wave during combat to turn his assault into an ambush. Looking back, I've actually had fair success against pro players when I've played them on a local level, but obviously these guys knew how to take it up a notch and play at a higher level when they wanted to.
 
@@ -723,7 +723,7 @@ Enough traipsing down memory lane. Here we are during Swap Week, and unfortunate
 
 Hm. That doesn't exactly make for a whole article, does it? 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Life/Death" src="https://i.ormos.uk/88/cf/88cf4c8e7b01c8bbae35e2d1c053cacbd3c9550b5c98f75737621ac4ecc2ceed.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Life/Death" src="https://i.ormos.uk/88/cf/88cf4c8e7b01c8bbae35e2d1c053cacbd3c9550b5c98f75737621ac4ecc2ceed.jpg"></a></figure>
 
 Casting about for ideas, I decided to approach Ted “Crushing Blow” Knutson. As my editor for a while over on Star City, I figured he as much as anyone would know what sort of strategy article I might be in a good position to write about. His response?
 
