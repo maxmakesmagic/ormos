@@ -3,7 +3,7 @@ id: f2ghxts3
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-41
-title: Free Association
+title: "Free Association: Why? Because We Like You"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

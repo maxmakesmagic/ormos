@@ -3,7 +3,7 @@ id: r7hqe234
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-58
-title: Free Association
+title: "Free Association: Scrambled"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

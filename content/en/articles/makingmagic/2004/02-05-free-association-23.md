@@ -3,7 +3,7 @@ id: 9zwjae6z
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-23
-title: Free Association
+title: "Free Association: Love It or Hate It"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

@@ -3,7 +3,7 @@ id: 1frs3gws
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-3
-title: Free Association
+title: "Free Association: Memory"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

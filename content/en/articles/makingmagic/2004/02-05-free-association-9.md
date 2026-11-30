@@ -3,7 +3,7 @@ id: 2b7j4s6t
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-9
-title: Free Association
+title: "Free Association: Different"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

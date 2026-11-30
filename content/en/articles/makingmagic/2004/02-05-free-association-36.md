@@ -3,7 +3,7 @@ id: edqqzk27
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-36
-title: Free Association
+title: "Free Association: Evil Laugh"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

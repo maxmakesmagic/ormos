@@ -3,7 +3,7 @@ id: ehddsr6c
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-38
-title: Free Association
+title: "Free Association: Word Count"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic
