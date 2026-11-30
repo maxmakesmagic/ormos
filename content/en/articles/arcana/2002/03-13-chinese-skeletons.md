@@ -50,6 +50,31 @@ sources:
   captured_at: '2022-11-09 18:18:38+00'
   capture_id: 154685
   wayback_url: https://web.archive.org/web/20221109181838id_/https://magic.wizards.com/en/articles/archive/arcana/chinese-skeletons-2002-03-13
+- document_id: dta5f2xt
+  url: https://magic.wizards.com/en/news/feature/chinese-skeletons-2002-03-13
+  page_key: magic.wizards.com/en/news/feature/chinese-skeletons-2002-03-13
+  lang: en
+  template: contentful
+  captured_at: '2023-11-23 06:28:01+00'
+  capture_id: 167086
+  wayback_url: https://web.archive.org/web/20231123062801id_/https://magic.wizards.com/en/news/feature/chinese-skeletons-2002-03-13
+  sha256: 008216ecbe0e512bee1ae640141acf105450d440db6eb2f7ba0dca53bd7479f6
+- document_id: dta5f2xt
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/50
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/50
+  lang: en
+  template: aspx
+  captured_at: '2014-01-07 07:26:28+00'
+  capture_id: 755769
+  wayback_url: https://web.archive.org/web/20140107072628id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/50
+- document_id: dta5f2xt
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/50
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/50
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 13:42:11+00'
+  capture_id: 1889577
+  wayback_url: https://web.archive.org/web/20080503134211id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/50
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k7rj0cj8

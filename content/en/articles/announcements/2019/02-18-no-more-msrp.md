@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:33:55+00'
   capture_id: 136482
   wayback_url: https://web.archive.org/web/20240518023355id_/https://magic.wizards.com/en/news/announcements/no-more-msrp-2019-02-18
+- document_id: af4yeych
+  url: https://magic.wizards.com/en/articles/archive/news/no-more-msrp-2019-02-18
+  page_key: magic.wizards.com/en/articles/archive/news/no-more-msrp-2019-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-11-09 07:37:49+00'
+  capture_id: 1105079
+  wayback_url: https://web.archive.org/web/20221109073749id_/https://magic.wizards.com/en/articles/archive/news/no-more-msrp-2019-02-18
+  sha256: 3ae9128143746dc023876029e4b4599870d1ae0bd5b99a823c05466ebdd91f9a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cmza3bfk

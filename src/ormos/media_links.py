@@ -9,10 +9,14 @@ from dataclasses import dataclass
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
+from typing import TYPE_CHECKING
 from urllib.parse import SplitResult, urlencode, urlsplit
 
 from .html import MEDIA_ORIGIN
 from .paths import read_json_lines
+
+if TYPE_CHECKING:
+    from .card_links import CardLinks
 
 MEDIA_NOT_FOUND_ROUTE = "/media-not-found"
 MEDIA_NOT_FOUND_SCRIPT = "media-not-found.js"
@@ -139,20 +143,21 @@ class MediaLinks:
             return f"{MEDIA_NOT_FOUND_ROUTE}?{urlencode({'url': url})}", True
         return None, False
 
-    def rewrite(self, body: str) -> str:
+    def rewrite(self, body: str, *, cards: CardLinks | None = None) -> str:
         """Rewrite anchors in sanitized HTML while preserving everything around them."""
-        if not (self.missing or self.recovered) or not _WIZARDS.search(body):
+        if not (self.missing or self.recovered or cards) or not _WIZARDS.search(body):
             return body
-        parser = _MediaAnchorRewriter(self, body)
+        parser = _ArchiveAnchorRewriter(self, body, cards)
         parser.feed(body)
         parser.close()
         return parser.result()
 
 
-class _MediaAnchorRewriter(HTMLParser):
-    def __init__(self, links: MediaLinks, body: str) -> None:
+class _ArchiveAnchorRewriter(HTMLParser):
+    def __init__(self, links: MediaLinks, body: str, cards: CardLinks | None) -> None:
         super().__init__(convert_charrefs=False)
         self.links = links
+        self.cards = cards
         self.body = body
         self.line_offsets = [0, *(newline.end() for newline in re.finditer("\n", body))]
         self.edits: list[tuple[int, int, str]] = []
@@ -168,7 +173,14 @@ class _MediaAnchorRewriter(HTMLParser):
         url = dict(attrs).get("href")
         if url is None:
             return
-        target, self.warn = self.links.destination(url)
+        replay = _WAYBACK_SOURCE.fullmatch(url)
+        card = (
+            self.cards.destination(replay[1] if replay else url) if self.cards else None
+        )
+        if card is None:
+            target, self.warn = self.links.destination(url)
+        else:
+            target, self.warn = card.href, False
         if target is None:
             return
         start = self._offset()
@@ -178,6 +190,10 @@ class _MediaAnchorRewriter(HTMLParser):
                 f' {name}="{escape(target if name == "href" else (value or ""))}"'
                 for name, value in attrs
             ]
+            if card and card.image:
+                markup.append(
+                    f' data-card-name="{escape(card.name)}" data-card-image="{escape(card.image)}"'
+                )
             self.edits.append((start, start + len(opening), f"<a{''.join(markup)}>"))
 
     def handle_endtag(self, tag: str) -> None:

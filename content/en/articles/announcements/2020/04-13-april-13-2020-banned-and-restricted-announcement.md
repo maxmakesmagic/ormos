@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-02-23 09:54:36+00'
   capture_id: 126344
   wayback_url: https://web.archive.org/web/20240223095436id_/https://magic.wizards.com/en/news/announcements/april-13-2020-banned-and-restricted-announcement
+- document_id: 9v7bnj2k
+  url: https://magic.wizards.com/en/articles/archive/news/april-13-2020-banned-and-restricted-announcement
+  page_key: magic.wizards.com/en/articles/archive/news/april-13-2020-banned-and-restricted-announcement
+  lang: en
+  template: drupal
+  captured_at: '2022-10-25 00:18:48+00'
+  capture_id: 1089318
+  wayback_url: https://web.archive.org/web/20221025001848id_/https://magic.wizards.com/en/articles/archive/news/april-13-2020-banned-and-restricted-announcement
+  sha256: adf2a3d28d5f140d5da3af5188ccf5bc99e3ac3310d5839f5675f547bd705452
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: a2m4v9nx

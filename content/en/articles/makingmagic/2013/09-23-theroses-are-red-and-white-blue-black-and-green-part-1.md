@@ -4,6 +4,7 @@ kind: article
 lang: en
 path: /en/articles/makingmagic/2013/09-23-theroses-are-red-and-white-blue-black-and-green-part-1
 title: Theroses Are Red (and White, Blue, Black, and Green), Part 1
+display_title: <i>Theros</i>es Are Red (and White, Blue, Black, and Green), Part 1
 published: '2013-09-23'
 column_slug: makingmagic
 column: Making Magic
@@ -58,6 +59,15 @@ sources:
   captured_at: '2021-10-23 09:13:32+00'
   capture_id: 927920
   wayback_url: https://web.archive.org/web/20211023091332id_/https://magic.wizards.com/en/articles/archive/making-magic/theroses-are-red-and-white-blue-black-and-green-part-1-2013-09-19
+- document_id: g0ymyjss
+  url: https://magic.wizards.com/en/news/making-magic/theroses-are-red-and-white-blue-black-and-green-part-1-2013-09-23
+  page_key: magic.wizards.com/en/news/making-magic/theroses-are-red-and-white-blue-black-and-green-part-1-2013-09-23
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:46:51+00'
+  capture_id: 230968
+  wayback_url: https://web.archive.org/web/20240518034651id_/https://magic.wizards.com/en/news/making-magic/theroses-are-red-and-white-blue-black-and-green-part-1-2013-09-23
+  sha256: 9acd6f26fe5d0b76e1e6c763d140062b295bebf7413d3ee72d5dffdf3d46748c
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yxdxjz2x

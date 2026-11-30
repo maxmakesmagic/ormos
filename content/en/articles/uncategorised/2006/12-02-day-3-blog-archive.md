@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2006/12-02-day-3-blog-archive
 title: Day 3 Blog Archive
 published: '2006-12-02'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522298
+    url: https://magic.wizards.com/en/node/590551
+    captured_at: '2022-01-27 18:56:06+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/590551
     lang_detected: en

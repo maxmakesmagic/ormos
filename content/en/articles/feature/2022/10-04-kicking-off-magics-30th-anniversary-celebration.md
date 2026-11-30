@@ -448,7 +448,7 @@ As a bonus, each card has a 30% chance to be upgraded to a traditional foil. And
 
 # *Magic 30th Anniversary Edition*
 
-Finally, we did a thing. A big, collectible, commemorative, not-tournament-legal thing. A jaw-dropping thing. [A thing so big it gets its own article](/en/articles/feature/2022/10-04-celebrate-30-years-of-magic-the-gathering-with-30th-anniversary-edition).
+Finally, we did a thing. A big, collectible, commemorative, not-tournament-legal thing. A jaw-dropping thing. [A thing so big it gets its own article](/en/articles/announcements/2022/10-04-celebrate-30-years-of-magic-the-gathering-with-30th-anniversary-edition).
 
 ![Magic 30th Anniversary Edition card back](https://media.wizards.com/2022/sun/en_jiTqp9fC78.png)
 

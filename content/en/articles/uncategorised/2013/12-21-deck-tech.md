@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/12-21-deck-tech
 title: Deck Tech：高尾 翔太の「エスパー人間」
 published: '2013-12-21'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-91f91c2d
   name: 金子 真実
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2516726
+    url: https://magic.wizards.com/en/node/484741
+    captured_at: '2021-11-30 00:14:35+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/484741
     lang_detected: en

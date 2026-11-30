@@ -49,6 +49,15 @@ sources:
   captured_at: '2022-10-05 15:33:05+00'
   capture_id: 708586
   wayback_url: https://web.archive.org/web/20221005153305id_/https://magic.wizards.com/en/articles/archive/how-play-limited/core-set-2019-first-picks-2018-07-10
+- document_id: 7qf237ym
+  url: https://magic.wizards.com/en/news/feature/core-set-2019-first-picks-2018-07-10
+  page_key: magic.wizards.com/en/news/feature/core-set-2019-first-picks-2018-07-10
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:39:39+00'
+  capture_id: 169930
+  wayback_url: https://web.archive.org/web/20240518023939id_/https://magic.wizards.com/en/news/feature/core-set-2019-first-picks-2018-07-10
+  sha256: a6a71ac6dfb2fdc1fb3a377cac017a2f22888bca09d7ec5bd558f50ce9fd91ac
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 08yztfce

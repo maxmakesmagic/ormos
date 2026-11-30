@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:42:42+00'
   capture_id: 144157
   wayback_url: https://web.archive.org/web/20240518024242id_/https://magic.wizards.com/en/news/announcements/unstable-variants-2017-12-06
+- document_id: nwsa0n0g
+  url: https://magic.wizards.com/en/articles/archive/news/unstable-variants-2017-12-06
+  page_key: magic.wizards.com/en/articles/archive/news/unstable-variants-2017-12-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 01:03:59+00'
+  capture_id: 1121330
+  wayback_url: https://web.archive.org/web/20220816010359id_/https://magic.wizards.com/en/articles/archive/news/unstable-variants-2017-12-06
+  sha256: 774065c2d21b6e886aecd3ff6123469e8cc16325601757466f810a424fd00627
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ehrf7t1a

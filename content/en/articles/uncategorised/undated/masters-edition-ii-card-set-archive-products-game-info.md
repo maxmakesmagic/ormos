@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/masters-edition-ii-card-set-archive-products-game-info
 title: MASTERS EDITION II - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-set-archive
+column: Card Set Archive
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.card_set_heading
+    capture_id: 2516017
+    url: http://magic.wizards.com/en/node/46596
+    captured_at: '2016-06-20 13:53:32+00'
+    label: Card Set Archive
+    detail: Wizards Card Set Archive page heading
   title:
     page_key: magic.wizards.com/en/node/46596
     lang_detected: en

@@ -103,7 +103,7 @@ Sometimes Ask Wizards gets questions that are best answered in Magic Arcana. Jon
 > 
 > "Without that dependable pick, Dimir drafters might be really boned."
 
-Clever choice of words, Jonathan. Yes, it's true, we've [mentioned before](/en/articles/feature/2002/03-13-chinese-skeletons) in a [couple Arcanas](/en/articles/arcana/2002/05-13-chinese-zombies-2) that Chinese regulations require that skeletons not appear in the art of **Magic** cards distributed there. Hence, many illustrations are touched up or re-commissioned for a set's Chinese printings.
+Clever choice of words, Jonathan. Yes, it's true, we've [mentioned before](/en/articles/arcana/2002/03-13-chinese-skeletons) in a [couple Arcanas](/en/articles/arcana/2002/05-13-chinese-zombies-2) that Chinese regulations require that skeletons not appear in the art of **Magic** cards distributed there. Hence, many illustrations are touched up or re-commissioned for a set's Chinese printings.
 
 Here are some examples of the alternate art found on Chinese printings of *Ravnica* cards.
 

@@ -53,6 +53,8 @@ archive_source:
   sha256: 9bc2320069b54dafd24a441b0fd23efa8889316a70cc85368216abb9d6a3f46a
 render_recovery: []
 ---
+<div id="legacy-page-1"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BHexhunter)[![Elvish_Hexhunter](https://i.ormos.uk/90/cc/90cc25fdbe432ffff36468a25887b69d5fbd235fb69fdf8078d7972fa055d87d.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elvish%2BHexhunter)
 
 Shadowmoor is a gloomy, eerie place—especially for an elf. The morning sun never comes up, and the night-howls never die down. You've got the feeling that this whole plane has got wind of your scent—and you smell good. You've got a glow-spell cast into the tip of your staff, but that's all you've got to guide you. You've been lost in the wilds for hours now, ever since the rest of your patrol disappeared. How are you going to get back to the safehold?
@@ -61,12 +63,16 @@ Shadowmoor is a gloomy, eerie place—especially for an elf. The morning sun nev
 [Head into the wilds.](#legacy-page-3)  
 [Cast a spell.](#legacy-page-4) 
 
+<div id="legacy-page-2"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sapseep%2BForest)[![Sapseep_Forest](https://i.ormos.uk/7c/bc/7cbcd1046c5947ebacc11eeddd60f6937837fd1709a26d988aa7e1b9455d5cc1.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sapseep%2BForest)
 
 You locate a small trail leading through the woods. It seems familiar, and you pick up speed as you head down the trail. But suddenly the trees begin to look strange to you—is this the right way? Now you're not so sure.
 
 [Continue on.](#legacy-page-5)  
 [Head back the way you came.](#legacy-page-6) 
+
+<div id="legacy-page-3"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Howl%2Bof%2Bthe%2BNight%2BPack)[![Howl_of_the_Night_Pack](https://i.ormos.uk/89/ef/89ef383a84a083587bfa1d371f2f8ebff9cd5199338e7eafede49c2c45a84233.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Howl%2Bof%2Bthe%2BNight%2BPack)
 
@@ -75,12 +81,16 @@ You don't get far before you run head-on into a pack of night-wolves, the legend
 [Play dead, hoping they'll lose interest in you.](#legacy-page-13)  
 [Make tons of noise, hoping to scare them away.](#legacy-page-14) 
 
+<div id="legacy-page-4"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)[![Forest2](https://i.ormos.uk/d2/06/d2063b80384d50d5ca83484ec58d93ee11e2451fc8e509763b2594de61a53a9a.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest2)
 
 You're lost, but no spellcaster is ever truly without options. As a Shadowmoor elf, you're in touch with magics of nature and growth and magics of protection and order. You could try casting a green spell to cause the trees to move aside, so that you could see which way you should go. Or you could try casting a white spell to bolster your defenses before starting off.
 
 [Cast the green tree-bending spell.](#legacy-page-7)  
 [Cast the white defensive spell.](#legacy-page-8) 
+
+<div id="legacy-page-5"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Midnight%2BBanshee)[![Midnight_Banshee](https://i.ormos.uk/05/39/053920754aa7d666d546cc1325d0b5a56df19dd7eb1c073a84eeebbe5b3b84c7.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Midnight%2BBanshee)
 
@@ -89,12 +99,16 @@ You move on down the gloomy trail, hoping to find yourself somewhere you recogni
 [Dive into the swamp to hide, hoping it didn't see you.](#legacy-page-26)  
 [Draw your sword and prepare to slice it in two.](#legacy-page-27) 
 
+<div id="legacy-page-6"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leechridden%2BSwamp)[![Leechridden_Swamp](https://i.ormos.uk/1b/85/1b85af14b341f341203a764cf3f3c360ce1e42949536c53e13ea4c57617606a1.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leechridden%2BSwamp)
 
 This... doesn't look right. The trees have become even more sickly and decrepit, and the land has turned to muck. All you did was turn around and walk for a few minutes in the other direction, so either your mind is playing tricks on you, or this blasted world of Shadowmoor is. You have a few ideas of what to try next.
 
 [Try your hand at some tracking, to try to pick up a clue of where you are.](#legacy-page-11)  
 [Summon a creature to help guide you.](#legacy-page-12) 
+
+<div id="legacy-page-7"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BBonds)[![Polluted_Bonds](https://i.ormos.uk/a0/f2/a0f2145c8b2e6f18e3ca366cef4a21dce17641e0bdc3d40bae3be5c1854426ec.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BBonds)
 
@@ -105,6 +119,8 @@ You decompose in a matter of moments, and die without leaving so much as a corps
 [Try again.](#legacy-page-1)  
 [Read the letter of the week.](#legacy-page-41) 
 
+<div id="legacy-page-8"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oracle%2Bof%2BNectars)[![Oracle_of_Nectars](https://i.ormos.uk/a1/4e/a14e2378043ad09dbc9f4f09e4e5cebaf9e5ec9f21199a9dd328d019d904ee02.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oracle%2Bof%2BNectars)
 
 The ground glows, awash in protective magic—which you manage to channel into your staff. You now feel stronger, fitter, and more able to fight—or successfully run away from—any of the dangers you may face ahead.
@@ -113,6 +129,8 @@ Just in time, too, because you hear footsteps coming through the underbrush. The
 
 [Slip away into the underbrush and hide.](#legacy-page-9)  
 [Draw your sword and prepare to fight.](#legacy-page-10) 
+
+<div id="legacy-page-9"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)[![Forest4](https://i.ormos.uk/cc/4a/cc4a10a416a7510219ea3397955dff639e075d6a6ce19a39c19cc89bb464a58a.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest4)
 
@@ -123,6 +141,8 @@ Now that you do so, you spy two new things: first, a hidden tunnel that leads de
 [Head down underground.](#legacy-page-16)  
 [Head toward the cottage.](#legacy-page-17)
 
+<div id="legacy-page-10"></div>
+
 [![Wilt-Leaf Cavaliers](https://i.ormos.uk/9e/21/9e21d38213dbc37dbab7f2e617625ada9fd134111874b46b2b5da37e4ba3b6d9.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wilt-Leaf%2BCavaliers)
 
 You're in luck! It's the rest of your patrol! Thanks to your bold stance out in the open, they see you and come right to you.
@@ -131,6 +151,8 @@ You're in luck! It's the rest of your patrol! Thanks to your bold stance out in 
 
 [Get on the cervin and ride toward the safehold.](#legacy-page-35) 
 
+<div id="legacy-page-11"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devoted%2BDruid)[![Devoted_Druid](https://i.ormos.uk/2d/53/2d5380fe7d02ceadcf28c0ed1619f4c1ed479b8ec68c7d06e3662e5229916875.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Devoted%2BDruid)
 
 Walking along carefully, you decide to give a shot at using your natural elvish senses to find some tracks. You quickly find two sets of tracks: one set of small, booted prints that head off into the thicket, and one set of hoofprints that lead into a small clearing.
@@ -138,11 +160,15 @@ Walking along carefully, you decide to give a shot at using your natural elvish 
 [Follow the small, booted prints.](#legacy-page-25)  
 [Follow the hoofprints.](#legacy-page-30)
 
+<div id="legacy-page-12"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scuttlemutt)[![Scuttlemutt](https://i.ormos.uk/31/7b/317bc9c67ae6a28539244877e76488219981d93a3c4c821a7a25a5d9f9f75590.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scuttlemutt)
 
 Careful not to summon something too horrible in this swampy morass, you settle for something simple. A summoning spell later, and a four-legged scarecrow scuttles up to you. It holds a little cauldron up on a tail-like limb, but seems to use it as a sensory organ. It "sniffs" in an interesting direction and begins scuttlin' along. There's not much else to do but...
 
 [Follow it.](#legacy-page-31) 
+
+<div id="legacy-page-13"></div>
 
 ![Shadowmoor Wolf Token](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/fcpics/taste/db41_SHMWolfToken.jpg)
 
@@ -152,6 +178,8 @@ The first hearty chomp from its slavering jaws convinces you that this wasn't a 
 
 [Book it out of there.](#legacy-page-15) 
 
+<div id="legacy-page-14"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scuzzback%2BMarauders)[![Scuzzback_Marauders](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Scuzzback_Marauders.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scuzzback%2BMarauders)
 
 Your noises do confuse the night-wolves, but they still lick their chops, hungry for your tender flesh. However, it delays your death just long enough for your hullaballoo to attract a horde of even *hungrier* Scuzzback boggarts!
@@ -160,6 +188,8 @@ The wolves turn on them instantly, and in the ensuing melee, you're able to make
 
 [Knock on the door.](#legacy-page-17) 
 
+<div id="legacy-page-15"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Madblind%2BMountain)[![Madblind_Mountain](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Madblind_Mountain.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Madblind%2BMountain)
 
 After running for what seems like hours, you manage to evade your pursuers. You find yourself at the top of a ridge, overlooking a difficult, rocky plain, above which looms a mighty precipice. Delicate mists cling to it as if the mountain itself were alive and breathing. It's unfamiliar territory to you, but it could provide a good vantage point from which to see your safehold. What do you?
@@ -167,12 +197,16 @@ After running for what seems like hours, you manage to evade your pursuers. You 
 [Climb the mountain.](#legacy-page-22)  
 [Walk past the mountain, looking for flatter terrain.](#legacy-page-23) 
 
+<div id="legacy-page-16"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reflecting%2BPool)[![Reflecting_Pool](https://i.ormos.uk/d9/57/d95740b7ae305ce369f7e78a26d8e91a615dc324ad51f023a26a773c295cdd5f.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reflecting%2BPool)
 
 Down in the depths of this cavern, you find a pool that shimmers with an unnatural light. You feel like the magical images in the pool could mesmerize you for hours—best not to look too close. Or maybe you should dive in, just to see what's so irresistibly tempting about it?
 
 [You're not stupid—head down the next tunnel!](#legacy-page-19)  
 [Fortune favors the bold—take the plunge!](#legacy-page-20)
+
+<div id="legacy-page-17"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Barrenton%2BMedic)[![Barrenton_Medic](https://i.ormos.uk/07/40/0740e2e06d34e2dff7240d51930a2e7b9fdaed588d9a076f46bebd7d29f4b326.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Barrenton%2BMedic)
 
@@ -185,6 +219,8 @@ He seems knowledgeable and well-meaning. You ask him which way to elf territory,
 [Head east, as he suggests.](#legacy-page-18)  
 [Head due west instead.](#legacy-page-11) 
 
+<div id="legacy-page-18"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Torture)[![Torture](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Torture.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Torture)
 
 You head off the direction you were told, but your mind can't get over the nagging sense that a kithkin would never leave behind his thoughtweft-bound compatriots to come to the dangerous wilds of Shadowmoor.
@@ -196,12 +232,16 @@ You must do something to save your friend!
 [Cast a spell to blast the gwyllions.](#legacy-page-33)  
 [Cast a spell to loosen your friend's bonds.](#legacy-page-40)
 
+<div id="legacy-page-19"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gloomwidow)[![Gloomwidow](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Gloomwidow.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gloomwidow)
 
 The tunnel twists and turns, eventually leading up a long slope. You can see a dim light up ahead, and so you follow it, hoping it's a passage back up to the surface. As soon as you get close enough to see the opening, a huge gloomwidow pounces into view. Ack!
 
 [Battle-roll past it, out the opening.](#legacy-page-21)  
 [Thwack it with your staff right between its many eyes.](#legacy-page-24) 
+
+<div id="legacy-page-20"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wanderbrine%2BRootcutters)[![Wanderbrine_Rootcutters](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Wanderbrine_Rootcutters.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wanderbrine%2BRootcutters)
 
@@ -212,6 +252,8 @@ Just as you're about to die of drowning, you *instead* die of being dismembered 
 [Try again.](#legacy-page-1)  
 [Read the letter of the week.](#legacy-page-41) 
 
+<div id="legacy-page-21"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)[![Mountain](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Mountain.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)
 
 You tumble out the opening, and as you fall out, you realize that adult gloomwidows like to lair in cliffside caves. You've escaped the spider, but you're falling down a steep, rocky slope!
@@ -219,6 +261,8 @@ You tumble out the opening, and as you fall out, you realize that adult gloomwid
 But luck seems to be on your side. After what seems like forever, you collapse, heaving, onto flat, solid ground. You get up, dust yourself off, and move on.
 
 [Move on.](#legacy-page-23) 
+
+<div id="legacy-page-22"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deus%2Bof%2BCalamity)[![Deus_of_Calamity](https://i.ormos.uk/b1/0f/b10ff2bb7720ae9582c135047a178f56f893316c3476ab369530985b97817aa2.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deus%2Bof%2BCalamity)
 
@@ -229,12 +273,16 @@ Just when you're ready to head down again, the world shakes. Before you know it,
 [Run down the mountain!](#legacy-page-23)  
 [Ask it for an aura!](#legacy-page-32) 
 
+<div id="legacy-page-23"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)[![Plains](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Plains.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
 
 The rocky terrain gives way to field after field of nettle-wheat. The plants slash at your legs, but your armor protects you fairly well. It's not long before you find a river leading into a dark, leafless wood. You face a choice:
 
 [Continue on through the fields, keeping your sight-lines long.](#legacy-page-29)  
 [Follow the river into the dark woods.](#legacy-page-34) 
+
+<div id="legacy-page-24"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gloomwidow%2527s%2BFeast)[![Gloomwidow](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Gloomwidow.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gloomwidow)
 
@@ -245,6 +293,8 @@ You wait for hours, or days, in terrified silence. Finally you feel something—
 [Try again.](#legacy-page-1)  
 [Read the letter of the week.](#legacy-page-41) 
 
+<div id="legacy-page-25"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mystic%2BGate)[![Mystic_Gate](https://i.ormos.uk/f6/9b/f69b95816464177ab7cf25caac20f1f5ee007d900107e77a479c8fd9570cef62.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mystic%2BGate)
 
 The small prints lead to a trail, which leads to a road, which leads to the planks of a wooden footpath. Before you is a kithkin doun stronghold. Before you can retreat, one of their gatewardens spies you. The beady-eyed xenophobes shoot looks at each other, likely exchanging battle plans via the thoughtweft. Kithkin soldiers swarm around you. What do you do?
@@ -252,12 +302,16 @@ The small prints lead to a trail, which leads to a road, which leads to the plan
 [Drop your weapons and surrender, hoping to escape their clutches later.](#legacy-page-28)  
 [Dash for the nettle-fields.](#legacy-page-29) 
 
+<div id="legacy-page-26"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Corrupt)[![Corrupt](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Corrupt.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Corrupt)
 
 You dive into the muck of the swamp, but the muck apparently has other ideas. You never find out whether the banshee's death magic found you, or whether something deep under the rot-fed waters had a will of its own. You die, enriching the swamp's foul broth with your own tender meat.
 
 [Try again.](#legacy-page-1)  
 [Read the letter of the week.](#legacy-page-41) 
+
+<div id="legacy-page-27"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kulrath%2BKnight)[![Kulrath_Knight](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Kulrath_Knight.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kulrath%2BKnight)
 
@@ -268,11 +322,15 @@ As the two lock into what will surely be a brutal combat, you steal away. You co
 [Follow the prints.](#legacy-page-25)  
 [Enter the cave.](#legacy-page-16) 
 
+<div id="legacy-page-28"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kithkin%2BRabble)[![Kithkin_Rabble](https://i.ormos.uk/f1/87/f1874b7c2cb46634298ad458d72aa2dadef2a3030391cad80ca2f29e181c281f.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kithkin%2BRabble)
 
 The kithkin creep toward you, their blank eyes unreadable but their sharp little teeth looking none too friendly. You decide this was a poor idea after all and dash off, heading for the cover of some trees.
 
 [Before long, you happen upon some hoofprints.](#legacy-page-30) 
+
+<div id="legacy-page-29"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Niveous%2BWisps)[![Niveous_Wisps](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Niveous_Wisps.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Niveous%2BWisps)
 
@@ -280,6 +338,8 @@ You make a run for it across the fields, but before you get very far, a shimmeri
 
 [Try again.](#legacy-page-1)  
 [Read the letter of the week.](#legacy-page-41) 
+
+<div id="legacy-page-30"></div>
 
 [![Raven's Run Dragoon](https://i.ormos.uk/c0/d7/c0d7a653eb49dc917933ebe91ce354f563e1cdb54bc0eb336f22ebf4d1429845.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raven%2527s%2BRun%2BDragoon)
 
@@ -289,12 +349,16 @@ Before long, at the urgings of the cervin, you find yourself in an elvish camp, 
 
 [Head toward the safehold.](#legacy-page-35) 
 
+<div id="legacy-page-31"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reaper%2BKing)[![Reaper_King](https://i.ormos.uk/19/ea/19ea5f8a4cca26239c92f5588863d3d14bf2969a604549b829a38f6e10fd38ed.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reaper%2BKing)
 
 The scuttlemutt wasn't leading you home—it was leading you straight to its master, the gourd-crowned Reaper King! As it begins to summon a mass of its scarecrow brethren, you manage to dash away, leaving the accursed scuttlemutt behind. You could head for a tall mountain up ahead, or keep walking at ground level.
 
 [Head up the mountain.](#legacy-page-22)  
 [Skirt the mountain and keep going.](#legacy-page-23) 
+
+<div id="legacy-page-32"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodshed%2BFever)[![Bloodshed_Fever](https://i.ormos.uk/a2/2f/a22fe433b05d834c3fbcb84bee764a08f78703df34736dd3d5074d4b919e46c8.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodshed%2BFever)
 
@@ -304,6 +368,8 @@ Incredibly, the demigod grants your wish, and you find yourself wracked with an 
   
 [Read the Letter of the Week.](#legacy-page-41)
 
+<div id="legacy-page-33"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disturbing%2BPlot)[![Disturbing_Plot](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Disturbing_Plot.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disturbing%2BPlot)
 
 The gwyllions seem only to get nourishment from your green-white magics. Before you know it, they've overwhelmed you, bound you in rope that feels strangely alive, and buried you in the ground. You and your compatriot become just another statistic of Shadowmoor.
@@ -312,6 +378,8 @@ The gwyllions seem only to get nourishment from your green-white magics. Before 
   
 [Read the Letter of the Week.](#legacy-page-41)
 
+<div id="legacy-page-34"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Woodfall%2BPrimus)[![Woodfall_Primus](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Woodfall_Primus.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Woodfall%2BPrimus)
 
 The stream leads up and up a gentle slope in the woods, and at last, you start seeing trees and paths that you recognize. However, you run right into a massive, old-growth treefolk of the woods. It sees you, and comes right toward you, enraged by the shine of your armor and the canker in its heart.
@@ -319,12 +387,16 @@ The stream leads up and up a gentle slope in the woods, and at last, you start s
 [Cast a spell to call on someone, anyone, who might be around.](#legacy-page-38)  
 [Cast a spell to blast the treefolk away to nothing.](#legacy-page-39)
 
+<div id="legacy-page-35"></div>
+
 [![Wilt-Leaf Cavaliers](https://i.ormos.uk/9e/21/9e21d38213dbc37dbab7f2e617625ada9fd134111874b46b2b5da37e4ba3b6d9.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wilt-Leaf%2BCavaliers)
 
 The way is difficult, and even with your comrades at your side, it's not clear which path leads back home. You see a column of smoke up ahead, which could indicate the hearth-fires of the safehold or some unknown danger.
 
 [Head toward the smoke.](#legacy-page-36)  
 [Head away from the smoke.](#legacy-page-37)
+
+<div id="legacy-page-36"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tyrannize)[![Tyrannize](https://i.ormos.uk/ed/35/ed35ae144cd34cc5a5ba12076700ee4f923b8b3b4818987a435da762be1933d8.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tyrannize)
 
@@ -334,6 +406,8 @@ The smoke turns out to be the funeral pyre of a huge gang of bitter cinders. The
   
 [Read the Letter of the Week.](#legacy-page-41)
 
+<div id="legacy-page-37"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wheel%2Bof%2BSun%2Band%2BMoon)[![Wheel_of_Sun_and_Moon](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Wheel_of_Sun_and_Moon.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wheel%2Bof%2BSun%2Band%2BMoon)
 
 You steer away from the smoke, hoping to avoid danger as you make your way home. You adopt this policy over and over again, at every decision point—but you realize too late that you'll never get anywhere in Shadowmoor by avoiding all danger. You and your compatriots ride through the wilds until at last you become lost spirits, doomed to wander forever. Eventually you find your way home to the safehold, but only in the stories of travelers and talespeakers.
@@ -341,6 +415,8 @@ You steer away from the smoke, hoping to avoid danger as you make your way home.
 [Try again.](#legacy-page-1)  
   
 [Read the Letter of the Week.](#legacy-page-41)
+
+<div id="legacy-page-38"></div>
 
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Presence%2Bof%2BGond)[![Presence_of_Gond](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Presence_of_Gond.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Presence%2Bof%2BGond)
 
@@ -356,6 +432,8 @@ Congratulations!
   
 [Read the Letter of the Week.](#legacy-page-41)
 
+<div id="legacy-page-39"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drove%2Bof%2BElves)[![Drove_of_Elves](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Drove_of_Elves.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drove%2Bof%2BElves)
 
 You muster all the power you have inside you and fire a blast of righteous energy at the treefolk. The caustic light strips the bark from its heartwood, and it falls over, defeated. But horribly, it rises again, and its first footfall crushes the ground beneath your feet, dropping you to the earth and snapping something in your knee.
@@ -368,6 +446,8 @@ Your fellow elves eventually find the place where you fell and honor you as a fr
   
 [Read the Letter of the Week.](#legacy-page-41)
 
+<div id="legacy-page-40"></div>
+
 [](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wildslayer%2BElves)[![Wildslayer_Elves](https://media.magic.wizards.com/image_legacy_migration/magic/images/cardart/SHM/Wildslayer_Elves.jpg)](https://web.archive.org/web/20080618000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wildslayer%2BElves)
 
 You free your friend's bonds, and between the two of you, you manage to slice the gwyllions to ribbons. Sadly, however, the tainted blood of the hag-creatures splashes you in the process. The poison seeps into the veins of both of you, and you die out in the wilds, with no one to hear your cries but the night-wolves.
@@ -375,6 +455,8 @@ You free your friend's bonds, and between the two of you, you manage to slice th
 [Try again.](#legacy-page-1)  
   
 [Read the Letter of the Week.](#legacy-page-41)
+
+<div id="legacy-page-41"></div>
 
 ### Letter (sort of) of the Week
 

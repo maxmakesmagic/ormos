@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-*Global Series: Jiangg Yanggu & Mu Yanling* releases worldwide on June 22. You've already seen the two namesake cards, [Jiangg Yanggu and Mu Yanling](/en/articles/feature/2018/05-18-global-series-meet-jiang-yanggu-mu-yanling), and today, you get to meet the rest of the decks!
+*Global Series: Jiangg Yanggu & Mu Yanling* releases worldwide on June 22. You've already seen the two namesake cards, [Jiangg Yanggu and Mu Yanling](/en/articles/announcements/2018/05-18-global-series-meet-jiang-yanggu-mu-yanling), and today, you get to meet the rest of the decks!
 
 If you haven't already, be sure to check out the full [Card Image Gallery](/en/articles/card-image-gallery/2018/06-07-global-series-jiang-yanggu-mu-yanling) for the set to see what these cards actually do. The below decklists won't have images uploaded in them yet, but we wanted to make sure you saw the makeup for the decks. The "What does this card do" question, though, is best answered in the [Card Image Gallery](/en/articles/card-image-gallery/2018/06-07-global-series-jiang-yanggu-mu-yanling).
 

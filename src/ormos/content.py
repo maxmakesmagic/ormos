@@ -15,17 +15,24 @@ import nh3
 import yaml
 from markupsafe import Markup
 
+from .card_links import CARD_PREVIEW_SCRIPT
 from .html import FLASH_ROUTE, render_page, render_template
+from .media_links import MediaLinks
 from .paths import component, route, site_file, write_new
 
 if TYPE_CHECKING:
+    from .card_links import CardLinks
     from .flash import FlashItem, FlashReferences
-    from .media_links import MediaLinks
 
 _FRONT_MATTER_START = "---\n"
 _FRONT_MATTER_END = "\n---\n"
 _MARKDOWN_BASE_URL = "https://github.com/maxmakesmagic/ormos/blob/main/content"
 _YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+_TITLE_BREAK = re.compile(r"<br\s*/?>", re.IGNORECASE)
+_TITLE_ITALICS = re.compile(
+    rf"<(?P<tag>i|em)>(?P<text>(?:[^<>]|{_TITLE_BREAK.pattern})+)</(?P=tag)>",
+    re.IGNORECASE,
+)
 _UNKNOWN_PUBLICATION_DAYS = frozenset({date(1969, 12, 31), date(1970, 1, 1)})
 _RAW_TABLE = re.compile(r"<table\b[^>]*>.*?</table\s*>", re.IGNORECASE | re.DOTALL)
 _TABLE_INTERRUPTION = re.compile(r"\n[ \t]*\n")
@@ -102,6 +109,11 @@ _BODY_CLEANER = nh3.Cleaner(
     url_schemes={"https", "http", "mailto"},
     link_rel=None,
 )
+
+
+def _plain_title(value: str) -> str:
+    text = _TITLE_ITALICS.sub(lambda match: _TITLE_BREAK.sub(" ", match["text"]), value)
+    return " ".join(text.split()) if text != value else text
 
 
 def publication_day(value: str | None) -> date | None:
@@ -181,6 +193,51 @@ class Person:
 
 
 @dataclass(frozen=True, slots=True)
+class AssociatedPage:
+    """Name one linked article part and its alternate captures."""
+
+    path: str
+    label: str = ""
+    aliases: tuple[str, ...] = ()
+    fragment: str = ""
+
+    @classmethod
+    def read(cls, value: str | dict[str, Any]) -> AssociatedPage:
+        """Accept the path-only form used for randomized links."""
+        if isinstance(value, str):
+            return cls(route(value))
+        fragment = value.get("fragment")
+        return cls(
+            route(value["path"]),
+            str(value["label"]),
+            tuple(route(path) for path in value.get("aliases") or ()),
+            component(fragment) if fragment else "",
+        )
+
+    @property
+    def href(self) -> str:
+        """Link to the part's page or position within a complete article."""
+        return f"{self.path}#{self.fragment}" if self.fragment else self.path
+
+
+@dataclass(frozen=True, slots=True)
+class Reprint:
+    """Link a reprint to the original publication noted by the publisher."""
+
+    path: str
+    published: date
+
+    @classmethod
+    def read(cls, data: dict[str, Any]) -> Reprint:
+        """Read the original article route and publication date."""
+        published = publication_day(str(data["published"]))
+        if published is None:
+            msg = "A reprint needs a known original publication date"
+            raise ValueError(msg)
+        return cls(route(data["path"]), published)
+
+
+@dataclass(frozen=True, slots=True)
 class Document:
     """Store the metadata for an archived page."""
 
@@ -194,7 +251,10 @@ class Document:
     column: str
     authors: tuple[Person, ...]
     flash_ids: tuple[str, ...] = ()
-    associated_pages: tuple[str, ...] = ()
+    associated_pages: tuple[AssociatedPage, ...] = ()
+    associated_aliases: tuple[str, ...] = ()
+    reprint_of: Reprint | None = None
+    display_title: str = ""
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -208,20 +268,60 @@ class Document:
             for person in metadata.get("authors") or ()
         )
         column_slug = metadata.get("column_slug")
+        original_publication = metadata.get("reprint_of")
+        archived_title = str(metadata.get("title") or metadata["id"])
+        title = _plain_title(archived_title)
+        display_title = str(metadata.get("display_title") or archived_title)
+        if _plain_title(display_title) != title:
+            msg = f"Display title text differs from title for {metadata['id']}"
+            raise ValueError(msg)
         return cls(
             id=component(metadata["id"]),
             kind=component(metadata["kind"]),
             lang=component(str(metadata.get("lang") or "en")),
             path=route(metadata["path"]),
-            title=str(metadata.get("title") or metadata["id"]),
+            title=title,
             published=str(metadata.get("published") or ""),
             column_slug=component(column_slug) if column_slug else "",
             column=str(metadata.get("column") or column_slug or ""),
             authors=authors,
             associated_pages=tuple(
-                route(path) for path in metadata.get("associated_pages") or ()
+                AssociatedPage.read(value)
+                for value in metadata.get("associated_pages") or ()
             ),
+            associated_aliases=tuple(
+                route(path) for path in metadata.get("associated_aliases") or ()
+            ),
+            reprint_of=Reprint.read(original_publication)
+            if original_publication
+            else None,
+            display_title=display_title if display_title != title else "",
         )
+
+    @property
+    def rendered_title(self) -> Markup:
+        """Escape title text and retain italics and line breaks within italic spans."""
+        if not self.display_title:
+            return Markup(escape(self.title))
+        parts = []
+        start = 0
+        for match in _TITLE_ITALICS.finditer(self.display_title):
+            parts.append(escape(self.display_title[start : match.start()]))
+            tag = match["tag"].lower()
+            text = "<br>".join(map(escape, _TITLE_BREAK.split(match["text"])))
+            parts.append(f"<{tag}>{text}</{tag}>")
+            start = match.end()
+        parts.append(escape(self.display_title[start:]))
+        return Markup("".join(parts))
+
+    @property
+    def associated_paths(self) -> set[str]:
+        """Return the paths that belong to this article in listings."""
+        paths = set(self.associated_aliases)
+        for page in self.associated_pages:
+            paths.add(page.path)
+            paths.update(page.aliases)
+        return paths
 
     @property
     def day(self) -> date | None:
@@ -311,6 +411,10 @@ class ArticleSource:
         if body is None:
             body = render_body(self.markdown)
         body, extra = _place_flash(body, embeds)
+        random_branches = tuple(
+            page.path for page in document.associated_pages if not page.label
+        )
+        article_parts = tuple(page for page in document.associated_pages if page.label)
         return render_page(
             "article.html",
             document.title,
@@ -329,9 +433,12 @@ class ArticleSource:
             wayback_url=self.wayback_url if web_url(self.wayback_url) else "",
             description=description,
             image_url=self.image_url if web_url(self.image_url) else "",
-            script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}"
-            if document.associated_pages
+            random_branches=random_branches,
+            article_parts=article_parts,
+            card_script=f"/assets/{CARD_PREVIEW_SCRIPT}"
+            if 'data-card-image="' in body
             else "",
+            script=f"/assets/{ASSOCIATED_PAGES_SCRIPT}" if random_branches else "",
         )
 
 
@@ -340,6 +447,7 @@ def render_document(
     *,
     flash: FlashReferences | None = None,
     media_links: MediaLinks | None = None,
+    card_links: CardLinks | None = None,
 ) -> Document:
     """Write the rendered page and return its metadata."""
     source, output = job
@@ -355,8 +463,10 @@ def render_document(
             linked,
             marker_ids=tuple(marker[1] for marker in _FLASH_MARKER.finditer(body)),
         )
-    if media_links is not None:
-        body = media_links.rewrite(body)
+    if media_links is not None or card_links is not None:
+        body = (media_links or MediaLinks(frozenset(), {})).rewrite(
+            body, cards=card_links
+        )
     write_new(
         site_file(output, document.path), article.render(body=body, embeds=embeds)
     )

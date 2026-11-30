@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/01-10-round-12-results
 title: ROUND 12 RESULTS
 published: '2016-01-10'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2531545
+    url: http://magic.wizards.com/en/node/961646
+    captured_at: '2016-06-03 14:51:22+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/961646
     lang_detected: en

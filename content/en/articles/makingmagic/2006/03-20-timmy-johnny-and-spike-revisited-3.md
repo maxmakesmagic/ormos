@@ -78,6 +78,16 @@ archive_source:
   template: drupal
   sha256: a419523bc3e9508709e7846753168f870691038dcccc8cf650320c07381cee50
 render_recovery: []
+associated_pages:
+- path: /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-2
+  label: Click here to begin
+  aliases:
+  - /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited
+  - /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-6
+- path: /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4
+  label: Skip the test and go on to the article
+associated_aliases:
+- /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-7
 ---
 Just over four years ago (on March 11, 2002), I wrote one of my first columns entitled “[Timmy, Johnny, and Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike)”. That column has the distinction of being the most visited column in the history of **magicthegathering.com**. In it I talk about a fundamental tool R&D uses in design and development. But before I start talking about that, I have to start this article, as I did the one back then, with a test. Ever since I wrote the first article, I've been deluged with requests to update the test as it referenced cards from the *Odyssey* block that a lot of players are unfamiliar with. So without any further ado, here is the Timmy, Johnny, Spike test updated for *Ravnica* block. (If you have no idea what these terms mean, I promise to cover it in detail after the test.)
 
@@ -85,4 +95,4 @@ So please test the test and then we'll talk. Don't worry. It's quite painless.
 
 See you after the test.
 
-[CLICK HERE TO BEGIN](https://web.archive.org/web/20060320000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220a)
+[CLICK HERE TO BEGIN](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-2)

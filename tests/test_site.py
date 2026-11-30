@@ -81,6 +81,89 @@ def test_author_table_groups_associated_article_pages(tmp_path: Path) -> None:
     assert "associated-pages.js" not in branch_page
 
 
+def test_article_group_keeps_direct_links_and_collapses_listings(
+    tmp_path: Path,
+) -> None:
+    """Link named parts from the introduction and list the group once."""
+    author = Person("author", "Author")
+    intro_path = "/en/articles/series/2008/intro"
+    part = replace(
+        _document("part", "2008-03-01"),
+        authors=(author,),
+        path="/en/articles/series/2008/part",
+        column_slug="series",
+        column="Series",
+    )
+    alias = replace(
+        part,
+        id="part-copy",
+        path="/en/articles/feature/2008/part-copy",
+        column_slug="feature",
+        column="Feature",
+    )
+    intro_copy = replace(
+        part, id="intro-copy", path="/en/articles/series/2008/intro-copy"
+    )
+    other = replace(alias, id="other", path="/en/articles/feature/2008/other")
+    intro = Document.read(
+        {
+            "id": "intro",
+            "kind": "article",
+            "path": intro_path,
+            "title": "Introduction",
+            "published": "2008-03-01",
+            "column_slug": "series",
+            "column": "Series",
+            "authors": [{"slug": author.slug, "name": author.name}],
+            "associated_aliases": [intro_copy.path],
+            "associated_pages": [
+                {"path": part.path, "label": "Part A & B", "aliases": [alias.path]},
+                {"path": part.path, "label": "Part B", "fragment": "part-b"},
+            ],
+        }
+    )
+    _write_navigation(tmp_path, [intro, part, intro_copy, alias, other])
+    for route in (
+        "/authors/author",
+        "/en/authors/author",
+        "/columns/series",
+        "/en/articles/series",
+    ):
+        html = site_file(tmp_path, route).read_text(encoding="utf-8")
+        assert f'href="{intro.path}"' in html
+        for related in (part, intro_copy, alias):
+            assert f'href="{related.path}"' not in html
+            assert site_file(tmp_path, related.path).is_file()
+    feature = site_file(tmp_path, "/columns/feature").read_text(encoding="utf-8")
+    assert f'href="{other.path}"' in feature
+    assert f'href="{alias.path}"' not in feature
+    html = site_file(tmp_path, intro.path).read_text(encoding="utf-8")
+    assert f'<a href="{part.path}">Part A &amp; B</a>' in html
+    assert f'<a href="{part.path}#part-b">Part B</a>' in html
+    assert "Article parts" in html
+    assert "associated-pages.js" not in html
+
+
+def test_article_tables_retain_title_italics(tmp_path: Path) -> None:
+    """Keep italic spans visible in both the column and author tables."""
+    document = Document.read(
+        {
+            "id": "planes",
+            "kind": "article",
+            "path": "/en/articles/flavor/2009/planes",
+            "title": "The Planes of Planechase",
+            "display_title": "The Planes of <i>Planechase</i>",
+            "column_slug": "flavor",
+            "column": "Flavor",
+            "authors": [{"slug": "author", "name": "Author"}],
+        }
+    )
+    _write_navigation(tmp_path, [document])
+    for path in ("/authors/author", "/columns/flavor"):
+        page = site_file(tmp_path, path).read_text(encoding="utf-8")
+        assert f'<a href="{document.path}">The Planes of <i>Planechase</i></a>' in page
+
+
 def test_event_listings_link_rounds_to_their_event(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:

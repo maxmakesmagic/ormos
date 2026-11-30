@@ -4,6 +4,7 @@ kind: article
 lang: en
 path: /en/articles/makingmagic/2002/08-05-it-happened-one-nights
 title: It Happened One Nights
+display_title: It Happened One <i>Nights</i>
 published: '2002-08-05'
 column_slug: makingmagic
 column: Making Magic
@@ -66,6 +67,15 @@ sources:
   captured_at: '2005-04-04 07:57:45+00'
   capture_id: 1976783
   wayback_url: https://web.archive.org/web/20050404075745id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr32
+- document_id: nza6649e
+  url: https://magic.wizards.com/en/news/making-magic/it-happened-one-nights-2002-08-05
+  page_key: magic.wizards.com/en/news/making-magic/it-happened-one-nights-2002-08-05
+  lang: en
+  template: contentful
+  captured_at: '2024-02-26 03:47:19+00'
+  capture_id: 221214
+  wayback_url: https://web.archive.org/web/20240226034719id_/https://magic.wizards.com/en/news/making-magic/it-happened-one-nights-2002-08-05
+  sha256: 6f76ec1f5a4f5605c538486ce172b6a54fc9938131a8d05847af63a865ed298b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6hy89b8e

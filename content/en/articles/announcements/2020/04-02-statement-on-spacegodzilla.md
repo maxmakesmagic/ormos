@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-07-16 23:11:49+00'
   capture_id: 143343
   wayback_url: https://web.archive.org/web/20240716231149id_/https://magic.wizards.com/en/news/announcements/statement-spacegodzilla-2020-04-02
+- document_id: rzbg2fns
+  url: https://magic.wizards.com/en/articles/archive/news/statement-spacegodzilla-2020-04-02
+  page_key: magic.wizards.com/en/articles/archive/news/statement-spacegodzilla-2020-04-02
+  lang: en
+  template: drupal
+  captured_at: '2022-09-17 03:01:30+00'
+  capture_id: 1119668
+  wayback_url: https://web.archive.org/web/20220917030130id_/https://magic.wizards.com/en/articles/archive/news/statement-spacegodzilla-2020-04-02
+  sha256: 04502f881fa72143e8a406e72942c6ae456278be4b12cc1f22a0df21cc773cbb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p4b8dq0h

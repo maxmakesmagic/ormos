@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:32:29+00'
   capture_id: 126816
   wayback_url: https://web.archive.org/web/20240518013229id_/https://magic.wizards.com/en/news/announcements/brothers-war-prerelease-update-2022-09-22
+- document_id: k0rv55q8
+  url: https://magic.wizards.com/en/articles/archive/news/brothers-war-prerelease-update-2022-09-22
+  page_key: magic.wizards.com/en/articles/archive/news/brothers-war-prerelease-update-2022-09-22
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 21:32:33+00'
+  capture_id: 1094500
+  wayback_url: https://web.archive.org/web/20221004213233id_/https://magic.wizards.com/en/articles/archive/news/brothers-war-prerelease-update-2022-09-22
+  sha256: f055a49b0afd539841333e7291c91098eb0ffcf188accd9ae8e1c56226120ede
+- document_id: k0rv55q8
+  url: https://magic.wizards.com//en/articles/archive/news/brothers-war-prerelease-update-2022-09-22
+  page_key: magic.wizards.com//en/articles/archive/news/brothers-war-prerelease-update-2022-09-22
+  lang: en
+  template: drupal
+  captured_at: '2022-09-23 09:32:44+00'
+  capture_id: 1094498
+  wayback_url: https://web.archive.org/web/20220923093244id_/https://magic.wizards.com//en/articles/archive/news/brothers-war-prerelease-update-2022-09-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rk87t9rm

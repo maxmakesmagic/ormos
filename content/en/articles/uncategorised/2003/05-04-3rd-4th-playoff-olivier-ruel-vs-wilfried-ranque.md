@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2003/05-04-3rd-4th-playoff-olivier-ruel-vs-wilfried-ranque
 title: '3rd/4th Playoff: Olivier Ruel vs. Wilfried Ranque'
 published: '2003-05-04'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: julien-silverstone-41eb4321
   name: Julien Silverstone
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2527984
+    url: https://magic.wizards.com/en/node/793656
+    captured_at: '2017-10-29 01:47:16+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/793656
     lang_detected: en

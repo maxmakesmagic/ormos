@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/05-22-top-100-day-1-players-archetype-breakdown
 title: Top 100 Day 1 Players' Archetype Breakdown
 published: '2016-05-22'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: marc-calderaro-9c70bf34
   name: Marc Calderaro
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477468
+    url: http://magic.wizards.com/en/node/1024321
+    captured_at: '2016-06-01 21:08:35+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1024321
     lang_detected: en

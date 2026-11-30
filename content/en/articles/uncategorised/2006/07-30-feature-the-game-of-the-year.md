@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2006/07-30-feature-the-game-of-the-year
 title: 'Feature: The Game of the Year'
 published: '2006-07-30'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: dougbeyer
   name: Doug Beyer
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522081
+    url: http://magic.wizards.com/en/node/586191
+    captured_at: '2016-06-22 17:54:19+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/586191
     lang_detected: en

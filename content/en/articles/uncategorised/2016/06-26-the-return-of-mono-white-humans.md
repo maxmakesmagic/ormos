@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-26-the-return-of-mono-white-humans
 title: The Return of Mono-White Humans
 published: '2016-06-26'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: corbin-hosler-64016cda
   name: Corbin Hosler
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478472
+    url: http://magic.wizards.com/en/node/1032056
+    captured_at: '2016-07-03 13:21:28+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1032056
     lang_detected: en

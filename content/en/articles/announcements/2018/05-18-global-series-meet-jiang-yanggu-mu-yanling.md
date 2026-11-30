@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:39:55+00'
   capture_id: 130321
   wayback_url: https://web.archive.org/web/20240518023955id_/https://magic.wizards.com/en/news/announcements/global-series-meet-jiang-yanggu-and-mu-yanling-2018-05-18
+- document_id: t3n4mt1x
+  url: https://magic.wizards.com/en/articles/archive/news/global-series-meet-jiang-yanggu-and-mu-yanling-2018-05-18
+  page_key: magic.wizards.com/en/articles/archive/news/global-series-meet-jiang-yanggu-and-mu-yanling-2018-05-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 18:44:22+00'
+  capture_id: 1097407
+  wayback_url: https://web.archive.org/web/20220815184422id_/https://magic.wizards.com/en/articles/archive/news/global-series-meet-jiang-yanggu-and-mu-yanling-2018-05-18
+  sha256: 4d6106fa56a543168ef40882e1846ede5eae1337f24680b09f090fe54656e0db
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jrq8deca

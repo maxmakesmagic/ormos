@@ -49,6 +49,31 @@ sources:
   captured_at: '2024-07-18 14:04:09+00'
   capture_id: 126923
   wayback_url: https://web.archive.org/web/20240718140409id_/https://magic.wizards.com/en/news/announcements/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04
+- document_id: 8kvmnzqq
+  url: https://magic.wizards.com//en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04
+  page_key: magic.wizards.com//en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04
+  lang: en
+  template: drupal
+  captured_at: '2022-11-03 10:33:15+00'
+  capture_id: 1094576
+  wayback_url: https://web.archive.org/web/20221103103315id_/https://magic.wizards.com//en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04
+  sha256: 80653b24f96c554fcd96d40597c11f2b3263faa10d81a99413bb0af2721da817
+- document_id: 8kvmnzqq
+  url: https://magic.wizards.com/en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04
+  page_key: magic.wizards.com/en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04
+  lang: en
+  template: drupal
+  captured_at: '2022-10-19 05:53:14+00'
+  capture_id: 1094575
+  wayback_url: https://web.archive.org/web/20221019055314id_/https://magic.wizards.com/en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04
+- document_id: 8kvmnzqq
+  url: https://magic.wizards.com/en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04?mibextid=ubJysA
+  page_key: magic.wizards.com/en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04?mibextid=ubJysA
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 10:19:50+00'
+  capture_id: 1094599
+  wayback_url: https://web.archive.org/web/20221005101950id_/https://magic.wizards.com/en/articles/archive/news/celebrate-30-years-magic-gathering-30th-anniversary-edition-2022-10-04?mibextid=ubJysA
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 70m1x5g6

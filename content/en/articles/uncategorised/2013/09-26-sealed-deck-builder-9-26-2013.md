@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/2013/09-26-sealed-deck-builder-9-26-2013
 title: 'Sealed Deck Builder: 9/26/2013'
 published: '2013-09-26'
-column_slug: uncategorised
-column: uncategorised
+column_slug: sealed-deck-builder
+column: Sealed Deck Builder
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.activity_title_and_body
+    capture_id: 321649
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1329
+    captured_at: '2014-02-18 20:29:26+00'
+    label: Sealed Deck Builder
+    detail: Wizards Sealed Deck Builder title and introduction
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1329
     lang_detected: en

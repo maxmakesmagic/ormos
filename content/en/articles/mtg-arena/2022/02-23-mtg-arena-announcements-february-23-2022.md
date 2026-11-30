@@ -96,7 +96,7 @@ You must be 18 years old to participate in the Arena Open.
 
 Flex those gaming fingers, because the Neon Arcade is about to open with chances to add some sweet card styles to your decks. The format is Alchemy Singleton with a High Score emblem.
 
-Check out [the complete Neon Arcade event details](/en/articles/uncategorised/2022/02-16-step-into-the-neon-arcade), the card styles up for grabs, and then get ready to beat the high score!
+Check out [the complete Neon Arcade event details](/en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade), the card styles up for grabs, and then get ready to beat the high score!
 
 # Event Schedule
 
@@ -128,7 +128,7 @@ Check out [the complete Neon Arcade event details](/en/articles/uncategorised/20
 
 *   February 10–March 4: *Kamigawa: Neon Dynasty* Sealed (Best-of-One and Best-of-Three)
 *   February 24–26: [Alchemy: Try the Latest Changes!](#alchemyevent)
-*   March 4–17: [Neon Arcade](/en/articles/uncategorised/2022/02-16-step-into-the-neon-arcade) (earn *Kamigawa: Neon Dynasty* card styles!)
+*   March 4–17: [Neon Arcade](/en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade) (earn *Kamigawa: Neon Dynasty* card styles!)
 *   March 18–25: The Unbroken Blade
 
 ## February 2022 Ranked Season

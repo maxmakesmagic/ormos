@@ -84,6 +84,10 @@ archive_source:
   template: contentful
   sha256: aa7353185b9acc717586cbe55c8845f0c21dd8c5b53f39588bd76deb318e5505
 render_recovery: []
+reprint_of:
+  path: /en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4
+  published: '2006-03-20'
+  evidence: This article originally appeared on March 20, 2006.
 ---
 *At the end of every year, **magicthegathering.com** goes on vacation for the holidays. This means no new content, (although do check in this Friday for the final episode of The Great Designer Search to see who wins the coveted design intern position) but it does give each columnist a chance to look back at the year and pick what they think was their best columns. As New Years falls on a Monday, I get three slots this year for my best-of articles. And you know what, it was difficult picking my favorite three.*
 

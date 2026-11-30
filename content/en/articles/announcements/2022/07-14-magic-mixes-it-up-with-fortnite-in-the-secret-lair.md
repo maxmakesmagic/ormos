@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:36:54+00'
   capture_id: 135882
   wayback_url: https://web.archive.org/web/20240518013654id_/https://magic.wizards.com/en/news/announcements/magic-mixes-it-up-with-fortnite-in-the-secret-lair
+- document_id: wn2dp81b
+  url: https://magic.wizards.com/en/articles/archive/news/magic-mixes-it-fortnite-secret-lair-2022-07-14
+  page_key: magic.wizards.com/en/articles/archive/news/magic-mixes-it-fortnite-secret-lair-2022-07-14
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 20:03:43+00'
+  capture_id: 1100985
+  wayback_url: https://web.archive.org/web/20220808200343id_/https://magic.wizards.com/en/articles/archive/news/magic-mixes-it-fortnite-secret-lair-2022-07-14
+  sha256: 4ea50e5ddc8199ae2adc75179092830e853abcab2f8b95617c7035596c5928da
+- document_id: wn2dp81b
+  url: https://magic.wizards.com//en/articles/archive/news/magic-mixes-it-fortnite-secret-lair-2022-07-14
+  page_key: magic.wizards.com//en/articles/archive/news/magic-mixes-it-fortnite-secret-lair-2022-07-14
+  lang: en
+  template: drupal
+  captured_at: '2022-07-15 10:32:51+00'
+  capture_id: 1100982
+  wayback_url: https://web.archive.org/web/20220715103251id_/https://magic.wizards.com//en/articles/archive/news/magic-mixes-it-fortnite-secret-lair-2022-07-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: hz99364z

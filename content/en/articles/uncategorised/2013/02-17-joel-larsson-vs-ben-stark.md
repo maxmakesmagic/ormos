@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/02-17-joel-larsson-vs-ben-stark
 title: 準決勝：回り回れぬコントロール戦Joel Larsson(スウェーデン) vs. Ben Stark(アメリカ)
 published: '2013-02-17'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: joshbennett
   name: Josh Bennett
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2517775
+    url: https://magic.wizards.com/en/node/505241
+    captured_at: '2021-05-03 03:25:35+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/505241
     lang_detected: en

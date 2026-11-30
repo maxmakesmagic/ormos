@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:48:53+00'
   capture_id: 143122
   wayback_url: https://web.archive.org/web/20240518024853id_/https://magic.wizards.com/en/news/announcements/see-cards-vault-transform-2017-11-06
+- document_id: tg6aehzq
+  url: https://magic.wizards.com/en/articles/archive/news/see-cards-vault-transform-2017-11-06
+  page_key: magic.wizards.com/en/articles/archive/news/see-cards-vault-transform-2017-11-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 20:21:32+00'
+  capture_id: 1107462
+  wayback_url: https://web.archive.org/web/20211208202132id_/https://magic.wizards.com/en/articles/archive/news/see-cards-vault-transform-2017-11-06
+  sha256: 17d8923b46f1b703a1f70d48dd15e90ff4ed90be14a5fa866b477bbea294575b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jmkamr01

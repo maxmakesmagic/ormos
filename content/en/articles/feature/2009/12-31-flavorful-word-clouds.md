@@ -60,6 +60,10 @@ archive_source:
   template: drupal
   sha256: 4423497f47b68d47174dfe83712c27db85e1c011acdf6ebebe20c80a038a82f0
 render_recovery: []
+reprint_of:
+  path: /en/articles/feature/2009/09-09-flavorful-word-clouds
+  published: '2009-09-09'
+  evidence: This article originally ran on September 9, 2009.
 ---
 *This article originally ran on September 9, 2009.*
 

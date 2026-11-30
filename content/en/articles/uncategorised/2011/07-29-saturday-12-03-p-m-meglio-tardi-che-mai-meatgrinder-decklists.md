@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2011/07-29-saturday-12-03-p-m-meglio-tardi-che-mai-meatgrinder-decklists
 title: Saturday, 12:03 p.m. – Meglio tardi che mai (Meatgrinder Decklists)
 published: '2011-07-29'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: eventcoveragestaff
   name: Event Coverage Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2506900
+    url: http://magic.wizards.com/en/node/316318
+    captured_at: '2015-10-29 07:45:35+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/316318
     lang_detected: en

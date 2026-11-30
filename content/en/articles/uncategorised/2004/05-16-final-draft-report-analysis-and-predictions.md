@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/05-16-final-draft-report-analysis-and-predictions
 title: Final Draft Report：Analysis and Predictions
 published: '2004-05-16'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: kai-buddetranslated-by-867b2ceb
   name: Kai BuddeTranslated By 森 慶太
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2520363
+    url: https://magic.wizards.com/en/node/547496
+    captured_at: '2022-09-29 15:31:58+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/547496
     lang_detected: en

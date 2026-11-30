@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2002/06-01-feature-match-round-12-vs
 title: Feature Match Round 12 平林和哉 vs. 阿部和史
 published: '2002-06-01'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-60deae23
   name: 大城 秀人
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2527833
+    url: https://magic.wizards.com/en/node/790391
+    captured_at: '2017-10-29 12:02:06+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/790391
     lang_detected: en

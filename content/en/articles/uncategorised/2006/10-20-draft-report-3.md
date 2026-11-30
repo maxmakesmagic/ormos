@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2006/10-20-draft-report-3
 title: 'Draft Report : 第3ドラフト―斉藤 友晴'
 published: '2006-10-20'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: keita-mori-a4707b34
   name: Keita Mori
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2520101
+    url: https://magic.wizards.com/en/node/541656
+    captured_at: '2022-07-05 20:19:23+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/541656
     lang_detected: en

@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/10-12-15-vs-guillaume-wafo-tapa
 title: 第15回戦：封じられし未来 三原 槙仁（日本） vs. Guillaume Wafo-Tapa（フランス）
 published: '2013-10-12'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: tobi-henke-411929ab
   name: Tobi Henke
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2518297
+    url: https://magic.wizards.com/en/node/511646
+    captured_at: '2022-01-27 18:40:01+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/511646
     lang_detected: en

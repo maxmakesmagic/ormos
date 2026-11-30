@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:27:43+00'
   capture_id: 126341
   wayback_url: https://web.archive.org/web/20240518022743id_/https://magic.wizards.com/en/news/announcements/announcing-unsanctioned-2019-10-10
+- document_id: ab8t2ysh
+  url: https://magic.wizards.com/en/articles/archive/news/announcing-unsanctioned-2019-10-10
+  page_key: magic.wizards.com/en/articles/archive/news/announcing-unsanctioned-2019-10-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 06:25:04+00'
+  capture_id: 1089137
+  wayback_url: https://web.archive.org/web/20220814062504id_/https://magic.wizards.com/en/articles/archive/news/announcing-unsanctioned-2019-10-10
+  sha256: fb9e8eb4bda5f729314120dd1ba3a76a1bbb5476aedcc83510f7333e398a7dfa
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h4vdqxgf

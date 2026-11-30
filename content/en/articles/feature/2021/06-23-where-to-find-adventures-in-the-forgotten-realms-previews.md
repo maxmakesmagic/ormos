@@ -98,7 +98,7 @@ We have a few previews appearing more frequently in *Magic* video spaces this ti
 
 Below, you'll find a list of dates and outlets previewing cards (including for the *Adventures in the Forgotten Realms* Commander decklists). Once the previews are live, we'll update this article so that you can easily find them. If the link simply goes to the front of a website or social media site, that means they probably haven't previewed the card yet.
 
-And if you just want to see all the cards that have been officially previewed in one place, you can always check out our [Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms-2) and our [Variant Card Image Gallery](/en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-variants). Note that the CIGs are updated every morning, so they contain all cards previewed the previous day (and earlier), but not the day of.
+And if you just want to see all the cards that have been officially previewed in one place, you can always check out our [Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms) and our [Variant Card Image Gallery](/en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-variants). Note that the CIGs are updated every morning, so they contain all cards previewed the previous day (and earlier), but not the day of.
 
 For the most up-to-date listings, bookmark this page and check back regularly for all the latest previews from *Adventures in the Forgotten Realms*!
 

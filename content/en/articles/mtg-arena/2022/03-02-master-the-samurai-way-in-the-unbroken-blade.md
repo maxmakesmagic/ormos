@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:44:48+00'
   capture_id: 237565
   wayback_url: https://web.archive.org/web/20240518014448id_/https://magic.wizards.com/en/news/mtg-arena/master-samurai-way-unbroken-blade-2022-03-02
+- document_id: yshnc3r8
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/master-samurai-way-unbroken-blade-2022-03-02
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/master-samurai-way-unbroken-blade-2022-03-02
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 17:53:55+00'
+  capture_id: 765458
+  wayback_url: https://web.archive.org/web/20220707175355id_/https://magic.wizards.com/en/articles/archive/magic-digital/master-samurai-way-unbroken-blade-2022-03-02
+  sha256: 2b3615a994bfe93335cf649d667a08999b7f31dd7dd1f3cfd985634e4055bee7
+- document_id: yshnc3r8
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/master-samurai-way-unbroken-blade-2022-03-02
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/master-samurai-way-unbroken-blade-2022-03-02
+  lang: en
+  template: drupal
+  captured_at: '2022-03-03 10:33:00+00'
+  capture_id: 765454
+  wayback_url: https://web.archive.org/web/20220303103300id_/https://magic.wizards.com//en/articles/archive/magic-digital/master-samurai-way-unbroken-blade-2022-03-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 23j1c4j7

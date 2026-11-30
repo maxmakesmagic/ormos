@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:56:23+00'
   capture_id: 127212
   wayback_url: https://web.archive.org/web/20240518015623id_/https://magic.wizards.com/en/news/announcements/commander-collection-black-packaging-and-contents-2021-08-24
+- document_id: 0sar1a9w
+  url: https://magic.wizards.com/en/articles/archive/news/commander-collection-black-packaging-and-contents-2021-08-24
+  page_key: magic.wizards.com/en/articles/archive/news/commander-collection-black-packaging-and-contents-2021-08-24
+  lang: en
+  template: drupal
+  captured_at: '2022-09-16 21:30:57+00'
+  capture_id: 1095091
+  wayback_url: https://web.archive.org/web/20220916213057id_/https://magic.wizards.com/en/articles/archive/news/commander-collection-black-packaging-and-contents-2021-08-24
+  sha256: 55266da15f28e70142673052debe51d1648af0544ae7ba3c7797b41c49edb4a6
+- document_id: 0sar1a9w
+  url: https://magic.wizards.com//en/articles/archive/news/commander-collection-black-packaging-and-contents-2021-08-24
+  page_key: magic.wizards.com//en/articles/archive/news/commander-collection-black-packaging-and-contents-2021-08-24
+  lang: en
+  template: drupal
+  captured_at: '2021-08-25 13:04:57+00'
+  capture_id: 1095080
+  wayback_url: https://web.archive.org/web/20210825130457id_/https://magic.wizards.com//en/articles/archive/news/commander-collection-black-packaging-and-contents-2021-08-24
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1fqqcnhj

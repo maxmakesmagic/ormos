@@ -209,7 +209,7 @@ The Brawlers' Guildhall will continue to have no entry fee in support of [our St
 
 The May event introduces [Hanna, Ship's Navigator](https://web.archive.org/web/20200519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=25977) to Brawl, and participants will receive a copy of this card for their first win.
 
-Psst! If you missed it, you should also check out yesterday's [Banned and Restricted announcement](/en/articles/feature/2020/05-18-may-18-2020-banned-and-restricted-announcement)!
+Psst! If you missed it, you should also check out yesterday's [Banned and Restricted announcement](/en/articles/announcements/2020/05-18-may-18-2020-banned-and-restricted-announcement)!
 
 ## FNM @ Home
 

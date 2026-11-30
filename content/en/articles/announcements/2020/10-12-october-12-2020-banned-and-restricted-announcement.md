@@ -65,6 +65,71 @@ sources:
   captured_at: '2023-01-19 12:39:32+00'
   capture_id: 136535
   wayback_url: https://web.archive.org/web/20230119123932id_/https://magic.wizards.com/en/news/announcements/october-12-2020-banned-and-restricted-announcement?okokaaaa=
+- document_id: x969z50y
+  url: https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?aa
+  page_key: magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?aa
+  lang: en
+  template: drupal
+  captured_at: '2022-10-20 01:16:30+00'
+  capture_id: 1105485
+  wayback_url: https://web.archive.org/web/20221020011630id_/https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?aa
+  sha256: fd1b6e86b71dc6b3bac9820ae85579d1bb5e1d1f6b048a954e39cd8b5fa16c47
+- document_id: x969z50y
+  url: https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement
+  page_key: magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement
+  lang: en
+  template: drupal
+  captured_at: '2022-10-17 07:24:23+00'
+  capture_id: 1105481
+  wayback_url: https://web.archive.org/web/20221017072423id_/https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement
+- document_id: x969z50y
+  url: https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?adf
+  page_key: magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?adf
+  lang: en
+  template: drupal
+  captured_at: '2021-11-20 01:15:17+00'
+  capture_id: 1105487
+  wayback_url: https://web.archive.org/web/20211120011517id_/https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?adf
+- document_id: x969z50y
+  url: https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?noterfsongruulturf
+  page_key: magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?noterfsongruulturf
+  lang: en
+  template: drupal
+  captured_at: '2020-10-12 17:06:39+00'
+  capture_id: 1105490
+  wayback_url: https://web.archive.org/web/20201012170639id_/https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?noterfsongruulturf
+- document_id: x969z50y
+  url: https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?okokaaaa=
+  page_key: magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?okokaaaa=
+  lang: en
+  template: drupal
+  captured_at: '2022-07-22 11:02:01+00'
+  capture_id: 1105501
+  wayback_url: https://web.archive.org/web/20220722110201id_/https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?okokaaaa=
+- document_id: x969z50y
+  url: https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?okokaaaa=/
+  page_key: magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?okokaaaa=/
+  lang: en
+  template: drupal
+  captured_at: '2022-08-30 21:06:14+00'
+  capture_id: 1105504
+  wayback_url: https://web.archive.org/web/20220830210614id_/https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?okokaaaa=/
+- document_id: x969z50y
+  url: https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?rthrhy
+  page_key: magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?rthrhy
+  lang: en
+  template: drupal
+  captured_at: '2021-03-03 14:28:33+00'
+  capture_id: 1105512
+  wayback_url: https://web.archive.org/web/20210303142833id_/https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?rthrhy
+- document_id: x969z50y
+  url: https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?rtpl
+  page_key: magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?rtpl
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 03:52:47+00'
+  capture_id: 1105513
+  wayback_url: https://web.archive.org/web/20220122035247id_/https://magic.wizards.com/en/articles/archive/news/october-12-2020-banned-and-restricted-announcement?rtpl
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yzadmx63

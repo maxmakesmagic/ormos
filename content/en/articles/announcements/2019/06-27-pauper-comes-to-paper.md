@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:30:17+00'
   capture_id: 142690
   wayback_url: https://web.archive.org/web/20240518023017id_/https://magic.wizards.com/en/news/announcements/pauper-comes-paper-2019-06-27
+- document_id: cnfekp5k
+  url: https://magic.wizards.com/en/articles/archive/news/pauper-comes-paper-2019-06-27
+  page_key: magic.wizards.com/en/articles/archive/news/pauper-comes-paper-2019-06-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-30 15:12:17+00'
+  capture_id: 1105929
+  wayback_url: https://web.archive.org/web/20220830151217id_/https://magic.wizards.com/en/articles/archive/news/pauper-comes-paper-2019-06-27
+  sha256: 69e439315869a4c8184f0de89d102b551d765049b8be98cef34715c9f13ea2ab
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 131bz0ed

@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/04-18-final-draft-team-burkas-vs-team-schietkoe
 title: 'Final Draft: Team Burkas vs. Team Schietkoe'
 published: '2004-04-18'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: craig-jones-b62c4a42
   name: Craig Jones
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2519672
+    url: https://magic.wizards.com/en/node/536046
+    captured_at: '2020-12-02 04:10:02+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/536046
     lang_detected: en

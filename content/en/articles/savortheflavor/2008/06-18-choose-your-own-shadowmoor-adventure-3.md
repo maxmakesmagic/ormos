@@ -78,6 +78,6 @@ render_recovery:
 
 Shadowmoor is a gloomy, eerie place—especially for an elf. The morning sun never comes up, and the night-howls never die down. You've got the feeling that this whole plane has got wind of your scent—and you smell good. You've got a glow-spell cast into the tip of your staff, but that's all you've got to guide you. You've been lost in the wilds for hours now, ever since the rest of your patrol disappeared. How are you going to get back to the safehold?
 
-[Look for a trail.](/en/articles/savortheflavor/2008/06-18-choose-your-own-shadowmoor-adventure-5)  
- [Head into the wilds.](/en/articles/savortheflavor/2008/06-18-choose-your-own-shadowmoor-adventure)  
- [Cast a spell.](/en/articles/savortheflavor/2008/06-18-choose-your-own-shadowmoor-adventure-4)
+[Look for a trail.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-28)  
+ [Head into the wilds.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-35)  
+ [Cast a spell.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-2)

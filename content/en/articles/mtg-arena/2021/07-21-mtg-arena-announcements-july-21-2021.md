@@ -98,7 +98,7 @@ Dungeons, Classes, a Dragon God—all that and more are now playable on *MTG Are
 
 # Brainstorm Suspended in Historic
 
-Beginning tomorrow, July 22, [Brainstorm](https://web.archive.org/web/20210721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) is suspended in *MTG Arena*'s Historic format. [Read the suspension announcement](/en/articles/feature/2021/07-21-july-21-2021-banned-and-restricted-announcement) for full details.
+Beginning tomorrow, July 22, [Brainstorm](https://web.archive.org/web/20210721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) is suspended in *MTG Arena*'s Historic format. [Read the suspension announcement](/en/articles/announcements/2021/07-21-july-21-2021-banned-and-restricted-announcement) for full details.
 
 # Bug Fixes
 

@@ -82,7 +82,7 @@ Before you venture into the dungeon, make sure to secure these trusty tokens fro
 
 Commander decks each come with ten double-sided tokens with a combined total of sixteen double-sided variations. Thirteen full-art tokens are unique to *Adventures in the Forgotten Realms* Commander products.
 
-If you haven't yet seen the cards that make these tokens, go check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms-2) and [Variant Card Image Gallery](/en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-variants)—plus the [*Adventures in the Forgotten Realms* Commander Card Image Gallery](/en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-commander) .
+If you haven't yet seen the cards that make these tokens, go check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms) and [Variant Card Image Gallery](/en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-variants)—plus the [*Adventures in the Forgotten Realms* Commander Card Image Gallery](/en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-commander) .
 
 # *Adventures in the Forgotten Realms*
 

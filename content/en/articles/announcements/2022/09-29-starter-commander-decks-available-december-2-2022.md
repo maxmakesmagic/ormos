@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:32:28+00'
   capture_id: 143220
   wayback_url: https://web.archive.org/web/20240518013228id_/https://magic.wizards.com/en/news/announcements/starter-commander-decks-available-december-2-2022-09-29
+- document_id: 6yjn3h4x
+  url: https://magic.wizards.com/en/articles/archive/news/starter-commander-decks-available-december-2-2022-09-29
+  page_key: magic.wizards.com/en/articles/archive/news/starter-commander-decks-available-december-2-2022-09-29
+  lang: en
+  template: drupal
+  captured_at: '2022-10-10 00:09:28+00'
+  capture_id: 1119102
+  wayback_url: https://web.archive.org/web/20221010000928id_/https://magic.wizards.com/en/articles/archive/news/starter-commander-decks-available-december-2-2022-09-29
+  sha256: e5629f37d9b005f4f026b73aa8864e1bf265c66ea72fb24d97e0b046bef242e4
+- document_id: 6yjn3h4x
+  url: https://magic.wizards.com//en/articles/archive/news/starter-commander-decks-available-december-2-2022-09-29
+  page_key: magic.wizards.com//en/articles/archive/news/starter-commander-decks-available-december-2-2022-09-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 09:37:48+00'
+  capture_id: 1119100
+  wayback_url: https://web.archive.org/web/20220930093748id_/https://magic.wizards.com//en/articles/archive/news/starter-commander-decks-available-december-2-2022-09-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c4mr80at

@@ -72,7 +72,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-The Daily *Magic* Update is a roundup of everything *Magic* you should know on July 19, 2016. Today's Update is brought to you by [these sweet San Diego Comic-Con *Magic* promos](/en/articles/feature/2016/07-19-san-diego-comic-con-2016-magic-promos).
+The Daily *Magic* Update is a roundup of everything *Magic* you should know on July 19, 2016. Today's Update is brought to you by [these sweet San Diego Comic-Con *Magic* promos](/en/articles/announcements/2016/07-19-san-diego-comic-con-2016-magic-promos).
 
 # Today's Must
 

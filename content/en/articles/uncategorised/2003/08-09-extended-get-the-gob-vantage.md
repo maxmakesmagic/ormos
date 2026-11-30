@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2003/08-09-extended-get-the-gob-vantage
 title: 'Extended: Get the Gob-Vantage!'
 published: '2003-08-09'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: brian-david-marshall-break-translated-by-keita-mori-94610579
   name: Brian David-Marshall<break /> Translated by Keita Mori
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2528364
+    url: https://magic.wizards.com/en/node/804401
+    captured_at: '2022-09-28 21:37:30+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/804401
     lang_detected: en

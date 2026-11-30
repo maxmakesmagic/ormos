@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2006/10-20-round-6-vs-jack-louis-stanton
 title: 'Round 6: 浅原 晃(神奈川) vs. Jack Louis Stanton(アメリカ)'
 published: '2006-10-20'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: daisuke-kawasaki-537597e4
   name: Daisuke Kawasaki
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2520103
+    url: https://magic.wizards.com/en/node/541796
+    captured_at: '2022-07-02 23:37:21+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/541796
     lang_detected: en

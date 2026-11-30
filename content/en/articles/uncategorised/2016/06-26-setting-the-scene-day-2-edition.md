@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-26-setting-the-scene-day-2-edition
 title: Setting the Scene, Day 2 Edition
 published: '2016-06-26'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: marc-calderaro-9c70bf34
   name: Marc Calderaro
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478460
+    url: http://magic.wizards.com/en/node/1031986
+    captured_at: '2016-07-01 22:09:09+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1031986
     lang_detected: en

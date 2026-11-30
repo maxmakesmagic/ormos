@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2011/07-21-vendredi-11-30-a-m-metagame-des-qualifications-de-la-derniere-chance
 title: Vendredi, 11:30 a.m. - Metagame des qualifications de la dernière chance
 published: '2011-07-21'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: philippe-polype-massart-377631b7
   name: Philippe "Polype" Massart
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2506858
+    url: http://magic.wizards.com/en/node/316262
+    captured_at: '2015-10-05 02:19:32+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/316262
     lang_detected: en

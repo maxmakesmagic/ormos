@@ -31,7 +31,7 @@
 </section>
 {% if coverage %}<p class="record-meta"><span>Archive coverage</span><span>
 {%- for entry in coverage -%}
-  {{ link(entry.path, entry.title, {"data-video-article": ""}) }}{% if not loop.last %}, {% endif %}
+  {{ link(entry.path, entry.rendered_title, {"data-video-article": ""}) }}{% if not loop.last %}, {% endif %}
 {%- endfor -%}
 </span></p>{% endif %}
 {% endblock %}

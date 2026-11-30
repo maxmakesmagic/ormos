@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists
 title: Grand Prix Mexico City Day 1 Undefeated Decklists
 published: '2015-01-31'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: jacobvanlunen
   name: Jacob Van Lunen
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 1517638
+    url: http://magic.wizards.com/en/events/gpmex15/day-1-undefeated-decklists
+    captured_at: '2016-03-22 05:55:31+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/events/gpmex15/day-1-undefeated-decklists
     lang_detected: en

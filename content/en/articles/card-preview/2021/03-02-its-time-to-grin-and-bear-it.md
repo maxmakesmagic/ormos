@@ -121,4 +121,4 @@ That's where [Grinning Ignus](https://web.archive.org/web/20210302000000/https:/
 
 Now you have three tapped Mountains, nine mana floating, and probably even more mana untapped to work with. What could you do with nine mana? (Pro tip: Make sure you have *something* from your draft to do with it!)
 
-*Time Spiral Remastered* releases March 19. Check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-2), and the [Promo and Bonus Sheet Card Image Gallery](https://web.archive.org/web/20210302000000/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-promo-bonus-sheet), to see even more returning and retro frame cards!
+*Time Spiral Remastered* releases March 19. Check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered), and the [Promo and Bonus Sheet Card Image Gallery](https://web.archive.org/web/20210302000000/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-promo-bonus-sheet), to see even more returning and retro frame cards!

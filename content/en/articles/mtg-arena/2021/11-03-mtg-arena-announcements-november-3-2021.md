@@ -122,7 +122,7 @@ $49.99/€49.99
 
     ![MTG Arena Bloodbat pet](https://media.wizards.com/2021/images/daily/8RxHBg3weTFn.png)
 
-*   [*Innistrad: Crimson Vow* Mastery Pass](/en/articles/uncategorised/2021/10-28-innistrad-crimson-vow-mastery-details)
+*   [*Innistrad: Crimson Vow* Mastery Pass](/en/articles/mtg-arena/2021/10-28-innistrad-crimson-vow-mastery-details)
 *   3x Player Draft tokens (available at set release)
 *   1x Sealed token (available at set release)
 *   1x Sorin the Mirthless (available at set release)

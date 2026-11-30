@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/04-23-top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-04-23'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: eventcoveragestaff
   name: Event Coverage Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2476839
+    url: http://magic.wizards.com/en/node/1018651
+    captured_at: '2016-07-03 13:27:21+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1018651
     lang_detected: en

@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:41:42+00'
   capture_id: 243750
   wayback_url: https://web.archive.org/web/20240518014142id_/https://magic.wizards.com/en/news/mtg-arena/where-to-find-alchemy-horizons-baldurs-gate-previews
+- document_id: hvn1pjex
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/where-find-alchemy-horizons-baldurs-gate-previews-2022-06-22
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/where-find-alchemy-horizons-baldurs-gate-previews-2022-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 22:51:19+00'
+  capture_id: 774239
+  wayback_url: https://web.archive.org/web/20220702225119id_/https://magic.wizards.com/en/articles/archive/magic-digital/where-find-alchemy-horizons-baldurs-gate-previews-2022-06-22
+  sha256: d94f1dc40016fe4405830eb35492d9c8b2b30d690ebf4c7c7add8778fbda6f2d
+- document_id: hvn1pjex
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/where-find-alchemy-horizons-baldurs-gate-previews-2022-06-22
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/where-find-alchemy-horizons-baldurs-gate-previews-2022-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-06-23 10:40:41+00'
+  capture_id: 774237
+  wayback_url: https://web.archive.org/web/20220623104041id_/https://magic.wizards.com//en/articles/archive/magic-digital/where-find-alchemy-horizons-baldurs-gate-previews-2022-06-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ecj70p15

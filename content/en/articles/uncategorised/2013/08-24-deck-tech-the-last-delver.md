@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/08-24-deck-tech-the-last-delver
 title: 'Deck Tech: 高橋優太の「The Last Delver」'
 published: '2013-08-24'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: hisaya-tanaka-74001945
   name: Hisaya Tanaka
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2514665
+    url: https://magic.wizards.com/en/node/460206
+    captured_at: '2022-07-04 22:40:34+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/460206
     lang_detected: en

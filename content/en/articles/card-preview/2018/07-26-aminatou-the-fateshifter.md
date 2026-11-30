@@ -59,6 +59,15 @@ sources:
   captured_at: '2021-10-27 16:46:30+00'
   capture_id: 253168
   wayback_url: https://web.archive.org/web/20211027164630id_/https://magic.wizards.com/en/articles/archive/card-preview/aminatou-fateshifter-2018-07-26
+- document_id: w93ev1dc
+  url: https://magic.wizards.com/en/articles/archive/card-preview/aminatou-fateshifter-2018-07-26?cyt
+  page_key: magic.wizards.com/en/articles/archive/card-preview/aminatou-fateshifter-2018-07-26?cyt
+  lang: en
+  template: drupal
+  captured_at: '2022-09-01 12:06:13+00'
+  capture_id: 253172
+  wayback_url: https://web.archive.org/web/20220901120613id_/https://magic.wizards.com/en/articles/archive/card-preview/aminatou-fateshifter-2018-07-26?cyt
+  sha256: 17cb0a4a2eee3667c14abb4a6f3537f6063b75f57c66947148d019822234e40f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8738zkya

@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/04-18-finals-william-craddock-vs-allen-wu
 title: 'Finals: William Craddock vs. Allen Wu'
 published: '2016-04-18'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: marc-calderaro-9c70bf34
   name: Marc Calderaro
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2476717
+    url: http://magic.wizards.com/en/node/1017771
+    captured_at: '2016-06-15 05:27:15+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1017771
     lang_detected: en

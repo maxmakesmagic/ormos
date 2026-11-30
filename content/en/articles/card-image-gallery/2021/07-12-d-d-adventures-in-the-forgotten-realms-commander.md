@@ -76,7 +76,7 @@ archive_source:
   sha256: 7b5900faf6445ad3a00e2c4cc4ab270f09f49de84fbb9b7db186cf7015f844fa
 render_recovery: []
 ---
-To view the regular versions of main set cards, check out our [*Adventures in the Forgotten Realms* Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms-2). Variant and promo versions of cards can be found in the [Variant Card Image Gallery](/en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-variants).
+To view the regular versions of main set cards, check out our [*Adventures in the Forgotten Realms* Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms). Variant and promo versions of cards can be found in the [Variant Card Image Gallery](/en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-variants).
 
 If you haven't, be sure to check out the complete [*Adventures in the Forgotten Reams* Commander decklists](/en/articles/feature/2021/07-09-adventures-in-the-forgotten-realms-commander-decklists).
 

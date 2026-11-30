@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/04-24-where-modern-goes-from-here
 title: Where Modern Goes from Here
 published: '2016-04-24'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: aaronforsythe
   name: Aaron Forsythe
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2476853
+    url: http://magic.wizards.com/en/node/1018666
+    captured_at: '2016-06-29 23:34:35+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1018666
     lang_detected: en

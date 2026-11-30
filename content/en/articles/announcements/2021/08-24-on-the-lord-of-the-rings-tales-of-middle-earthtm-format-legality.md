@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 01:56:28+00'
   capture_id: 135833
   wayback_url: https://web.archive.org/web/20240518015628id_/https://magic.wizards.com/en/news/announcements/lord-rings-tales-middle-earthtm-format-legality-2021-08-24
+- document_id: 3c4vjewd
+  url: https://magic.wizards.com/en/articles/archive/news/lord-rings-tales-middle-earthtm-format-legality-2021-08-24
+  page_key: magic.wizards.com/en/articles/archive/news/lord-rings-tales-middle-earthtm-format-legality-2021-08-24
+  lang: en
+  template: drupal
+  captured_at: '2022-11-04 17:30:57+00'
+  capture_id: 1100754
+  wayback_url: https://web.archive.org/web/20221104173057id_/https://magic.wizards.com/en/articles/archive/news/lord-rings-tales-middle-earthtm-format-legality-2021-08-24
+  sha256: 88544709ebbb9e9fc4f0d334f28370be5088ee1409ae8fe7d4807b1bfa99948e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: zh20x0qa

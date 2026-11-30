@@ -78,7 +78,7 @@ render_recovery: []
 ---
 # MrBeast Takes on *MTG Arena*
 
-FNM at Home is getting *beastly* on Friday, April 23, between 11 a.m. and 12 p.m. noon PT. YouTube celeb MrBeast will be playing in *MTG Arena*! You could score one of two $25,000 prizes. This week's format uses preconstructed decks so anyone can jump in and play. [Check out the announcement](/en/articles/feature/2021/04-19-50-000-is-up-for-grabs-playing-mtg-arena-against-mrbeast) for all the details.
+FNM at Home is getting *beastly* on Friday, April 23, between 11 a.m. and 12 p.m. noon PT. YouTube celeb MrBeast will be playing in *MTG Arena*! You could score one of two $25,000 prizes. This week's format uses preconstructed decks so anyone can jump in and play. [Check out the announcement](/en/articles/announcements/2021/04-19-50-000-is-up-for-grabs-playing-mtg-arena-against-mrbeast) for all the details.
 
 # Where the Rare Things Are
 
@@ -116,7 +116,7 @@ You have until April 30 to claim your Thopter pet—just log in on an Android or
 
 ## FNM at Home
 
-*   April 23: [New Player Preconstructed Decks featuring MrBeast](/en/articles/feature/2021/04-19-50-000-is-up-for-grabs-playing-mtg-arena-against-mrbeast)
+*   April 23: [New Player Preconstructed Decks featuring MrBeast](/en/articles/announcements/2021/04-19-50-000-is-up-for-grabs-playing-mtg-arena-against-mrbeast)
 *   April 30: Standard
 
 ## *Strixhaven: School of Mages* Launch Events

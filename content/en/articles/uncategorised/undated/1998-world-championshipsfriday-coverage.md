@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/1998-world-championshipsfriday-coverage
 title: 1998 World ChampionshipsFriday Coverage
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2529478
+    url: https://magic.wizards.com/en/node/824036
+    captured_at: '2021-12-08 07:26:55+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/824036
     lang_detected: en

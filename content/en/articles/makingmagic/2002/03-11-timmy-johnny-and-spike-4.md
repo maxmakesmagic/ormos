@@ -72,4 +72,4 @@ This poll has been removed. Thanks for voting.
 
 *Hello! This test has stopped working at some point, possibly because it was written using the website technology as it stood in 2002. Sorry about that! Of course, taking it properly required a certain amount of familiarity with the cards listed, so it probably wouldn't be that informative now anyway.*
 
-*To skip the test and go on to the article (which is one of Mark Rosewater's best), [click here](https://web.archive.org/web/20020311000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr11b)!*
+*To skip the test and go on to the article (which is one of Mark Rosewater's best), [click here](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-2)!*

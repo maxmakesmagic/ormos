@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:44:24+00'
   capture_id: 243380
   wayback_url: https://web.archive.org/web/20240518014424id_/https://magic.wizards.com/en/news/mtg-arena/ninja-card-styles-leap-out-shadows-2022-03-02
+- document_id: ym92wqxr
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/ninja-card-styles-leap-out-shadows-2022-03-02
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/ninja-card-styles-leap-out-shadows-2022-03-02
+  lang: en
+  template: drupal
+  captured_at: '2022-11-10 04:50:34+00'
+  capture_id: 771174
+  wayback_url: https://web.archive.org/web/20221110045034id_/https://magic.wizards.com/en/articles/archive/magic-digital/ninja-card-styles-leap-out-shadows-2022-03-02
+  sha256: 2824e6d226791481979e038e9bcc16e530efbf0eec8034ff701fa5e264e55093
+- document_id: ym92wqxr
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/ninja-card-styles-leap-out-shadows-2022-03-02
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/ninja-card-styles-leap-out-shadows-2022-03-02
+  lang: en
+  template: drupal
+  captured_at: '2022-03-03 10:33:14+00'
+  capture_id: 771170
+  wayback_url: https://web.archive.org/web/20220303103314id_/https://magic.wizards.com//en/articles/archive/magic-digital/ninja-card-styles-leap-out-shadows-2022-03-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: d1dyjrv8

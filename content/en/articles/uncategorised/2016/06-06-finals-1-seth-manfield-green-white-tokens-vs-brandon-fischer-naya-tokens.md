@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-06-finals-1-seth-manfield-green-white-tokens-vs-brandon-fischer-naya-tokens
 title: 'Finals: (1) Seth Manfield (Green-White Tokens) vs. Brandon Fischer (Naya Tokens)'
 published: '2016-06-06'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: marc-calderaro-9c70bf34
   name: Marc Calderaro
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477903
+    url: http://magic.wizards.com/en/node/1027606
+    captured_at: '2016-06-11 21:11:52+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1027606
     lang_detected: en

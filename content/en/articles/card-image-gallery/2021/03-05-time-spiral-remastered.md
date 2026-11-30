@@ -57,6 +57,39 @@ sources:
   captured_at: '2021-03-16 22:02:27+00'
   capture_id: 252519
   wayback_url: https://web.archive.org/web/20210316220227id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered?ub
+- document_id: scvkeamw
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered
+  lang: en
+  template: drupal
+  captured_at: '2022-09-15 08:48:36+00'
+  capture_id: 252487
+  wayback_url: https://web.archive.org/web/20220915084836id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered
+  sha256: 7c97af70b0f9df138b774a1b204d1811ea80f447b297fca20535a975f07f16e1
+- document_id: scvkeamw
+  url: https://magic.wizards.com//en/articles/archive/card-image-gallery/time-spiral-remastered
+  page_key: magic.wizards.com//en/articles/archive/card-image-gallery/time-spiral-remastered
+  lang: en
+  template: drupal
+  captured_at: '2021-03-01 13:57:40+00'
+  capture_id: 252474
+  wayback_url: https://web.archive.org/web/20210301135740id_/https://magic.wizards.com//en/articles/archive/card-image-gallery/time-spiral-remastered
+- document_id: scvkeamw
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered?aa
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered?aa
+  lang: en
+  template: drupal
+  captured_at: '2021-02-26 18:42:24+00'
+  capture_id: 252513
+  wayback_url: https://web.archive.org/web/20210226184224id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered?aa
+- document_id: scvkeamw
+  url: https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered?UB
+  page_key: magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered?UB
+  lang: en
+  template: drupal
+  captured_at: '2021-02-27 02:10:51+00'
+  capture_id: 252517
+  wayback_url: https://web.archive.org/web/20210227021051id_/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered?UB
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ex74p162

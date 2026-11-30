@@ -107,7 +107,7 @@ Collect all twelve card styles before the event ends on March 25!
 
 # Out of the Shadows, March 25–April 1
 
-After The Unbroken Blade ends, jump into the [Out of the Shadows event](/en/articles/uncategorised/2022/03-02-ninja-card-styles-leap-out-of-the-shadows) to continue adding to your card styles collection—this time with Ninja card styles. From March 25 to April 1, enter the streets of Towashi with the Out of the Shadows emblem that can strengthen your creatures and let them spring from the shadows in surprise attacks on your opponents!
+After The Unbroken Blade ends, jump into the [Out of the Shadows event](/en/articles/mtg-arena/2022/03-02-ninja-card-styles-leap-out-of-the-shadows) to continue adding to your card styles collection—this time with Ninja card styles. From March 25 to April 1, enter the streets of Towashi with the Out of the Shadows emblem that can strengthen your creatures and let them spring from the shadows in surprise attacks on your opponents!
 
 Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, like this one:
 
@@ -151,11 +151,11 @@ Plus, all players who enter will receive the Ogre Mask sleeve!
 
 ## Other Events
 
-*   March 4–17: [Neon Arcade](/en/articles/uncategorised/2022/02-16-step-into-the-neon-arcade) (earn *Kamigawa: Neon Dynasty* card styles!)
+*   March 4–17: [Neon Arcade](/en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade) (earn *Kamigawa: Neon Dynasty* card styles!)
 *   March 17–26: Traditional Sealed *Kamigawa: Neon Dynasty*
     *   **Developer's Note**: *We've put Traditional Sealed* Kamigawa: Neon Dynasty *back on our event schedule based on feedback we received from players who were hoping to have more opportunities to practice for the upcoming Qualifier Weekend. While there may be times when we won't be able to make these kinds of adjustments, if we can, we will!*
 *   March 18–25: [The Unbroken Blade](https://web.archive.org/web/20220316000000/https://magic.wizards.com/mtga-neo-unbroken-blade)
-*   March 25–April 1: [Out of the Shadows](/en/articles/uncategorised/2022/03-02-ninja-card-styles-leap-out-of-the-shadows)
+*   March 25–April 1: [Out of the Shadows](/en/articles/mtg-arena/2022/03-02-ninja-card-styles-leap-out-of-the-shadows)
 *   March 25–28: [Alchemy Metagame Challenge](#metagame)
 *   April 1–8: *Dominaria* Premier Draft
 *   April 8–15: Sealed *Ravnica* Mixer

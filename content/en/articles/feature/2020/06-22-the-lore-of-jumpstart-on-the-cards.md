@@ -58,6 +58,23 @@ sources:
   captured_at: '2023-06-11 01:34:01+00'
   capture_id: 187008
   wayback_url: https://web.archive.org/web/20230611013401id_/https://magic.wizards.com/en/news/feature/lore-jumpstart-cards-2020-06-22?mc_cid=1ce4b9387c&mc_eid=e7a85b704d
+- document_id: z12mvx67
+  url: https://magic.wizards.com/en/articles/archive/feature/lore-jumpstart-cards-2020-06-22?mc_cid=1ce4b9387c&mc_eid=e7a85b704d
+  page_key: magic.wizards.com/en/articles/archive/feature/lore-jumpstart-cards-2020-06-22?mc_cid=1ce4b9387c&mc_eid=e7a85b704d
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 15:30:44+00'
+  capture_id: 640990
+  wayback_url: https://web.archive.org/web/20220127153044id_/https://magic.wizards.com/en/articles/archive/feature/lore-jumpstart-cards-2020-06-22?mc_cid=1ce4b9387c&mc_eid=e7a85b704d
+  sha256: 7fd2881e058a7ab8952ddeaf40b2cab9dbbd4b230d2cc0e323872c6be811218e
+- document_id: z12mvx67
+  url: https://magic.wizards.com/en/articles/archive/feature/lore-jumpstart-cards-2020-06-22
+  page_key: magic.wizards.com/en/articles/archive/feature/lore-jumpstart-cards-2020-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 23:28:21+00'
+  capture_id: 640988
+  wayback_url: https://web.archive.org/web/20220116232821id_/https://magic.wizards.com/en/articles/archive/feature/lore-jumpstart-cards-2020-06-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 904dqw60

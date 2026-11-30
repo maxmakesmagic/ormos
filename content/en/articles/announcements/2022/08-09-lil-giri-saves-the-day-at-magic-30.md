@@ -49,6 +49,31 @@ sources:
   captured_at: '2024-05-18 01:40:53+00'
   capture_id: 135818
   wayback_url: https://web.archive.org/web/20240518014053id_/https://magic.wizards.com/en/news/announcements/lil-giri-saves-the-day-at-magic-30
+- document_id: n7dt06aj
+  url: https://magic.wizards.com/en/articles/archive/news/lil-giri-saves-day-magic-30
+  page_key: magic.wizards.com/en/articles/archive/news/lil-giri-saves-day-magic-30
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 06:10:45+00'
+  capture_id: 1100656
+  wayback_url: https://web.archive.org/web/20220927061045id_/https://magic.wizards.com/en/articles/archive/news/lil-giri-saves-day-magic-30
+  sha256: 650259969080bd706c71467c4acf73a6affcc76e88002aa1c4b944573813e700
+- document_id: n7dt06aj
+  url: https://magic.wizards.com//en/articles/archive/news/lil-giri-saves-day-magic-30
+  page_key: magic.wizards.com//en/articles/archive/news/lil-giri-saves-day-magic-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 09:49:50+00'
+  capture_id: 1100654
+  wayback_url: https://web.archive.org/web/20220810094950id_/https://magic.wizards.com//en/articles/archive/news/lil-giri-saves-day-magic-30
+- document_id: n7dt06aj
+  url: https://magic.wizards.com/en/articles/archive/news/lil-giri-saves-day-magic-30?_ga=2.56982250.19145531.1660066015-1857741270.1658341072
+  page_key: magic.wizards.com/en/articles/archive/news/lil-giri-saves-day-magic-30?_ga=2.56982250.19145531.1660066015-1857741270.1658341072
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 02:46:08+00'
+  capture_id: 1100659
+  wayback_url: https://web.archive.org/web/20220812024608id_/https://magic.wizards.com/en/articles/archive/news/lil-giri-saves-day-magic-30?_ga=2.56982250.19145531.1660066015-1857741270.1658341072
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: wcdjanrf

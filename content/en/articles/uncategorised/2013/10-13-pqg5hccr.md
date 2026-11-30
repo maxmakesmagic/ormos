@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/10-13-pqg5hccr
 title: プロツアー「テーロス」成績優秀者デッキリスト（スタンダード）
 published: '2013-10-13'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: eventcoveragestaff
   name: Event Coverage Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2518290
+    url: https://magic.wizards.com/en/node/511591
+    captured_at: '2022-01-27 18:28:45+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/511591
     lang_detected: en

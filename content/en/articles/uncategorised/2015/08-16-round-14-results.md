@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2015/08-16-round-14-results
 title: ROUND 14 RESULTS
 published: '2015-08-16'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2514444
+    url: http://magic.wizards.com/en/node/458506
+    captured_at: '2016-06-04 14:48:22+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/458506
     lang_detected: en

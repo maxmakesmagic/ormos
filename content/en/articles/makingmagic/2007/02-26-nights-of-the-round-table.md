@@ -4,6 +4,7 @@ kind: article
 lang: en
 path: /en/articles/makingmagic/2007/02-26-nights-of-the-round-table
 title: Nights of the Round Table
+display_title: <i>Nights</i> of the Round Table
 published: '2007-02-26'
 column_slug: makingmagic
 column: Making Magic
@@ -76,6 +77,15 @@ sources:
   captured_at: '2008-03-12 07:15:06+00'
   capture_id: 1975284
   wayback_url: https://web.archive.org/web/20080312071506id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr268
+- document_id: tqkq5tkj
+  url: https://magic.wizards.com/en/news/making-magic/nights-round-table-2007-02-26
+  page_key: magic.wizards.com/en/news/making-magic/nights-round-table-2007-02-26
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:13:39+00'
+  capture_id: 224420
+  wayback_url: https://web.archive.org/web/20240518041339id_/https://magic.wizards.com/en/news/making-magic/nights-round-table-2007-02-26
+  sha256: feadc75180b8dc93ffecfddb2e19bc6528b63a88293389870d6f714bf4cfdb43
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 2we3afdt
@@ -86,6 +96,9 @@ archive_source:
   template: drupal
   sha256: 6afa14d69f592f01166096baa01f095fabb5281de1ec798eb28aa44eeabde3c7
 render_recovery: []
+associated_pages:
+- path: /en/articles/makingmagic/1993/12-06-nights-of-the-round-table
+  label: Click here to see that glimpse.
 ---
 Welcome to What If… Week! In honor of the alternate reality craziness that is *Planar Chaos*, we've decided to have a theme week all about alternate realities. Not one alternate reality mind you, but every column this week will be exploring a different what if scenario. And for each one, the author was allowed to pick the what if situation he wanted. 
 
@@ -95,7 +108,7 @@ What if… **Magicthegathering.com** (and "Making **Magic**") had been around in
 
 You see, I had always wondered what early **Magic** would had been like if **Magicthegathering.com** (and well I guess the internet as we know it today) was around when **Magic** began. My column today is a glimpse at what that might have been like. In case you need it, here's a link to the *Arabian Nights* [sortable spoiler](https://web.archive.org/web/20070226000000/http://ww2.wizards.com/gatherer/index.aspx?term=&setfilter=Arabian%20Nights&output=Spoiler). You'll understand why in a second.
 
-[Click here to see that glimpse.](https://web.archive.org/web/20070226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr268b)
+[Click here to see that glimpse.](/en/articles/makingmagic/1993/12-06-nights-of-the-round-table)
 
   
 

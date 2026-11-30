@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2007/07-01-feature
 title: 'Feature: 決勝ドラフト観戦レポート'
 published: '2007-07-01'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: naoki-shimizu-6dbf86d4
   name: NAOKI SHIMIZU
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2519990
+    url: https://magic.wizards.com/en/node/539646
+    captured_at: '2021-05-02 12:16:59+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/539646
     lang_detected: en

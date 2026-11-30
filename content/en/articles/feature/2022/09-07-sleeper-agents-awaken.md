@@ -50,6 +50,23 @@ sources:
   captured_at: '2024-05-18 01:33:38+00'
   capture_id: 183494
   wayback_url: https://web.archive.org/web/20240518013338id_/https://magic.wizards.com/en/news/feature/earn-stained-glass-card-styles-sleeper-agents-event
+- document_id: zhfvjkb6
+  url: https://magic.wizards.com/en/articles/archive/earn-stained-glass-card-styles-sleeper-agents-event
+  page_key: magic.wizards.com/en/articles/archive/earn-stained-glass-card-styles-sleeper-agents-event
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 05:48:03+00'
+  capture_id: 304944
+  wayback_url: https://web.archive.org/web/20220930054803id_/https://magic.wizards.com/en/articles/archive/earn-stained-glass-card-styles-sleeper-agents-event
+  sha256: fe54b368907b911038ebe9379dcb76faa9d16a9000dfb762b7dfc855dcc718f0
+- document_id: zhfvjkb6
+  url: https://magic.wizards.com//en/articles/archive/earn-stained-glass-card-styles-sleeper-agents-event
+  page_key: magic.wizards.com//en/articles/archive/earn-stained-glass-card-styles-sleeper-agents-event
+  lang: en
+  template: drupal
+  captured_at: '2022-09-16 09:33:08+00'
+  capture_id: 304941
+  wayback_url: https://web.archive.org/web/20220916093308id_/https://magic.wizards.com//en/articles/archive/earn-stained-glass-card-styles-sleeper-agents-event
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k6yvmt07

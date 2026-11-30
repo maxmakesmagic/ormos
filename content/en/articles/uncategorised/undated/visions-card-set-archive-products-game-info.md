@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/visions-card-set-archive-products-game-info
 title: VISIONS - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-set-archive
+column: Card Set Archive
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.card_set_heading
+    capture_id: 2487117
+    url: http://magic.wizards.com/en/node/115234
+    captured_at: '2016-07-19 04:46:13+00'
+    label: Card Set Archive
+    detail: Wizards Card Set Archive page heading
   title:
     page_key: magic.wizards.com/en/node/115234
     lang_detected: en

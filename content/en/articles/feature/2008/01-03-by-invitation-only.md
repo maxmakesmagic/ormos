@@ -67,6 +67,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
+reprint_of:
+  path: /en/articles/feature/2007/02-28-by-invitation-only
+  published: '2007-02-28'
+  evidence: This article originally ran February 28, 2007.
 ---
 *Before the Storyteller ballot was even a twinkle in someone's eye, I was recapping my experiences at the **Magic** Invitational. Sure, it was for "What If?" Week, meaning it didn't actually happen, but writing this report was still great fun. I'm especially proud of the fact that my made-up MoK Standard format is a similar but narrower version of the Choose Your Own Standard format devised by Mark Rosewater, and that my speculative Invitational roster was fairly close to the actual roster. No one will believe me, of course, but I was this close to choosing Guillaume Wafo-Tapa as the Resident Genius, instead opting for what seemed like a safer choice. On top of all that, I got to design some sweet green fatties, and that's something that no Invitationalist has ever really done. Thanks for reading and enjoy the holidays!*
 

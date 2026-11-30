@@ -50,6 +50,15 @@ sources:
   captured_at: '2024-05-18 02:27:37+00'
   capture_id: 194685
   wayback_url: https://web.archive.org/web/20240518022737id_/https://magic.wizards.com/en/news/feature/theros-beyond-death-collector-booster-contents-2019-12-13
+- document_id: qv9vv7dt
+  url: https://magic.wizards.com/en/articles/archive/feature/theros-beyond-death-collector-booster-contents-2019-12-13
+  page_key: magic.wizards.com/en/articles/archive/feature/theros-beyond-death-collector-booster-contents-2019-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-21 07:21:07+00'
+  capture_id: 686439
+  wayback_url: https://web.archive.org/web/20220821072107id_/https://magic.wizards.com/en/articles/archive/feature/theros-beyond-death-collector-booster-contents-2019-12-13
+  sha256: 840a0bc7e26ef0213ad49df661ab0fdbc4f8fe98ff19605dd4a3aa839ae92553
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3vmc4g9x

@@ -50,6 +50,31 @@ sources:
   captured_at: '2022-01-16 21:24:15+00'
   capture_id: 191006
   wayback_url: https://web.archive.org/web/20220116212415id_/https://magic.wizards.com/en/articles/archive/arcana/rules-maze-2002-07-03
+- document_id: b5bgjetf
+  url: https://magic.wizards.com/en/news/feature/rules-maze-2002-07-03
+  page_key: magic.wizards.com/en/news/feature/rules-maze-2002-07-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-21 13:26:07+00'
+  capture_id: 190224
+  wayback_url: https://web.archive.org/web/20240521132607id_/https://magic.wizards.com/en/news/feature/rules-maze-2002-07-03
+  sha256: 09fe9364aa96cd3996d0f11917d19534108c0bcdbf3ce95afb58826573bcc380
+- document_id: b5bgjetf
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/130
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/130
+  lang: en
+  template: aspx
+  captured_at: '2009-08-24 00:38:25+00'
+  capture_id: 738755
+  wayback_url: https://web.archive.org/web/20090824003825id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/130
+- document_id: b5bgjetf
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/130
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/130
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:40:10+00'
+  capture_id: 1853151
+  wayback_url: https://web.archive.org/web/20080503184010id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/130
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b88jaxj1

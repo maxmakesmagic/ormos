@@ -216,7 +216,7 @@ Here's a rundown of some extra ways to play coming up, in addition to the Ranked
 
 With a changing banned card list, you'll have to stay on your toes and think fast to find the right deck each week. Week 2 ends as Week 3 begins March 26—then wrapping up the Historic Shakeup event series on April 2.
 
-It's free to enter and battle for individual card rewards for sets that aren't in Standard. You can find the updated banned list each week [here](/en/articles/uncategorised/2020/12-21-historic-shakeup).
+It's free to enter and battle for individual card rewards for sets that aren't in Standard. You can find the updated banned list each week [here](/en/articles/mtg-arena/2020/12-21-historic-shakeup).
 
 ## FNM @ Home
 

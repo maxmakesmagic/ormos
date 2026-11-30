@@ -77,7 +77,7 @@ archive_source:
   sha256: 6828f4fda4c5c410713252aee8661340f956ad85b66471d91aa1684aeaf60ee5
 render_recovery: []
 ---
-Hey everyone, my name is Bryan Hawley, and I lead the Play Design team for *Magic*. Today, we announced some Standard bans that you can read about [here](/en/articles/feature/2019/11-18-november-18-2019-banned-and-restricted-announcement). Additionally, this past year has had a lot going on, so on behalf of Play Design, I'd like to take a bit of time to walk through where we are, how we got here, what we've learned, and where we're going next.
+Hey everyone, my name is Bryan Hawley, and I lead the Play Design team for *Magic*. Today, we announced some Standard bans that you can read about [here](/en/articles/announcements/2019/11-18-november-18-2019-banned-and-restricted-announcement). Additionally, this past year has had a lot going on, so on behalf of Play Design, I'd like to take a bit of time to walk through where we are, how we got here, what we've learned, and where we're going next.
 
 # Where We Started
 

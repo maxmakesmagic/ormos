@@ -1308,6 +1308,10 @@ render_recovery:
   labels:
   - Wurmcalling
   occurrences: 1
+reprint_of:
+  path: /en/articles/onlinetech/2006/11-08-tips-and-tricks-momir-basic-and-leagues
+  published: '2006-11-08'
+  evidence: This article originally appeared on November 8, 2006.
 ---
 * * *
 

@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:22:09+00'
   capture_id: 130610
   wayback_url: https://web.archive.org/web/20240518022209id_/https://magic.wizards.com/en/news/announcements/japanese-exclusives-not-included-en-and-fr-collector-boosters-2020-04-16
+- document_id: 2faw5f7q
+  url: https://magic.wizards.com/en/articles/archive/news/japanese-exclusives-not-included-en-and-fr-collector-boosters-2020-04-16
+  page_key: magic.wizards.com/en/articles/archive/news/japanese-exclusives-not-included-en-and-fr-collector-boosters-2020-04-16
+  lang: en
+  template: drupal
+  captured_at: '2022-09-19 06:17:15+00'
+  capture_id: 1098775
+  wayback_url: https://web.archive.org/web/20220919061715id_/https://magic.wizards.com/en/articles/archive/news/japanese-exclusives-not-included-en-and-fr-collector-boosters-2020-04-16
+  sha256: e8f4330e10668658529bf7e5383c611f0915a07cc4e36e97264c6a6c7ef7fe8a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8xd1v430

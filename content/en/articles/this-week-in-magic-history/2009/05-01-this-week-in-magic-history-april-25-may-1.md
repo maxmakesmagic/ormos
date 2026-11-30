@@ -80,6 +80,6 @@ As an aside, that "rat's maze" isn't just a metaphor. *Duelist #9* actually used
 
   
 
-There were more mazes than that, which you can see in [this Arcana](/en/articles/feature/2002/07-03-rules-maze). We strongly recommend it, because it's pretty funny.
+There were more mazes than that, which you can see in [this Arcana](/en/articles/arcana/2002/07-03-rules-maze). We strongly recommend it, because it's pretty funny.
 
 The rules changes didn't go into effect for a month after *Classic Sixth Edition* came out, which gave people time to get used to the idea of the game changing. To help with the transition, Bill Rose explained the rules in a letter that's [still on the website](https://web.archive.org/web/20100119142930/http://www.wizards.com/magic/advanced/6e/6e_letter.asp).

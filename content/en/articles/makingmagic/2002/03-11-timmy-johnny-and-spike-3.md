@@ -98,6 +98,12 @@ render_recovery:
   - Urza's Rage
   - Vampiric Dragon
   occurrences: 24
+associated_pages:
+- path: /en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-2
+  label: Skip the test and go on to the article
+associated_aliases:
+- /en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike
+- /en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-4
 ---
 Before we begin, I need you to take a little test. It shouldn’t take too long and I promise it won’t hurt. 
 

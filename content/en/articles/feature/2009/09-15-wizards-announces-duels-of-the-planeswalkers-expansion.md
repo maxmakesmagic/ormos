@@ -50,6 +50,15 @@ sources:
   captured_at: '2021-12-01 13:38:21+00'
   capture_id: 1121668
   wayback_url: https://web.archive.org/web/20211201133821id_/https://magic.wizards.com/en/articles/archive/news/wizards-announces-duels-planeswalkers-expansion-2009-09-15
+- document_id: hgdycjaw
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/56c&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/56c
+  lang: en
+  template: aspx
+  captured_at: '2013-06-28 21:14:47+00'
+  capture_id: 223484
+  wayback_url: https://web.archive.org/web/20130628211447id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/56c&print=true
+  sha256: 99d9d4fb86c9617a5adb993230d7078bd55e3d1766f8ff07f9bac4780c031fc0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7jr2r5zq

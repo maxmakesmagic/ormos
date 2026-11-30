@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-07-14 19:01:19+00'
   capture_id: 143328
   wayback_url: https://web.archive.org/web/20240714190119id_/https://magic.wizards.com/en/news/announcements/statement-regarding-noah-bradley-2020-06-22
+- document_id: vy1jmhxa
+  url: https://magic.wizards.com/en/articles/archive/news/statement-regarding-noah-bradley-2020-06-22
+  page_key: magic.wizards.com/en/articles/archive/news/statement-regarding-noah-bradley-2020-06-22
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 17:59:25+00'
+  capture_id: 1119571
+  wayback_url: https://web.archive.org/web/20220815175925id_/https://magic.wizards.com/en/articles/archive/news/statement-regarding-noah-bradley-2020-06-22
+  sha256: 0fb93711152099c5fea0304d81212c45263be1f9abf7e015d830c2846fec14fe
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1mszpyk2

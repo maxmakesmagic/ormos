@@ -102,7 +102,7 @@ render_recovery: []
 ---
 # Historic Anthology 6 and Explorer Anthology 1 Available Tomorrow
 
-Tomorrow, July 28, both Historic Anthology 6 and Explorer Anthology 1 hit the *MTG Arena* Store! If you haven't yet, [check out all the cards in Historic Anthology 6](/en/articles/uncategorised/2022/07-27-bridge-your-way-to-new-historic-decks-with-historic-anthology-6) and [Explorer Anthology 1](/en/articles/uncategorised/2022/07-27-new-decks-and-new-play-options-with-explorer-anthology-1). These anthologies open up new deck-building opportunities in both the Historic and the new Explorer formats by adding powerful, iconic, and popular cards from across *Magic*'s history.
+Tomorrow, July 28, both Historic Anthology 6 and Explorer Anthology 1 hit the *MTG Arena* Store! If you haven't yet, [check out all the cards in Historic Anthology 6](/en/articles/mtg-arena/2022/07-27-bridge-your-way-to-new-historic-decks-with-historic-anthology-6) and [Explorer Anthology 1](/en/articles/uncategorised/2022/07-27-new-decks-and-new-play-options-with-explorer-anthology-1). These anthologies open up new deck-building opportunities in both the Historic and the new Explorer formats by adding powerful, iconic, and popular cards from across *Magic*'s history.
 
 These anthology bundles will be available only from July 28 until October 5, 2022, so grab yours today.
 

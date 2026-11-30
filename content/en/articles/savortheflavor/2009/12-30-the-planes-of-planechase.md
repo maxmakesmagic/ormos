@@ -4,6 +4,7 @@ kind: article
 lang: en
 path: /en/articles/savortheflavor/2009/12-30-the-planes-of-planechase
 title: The Planes of Planechase
+display_title: The Planes of <i>Planechase</i>
 published: '2009-12-30'
 column_slug: savortheflavor
 column: Savor the Flavor
@@ -58,6 +59,15 @@ sources:
   captured_at: '2013-07-06 04:48:51+00'
   capture_id: 694708
   wayback_url: https://web.archive.org/web/20130706044851id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/71
+- document_id: 60tfn4cj
+  url: https://magic.wizards.com/en/news/feature/planes-planechase-2009-12-30
+  page_key: magic.wizards.com/en/news/feature/planes-planechase-2009-12-30
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:03:35+00'
+  capture_id: 189107
+  wayback_url: https://web.archive.org/web/20240518040335id_/https://magic.wizards.com/en/news/feature/planes-planechase-2009-12-30
+  sha256: 09c1ed3c0a3bf8576f59f90fcef46454e815d1c82e7c36c250a50ae8338d0b09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0vx33asm
@@ -68,6 +78,10 @@ archive_source:
   template: drupal
   sha256: 9324bbe598b6cb12249b2426715b40babca0b5f83083f9fd5f8eb4a878c7d1e4
 render_recovery: []
+reprint_of:
+  path: /en/articles/savortheflavor/2009/09-02-the-planes-of-planechase
+  published: '2009-09-02'
+  evidence: This article originally ran on September 2, 2009.
 ---
 *If it's possible for a man to be in love with a **Magic** product, then* Planechase *and I are a match made in [Serra's Realm](https://web.archive.org/web/20091230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%27s+Realm).* Planechase *appeals to both the randomness-loving kitchen-table player in me and the flavor-goobing backstory-reader in me. I'm enchanted with the correspondences of mechanics to planar flavor and with the jaw-dropping, enormous, landscape-aspect art. I adore saying "I'm going to planeswalk out of here" as a legitimate game action. Whatever demographic this product was designed for, I exist entirely inside its borders.*
 

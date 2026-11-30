@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:25:28+00'
   capture_id: 135979
   wayback_url: https://web.archive.org/web/20240518022528id_/https://magic.wizards.com/en/news/announcements/making-fetch-happen-secret-lair-ultimate-edition-2020-03-13
+- document_id: rhphgrvn
+  url: https://magic.wizards.com/en/articles/archive/news/making-fetch-happen-secret-lair-ultimate-edition-2020-03-13
+  page_key: magic.wizards.com/en/articles/archive/news/making-fetch-happen-secret-lair-ultimate-edition-2020-03-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 09:39:13+00'
+  capture_id: 1101389
+  wayback_url: https://web.archive.org/web/20220520093913id_/https://magic.wizards.com/en/articles/archive/news/making-fetch-happen-secret-lair-ultimate-edition-2020-03-13
+  sha256: 2a36f639edf3ac1560423bbcaf8ca8dcd9678de089089c25511fae519c9a822e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fkx6hc4e

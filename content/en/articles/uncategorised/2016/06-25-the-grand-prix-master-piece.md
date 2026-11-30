@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/06-25-the-grand-prix-master-piece
 title: The Grand Prix Master Piece
 published: '2016-06-25'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: marc-calderaro-9c70bf34
   name: Marc Calderaro
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2478447
+    url: http://magic.wizards.com/en/node/1031891
+    captured_at: '2016-06-30 22:36:17+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1031891
     lang_detected: en

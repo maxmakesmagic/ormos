@@ -138,7 +138,7 @@ WPN stores will have a foil Godzilla card as part of the Buy-a-Box promotion *in
 
 Each display of Draft Boosters will have a single-card box topper pack featuring a Foil Godzilla Monster Series card. In Japanese boosters, there are 18 different box topper cards in foil (three found only in Japanese language). In all other languages there are 15 different box toppers.
 
-Each Collector Booster has a dedicated slot which will have either a foil or non-foil Godzilla Series Monster. In this slot, you can get either one of the 15 worldwide box toppers or the Buy-a-Box (non-foil only). Japanese Collector Boosters may also contain one of the 3 Japanese-language exclusive cards. (Please note, this is different than originally communicated. For more information, [click here](/en/articles/feature/2020/04-16-japanese-exclusives-not-included-in-en-and-fr-collector-boosters).)
+Each Collector Booster has a dedicated slot which will have either a foil or non-foil Godzilla Series Monster. In this slot, you can get either one of the 15 worldwide box toppers or the Buy-a-Box (non-foil only). Japanese Collector Boosters may also contain one of the 3 Japanese-language exclusive cards. (Please note, this is different than originally communicated. For more information, [click here](/en/articles/announcements/2020/04-16-japanese-exclusives-not-included-in-en-and-fr-collector-boosters).)
 
 In Japanese Draft Boosters, 1 in 12 packs will have a non-foil Godzilla Series Monster card. 1 in 60 will have a foil Godzilla Series Monster card. You cannot get the Buy-a-Box card in this way; only the other 18 Godzilla Series Monsters cards.
 

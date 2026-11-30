@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:50:49+00'
   capture_id: 237398
   wayback_url: https://web.archive.org/web/20240518015049id_/https://magic.wizards.com/en/news/mtg-arena/kamigawa-neon-dynasty-mastery-details-2022-01-27
+- document_id: 7j1hrrv4
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/kamigawa-neon-dynasty-mastery-details-2022-01-27
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/kamigawa-neon-dynasty-mastery-details-2022-01-27
+  lang: en
+  template: drupal
+  captured_at: '2022-09-07 07:27:48+00'
+  capture_id: 764653
+  wayback_url: https://web.archive.org/web/20220907072748id_/https://magic.wizards.com/en/articles/archive/magic-digital/kamigawa-neon-dynasty-mastery-details-2022-01-27
+  sha256: 31e34c3398e84807178a14ecc890ddf85bbf02d4b9750f852dc90fd21972010a
+- document_id: 7j1hrrv4
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/kamigawa-neon-dynasty-mastery-details-2022-01-27
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/kamigawa-neon-dynasty-mastery-details-2022-01-27
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 11:38:23+00'
+  capture_id: 764650
+  wayback_url: https://web.archive.org/web/20220128113823id_/https://magic.wizards.com//en/articles/archive/magic-digital/kamigawa-neon-dynasty-mastery-details-2022-01-27
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6va17xww

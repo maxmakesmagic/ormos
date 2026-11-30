@@ -49,6 +49,39 @@ sources:
   captured_at: '2024-05-18 01:36:33+00'
   capture_id: 235951
   wayback_url: https://web.archive.org/web/20240518013633id_/https://magic.wizards.com/en/news/mtg-arena/bridge-your-way-to-new-historic-decks-with-historic-anthology-6
+- document_id: a2zpyx4b
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27?ub
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27?ub
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 22:24:10+00'
+  capture_id: 763814
+  wayback_url: https://web.archive.org/web/20220810222410id_/https://magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27?ub
+  sha256: d471bcdb6b6212001eb0924c39de5846055b1ad824b69fc69e8c6b35e4664e08
+- document_id: a2zpyx4b
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27
+  lang: en
+  template: drupal
+  captured_at: '2022-07-28 09:33:16+00'
+  capture_id: 763808
+  wayback_url: https://web.archive.org/web/20220728093316id_/https://magic.wizards.com//en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27
+- document_id: a2zpyx4b
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 05:29:02+00'
+  capture_id: 763810
+  wayback_url: https://web.archive.org/web/20220808052902id_/https://magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27
+- document_id: a2zpyx4b
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27?lid=c872wff19kyb
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27?lid=c872wff19kyb
+  lang: en
+  template: drupal
+  captured_at: '2022-07-29 11:45:31+00'
+  capture_id: 763812
+  wayback_url: https://web.archive.org/web/20220729114531id_/https://magic.wizards.com/en/articles/archive/magic-digital/bridge-your-way-new-historic-decks-historic-anthology-6-2022-07-27?lid=c872wff19kyb
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: mn50r0kt

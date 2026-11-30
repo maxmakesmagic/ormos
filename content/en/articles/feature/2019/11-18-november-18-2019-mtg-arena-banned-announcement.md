@@ -79,7 +79,7 @@ render_recovery: []
 
 The ban applies to both Traditional (best-of-three) and Arena (best-of-one) Standard constructed formats and events. This includes Play, Standard Ranked, Traditional Standard Play, Traditional Standard Ranked, Standard Event, and Traditional Standard Event. This does not include Direct Challenge matches except for Tournament Mode. As a general reminder, Brawl maintains a separate ban list from other Standard formats.
 
-To read more about this change, please refer to today's [Banned and Restricted Announcement](/en/articles/feature/2019/11-18-november-18-2019-banned-and-restricted-announcement).
+To read more about this change, please refer to today's [Banned and Restricted Announcement](/en/articles/announcements/2019/11-18-november-18-2019-banned-and-restricted-announcement).
 
 * * *
 

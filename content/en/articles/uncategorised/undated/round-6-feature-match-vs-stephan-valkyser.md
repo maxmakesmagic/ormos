@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/round-6-feature-match-vs-stephan-valkyser
 title: 'Round 6 Feature Match: 森勝洋 VS Stephan Valkyser'
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-e355d544
   name: 森慶太
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2526957
+    url: https://magic.wizards.com/en/node/762531
+    captured_at: '2022-01-29 05:51:39+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/762531
     lang_detected: en

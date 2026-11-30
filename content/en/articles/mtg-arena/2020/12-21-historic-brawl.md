@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:15:54+00'
   capture_id: 236155
   wayback_url: https://web.archive.org/web/20240518021554id_/https://magic.wizards.com/en/news/mtg-arena/historic-brawl-2020-12-21
+- document_id: c57x2qp8
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/historic-brawl-2020-12-21
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/historic-brawl-2020-12-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 17:46:46+00'
+  capture_id: 764239
+  wayback_url: https://web.archive.org/web/20221004174646id_/https://magic.wizards.com/en/articles/archive/magic-digital/historic-brawl-2020-12-21
+  sha256: 520b287add02387a403ea0bf630ba0d0d12983ec27a4d51c7ac9f76e8f801cde
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vg58nqmf

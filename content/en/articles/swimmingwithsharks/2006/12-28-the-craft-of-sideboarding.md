@@ -2179,6 +2179,10 @@ render_recovery:
   labels:
   - Woebringer Demon
   occurrences: 1
+reprint_of:
+  path: /en/articles/swimmingwithsharks/2006/10-12-the-craft-of-sideboarding
+  published: '2006-10-12'
+  evidence: This article originally appeared on October 12, 2006.
 ---
 * * *
 

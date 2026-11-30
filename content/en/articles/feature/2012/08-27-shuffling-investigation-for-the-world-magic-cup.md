@@ -50,6 +50,15 @@ sources:
   captured_at: '2013-07-02 02:09:53+00'
   capture_id: 663052
   wayback_url: https://web.archive.org/web/20130702020953id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/08272012
+- document_id: xky6z6k3
+  url: https://magic.wizards.com/en/articles/archive/feature/shuffling-investigation-world-magic-cup-2012-08-27
+  page_key: magic.wizards.com/en/articles/archive/feature/shuffling-investigation-world-magic-cup-2012-08-27
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 08:02:09+00'
+  capture_id: 669989
+  wayback_url: https://web.archive.org/web/20220529080209id_/https://magic.wizards.com/en/articles/archive/feature/shuffling-investigation-world-magic-cup-2012-08-27
+  sha256: 0cbc43361f224a9011cbacfe7a182235d1927f274e90fdf3a8dca4b240c01925
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: vtttfvns

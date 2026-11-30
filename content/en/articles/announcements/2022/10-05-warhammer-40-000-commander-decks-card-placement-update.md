@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 01:32:11+00'
   capture_id: 144283
   wayback_url: https://web.archive.org/web/20240518013211id_/https://magic.wizards.com/en/news/announcements/warhammer-40000-commander-decks-card-placement-update-2022-10-05
+- document_id: why9k8w8
+  url: https://magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decks-card-placement-update-2022-10-05
+  page_key: magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decks-card-placement-update-2022-10-05
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 22:50:38+00'
+  capture_id: 1121503
+  wayback_url: https://web.archive.org/web/20221005225038id_/https://magic.wizards.com/en/articles/archive/news/warhammer-40000-commander-decks-card-placement-update-2022-10-05
+  sha256: ac06b4469b8de67753dca06559fd0e745a93402c0be22008bd1a252bbf7ab37f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8mxt91cg

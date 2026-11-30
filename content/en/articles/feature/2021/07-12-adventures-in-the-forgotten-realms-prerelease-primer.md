@@ -139,7 +139,7 @@ Well, you'll need to get in touch with a store. If you don't already have a loca
 
 While, traditionally, Prereleases are run as in-store events, because of the COVID-19 virus, players can pick up Prerelease packs and take them home for the time being. We expect some stores will be running in-person events and that others will be running virtual ones. In different areas of the world, different rules and restrictions may apply to what can be open—so please take appropriate precautions, be aware of government-level requests, and do only what you feel comfortable with.
 
-Okay now, let's see. You have a store selected, and you've taken a look at all the awesome cards in the [*Adventures in the Forgotten Realms* Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms-2).
+Okay now, let's see. You have a store selected, and you've taken a look at all the awesome cards in the [*Adventures in the Forgotten Realms* Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms).
 
 You're all set and ready to see what this long-anticipated set has to offer! Now it's time to actually open up some of those cards!
 

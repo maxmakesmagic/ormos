@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:50:41+00'
   capture_id: 136233
   wayback_url: https://web.archive.org/web/20240518015041id_/https://magic.wizards.com/en/news/announcements/moonlit-lands-innistrad-crimson-vow-promos-2021-12-13
+- document_id: n3q1a4bk
+  url: https://magic.wizards.com/en/articles/archive/news/moonlit-lands-innistrad-crimson-vow-promos-2021-12-13
+  page_key: magic.wizards.com/en/articles/archive/news/moonlit-lands-innistrad-crimson-vow-promos-2021-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 16:46:09+00'
+  capture_id: 1103433
+  wayback_url: https://web.archive.org/web/20220126164609id_/https://magic.wizards.com/en/articles/archive/news/moonlit-lands-innistrad-crimson-vow-promos-2021-12-13
+  sha256: 7ad1b78a774c82f53f0309ddf5561cd5156d12ddf40478e2752c99ff4c5f4215
+- document_id: n3q1a4bk
+  url: https://magic.wizards.com//en/articles/archive/news/moonlit-lands-innistrad-crimson-vow-promos-2021-12-13
+  page_key: magic.wizards.com//en/articles/archive/news/moonlit-lands-innistrad-crimson-vow-promos-2021-12-13
+  lang: en
+  template: drupal
+  captured_at: '2021-12-14 10:38:35+00'
+  capture_id: 1103432
+  wayback_url: https://web.archive.org/web/20211214103835id_/https://magic.wizards.com//en/articles/archive/news/moonlit-lands-innistrad-crimson-vow-promos-2021-12-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jnr7fped
@@ -60,7 +77,7 @@ archive_source:
   sha256: b277d375398a4fbc6d9e9a949c07e3b16acc7954ade03a2823e156b8aeb8a65a
 render_recovery: []
 ---
-With Commander Parties, [*Commander Collection: Black*](/en/articles/feature/2021/08-24-commander-collection-black-packaging-and-contents), and [*Innistrad: Double Feature*](/en/articles/feature/2021/11-15-innistrad-double-feature-product-overview) scheduled for January 28, 2022, there's one more surprise to look forward to at your local game store.
+With Commander Parties, [*Commander Collection: Black*](/en/articles/announcements/2021/08-24-commander-collection-black-packaging-and-contents), and [*Innistrad: Double Feature*](/en/articles/feature/2021/11-15-innistrad-double-feature-product-overview) scheduled for January 28, 2022, there's one more surprise to look forward to at your local game store.
 
 ![Plains](https://media.wizards.com/2021/vow/en_9pRs0EUdMR.png)![Island](https://media.wizards.com/2021/vow/en_efIvqJReMV.png)![Swamp](https://media.wizards.com/2021/vow/en_YFKuWtLBLd.png)
 

@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/famous-people-play-magic-who-wins
 title: Famous People Play Magic, Who Wins?
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: polls
+column: Polls
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.publisher_url_section
+    capture_id: 669291
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/polls/1results
+    captured_at: '2008-10-13 01:36:50+00'
+    label: Polls
+    detail: Wizards x=mtg/daily/polls/ section
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/polls/1results
     lang_detected: en

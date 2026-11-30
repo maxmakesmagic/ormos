@@ -73,5 +73,5 @@ render_recovery:
 
 The tunnel twists and turns, eventually leading up a long slope. You can see a dim light up ahead, and so you follow it, hoping it's a passage back up to the surface. As soon as you get close enough to see the opening, a huge gloomwidow pounces into view. Ack!
 
-[Battle-roll past it, out the opening.](https://web.archive.org/web/20080618000000/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=21)  
-[Thwack it with your staff right between its many eyes.](https://web.archive.org/web/20080618000000/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=24)
+[Battle-roll past it, out the opening.](/en/articles/feature/2008/06-18-choose-your-own-shadowmoor-adventure#legacy-page-21)  
+[Thwack it with your staff right between its many eyes.](/en/articles/feature/2008/06-18-choose-your-own-shadowmoor-adventure#legacy-page-24)

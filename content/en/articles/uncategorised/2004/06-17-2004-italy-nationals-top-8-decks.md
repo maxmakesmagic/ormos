@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/06-17-2004-italy-nationals-top-8-decks
 title: 2004 Italy Nationals Top 8 Decks
 published: '2004-06-17'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: eventcoveragestaff
   name: Event Coverage Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2521470
+    url: https://magic.wizards.com/en/node/575281
+    captured_at: '2021-09-19 05:13:18+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/575281
     lang_detected: en

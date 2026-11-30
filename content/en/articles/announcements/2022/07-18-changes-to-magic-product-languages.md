@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:36:43+00'
   capture_id: 127061
   wayback_url: https://web.archive.org/web/20240518013643id_/https://magic.wizards.com/en/news/announcements/changes-to-magic-product-languages
+- document_id: mwk6hwsp
+  url: https://magic.wizards.com/en/articles/archive/news/changes-magic-product-languages-2022-07-18
+  page_key: magic.wizards.com/en/articles/archive/news/changes-magic-product-languages-2022-07-18
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 23:33:38+00'
+  capture_id: 1094744
+  wayback_url: https://web.archive.org/web/20220928233338id_/https://magic.wizards.com/en/articles/archive/news/changes-magic-product-languages-2022-07-18
+  sha256: 5847eb33480b5a846c142d2ab190db20722da8c147085a68739dc3a9f25c3b55
+- document_id: mwk6hwsp
+  url: https://magic.wizards.com//en/articles/archive/news/changes-magic-product-languages-2022-07-18
+  page_key: magic.wizards.com//en/articles/archive/news/changes-magic-product-languages-2022-07-18
+  lang: en
+  template: drupal
+  captured_at: '2022-07-19 09:33:15+00'
+  capture_id: 1094738
+  wayback_url: https://web.archive.org/web/20220719093315id_/https://magic.wizards.com//en/articles/archive/news/changes-magic-product-languages-2022-07-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tpyh7a41

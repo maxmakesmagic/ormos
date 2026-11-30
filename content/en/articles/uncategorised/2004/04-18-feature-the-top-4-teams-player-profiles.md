@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/04-18-feature-the-top-4-teams-player-profiles
 title: 'Feature: The Top 4 Teams/Player Profiles'
 published: '2004-04-18'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: craig-jones-b62c4a42
   name: Craig Jones
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2519683
+    url: https://magic.wizards.com/en/node/536341
+    captured_at: '2020-11-28 02:21:25+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/536341
     lang_detected: en

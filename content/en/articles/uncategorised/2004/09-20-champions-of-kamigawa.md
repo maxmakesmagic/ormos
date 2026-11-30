@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/09-20-champions-of-kamigawa
 title: Champions of Kamigawa
 published: '2004-09-20'
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-checklists
+column: Card Checklists
 authors:
 - slug: wizardsofthecoast
   name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.publisher_label_and_url
+    capture_id: 1444358
+    url: http://www.wizards.com/default.asp?x=magic/cardlist/championsofkamigawa&tablesort=1
+    captured_at: '2008-05-19 08:00:56+00'
+    label: Card Checklists
+    detail: Wizards Cardlist label and x=magic/cardlist/ section
   title:
     page_key: wizards.com/default.asp?x=magic/cardlist/championsofkamigawa
     lang_detected: en

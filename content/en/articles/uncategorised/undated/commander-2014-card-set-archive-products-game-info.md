@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/commander-2014-card-set-archive-products-game-info
 title: COMMANDER 2014 - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-set-archive
+column: Card Set Archive
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.card_set_heading
+    capture_id: 2502114
+    url: http://magic.wizards.com/en/node/261206
+    captured_at: '2016-06-26 17:10:34+00'
+    label: Card Set Archive
+    detail: Wizards Card Set Archive page heading
   title:
     page_key: magic.wizards.com/en/node/261206
     lang_detected: en

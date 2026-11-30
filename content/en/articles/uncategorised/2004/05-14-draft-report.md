@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/05-14-draft-report
 title: Draft Report：志村 一郎
 published: '2004-05-14'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-c1c4a569
   name: 森 慶太
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2520359
+    url: https://magic.wizards.com/en/node/547466
+    captured_at: '2022-09-29 14:34:04+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/547466
     lang_detected: en

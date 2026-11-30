@@ -50,6 +50,15 @@ sources:
   captured_at: '2022-05-25 15:48:49+00'
   capture_id: 601070
   wayback_url: https://web.archive.org/web/20220525154849id_/https://magic.wizards.com/en/articles/archive/feature/20th-hunters-moon-ava-719-2011-08-31
+- document_id: t6j9612s
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/08312011q
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/08312011q
+  lang: en
+  template: aspx
+  captured_at: '2013-07-06 05:43:58+00'
+  capture_id: 663091
+  wayback_url: https://web.archive.org/web/20130706054358id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/08312011q
+  sha256: 88567d0e635551af0c40bbdb9130484a535d014f2e4522563aec7da2ad4aa8ba
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g3hgaksg

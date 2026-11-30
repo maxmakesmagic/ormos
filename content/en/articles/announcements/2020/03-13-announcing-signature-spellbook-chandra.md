@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:25:47+00'
   capture_id: 126311
   wayback_url: https://web.archive.org/web/20240518022547id_/https://magic.wizards.com/en/news/announcements/announcing-signature-spellbook-chandra-2020-03-13
+- document_id: tjs812mn
+  url: https://magic.wizards.com/en/articles/archive/news/announcing-signature-spellbook-chandra-2020-03-13
+  page_key: magic.wizards.com/en/articles/archive/news/announcing-signature-spellbook-chandra-2020-03-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-22 11:18:34+00'
+  capture_id: 1088279
+  wayback_url: https://web.archive.org/web/20220722111834id_/https://magic.wizards.com/en/articles/archive/news/announcing-signature-spellbook-chandra-2020-03-13
+  sha256: 661202e706fba790300bf166bba97183cefb7f97d7c2caf5c386887950ad9630
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g4jgxsqx

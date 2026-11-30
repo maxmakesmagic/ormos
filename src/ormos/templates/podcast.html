@@ -21,7 +21,7 @@
 <h2 id="show-notes-heading">Show notes</h2>
 {% if podcast.notes %}<p class="podcast-notes-text">{{ podcast.notes | escape_html }}</p>{% endif %}
 {% if related_notes %}<ul>
-  {%- for entry in related_notes %}<li>{{ link(entry.path, entry.title) }}</li>{% endfor -%}
+  {%- for entry in related_notes %}<li>{{ link(entry.path, entry.rendered_title) }}</li>{% endfor -%}
 </ul>{% endif %}
 </section>
 {%- endif %}

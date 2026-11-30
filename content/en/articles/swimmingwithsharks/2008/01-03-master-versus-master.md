@@ -775,6 +775,10 @@ render_recovery:
   labels:
   - Yosei, the Morning Star
   occurrences: 1
+reprint_of:
+  path: /en/articles/swimmingwithsharks/2007/02-15-master-versus-master
+  published: '2007-02-15'
+  evidence: This article originally ran February 15, 2007.
 ---
 *I was out to a celebratory dinner a few weeks ago with the Dragonstorm team of Pat Chapin, Gabriel Nassif, and Mark Herberholz while they were in New York for Worlds (Plataforma obviously). As you might imagine, these meals are just an excuse to spend time together talking about how awesome **Magic** is, how much we love **Magic**, etc. At some point I mentioned that the best match I had ever seen was Steven O'Mahoney-Schwartz versus Dave Humpherys, which incensed Heezy like Daniel Gibson in Game Six of the Cavs over the Pistons in the NBA playoffs of '06.* 
 

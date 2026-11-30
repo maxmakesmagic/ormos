@@ -84,12 +84,76 @@ archive_source:
   template: contentful
   sha256: a41690f0785ced146eedb52c1832b50c9b74b0aed57d3d9b99040606e4e87232
 render_recovery: []
+associated_pages:
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-15
+  label: Alpha (283 cards)
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-30
+  label: Remaining cards after Beta
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-26
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-13
+  label: 'Revised - Out: (33 cards)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-12
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-27
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-32
+  label: 'Revised - Still In: (250 cards)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-3
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-10
+  label: 'Fourth Edition - Out: (39 cards)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-14
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast
+  label: 'Fourth Edition - Still In: (211)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-16
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-18
+  label: 'Fifth Edition - Out: (60)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-22
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-29
+  label: 'Fifth Edition - Still In: (151)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-6
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-21
+  label: 'Sixth Edition - Out: (72)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-5
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-28
+  label: 'Sixth Edition - Still In: (79)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-31
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-2
+  label: 'Seventh Edition - Out: (19)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-33
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-20
+  label: 'Seventh Edition - Still In: (60)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-8
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-9
+  label: 'Eighth Edition - Out: (20)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-23
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-25
+  label: 'Eighth Edition - Still In: (40)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-4
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-19
+  label: 'Ninth Edition - Out: (16)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-17
+- path: /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-7
+  label: 'Ninth Edition - Still In: (24)'
+  aliases:
+  - /en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-24
 ---
 **Host(Voice Over)**: Two hundred and eighty-five cards joined together to partake in the greatest reality show the multiverse of Dominia has ever seen. The goal of the game is simple. Each card starts in the first edition of the game. The card that stays continuously in the base set the longest wins. With twelve years, nine editions and thousands of potential replacement cards, the game is just getting interesting.
 
 ### “ALPHA”
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186a">CLICK HERE TO SEE THE FULL ROSTER OF THE ORIGINAL TWO HUNDRED AND EIGHTY THREE CONTESTANTS WHO APPEARED IN ALPHA.</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-15">CLICK HERE TO SEE THE FULL ROSTER OF THE ORIGINAL TWO HUNDRED AND EIGHTY THREE CONTESTANTS WHO APPEARED IN ALPHA.</a></td></tr></tbody></table>
 
 **Host (VO**): It began innocently enough twelve years ago as two hundred and eighty five cards came together to make trading card game history. But as all the cards would learn, no one was safe. Not even as the game began.
 
@@ -121,7 +185,7 @@ render_recovery: []
 
 **Host (VO)**: The game's first big twist came as the game entered its second base set.
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186b">TO SEE LIST OF REMAINING CARDS CLICK HERE</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-30">TO SEE LIST OF REMAINING CARDS CLICK HERE</a></td></tr></tbody></table>
 
 **[Tunnel](https://web.archive.org/web/20050725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tunnel)**: So we were all awaiting for the results of the first jury. And I'll admit I was nervous. I knew it was just a matter of time before R&D figured out that I wasn't supposed to be printed. But then came the shocker. R&D voted to not knock off anyone? We were all going to make it to the next set. Which was quite a relief because with a set named “Unlimited” you know it's going to be around a while.
 
@@ -135,7 +199,7 @@ render_recovery: []
 
 ### “REVISED” (AKA THIRD EDITION)
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186c">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186d">CLICK HERE TO SEE WHAT CARDS REMAIN IN REVISED</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-13">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-32">CLICK HERE TO SEE WHAT CARDS REMAIN IN REVISED</a></td></tr></tbody></table>
 
 **Host (VO)**: While R&D proved kind during the second edition, the third edition ended up much bloodier as thirty-three cards were voted out of the game.
 
@@ -163,7 +227,7 @@ render_recovery: []
 
 ### “FOURTH EDITION”
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186e">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186f">CLICK HERE TO SEE WHAT CARDS REMAIN IN FOURTH EDITION</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-10">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast">CLICK HERE TO SEE WHAT CARDS REMAIN IN FOURTH EDITION</a></td></tr></tbody></table>
 
 **Host (VO)**: The cards learned that R&D was treating this game very seriously and the axe was only going to get sharper. In all, thirty-nine cards had their torches snuffed, leaving two hundred and eleven cards in the game. As to the R&D selection process, several things seemed clear.
 
@@ -209,7 +273,7 @@ render_recovery: []
 
 ### “FIFTH EDITION”
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186g">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186h">CLICK HERE TO SEE WHAT CARDS REMAIN IN FIFTH EDITION</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-18">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-29">CLICK HERE TO SEE WHAT CARDS REMAIN IN FIFTH EDITION</a></td></tr></tbody></table>
 
 **Host (VO)**: The game's intensity went up another notch as *Fifth Edition* brought twice the eliminations of *Fourth Edition*. Sixty cards fell victim to R&D's latest tribal meeting. One hundred and fifty one cards remained.
 
@@ -247,7 +311,7 @@ render_recovery: []
 
 ### “SIXTH EDITION”
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186i">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186j">CLICK HERE TO SEE WHAT CARDS REMAIN IN SIXTH EDITION</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-21">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-28">CLICK HERE TO SEE WHAT CARDS REMAIN IN SIXTH EDITION</a></td></tr></tbody></table>
 
 **Host (VO)**: Many cards felt that R&D would have to eventually let up on their mad cutting frenzy. Little did they know that R&D was just getting warmed up. Seventy-two cards were cut at tribal council leaving just seventy-nine vying for the role of last survivor.
 
@@ -283,7 +347,7 @@ render_recovery: []
 
 ### “SEVENTH EDITION”
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186k">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186l">CLICK HERE TO SEE WHAT CARDS REMAIN IN SEVENTH EDITION</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-2">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-20">CLICK HERE TO SEE WHAT CARDS REMAIN IN SEVENTH EDITION</a></td></tr></tbody></table>
 
 **Host (VO)**: As the numbers dwindled, R&D started pulling back on the cuts. This round saw only nineteen cards packing their bags.
 
@@ -317,7 +381,7 @@ render_recovery: []
 
 ### “EIGHTH EDITION”
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186m">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186n">CLICK HERE TO SEE WHAT CARDS REMAIN IN EIGHTH EDITION</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-9">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-25">CLICK HERE TO SEE WHAT CARDS REMAIN IN EIGHTH EDITION</a></td></tr></tbody></table>
 
 **Host (VO)**: Just when everyone was finally settling into the game R&D proved once again that you never know what to expect. Twenty more cards were cut leaving just forty cards in the game.
 
@@ -361,7 +425,7 @@ render_recovery: []
 
 ### “NINTH EDITION”
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186o">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr186p">CLICK HERE TO SEE WHAT CARDS REMAIN IN NINTH EDITION</a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-19">TO SEE THE LIST OF CUT CARDS, CLICK HERE.</a><br><a href="/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-7">CLICK HERE TO SEE WHAT CARDS REMAIN IN NINTH EDITION</a></td></tr></tbody></table>
 
 **Host (VO)**: And that brings us to *Ninth Edition*. R&D has continued their unrelenting pace, taking out sixteen more cards. This leaves only twenty-four cards to take home the ultimate prize.
 

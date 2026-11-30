@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/2012/12-07-kfjgmgvm
 title: ラストチャンストライアル優勝者デッキリスト（スタンダード）
 published: '2012-12-07'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2514029
+    url: https://magic.wizards.com/en/node/452601
+    captured_at: '2021-05-03 04:18:28+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/452601
     lang_detected: en

@@ -67,6 +67,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 11
+reprint_of:
+  path: /en/articles/swimmingwithsharks/2006/10-12-the-craft-of-sideboarding
+  published: '2006-10-12'
+  evidence: This article originally appeared on October 12, 2006.
 ---
 *I promised a "Wish" sideboards article in this one and I should probably get to that with Extended PTQs right around the corner; choosing "The Craft of Sideboarding" is to remind me as much as anyone else.*
 

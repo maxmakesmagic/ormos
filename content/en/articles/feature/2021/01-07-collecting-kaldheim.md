@@ -143,7 +143,7 @@ Upon talking with our user experience designer and the designer for the foretell
 
 You can find the finished raven design on each main set card in *Kaldheim* with the foretell mechanic and on the foretell helper token.
 
-You can find borderless Pathway and borderless foretell mythic rare cards in Draft, Set, and Collector Boosters as well as within products that contain those boosters. Additionally, Ultimate Edition 2 will have all ten of the Pathways with new borderless art featuring four new *Zendikar Rising* settings and six new *Kaldheim* settings. You can read full information on [Ultimate Edition 2 here](/en/articles/feature/2021/01-26-announcing-secret-lair-ultimate-edition-2).
+You can find borderless Pathway and borderless foretell mythic rare cards in Draft, Set, and Collector Boosters as well as within products that contain those boosters. Additionally, Ultimate Edition 2 will have all ten of the Pathways with new borderless art featuring four new *Zendikar Rising* settings and six new *Kaldheim* settings. You can read full information on [Ultimate Edition 2 here](/en/articles/announcements/2021/01-26-announcing-secret-lair-ultimate-edition-2).
 
 # Extended Art
 

@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2012/12-07-part2-tempt
 title: 【戦略記事】 スタンダードの基本の「き」 Part2:Tempt
 published: '2012-12-07'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-0d5b266c
   name: 高橋 純也
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2514043
+    url: https://magic.wizards.com/en/node/452681
+    captured_at: '2021-05-03 04:18:17+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/452681
     lang_detected: en

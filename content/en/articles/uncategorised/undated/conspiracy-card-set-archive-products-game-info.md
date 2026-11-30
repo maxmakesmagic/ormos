@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/conspiracy-card-set-archive-products-game-info
 title: CONSPIRACY - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-set-archive
+column: Card Set Archive
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.card_set_heading
+    capture_id: 2498898
+    url: http://magic.wizards.com/en/node/164171
+    captured_at: '2016-07-20 21:07:02+00'
+    label: Card Set Archive
+    detail: Wizards Card Set Archive page heading
   title:
     page_key: magic.wizards.com/en/node/164171
     lang_detected: en

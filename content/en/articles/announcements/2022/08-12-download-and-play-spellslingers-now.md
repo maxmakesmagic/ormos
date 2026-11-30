@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 01:37:46+00'
   capture_id: 129886
   wayback_url: https://web.archive.org/web/20240518013746id_/https://magic.wizards.com/en/news/announcements/download-and-play-spellslingers-now-2022-08-12
+- document_id: g9z9msj3
+  url: https://magic.wizards.com/en/articles/archive/news/download-and-play-spellslingers-now-2022-08-12
+  page_key: magic.wizards.com/en/articles/archive/news/download-and-play-spellslingers-now-2022-08-12
+  lang: en
+  template: drupal
+  captured_at: '2022-11-07 19:05:28+00'
+  capture_id: 1096262
+  wayback_url: https://web.archive.org/web/20221107190528id_/https://magic.wizards.com/en/articles/archive/news/download-and-play-spellslingers-now-2022-08-12
+  sha256: 5f3c13e821877cf176db69bd88a9391c4e0f8626a519730b8a26f52a91d598ed
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cmrctj7v

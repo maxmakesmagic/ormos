@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/04-18-semifinal-draft-tom-van-de-logt-vs-alexandre-peset
 title: 'Semifinal Draft: Tom van de Logt vs. Alexandre Peset'
 published: '2004-04-18'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: frankkarsten
   name: Frank Karsten
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2519681
+    url: https://magic.wizards.com/en/node/536261
+    captured_at: '2020-11-28 02:57:37+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/536261
     lang_detected: en

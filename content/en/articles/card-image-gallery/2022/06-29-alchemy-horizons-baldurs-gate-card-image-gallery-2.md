@@ -68,7 +68,7 @@ archive_source:
   sha256: 11140d48de3f3d573c29bf1cbdfc25e15bd1a5f0564fcb4f49225303c38e14d3
 render_recovery: []
 ---
-Below, you'll find the latest cards revealed from *Alchemy Horizons: Baldur's Gate*. This digital-exclusive set arrives July 7, 2022, on *MTG Arena*, and you can read more about it in [the June 22 Announcements](/en/articles/uncategorised/2022/06-22-where-to-find-alchemy-horizons-baldurs-gate-previews) and check where to find the latest previews [in our dedicated article](/en/articles/uncategorised/2022/06-22-where-to-find-alchemy-horizons-baldurs-gate-previews).
+Below, you'll find the latest cards revealed from *Alchemy Horizons: Baldur's Gate*. This digital-exclusive set arrives July 7, 2022, on *MTG Arena*, and you can read more about it in [the June 22 Announcements](/en/articles/mtg-arena/2022/06-22-where-to-find-alchemy-horizons-baldurs-gate-previews) and check where to find the latest previews [in our dedicated article](/en/articles/mtg-arena/2022/06-22-where-to-find-alchemy-horizons-baldurs-gate-previews).
 
  
 

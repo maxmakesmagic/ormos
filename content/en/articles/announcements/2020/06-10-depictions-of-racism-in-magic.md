@@ -49,6 +49,39 @@ sources:
   captured_at: '2024-07-16 13:06:46+00'
   capture_id: 129729
   wayback_url: https://web.archive.org/web/20240716130646id_/https://magic.wizards.com/en/news/announcements/depictions-racism-magic-2020-06-10
+- document_id: 71wq72s7
+  url: https://magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10
+  page_key: magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-10-27 09:14:37+00'
+  capture_id: 1095894
+  wayback_url: https://web.archive.org/web/20221027091437id_/https://magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10
+  sha256: 7b36df8b1241e8de59ea12194155f527e7804789aeab074036170cf146644a98
+- document_id: 71wq72s7
+  url: https://magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10//
+  page_key: magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10//
+  lang: en
+  template: drupal
+  captured_at: '2021-03-10 05:02:09+00'
+  capture_id: 1095837
+  wayback_url: https://web.archive.org/web/20210310050209id_/https://magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10//
+- document_id: 71wq72s7
+  url: https://magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10?_ga=2.74707282.1399714362.1653802926-1512397494.1653802926
+  page_key: magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10?_ga=2.74707282.1399714362.1653802926-1512397494.1653802926
+  lang: en
+  template: drupal
+  captured_at: '2022-05-29 05:42:52+00'
+  capture_id: 1095931
+  wayback_url: https://web.archive.org/web/20220529054252id_/https://magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10?_ga=2.74707282.1399714362.1653802926-1512397494.1653802926
+- document_id: 71wq72s7
+  url: https://magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10?ref=dtf.ru
+  page_key: magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10?ref=dtf.ru
+  lang: en
+  template: drupal
+  captured_at: '2022-09-10 18:06:15+00'
+  capture_id: 1095945
+  wayback_url: https://web.archive.org/web/20220910180615id_/https://magic.wizards.com/en/articles/archive/news/depictions-racism-magic-2020-06-10?ref=dtf.ru
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: s7z0a3ve

@@ -68,6 +68,209 @@ archive_source:
   template: aspx
   sha256: 2620eed1985257758e14c67e93ea3633539e58d8d9e6e9e9e6858f154391307e
 render_recovery: []
+associated_pages:
+- path: /en/articles/makingmagic/2004/10-18-elegance-3
+  label: Elegance
+  aliases:
+  - /en/articles/makingmagic/2004/10-14-elegance
+- path: /en/articles/makingmagic/2004/10-18-elegance-73
+  label: This
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-56
+- path: /en/articles/makingmagic/2004/10-18-elegance-62
+  label: is
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-100
+- path: /en/articles/makingmagic/2004/10-18-elegance-13
+  label: a
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-32
+- path: /en/articles/makingmagic/2004/10-18-elegance-87
+  label: topic
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-28
+- path: /en/articles/makingmagic/2004/10-18-elegance-37
+  label: I’ve
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-49
+- path: /en/articles/makingmagic/2004/10-18-elegance-15
+  label: wanted
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-61
+- path: /en/articles/makingmagic/2004/10-18-elegance
+  label: to
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-31
+- path: /en/articles/makingmagic/2004/10-18-elegance-23
+  label: write
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-19
+- path: /en/articles/makingmagic/2004/10-18-elegance-18
+  label: about
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-79
+- path: /en/articles/makingmagic/2004/10-18-elegance-89
+  label: for
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-53
+- path: /en/articles/makingmagic/2004/10-18-elegance-58
+  label: a
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-47
+- path: /en/articles/makingmagic/2004/10-18-elegance-83
+  label: long
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-34
+- path: /en/articles/makingmagic/2004/10-18-elegance-98
+  label: time
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-26
+- path: /en/articles/makingmagic/2004/10-18-elegance-33
+  label: Ironically
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-44
+- path: /en/articles/makingmagic/2004/10-18-elegance-14
+  label: the
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-40
+- path: /en/articles/makingmagic/2004/10-18-elegance-29
+  label: words
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-85
+- path: /en/articles/makingmagic/2004/10-18-elegance-63
+  label: needed
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-65
+- path: /en/articles/makingmagic/2004/10-18-elegance-99
+  label: to
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-91
+- path: /en/articles/makingmagic/2004/10-18-elegance-101
+  label: explain
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-41
+- path: /en/articles/makingmagic/2004/10-18-elegance-90
+  label: the
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-35
+- path: /en/articles/makingmagic/2004/10-18-elegance-20
+  label: concept
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-12
+- path: /en/articles/makingmagic/2004/10-18-elegance-27
+  label: kept
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-67
+- path: /en/articles/makingmagic/2004/10-18-elegance-45
+  label: the
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-70
+- path: /en/articles/makingmagic/2004/10-18-elegance-7
+  label: column
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-22
+- path: /en/articles/makingmagic/2004/10-18-elegance-39
+  label: from
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-71
+- path: /en/articles/makingmagic/2004/10-18-elegance-50
+  label: being
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-95
+- path: /en/articles/makingmagic/2004/10-18-elegance-36
+  label: elegant
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-9
+- path: /en/articles/makingmagic/2004/10-18-elegance-4
+  label: So
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-17
+- path: /en/articles/makingmagic/2004/10-18-elegance-92
+  label: I
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-38
+- path: /en/articles/makingmagic/2004/10-18-elegance-82
+  label: did
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-5
+- path: /en/articles/makingmagic/2004/10-18-elegance-54
+  label: what
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-16
+- path: /en/articles/makingmagic/2004/10-18-elegance-96
+  label: all
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-6
+- path: /en/articles/makingmagic/2004/10-18-elegance-88
+  label: artists
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-48
+- path: /en/articles/makingmagic/2004/10-18-elegance-74
+  label: do
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-46
+- path: /en/articles/makingmagic/2004/10-18-elegance-81
+  label: I
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-11
+- path: /en/articles/makingmagic/2004/10-18-elegance-78
+  label: found
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-2
+- path: /en/articles/makingmagic/2004/10-18-elegance-24
+  label: a
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-25
+- path: /en/articles/makingmagic/2004/10-18-elegance-75
+  label: way
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-59
+- path: /en/articles/makingmagic/2004/10-18-elegance-84
+  label: to
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-57
+- path: /en/articles/makingmagic/2004/10-18-elegance-69
+  label: say
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-72
+- path: /en/articles/makingmagic/2004/10-18-elegance-51
+  label: a
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-76
+- path: /en/articles/makingmagic/2004/10-18-elegance-80
+  label: lot
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-42
+- path: /en/articles/makingmagic/2004/10-18-elegance-43
+  label: in
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-8
+- path: /en/articles/makingmagic/2004/10-18-elegance-30
+  label: a
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-97
+- path: /en/articles/makingmagic/2004/10-18-elegance-64
+  label: little
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-93
+- path: /en/articles/makingmagic/2004/10-18-elegance-68
+  label: space
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-55
+- path: /en/articles/makingmagic/2004/10-18-elegance-94
+  label: Enjoy
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-77
+- path: /en/articles/makingmagic/2004/10-18-elegance-10
+  label: Mark
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-86
+- path: /en/articles/makingmagic/2004/10-18-elegance-52
+  label: Rosewater
+  aliases:
+  - /en/articles/makingmagic/2004/10-18-elegance-21
+associated_aliases:
+- /en/articles/makingmagic/2004/10-18-elegance-60
 ---
 ### [Elegance](/en/articles/makingmagic/2004/10-18-elegance-3)
 

@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:28:37+00'
   capture_id: 144046
   wayback_url: https://web.archive.org/web/20240518022837id_/https://magic.wizards.com/en/news/announcements/throne-eldraine-deluxe-collection-2019-09-19
+- document_id: vazgq9sr
+  url: https://magic.wizards.com/en/articles/archive/news/throne-eldraine-deluxe-collection-2019-09-19
+  page_key: magic.wizards.com/en/articles/archive/news/throne-eldraine-deluxe-collection-2019-09-19
+  lang: en
+  template: drupal
+  captured_at: '2022-10-12 02:00:11+00'
+  capture_id: 1120048
+  wayback_url: https://web.archive.org/web/20221012020011id_/https://magic.wizards.com/en/articles/archive/news/throne-eldraine-deluxe-collection-2019-09-19
+  sha256: 3278f9315ceddc63ab99783aac6a43aa11e738923961a64c3baf3817600eb92a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: yrb9jxj2

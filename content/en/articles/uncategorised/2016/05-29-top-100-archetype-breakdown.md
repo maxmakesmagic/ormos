@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/05-29-top-100-archetype-breakdown
 title: Top 100 Archetype Breakdown
 published: '2016-05-29'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: melissa-detora-b431380a
   name: Melissa DeTora
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477712
+    url: http://magic.wizards.com/en/node/1025856
+    captured_at: '2016-06-05 23:09:15+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1025856
     lang_detected: en

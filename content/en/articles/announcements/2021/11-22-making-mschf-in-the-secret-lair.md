@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:51:32+00'
   capture_id: 135985
   wayback_url: https://web.archive.org/web/20240518015132id_/https://magic.wizards.com/en/news/announcements/making-mschf-secret-lair-2021-11-22
+- document_id: eg70mmvc
+  url: https://magic.wizards.com/en/articles/archive/news/making-mschf-secret-lair-2021-11-22
+  page_key: magic.wizards.com/en/articles/archive/news/making-mschf-secret-lair-2021-11-22
+  lang: en
+  template: drupal
+  captured_at: '2021-12-19 10:13:46+00'
+  capture_id: 1101397
+  wayback_url: https://web.archive.org/web/20211219101346id_/https://magic.wizards.com/en/articles/archive/news/making-mschf-secret-lair-2021-11-22
+  sha256: e83287aa7cb949e02e6c8a59b30a52365efb6fea8f97536f6a90bc2c84a8effb
+- document_id: eg70mmvc
+  url: https://magic.wizards.com//en/articles/archive/news/making-mschf-secret-lair-2021-11-22
+  page_key: magic.wizards.com//en/articles/archive/news/making-mschf-secret-lair-2021-11-22
+  lang: en
+  template: drupal
+  captured_at: '2021-11-23 23:37:56+00'
+  capture_id: 1101392
+  wayback_url: https://web.archive.org/web/20211123233756id_/https://magic.wizards.com//en/articles/archive/news/making-mschf-secret-lair-2021-11-22
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 3z5nksce

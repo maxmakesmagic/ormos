@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2004/05-14-3-vs-ben-rubin
 title: ラウンド 3：大礒 正嗣 vs. Ben Rubin
 published: '2004-05-14'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-c1c4a569
   name: 森 慶太
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2520367
+    url: https://magic.wizards.com/en/node/547516
+    captured_at: '2022-09-29 15:45:11+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/547516
     lang_detected: en

@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/undated/second-draft-pick-michael-pustilnik
 title: Second Draft Pick ：Michael Pustilnik
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-e355d544
   name: 森慶太
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2526962
+    url: https://magic.wizards.com/en/node/762576
+    captured_at: '2022-01-26 00:13:46+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/762576
     lang_detected: en

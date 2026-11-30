@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:14:51+00'
   capture_id: 236159
   wayback_url: https://web.archive.org/web/20240518021451id_/https://magic.wizards.com/en/news/mtg-arena/historic-shakeup-2020-12-21
+- document_id: yvgcx01s
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/historic-shakeup-2020-12-21
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/historic-shakeup-2020-12-21
+  lang: en
+  template: drupal
+  captured_at: '2022-10-04 17:46:47+00'
+  capture_id: 764254
+  wayback_url: https://web.archive.org/web/20221004174647id_/https://magic.wizards.com/en/articles/archive/magic-digital/historic-shakeup-2020-12-21
+  sha256: e1f63695bb99f78dc388407356d24a50abde0d5b308cd98e95fefa736904095a
+- document_id: yvgcx01s
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/historic-shakeup-2020-12-21?src=EnfranchisedEvents
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/historic-shakeup-2020-12-21?src=EnfranchisedEvents
+  lang: en
+  template: drupal
+  captured_at: '2021-06-19 21:31:02+00'
+  capture_id: 764258
+  wayback_url: https://web.archive.org/web/20210619213102id_/https://magic.wizards.com/en/articles/archive/magic-digital/historic-shakeup-2020-12-21?src=EnfranchisedEvents
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p7tnwx78

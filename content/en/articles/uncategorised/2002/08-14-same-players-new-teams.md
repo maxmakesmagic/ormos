@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2002/08-14-same-players-new-teams
 title: Same Players, New Teams
 published: '2002-08-14'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: aaron-forsythe-break-translated-by-keita-mori-76d1ff16
   name: Aaron Forsythe<break /> Translated by Keita Mori
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2528352
+    url: https://magic.wizards.com/en/node/804116
+    captured_at: '2020-08-05 22:51:24+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/804116
     lang_detected: en

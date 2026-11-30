@@ -84,11 +84,11 @@ The forthcoming set *Streets of New Capenna* will be released on *MTG Arena* and
 
 # Light It Up in Neon Arcade March 4–17
 
-The flashing [Neon Arcade](/en/articles/uncategorised/2022/02-16-step-into-the-neon-arcade) opens its doors from March 4 until March 17. Here's your chance to add showcase soft glow card styles from *Kamigawa: Neon Dynasty* to your collection, like this one:
+The flashing [Neon Arcade](/en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade) opens its doors from March 4 until March 17. Here's your chance to add showcase soft glow card styles from *Kamigawa: Neon Dynasty* to your collection, like this one:
 
 ![Tezzeret, Betrayer of Flesh](https://media.wizards.com/2022/images/daily/zhp7y2qfsp6u_1.png)
 
-The format for Neon Arcade is Alchemy Singleton with a High Score emblem. Find out what the emblem does and see all of the card styles you can earn in [the complete Neon Arcade event details](/en/articles/uncategorised/2022/02-16-step-into-the-neon-arcade)!
+The format for Neon Arcade is Alchemy Singleton with a High Score emblem. Find out what the emblem does and see all of the card styles you can earn in [the complete Neon Arcade event details](/en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade)!
 
 # Neon Dynasty Championship March 11–13
 
@@ -104,7 +104,7 @@ Prizes include twelve showcase Samurai card styles from *Kamigawa: Neon Dynasty*
 
 # Out of the Shadows, March 25–April 1
 
-Following on the heels of The Unbroken Blade comes the next event, [Out of the Shadows](/en/articles/uncategorised/2022/03-02-ninja-card-styles-leap-out-of-the-shadows), to give you a chance at collecting Ninja card styles. From March 25 to April 1, enter the streets of Towashi with the Out of the Shadows emblem that can strengthen your creatures and let them spring from the shadows in surprise attacks on your opponents!
+Following on the heels of The Unbroken Blade comes the next event, [Out of the Shadows](/en/articles/mtg-arena/2022/03-02-ninja-card-styles-leap-out-of-the-shadows), to give you a chance at collecting Ninja card styles. From March 25 to April 1, enter the streets of Towashi with the Out of the Shadows emblem that can strengthen your creatures and let them spring from the shadows in surprise attacks on your opponents!
 
 Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, like this one:
 
@@ -138,7 +138,7 @@ Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, 
 ## Other Events
 
 *   February 10–March 4: *Kamigawa: Neon Dynasty* Sealed (Best-of-One and Best-of-Three)
-*   March 4–17: [Neon Arcade](/en/articles/uncategorised/2022/02-16-step-into-the-neon-arcade) (earn *Kamigawa: Neon Dynasty* card styles!)
+*   March 4–17: [Neon Arcade](/en/articles/mtg-arena/2022/02-16-step-into-the-neon-arcade) (earn *Kamigawa: Neon Dynasty* card styles!)
 *   March 18–25: [The Unbroken Blade](https://web.archive.org/web/20220302000000/https://magic.wizards.com/mtga-neo-unbroken-blade)
 *   March 25–28: Alchemy Metagame Challenge
     *   Format: Traditional Alchemy (Best-of-Three)

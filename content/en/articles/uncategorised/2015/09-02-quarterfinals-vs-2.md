@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2015/09-02-quarterfinals-vs-2
 title: 'Quarterfinals: 石田格 vs. 川崎浩史'
 published: '2015-09-02'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: credit-57fe892e
   name: 松井 健治
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2522394
+    url: https://magic.wizards.com/en/node/591886
+    captured_at: '2017-11-01 02:51:19+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/591886
     lang_detected: en

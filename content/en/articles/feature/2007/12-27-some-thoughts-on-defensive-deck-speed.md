@@ -67,6 +67,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 4
+reprint_of:
+  path: /en/articles/feature/2007/07-19-some-thoughts-on-defensive-deck-speed
+  published: '2007-07-19'
+  evidence: This article originally ran July 19, 2007.
 ---
 *I think this is the best Swimming with Sharks I did in 2007. It describes an important piece of **Magic** theory that really good deck developers address instinctively but that no one (to the best of my knowledge) had written about specifically before. Of all the articles I did this year, I think this one probably benefits most from a re-read.*
 

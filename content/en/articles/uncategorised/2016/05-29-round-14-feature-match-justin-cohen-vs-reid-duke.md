@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2016/05-29-round-14-feature-match-justin-cohen-vs-reid-duke
 title: 'Round 14 Feature Match: Justin Cohen vs Reid Duke'
 published: '2016-05-29'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: melissa-detora-b431380a
   name: Melissa DeTora
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2477731
+    url: http://magic.wizards.com/en/node/1026001
+    captured_at: '2016-06-12 17:29:43+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/1026001
     lang_detected: en

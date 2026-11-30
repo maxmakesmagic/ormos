@@ -68,6 +68,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
+reprint_of:
+  path: /en/articles/feature/2002/10-16-magicthegathering-combos
+  published: '2002-10-16'
+  evidence: This article originally appeared on October 16, 2002.
 ---
 *MagicTheGathering.Combos got an amazing amount of reader feedback; it seems to be the level of strategy you guys are looking for. I have the follow-up halfway done, and I promise I'll get cracking on it so that it can be more of a regular feature in the new year.*
 

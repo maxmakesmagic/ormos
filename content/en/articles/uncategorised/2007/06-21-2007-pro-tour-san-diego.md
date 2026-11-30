@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2007/06-21-2007-pro-tour-san-diego
 title: 2007 Pro Tour San Diego
 published: '2007-06-21'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: staff-681927e3
   name: Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2520008
+    url: https://magic.wizards.com/en/node/539731
+    captured_at: '2021-05-02 12:17:36+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/539731
     lang_detected: en

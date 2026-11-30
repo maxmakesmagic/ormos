@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2002/03-15-all-decks-n-r
 title: All Decks N-R
 published: '2002-03-15'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: sideboard-staff-549040fa
   name: Sideboard Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2528201
+    url: https://magic.wizards.com/en/node/800406
+    captured_at: '2021-01-05 16:28:58+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/800406
     lang_detected: en

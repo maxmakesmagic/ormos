@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:07:00+00'
   capture_id: 143392
   wayback_url: https://web.archive.org/web/20240518020700id_/https://magic.wizards.com/en/news/announcements/strixhaven-school-mages-product-delays-2021-04-01
+- document_id: g7vvzktc
+  url: https://magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-product-delays-2021-04-01
+  page_key: magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-product-delays-2021-04-01
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 15:46:34+00'
+  capture_id: 1119871
+  wayback_url: https://web.archive.org/web/20220128154634id_/https://magic.wizards.com/en/articles/archive/news/strixhaven-school-mages-product-delays-2021-04-01
+  sha256: 3927488aaaff1e04fdec25b505df268bb4d7c8c718e4ab6a64d11c09a57cac20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: skg1vjh8

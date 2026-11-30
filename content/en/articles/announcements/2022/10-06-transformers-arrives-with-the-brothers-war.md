@@ -49,6 +49,31 @@ sources:
   captured_at: '2024-05-18 01:31:34+00'
   capture_id: 144099
   wayback_url: https://web.archive.org/web/20240518013134id_/https://magic.wizards.com/en/news/announcements/transformers-arrives-brothers-war-2022-10-06
+- document_id: cmk2xjv2
+  url: https://magic.wizards.com/en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06?s=09
+  page_key: magic.wizards.com/en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06?s=09
+  lang: en
+  template: drupal
+  captured_at: '2022-10-08 15:26:09+00'
+  capture_id: 1120130
+  wayback_url: https://web.archive.org/web/20221008152609id_/https://magic.wizards.com/en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06?s=09
+  sha256: 53565082b270c822af35d46cdb392abfadf13c440b0ee4d6436684d47d81fc56
+- document_id: cmk2xjv2
+  url: https://magic.wizards.com//en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06
+  page_key: magic.wizards.com//en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 09:33:20+00'
+  capture_id: 1120127
+  wayback_url: https://web.archive.org/web/20221007093320id_/https://magic.wizards.com//en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06
+- document_id: cmk2xjv2
+  url: https://magic.wizards.com/en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06
+  page_key: magic.wizards.com/en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06
+  lang: en
+  template: drupal
+  captured_at: '2022-10-07 14:44:22+00'
+  capture_id: 1120128
+  wayback_url: https://web.archive.org/web/20221007144422id_/https://magic.wizards.com/en/articles/archive/news/transformers-arrives-brothers-war-2022-10-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: k5fc46sm

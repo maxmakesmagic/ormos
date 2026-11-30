@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/chronicles-card-set-archive-products-game-info
 title: CHRONICLES - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-set-archive
+column: Card Set Archive
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.card_set_heading
+    capture_id: 2485475
+    url: http://magic.wizards.com/en/node/115076
+    captured_at: '2016-06-07 16:37:49+00'
+    label: Card Set Archive
+    detail: Wizards Card Set Archive page heading
   title:
     page_key: magic.wizards.com/en/node/115076
     lang_detected: en

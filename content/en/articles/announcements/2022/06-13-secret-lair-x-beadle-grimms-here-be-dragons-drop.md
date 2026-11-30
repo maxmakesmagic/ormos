@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:40:53+00'
   capture_id: 143105
   wayback_url: https://web.archive.org/web/20240518014053id_/https://magic.wizards.com/en/news/announcements/secret-lair-x-beadle-and-grimms-here-be-dragons-drop
+- document_id: tr9kw9q7
+  url: https://magic.wizards.com/en/articles/archive/news/secret-lair-x-beadle-grimms-here-be-dragons-drop-2022-06-13
+  page_key: magic.wizards.com/en/articles/archive/news/secret-lair-x-beadle-grimms-here-be-dragons-drop-2022-06-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 17:49:37+00'
+  capture_id: 1107436
+  wayback_url: https://web.archive.org/web/20220701174937id_/https://magic.wizards.com/en/articles/archive/news/secret-lair-x-beadle-grimms-here-be-dragons-drop-2022-06-13
+  sha256: 991fcd2522508d0d33500be041a4b8e27bbcee7d9bbe145a63dc34e5c8e66fca
+- document_id: tr9kw9q7
+  url: https://magic.wizards.com//en/articles/archive/news/secret-lair-x-beadle-grimms-here-be-dragons-drop-2022-06-13
+  page_key: magic.wizards.com//en/articles/archive/news/secret-lair-x-beadle-grimms-here-be-dragons-drop-2022-06-13
+  lang: en
+  template: drupal
+  captured_at: '2022-06-14 10:32:58+00'
+  capture_id: 1107434
+  wayback_url: https://web.archive.org/web/20220614103258id_/https://magic.wizards.com//en/articles/archive/news/secret-lair-x-beadle-grimms-here-be-dragons-drop-2022-06-13
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qy3kq4xq

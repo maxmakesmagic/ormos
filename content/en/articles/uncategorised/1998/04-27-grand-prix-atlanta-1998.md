@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/1998/04-27-grand-prix-atlanta-1998
 title: Grand Prix Atlanta 1998
 published: '1998-04-27'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2530773
+    url: http://magic.wizards.com/en/node/940061
+    captured_at: '2016-07-03 12:55:18+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/940061
     lang_detected: en

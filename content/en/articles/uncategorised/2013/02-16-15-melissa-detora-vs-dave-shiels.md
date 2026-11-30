@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2013/02-16-15-melissa-detora-vs-dave-shiels
 title: 第15回戦：天使の行動Melissa DeTora（アメリカ） vs Dave Shiels（アメリカ）
 published: '2013-02-16'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: joshbennett
   name: Josh Bennett
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2517774
+    url: https://magic.wizards.com/en/node/505221
+    captured_at: '2021-05-03 03:25:43+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/505221
     lang_detected: en

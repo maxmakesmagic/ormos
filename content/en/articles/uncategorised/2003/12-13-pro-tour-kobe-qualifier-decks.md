@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2003/12-13-pro-tour-kobe-qualifier-decks
 title: Pro Tour-Kobe Qualifier Decks
 published: '2003-12-13'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: typed-by-sideboard-staff-895b2457
   name: Typed by Sideboard Staff
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2527181
+    url: https://magic.wizards.com/en/node/770501
+    captured_at: '2017-10-31 00:54:57+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/770501
     lang_detected: en

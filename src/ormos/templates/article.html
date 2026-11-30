@@ -2,6 +2,7 @@
 {% from "components.html" import author_links, link, publication_time %}
 
 {% block metadata -%}
+{% if card_script %}<script type="module" src="{{ card_script | escape_html }}"></script>{% endif %}
 <meta property="og:title" content="{{ title | escape_html }}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{{ (config.site.archive_origin ~ path) | escape_html }}">
@@ -23,7 +24,7 @@
 {% block content %}
 <article data-pagefind-body>
 <header class="article-header">
-<h1 data-pagefind-meta="title">{{ title | escape_html }}</h1>
+<h1 data-pagefind-meta="title">{{ document.rendered_title }}</h1>
 {% if document.authors or day or document.column_slug or event_path %}<div class="byline">
 {%- if document.authors %}<span>By <span data-pagefind-meta="author">{{ author_links(document, use_byline=true) }}</span></span>{% endif -%}
 {{ publication_time(day) }}
@@ -33,8 +34,19 @@
 {{ link(event_path, event_label, {"data-pagefind-meta": "event"}) }}
 {%- endif -%}
 </div>{% endif %}
+{% if document.reprint_of %}
+<p class="reprint-note" data-pagefind-ignore>Originally published <a href="{{ document.reprint_of.path | escape_html }}">{{ publication_time(document.reprint_of.published) }}</a>.</p>
+{% endif %}
 </header>
-<div class="article-body"{% if document.associated_pages %} data-associated-pages="{{ document.associated_pages | tojson | forceescape }}"{% endif %}>{{ body }}</div>{{ flash_after_body }}
+<div class="article-body"{% if random_branches %} data-associated-pages="{{ random_branches | tojson | forceescape }}"{% endif %}>{{ body }}</div>{{ flash_after_body }}
+{% if article_parts %}
+<details class="article-parts" data-pagefind-ignore>
+<summary>Article parts</summary>
+<ul>
+{% for part in article_parts %}<li>{{ link(part.href, part.label) }}</li>{% endfor %}
+</ul>
+</details>
+{% endif %}
 <footer class="article-footer" data-pagefind-ignore>
 {{- link("/id/" ~ document.id, "Permanent link") }} · {{ link(markdown_url, "View Markdown") }}
 {%- if wayback_url %} · {{ link(wayback_url, "Archived capture", {"rel": "nofollow"}) }}{% endif -%}

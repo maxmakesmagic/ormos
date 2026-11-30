@@ -5,13 +5,20 @@ lang: en
 path: /en/articles/uncategorised/2002/05-02-masters-and-masters-gateway-deck-breakdown
 title: Masters and Masters Gateway Deck Breakdown
 published: '2002-05-02'
-column_slug: uncategorised
-column: uncategorised
+column_slug: event-coverage
+column: Event Coverage
 authors:
 - slug: benbleiweiss
   name: Ben Bleiweiss
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: drupal.posted_in_label
+    capture_id: 2527909
+    url: https://magic.wizards.com/en/node/792091
+    captured_at: '2021-10-24 21:31:15+00'
+    label: Event Coverage
+    detail: 'Wizards Posted in label: Event Coverage'
   title:
     page_key: magic.wizards.com/en/node/792091
     lang_detected: en

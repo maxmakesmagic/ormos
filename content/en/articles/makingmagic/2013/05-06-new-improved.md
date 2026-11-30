@@ -66,6 +66,15 @@ sources:
   captured_at: '2021-10-21 22:12:48+00'
   capture_id: 896645
   wayback_url: https://web.archive.org/web/20211021221248id_/https://magic.wizards.com/en/articles/archive/making-magic/new-%1A-improved-2013-05-03
+- document_id: hmw36f7e
+  url: https://magic.wizards.com/en/news/making-magic/new-improved-2013-05-06
+  page_key: magic.wizards.com/en/news/making-magic/new-improved-2013-05-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:48:14+00'
+  capture_id: 224355
+  wayback_url: https://web.archive.org/web/20240518034814id_/https://magic.wizards.com/en/news/making-magic/new-improved-2013-05-06
+  sha256: 30e41e17a05b1d7e69984659c65cf5389699d728e2286a1be6d32cd30c740385
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6bf25heq

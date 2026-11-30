@@ -5,11 +5,18 @@ lang: en
 path: /en/articles/uncategorised/undated/duel-decks-zendikar-vs-eldrazi-card-set-archive-products-game-info
 title: 'DUEL DECKS: ZENDIKAR VS ELDRAZI- CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
-column_slug: uncategorised
-column: uncategorised
+column_slug: card-set-archive
+column: Card Set Archive
 authors: []
 detected_lang: en
 metadata_evidence:
+  column_correction:
+    rule: archive.card_set_heading
+    capture_id: 2518990
+    url: http://magic.wizards.com/en/node/523291
+    captured_at: '2016-06-24 09:23:47+00'
+    label: Card Set Archive
+    detail: Wizards Card Set Archive page heading
   title:
     page_key: magic.wizards.com/en/node/523291
     lang_detected: en

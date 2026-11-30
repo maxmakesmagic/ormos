@@ -65,6 +65,55 @@ sources:
   captured_at: '2024-01-20 00:42:59+00'
   capture_id: 136117
   wayback_url: https://web.archive.org/web/20240120004259id_/https://magic.wizards.com/en/news/announcements/may-18-2020-banned-and-restricted-announcement?khjs
+- document_id: xn1fc78y
+  url: https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?khjs
+  page_key: magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?khjs
+  lang: en
+  template: drupal
+  captured_at: '2022-10-16 17:58:07+00'
+  capture_id: 1101613
+  wayback_url: https://web.archive.org/web/20221016175807id_/https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?khjs
+  sha256: b89070b69d8fd07c6513bf74cb28b3a49246d16d957fda774464f3e86a42f87e
+- document_id: xn1fc78y
+  url: https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement
+  page_key: magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement
+  lang: en
+  template: drupal
+  captured_at: '2022-10-15 19:04:43+00'
+  capture_id: 1101594
+  wayback_url: https://web.archive.org/web/20221015190443id_/https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement
+- document_id: xn1fc78y
+  url: https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?eitje
+  page_key: magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?eitje
+  lang: en
+  template: drupal
+  captured_at: '2022-09-20 11:32:18+00'
+  capture_id: 1101603
+  wayback_url: https://web.archive.org/web/20220920113218id_/https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?eitje
+- document_id: xn1fc78y
+  url: https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?scryfall
+  page_key: magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?scryfall
+  lang: en
+  template: drupal
+  captured_at: '2020-08-05 19:15:46+00'
+  capture_id: 1101616
+  wayback_url: https://web.archive.org/web/20200805191546id_/https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?scryfall
+- document_id: xn1fc78y
+  url: https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?wyh
+  page_key: magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?wyh
+  lang: en
+  template: drupal
+  captured_at: '2020-06-04 10:48:20+00'
+  capture_id: 1101617
+  wayback_url: https://web.archive.org/web/20200604104820id_/https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?wyh
+- document_id: xn1fc78y
+  url: https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?y
+  page_key: magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?y
+  lang: en
+  template: drupal
+  captured_at: '2020-05-30 14:11:48+00'
+  capture_id: 1101618
+  wayback_url: https://web.archive.org/web/20200530141148id_/https://magic.wizards.com/en/articles/archive/news/may-18-2020-banned-and-restricted-announcement?y
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: gvsq9py7

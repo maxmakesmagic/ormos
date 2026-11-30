@@ -78,6 +78,10 @@ render_recovery:
   - mage would be restricted like that
   - Start over
   occurrences: 17
+reprint_of:
+  path: /en/articles/arcana/2009/02-10-inside-worldly-counsel
+  published: '2009-02-10'
+  evidence: This article originally ran on February 10, 2009.
 ---
 *This article originally ran on February 10, 2009.*
 

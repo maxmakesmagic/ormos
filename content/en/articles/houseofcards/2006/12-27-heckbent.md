@@ -476,6 +476,10 @@ render_recovery:
   labels:
   - Reweave
   occurrences: 3
+reprint_of:
+  path: /en/articles/houseofcards/2006/08-16-heckbent
+  published: '2006-08-16'
+  evidence: This article originally appeared on August 16, 2006.
 ---
 * * *
 
