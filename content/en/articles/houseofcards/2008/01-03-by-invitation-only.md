@@ -2085,6 +2085,10 @@ render_recovery:
   labels:
   - What is 'What If?' Week?
   occurrences: 1
+reprint_of:
+  path: /en/articles/houseofcards/2007/02-28-by-invitation-only
+  published: '2007-02-28'
+  evidence: This article originally ran February 28, 2007.
 ---
   
 **Tales from the Magic Invitational!**  

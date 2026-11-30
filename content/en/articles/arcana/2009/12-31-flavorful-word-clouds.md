@@ -67,6 +67,10 @@ render_recovery:
   labels:
   - Click here
   occurrences: 4
+reprint_of:
+  path: /en/articles/arcana/2009/09-09-flavorful-word-clouds
+  published: '2009-09-09'
+  evidence: This article originally ran on September 9, 2009.
 ---
 *This article originally ran on September 9, 2009.* 
 

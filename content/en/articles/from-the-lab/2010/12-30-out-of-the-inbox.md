@@ -88,6 +88,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
+reprint_of:
+  path: /en/articles/from-the-lab/2010/05-20-out-of-the-inbox
+  published: '2010-05-20'
+  evidence: This article originally ran on May 20, 2010.
 ---
 *This might seem an odd choice for my second rerun, but after my first I knew I needed an actual deck-building column. The first deck in this column was one of my favorites of the year, and the latter two are interesting and focused on* Rise of the Eldrazi*, one of the more unique sets of all time, in my opinion. It ends with a typically wild idea, that if it were ever pulled off, the universe might collapse. Just another day in the Lab!*
 

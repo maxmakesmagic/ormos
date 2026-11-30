@@ -33,6 +33,9 @@
 {{ link(event_path, event_label, {"data-pagefind-meta": "event"}) }}
 {%- endif -%}
 </div>{% endif %}
+{% if document.reprint_of %}
+<p class="reprint-note" data-pagefind-ignore>Originally published <a href="{{ document.reprint_of.path | escape_html }}">{{ publication_time(document.reprint_of.published) }}</a>.</p>
+{% endif %}
 </header>
 <div class="article-body"{% if random_branches %} data-associated-pages="{{ random_branches | tojson | forceescape }}"{% endif %}>{{ body }}</div>{{ flash_after_body }}
 {% if article_parts %}

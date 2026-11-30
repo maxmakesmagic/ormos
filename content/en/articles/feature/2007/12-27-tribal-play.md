@@ -67,6 +67,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 3
+reprint_of:
+  path: /en/articles/feature/2007/08-22-tribal-play
+  published: '2007-08-22'
+  evidence: This article originally ran August 22, 2007.
 ---
 *I always find it difficult to judge my own work, so I decided to pass the buck and choose a "Best Of" Week article that site manager Scott Johns enjoyed. For this one, I completely misread the theme week assignment and accidentally devoted the entire column to a retired baseball player instead of the first big tribal block. Oops! To my relief, nobody noticed the gaffe and the article went on to become one of the most beloved retired-baseball-player-themed articles to ever appear on this site.*
 

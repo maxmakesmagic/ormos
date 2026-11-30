@@ -77,6 +77,10 @@ archive_source:
   template: drupal
   sha256: 9324bbe598b6cb12249b2426715b40babca0b5f83083f9fd5f8eb4a878c7d1e4
 render_recovery: []
+reprint_of:
+  path: /en/articles/savortheflavor/2009/09-02-the-planes-of-planechase
+  published: '2009-09-02'
+  evidence: This article originally ran on September 2, 2009.
 ---
 *If it's possible for a man to be in love with a **Magic** product, then* Planechase *and I are a match made in [Serra's Realm](https://web.archive.org/web/20091230000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra%27s+Realm).* Planechase *appeals to both the randomness-loving kitchen-table player in me and the flavor-goobing backstory-reader in me. I'm enchanted with the correspondences of mechanics to planar flavor and with the jaw-dropping, enormous, landscape-aspect art. I adore saying "I'm going to planeswalk out of here" as a legitimate game action. Whatever demographic this product was designed for, I exist entirely inside its borders.*
 

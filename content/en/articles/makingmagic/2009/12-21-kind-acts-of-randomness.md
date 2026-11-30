@@ -99,6 +99,10 @@ render_recovery:
   target: javascript:void(0);
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
+reprint_of:
+  path: /en/articles/makingmagic/2009/05-04-kind-acts-of-randomness
+  published: '2009-05-04'
+  evidence: This article originally ran on May 4, 2009.
 ---
 *It's time again for the **magicthegathering.com** staff to get a much-needed vacation and for the year-end "Best Of" articles. For the first week (of two), I rolled a series of dice, flipped numerous coins, and forced members of the Pit to "pick a number." This resulted in the selection of my article "Kind Acts of Randomness" about the effect of randomness on games. This was an article that I had been planning to write for years but never got around to, until this year. Enjoy!*
 

@@ -1108,6 +1108,10 @@ render_recovery:
   labels:
   - Quagnoth
   occurrences: 3
+reprint_of:
+  path: /en/articles/swimmingwithsharks/2007/07-19-some-thoughts-on-defensive-deck-speed
+  published: '2007-07-19'
+  evidence: This article originally ran July 19, 2007.
 ---
 * * *
 

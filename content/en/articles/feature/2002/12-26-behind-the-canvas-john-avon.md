@@ -52,6 +52,10 @@ archive_source:
   template: drupal
   sha256: a49baa4a1922d19ba3eea424972786a4394be5e1f17e244dd16d46f072832758
 render_recovery: []
+reprint_of:
+  path: /en/articles/feature/2002/07-19-behind-the-canvas-john-avon
+  published: '2002-07-19'
+  evidence: This article originally appeared on July 19, 2002.
 ---
 *The results of "Selecting* Eighth Edition*" have shown us that John Avon is one of the most well-loved illustrators working on **Magic** today. His work, especially on land cards, is some of the most striking in the game. Here is the "Behind the Canvas" interview Toby Wachter did with John earlier in the year.*
 

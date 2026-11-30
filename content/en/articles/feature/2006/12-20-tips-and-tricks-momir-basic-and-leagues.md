@@ -67,6 +67,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 1
+reprint_of:
+  path: /en/articles/onlinetech/2006/11-08-tips-and-tricks-momir-basic-and-leagues
+  published: '2006-11-08'
+  evidence: This article originally appeared on November 8, 2006.
 ---
 *My column usually highlights **Magic** Online trends and talks about specific decks as they rise and fall over the course of a format. While I think that I am doing a good job of keeping you updated on what is going on, my columns (by their very nature) are usually outdated quickly. Decks change, metagames change, and what I wrote about last month might not hold anymore today. So unlike the other columns on the site, it is a bit tougher for me to find articles for rerun weeks. The article I chose for today is one that should hold well over time, though.*
 

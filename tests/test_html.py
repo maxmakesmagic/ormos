@@ -146,3 +146,24 @@ def test_article_template_handles_missing_preview_metadata() -> None:
         '<a href="/en/events/2024/challenge" data-pagefind-meta="event">modern challenge</a>'
         in page
     )
+
+
+def test_reprint_links_to_original_and_keeps_its_publication_day() -> None:
+    """Link the original edition while retaining the current article date."""
+    original = "/en/articles/feature/2014/original"
+    document = Document.read(
+        {
+            "id": "reprint",
+            "kind": "article",
+            "path": "/en/articles/feature/2014/reprint",
+            "published": "2014-12-22",
+            "reprint_of": {"path": original, "published": "2014-06-16"},
+        }
+    )
+    page = ArticleSource(document, "Reprinted article.").render()
+    assert '<meta property="article:published_time" content="2014-12-22">' in page
+    assert '<time datetime="2014-12-22">22 December 2014</time>' in page
+    assert (
+        f'Originally published <a href="{original}">'
+        '<time datetime="2014-06-16">16 June 2014</time></a>' in page
+    )

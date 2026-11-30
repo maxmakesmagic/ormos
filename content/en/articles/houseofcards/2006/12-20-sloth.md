@@ -68,6 +68,10 @@ archive_source:
   template: aspx
   sha256: 1240036a1568285ca8bba9956400ef77591e0fa235ba97315650545e8465628d
 render_recovery: []
+reprint_of:
+  path: /en/articles/houseofcards/2006/02-22-sloth
+  published: '2006-02-22'
+  evidence: This article originally appeared on February 22, 2006.
 ---
 *Originally conceived as a time-saving measure, this article is all about decks that are full of cards with mono-syllabic names. I got the inspiration for these decks while I was flipping through the Ravnica Player’s Guide. Worn out from Kamigawa’s “Blank of the Blanking Blank” naming system because it caused a lot of extra typing, I was pleased to discover Char and Smash, cards with very short names that would make writing this column much easier on my carpal tunnel.*
 

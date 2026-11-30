@@ -1132,6 +1132,10 @@ render_recovery:
   labels:
   - Life from the Loam
   occurrences: 1
+reprint_of:
+  path: /en/articles/onlinetech/2006/12-13-the-online-standard-and-extended-metagames
+  published: '2006-12-13'
+  evidence: This article originally appeared on December 13, 2006.
 ---
 * * *
 

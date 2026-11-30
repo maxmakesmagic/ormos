@@ -713,6 +713,10 @@ render_recovery:
   labels:
   - houseofcards@wizards.com
   occurrences: 1
+reprint_of:
+  path: /en/articles/houseofcards/2002/03-21-clash-of-the-empires
+  published: '2002-03-21'
+  evidence: This article originally appeared on March 21, 2002.
 ---
 ### From flavor to story to deck
 

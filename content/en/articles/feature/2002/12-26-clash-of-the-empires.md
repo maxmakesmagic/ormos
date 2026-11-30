@@ -67,6 +67,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 5
+reprint_of:
+  path: /en/articles/houseofcards/2002/03-21-clash-of-the-empires
+  published: '2002-03-21'
+  evidence: This article originally appeared on March 21, 2002.
 ---
 *I had been really struggling with how to make a deckbuilding column relevant for Flavor Text Week when Aaron suggested I might want to write something about* Fallen Empires. *The set had previously only been on the fringe of my consciousness, but I fell in love when pouring over the cards. This article produced a* flood *of positive email, showing me that a healthy portion of the Magic community loves themes, flavor, and **Magic**'s fantasy backdrop as much as I do.*
 

@@ -74,6 +74,10 @@ render_recovery:
   - Illusory Angel
   - Serra Angel
   occurrences: 8
+reprint_of:
+  path: /en/articles/arcana/2013/08-16-angelic-quiz-time
+  published: '2013-08-16'
+  evidence: The holiday rerun introduction identifies this as an Arcana reprint. The August 16 article has the same quiz.
 ---
 *During the holiday rerun weeks, we are presenting some of the year's most popular Arcana articles. It was a challenge to narrow down to just ten, so we hope you enjoy this look back into 2013!
 

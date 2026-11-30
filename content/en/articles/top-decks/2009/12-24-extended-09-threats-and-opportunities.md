@@ -103,6 +103,10 @@ render_recovery:
   target: http://www.youtube.com/v/7vRKoUNYJaEamp;hl=enamp;fs=1
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
+reprint_of:
+  path: /en/articles/feature/2009/01-08-extended-09-threats-and-opportunities
+  published: '2009-01-08'
+  evidence: This article originally ran on January 8, 2009.
 ---
 *While it is almost impossible to thoroughly cover every possibility in a format as diverse and explosive as Extended, I was quite happy with my first new article of 2009. This one has some strong analysis paired with some of my favorite walkthrough videos; I think the All-In Red video is my favorite one of all time, and it was featured first in this Extended SWOT. Also this is Rich Hagon's favorite article of the year, and who is going to argue with the brand-new voice of the Pro Tour?*
 

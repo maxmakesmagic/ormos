@@ -84,6 +84,10 @@ render_recovery:
   labels:
   - Decklist
   occurrences: 7
+reprint_of:
+  path: /en/articles/feature/2006/06-05-deckbuilding-101-five-tips-for-better-deckbuilding
+  published: '2006-06-05'
+  evidence: This article originally appeared on June 5, 2006.
 ---
 *This article was posted a couple of months into my run on Building on a Budget, and it really provides some great guidelines for deckbuilding. I get hundreds of e-mails each month from people asking for help on their decks, and a lot of the problems players are having with their decks can be solved by following the five tips in this article.* 
 

@@ -68,6 +68,10 @@ archive_source:
   template: drupal
   sha256: 945b79b5e084949de9bfed954c6363f685ea0f75517b8434a1e7061f6255b906
 render_recovery: []
+reprint_of:
+  path: /en/articles/feature/2013/08-16-angelic-quiz-time
+  published: '2013-08-16'
+  evidence: The holiday rerun introduction identifies this as an Arcana reprint. The August 16 article has the same quiz.
 ---
 During the holiday rerun weeks, we are presenting some of the year's most popular Arcana articles. It was a challenge to narrow down to just ten, so we hope you enjoy this look back into 2013!
 

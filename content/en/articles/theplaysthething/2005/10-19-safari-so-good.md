@@ -147,6 +147,10 @@ render_recovery:
   - Teferi's Veil
   - Vanishing
   occurrences: 121
+reprint_of:
+  path: /en/articles/houseofcards/2003/04-17-safari-so-good
+  published: '2003-04-17'
+  evidence: This article originally ran on magicthegathering.com on April 17, 2003.
 ---
 *Wizards of the Coast is in the process of moving to a new building and will return with new articles beginning Monday, October 24th. In the meantime, we hope you'll enjoy this informal week of previously run content relating to* Mirage*, in preparation for that popular set's upcoming release on* **Magic** Online*. Have a great week, and we'll be back to see you on Monday.* 
 

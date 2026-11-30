@@ -97,6 +97,10 @@ render_recovery:
   - Essence Feed
   - Skittering Invasion
   occurrences: 45
+reprint_of:
+  path: /en/articles/arcana/2010/06-15-know-your-spawn
+  published: '2010-06-15'
+  evidence: This article originally ran June 15, 2010.
 ---
 *We're taking a two-week holiday break and will be back with new stuff on Monday, January 3, 2011. Until then, please enjoy our favorite Arcanas of 2010. This article originally ran June 15, 2010.* 
 

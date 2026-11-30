@@ -644,6 +644,10 @@ render_recovery:
   labels:
   - Rathi Trapper
   occurrences: 1
+reprint_of:
+  path: /en/articles/houseofcards/2007/08-22-tribal-play
+  published: '2007-08-22'
+  evidence: This article originally ran August 22, 2007.
 ---
 * * *
 

@@ -209,6 +209,23 @@ class AssociatedPage:
 
 
 @dataclass(frozen=True, slots=True)
+class Reprint:
+    """Link a reprint to the original publication noted by the publisher."""
+
+    path: str
+    published: date
+
+    @classmethod
+    def read(cls, data: dict[str, Any]) -> Reprint:
+        """Read the original article route and publication date."""
+        published = publication_day(str(data["published"]))
+        if published is None:
+            msg = "A reprint needs a known original publication date"
+            raise ValueError(msg)
+        return cls(route(data["path"]), published)
+
+
+@dataclass(frozen=True, slots=True)
 class Document:
     """Store the metadata for an archived page."""
 
@@ -224,6 +241,7 @@ class Document:
     flash_ids: tuple[str, ...] = ()
     associated_pages: tuple[AssociatedPage, ...] = ()
     associated_aliases: tuple[str, ...] = ()
+    reprint_of: Reprint | None = None
 
     @classmethod
     def read(cls, metadata: dict[str, Any]) -> Document:
@@ -237,6 +255,7 @@ class Document:
             for person in metadata.get("authors") or ()
         )
         column_slug = metadata.get("column_slug")
+        original_publication = metadata.get("reprint_of")
         return cls(
             id=component(metadata["id"]),
             kind=component(metadata["kind"]),
@@ -254,6 +273,9 @@ class Document:
             associated_aliases=tuple(
                 route(path) for path in metadata.get("associated_aliases") or ()
             ),
+            reprint_of=Reprint.read(original_publication)
+            if original_publication
+            else None,
         )
 
     @property
