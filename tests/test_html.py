@@ -93,11 +93,16 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
     assert "<p>Card name</p></details>" in page
     assert "onclick" not in page
     assert "data-unused" not in page
-    assert '<footer class="article-footer" data-pagefind-ignore>' in page
-    assert '<a href="/id/example">Permanent link</a>' in page
+    footer = page.partition('<footer class="article-footer" data-pagefind-ignore>')[2]
+    footer = footer.partition("</footer>")[0]
+    assert '<a href="/id/example">Permanent link</a>' in footer
+    assert (
+        '<a href="https://github.com/maxmakesmagic/ormos/blob/main/'
+        'content/fr/articles/feature/2024/example.md">View Markdown</a>' in footer
+    )
     assert (
         '<a href="https://example.org/capture?x=1&amp;y=2" rel="nofollow">Archived capture</a>'
-        in page
+        in footer
     )
 
 
