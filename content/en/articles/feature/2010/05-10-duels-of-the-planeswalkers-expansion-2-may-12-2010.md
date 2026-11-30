@@ -50,6 +50,15 @@ sources:
   captured_at: '2013-06-28 02:44:40+00'
   capture_id: 233162
   wayback_url: https://web.archive.org/web/20130628024440id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/051110a&print=true
+- document_id: czw5enq1
+  url: https://magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-expansion-2-may-12-2010-2010-05-10
+  page_key: magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-expansion-2-may-12-2010-2010-05-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 14:49:46+00'
+  capture_id: 621963
+  wayback_url: https://web.archive.org/web/20211209144946id_/https://magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-expansion-2-may-12-2010-2010-05-10
+  sha256: a87448346a65c2a66a44aafbd1fb810c6dbb6f4bcbdc576ae7ef5d493c9ced1e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c27k03r8

@@ -168,7 +168,7 @@ And there's more—in early 2022 you can also expect a new wave of Standard deck
 
 Coming soon, *Commander Collection* returns exclusively to local game stores with *Commander Collection: Black*! Packed with a double-sided token and powerful cards—including [Toxic Deluge](https://web.archive.org/web/20210824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toxic+Deluge), [Phyrexian Arena](https://web.archive.org/web/20210824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena), and more—it's the perfect way to add excitement to playing Swamps in Commander.
 
-You can [see the cards and token included in *Commander Collection: Black* now](/en/articles/feature/2021/08-24-commander-collection-black-packaging-and-contents).
+You can [see the cards and token included in *Commander Collection: Black* now](/en/articles/announcements/2021/08-24-commander-collection-black-packaging-and-contents).
 
 ![INN Double Feature logo packaging](https://media.wizards.com/2021/images/daily/m8LkRSekdQ.png)
 
@@ -276,7 +276,7 @@ Arriving in 2023, *The Lord of the Rings: Tales of Middle-earth*™ brings the i
 
 Gandalf, Gollum, Frodo, Aragorn—the characters you know will immerse you in Middle-earth as you battle for The One Ring, scheme with Saruman, or journey to the heights of Mount Doom. Coming to tabletop, *Magic Online*, and *MTG Arena*—plus four Commander decks and special *Secret Lair* drops—this set will be available everywhere you play.
 
-[Learn more about how *The Lord of the Rings: Tales of Middle-earth*™ fits into Modern and Historic format legality when it arrives in 2023](/en/articles/feature/2021/08-24-on-the-lord-of-the-rings-tales-of-middle-earthtm-format-legality).
+[Learn more about how *The Lord of the Rings: Tales of Middle-earth*™ fits into Modern and Historic format legality when it arrives in 2023](/en/articles/announcements/2021/08-24-on-the-lord-of-the-rings-tales-of-middle-earthtm-format-legality).
 
 ![Secret Lair logo](https://media.wizards.com/2019/images/daily/V28pO3oDii.png)
 

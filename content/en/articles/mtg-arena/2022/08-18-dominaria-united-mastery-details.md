@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:35:32+00'
   capture_id: 236045
   wayback_url: https://web.archive.org/web/20240518013532id_/https://magic.wizards.com/en/news/mtg-arena/dominaria-united-mastery-details
+- document_id: c38kfdta
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/dominaria-united-mastery-details-2022-08-18
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/dominaria-united-mastery-details-2022-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-11-09 18:20:24+00'
+  capture_id: 764080
+  wayback_url: https://web.archive.org/web/20221109182024id_/https://magic.wizards.com/en/articles/archive/magic-digital/dominaria-united-mastery-details-2022-08-18
+  sha256: 44526ba4328e33b66785c88cb6086761c58f6f20b834d2ae990a5a7560dd4b93
+- document_id: c38kfdta
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/dominaria-united-mastery-details-2022-08-18?gclid=CjwKCAjwsMGYBhAEEiwAGUXJacLH27y-OuPA2M5-dMG1Z_kOrOpGerDkC_GxXBQ1E9VopgGlh5EWNRoCB68QAvD_BwE
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/dominaria-united-mastery-details-2022-08-18?gclid=CjwKCAjwsMGYBhAEEiwAGUXJacLH27y-OuPA2M5-dMG1Z_kOrOpGerDkC_GxXBQ1E9VopgGlh5EWNRoCB68QAvD_BwE
+  lang: en
+  template: drupal
+  captured_at: '2022-09-01 23:58:55+00'
+  capture_id: 764082
+  wayback_url: https://web.archive.org/web/20220901235855id_/https://magic.wizards.com/en/articles/archive/magic-digital/dominaria-united-mastery-details-2022-08-18?gclid=CjwKCAjwsMGYBhAEEiwAGUXJacLH27y-OuPA2M5-dMG1Z_kOrOpGerDkC_GxXBQ1E9VopgGlh5EWNRoCB68QAvD_BwE
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1vc6tq83

@@ -50,6 +50,15 @@ sources:
   captured_at: '2013-07-02 04:59:00+00'
   capture_id: 658488
   wayback_url: https://web.archive.org/web/20130702045900id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/news/111510
+- document_id: tkp07bt1
+  url: https://magic.wizards.com/en/articles/archive/news/magic-player-rewards-program-discontinued-2010-11-15
+  page_key: magic.wizards.com/en/articles/archive/news/magic-player-rewards-program-discontinued-2010-11-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 02:40:07+00'
+  capture_id: 1101132
+  wayback_url: https://web.archive.org/web/20220517024007id_/https://magic.wizards.com/en/articles/archive/news/magic-player-rewards-program-discontinued-2010-11-15
+  sha256: 6c1c99f31e53c50e62aa9c6f8487c67a43a31f0c26385961f3d6dd5c5013733a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 1t0b7pd8

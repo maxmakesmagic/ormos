@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:03:04+00'
   capture_id: 135841
   wayback_url: https://web.archive.org/web/20240518020304id_/https://magic.wizards.com/en/news/announcements/love-your-local-game-store-more-summer-legend-promos-2021-06-23
+- document_id: p13n9b0p
+  url: https://magic.wizards.com/en/articles/archive/news/love-your-local-game-store-more-summer-legend-promos-2021-06-23
+  page_key: magic.wizards.com/en/articles/archive/news/love-your-local-game-store-more-summer-legend-promos-2021-06-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:47:52+00'
+  capture_id: 1100766
+  wayback_url: https://web.archive.org/web/20220630144752id_/https://magic.wizards.com/en/articles/archive/news/love-your-local-game-store-more-summer-legend-promos-2021-06-23
+  sha256: 2566ba758942c59c5aab43d894c112ccbc98019da9636c6841f4d8f688cfccc5
+- document_id: p13n9b0p
+  url: https://magic.wizards.com//en/articles/archive/news/love-your-local-game-store-more-summer-legend-promos-2021-06-23
+  page_key: magic.wizards.com//en/articles/archive/news/love-your-local-game-store-more-summer-legend-promos-2021-06-23
+  lang: en
+  template: drupal
+  captured_at: '2021-06-24 09:37:20+00'
+  capture_id: 1100762
+  wayback_url: https://web.archive.org/web/20210624093720id_/https://magic.wizards.com//en/articles/archive/news/love-your-local-game-store-more-summer-legend-promos-2021-06-23
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8wwza08k

@@ -78,7 +78,7 @@ We’re looking for your best Eldraine-inspired recipes – pies, puddings, loav
 
 Our ten favorite creators will be awarded special prizes to commend your culinary abilities! Let’s take a look at what you could win:
 
-*   **First Place**: One [*Throne of Eldraine* Deluxe Collection](/en/articles/feature/2019/09-19-throne-of-eldraine-deluxe-collection), one premium foil full set of *Throne of Eldraine*, one premium foil full set of *War of the Spark*, and ten *Throne of Eldraine* pack codes for MTG Arena.
+*   **First Place**: One [*Throne of Eldraine* Deluxe Collection](/en/articles/announcements/2019/09-19-throne-of-eldraine-deluxe-collection), one premium foil full set of *Throne of Eldraine*, one premium foil full set of *War of the Spark*, and ten *Throne of Eldraine* pack codes for MTG Arena.
 *   **Second and Third Place**: One premium foil full set of *Throne of Eldraine*, one premium foil full set of War of the Spark, and ten Throne of Eldraine pack codes for MTG Arena.
 *   **Fourth through Tenth Place**: One premium foil full set of War of the Spark and ten Throne of Eldraine pack codes for MTG Arena.
 

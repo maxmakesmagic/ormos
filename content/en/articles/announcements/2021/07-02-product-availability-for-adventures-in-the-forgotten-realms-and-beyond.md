@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:59:39+00'
   capture_id: 142819
   wayback_url: https://web.archive.org/web/20240518015939id_/https://magic.wizards.com/en/news/announcements/product-availability-adventures-forgotten-realms-and-beyond-2021-07-02
+- document_id: 9g4zmc30
+  url: https://magic.wizards.com/en/articles/archive/news/product-availability-adventures-forgotten-realms-and-beyond-2021-07-02
+  page_key: magic.wizards.com/en/articles/archive/news/product-availability-adventures-forgotten-realms-and-beyond-2021-07-02
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 02:15:58+00'
+  capture_id: 1106341
+  wayback_url: https://web.archive.org/web/20220123021558id_/https://magic.wizards.com/en/articles/archive/news/product-availability-adventures-forgotten-realms-and-beyond-2021-07-02
+  sha256: 64cb3c463ed2be9dcbdbac0fbde929d78de67ce02b009617de52332b60d47c69
+- document_id: 9g4zmc30
+  url: https://magic.wizards.com//en/articles/archive/news/product-availability-adventures-forgotten-realms-and-beyond-2021-07-02
+  page_key: magic.wizards.com//en/articles/archive/news/product-availability-adventures-forgotten-realms-and-beyond-2021-07-02
+  lang: en
+  template: drupal
+  captured_at: '2021-07-03 13:04:26+00'
+  capture_id: 1106338
+  wayback_url: https://web.archive.org/web/20210703130426id_/https://magic.wizards.com//en/articles/archive/news/product-availability-adventures-forgotten-realms-and-beyond-2021-07-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ktcj0zpg

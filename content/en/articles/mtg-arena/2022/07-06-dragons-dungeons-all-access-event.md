@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:42:26+00'
   capture_id: 236050
   wayback_url: https://web.archive.org/web/20240518014226id_/https://magic.wizards.com/en/news/mtg-arena/dragons-and-dungeons-all-access-event
+- document_id: xw4wx5nd
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/dragons-dungeons-all-access-event-2022-07-06
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/dragons-dungeons-all-access-event-2022-07-06
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 20:09:19+00'
+  capture_id: 764085
+  wayback_url: https://web.archive.org/web/20220808200919id_/https://magic.wizards.com/en/articles/archive/magic-digital/dragons-dungeons-all-access-event-2022-07-06
+  sha256: 36e6e2c9227ed3f5485fc26c1dd0e17bfe0701898fdd194b86e66e23264e0a6c
+- document_id: xw4wx5nd
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/dragons-dungeons-all-access-event-2022-07-06
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/dragons-dungeons-all-access-event-2022-07-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 17:44:41+00'
+  capture_id: 764083
+  wayback_url: https://web.archive.org/web/20220707174441id_/https://magic.wizards.com//en/articles/archive/magic-digital/dragons-dungeons-all-access-event-2022-07-06
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 73a4ct85

@@ -69,7 +69,7 @@ Here are the *Magic: The Gathering* Tournament Rules update notes for the latest
 
 **Section 3.2 (Format and Ratings Categories)**: When the section on Block Constructed was removed in the [April rules update](/en/articles/feature/2018/04-23-april-magic-tournament-rules-release-notes), we forgot to remove Block Constructed from this section. Fixed!
 
-**Section 3.7 (New Releases)**: Added the release information for *Guilds of Ravnica*. Also added is the previously announced product *Global Deck Series: Jiang Yanggu & Mu Yanling* here. This product will be legal in Standard, but only in China. Globally, this product will not be legal in Modern. As with all other products, it will be legal in the Eternal Constructed formats (Legacy and Vintage). You can read more about this [here](/en/articles/feature/2018/05-18-global-series-meet-jiang-yanggu-mu-yanling).
+**Section 3.7 (New Releases)**: Added the release information for *Guilds of Ravnica*. Also added is the previously announced product *Global Deck Series: Jiang Yanggu & Mu Yanling* here. This product will be legal in Standard, but only in China. Globally, this product will not be legal in Modern. As with all other products, it will be legal in the Eternal Constructed formats (Legacy and Vintage). You can read more about this [here](/en/articles/announcements/2018/05-18-global-series-meet-jiang-yanggu-mu-yanling).
 
 **Section 4.2 (Tournament Shortcuts)**: The shortcut regarding assigning combat damage in Two-Headed Giant–format tournaments has been updated to reflect the [recent change](/en/articles/feature/2018/04-13-dominaria-comprehensive-rules-changes) to the way combat works in Two-Headed Giant.
 

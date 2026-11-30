@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-20 18:49:32+00'
   capture_id: 143378
   wayback_url: https://web.archive.org/web/20240520184932id_/https://magic.wizards.com/en/news/announcements/streets-new-capenna-official-soundtrack-2022-04-29
+- document_id: r0phpa7z
+  url: https://magic.wizards.com/en/articles/archive/news/streets-new-capenna-official-soundtrack-2022-04-29
+  page_key: magic.wizards.com/en/articles/archive/news/streets-new-capenna-official-soundtrack-2022-04-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 21:31:45+00'
+  capture_id: 1119825
+  wayback_url: https://web.archive.org/web/20220517213145id_/https://magic.wizards.com/en/articles/archive/news/streets-new-capenna-official-soundtrack-2022-04-29
+  sha256: 2b68f08a6c2fc6eb174a1557e7b3b0f9bec1577a3333d0573d7384b13a3de2dd
+- document_id: r0phpa7z
+  url: https://magic.wizards.com//en/articles/archive/news/streets-new-capenna-official-soundtrack-2022-04-29
+  page_key: magic.wizards.com//en/articles/archive/news/streets-new-capenna-official-soundtrack-2022-04-29
+  lang: en
+  template: drupal
+  captured_at: '2022-04-30 09:32:56+00'
+  capture_id: 1119824
+  wayback_url: https://web.archive.org/web/20220430093256id_/https://magic.wizards.com//en/articles/archive/news/streets-new-capenna-official-soundtrack-2022-04-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: w3jv3gqz

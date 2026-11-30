@@ -50,6 +50,15 @@ sources:
   captured_at: '2022-05-25 22:05:52+00'
   capture_id: 641385
   wayback_url: https://web.archive.org/web/20220525220552id_/https://magic.wizards.com/en/articles/archive/feature/magic-2011-traditional-chinese-2010-06-09
+- document_id: htkdfm8g
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/060910a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/060910a
+  lang: en
+  template: aspx
+  captured_at: '2013-06-25 14:37:46+00'
+  capture_id: 662157
+  wayback_url: https://web.archive.org/web/20130625143746id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/060910a
+  sha256: 054196973ccbc748223f654096ffc7cca3e731ab5f1e27e6881498004a57dac3
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2yaskmy7

@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:34:37+00'
   capture_id: 129774
   wayback_url: https://web.archive.org/web/20240518013437id_/https://magic.wizards.com/en/news/announcements/dominaria-united-product-delays-2022-08-29
+- document_id: a5t62eb3
+  url: https://magic.wizards.com/en/articles/archive/news/dominaria-united-product-delays-2022-08-29
+  page_key: magic.wizards.com/en/articles/archive/news/dominaria-united-product-delays-2022-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 11:45:49+00'
+  capture_id: 1096183
+  wayback_url: https://web.archive.org/web/20220925114549id_/https://magic.wizards.com/en/articles/archive/news/dominaria-united-product-delays-2022-08-29
+  sha256: e6dd169be7a1bef4077b300bf175b4130435eadda177e58aa9649a747511875c
+- document_id: a5t62eb3
+  url: https://magic.wizards.com//en/articles/archive/news/dominaria-united-product-delays-2022-08-29
+  page_key: magic.wizards.com//en/articles/archive/news/dominaria-united-product-delays-2022-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-30 09:36:47+00'
+  capture_id: 1096182
+  wayback_url: https://web.archive.org/web/20220830093647id_/https://magic.wizards.com//en/articles/archive/news/dominaria-united-product-delays-2022-08-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ew9hczce

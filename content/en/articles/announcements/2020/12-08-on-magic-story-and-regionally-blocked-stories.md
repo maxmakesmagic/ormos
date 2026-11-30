@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-19 01:07:09+00'
   capture_id: 135891
   wayback_url: https://web.archive.org/web/20240519010709id_/https://magic.wizards.com/en/news/announcements/magic-story-and-regionally-blocked-stories-2020-12-08
+- document_id: pmv3b9ha
+  url: https://magic.wizards.com/en/articles/archive/news/magic-story-and-regionally-blocked-stories-2020-12-08
+  page_key: magic.wizards.com/en/articles/archive/news/magic-story-and-regionally-blocked-stories-2020-12-08
+  lang: en
+  template: drupal
+  captured_at: '2022-06-07 17:23:50+00'
+  capture_id: 1101154
+  wayback_url: https://web.archive.org/web/20220607172350id_/https://magic.wizards.com/en/articles/archive/news/magic-story-and-regionally-blocked-stories-2020-12-08
+  sha256: 05468f96c7dc52d8c583fade679ef083de73e089028eeb25dbdd9a26cafb0833
+- document_id: pmv3b9ha
+  url: https://magic.wizards.com//en/articles/archive/news/magic-story-and-regionally-blocked-stories-2020-12-08
+  page_key: magic.wizards.com//en/articles/archive/news/magic-story-and-regionally-blocked-stories-2020-12-08
+  lang: en
+  template: drupal
+  captured_at: '2020-12-09 10:35:33+00'
+  capture_id: 1101135
+  wayback_url: https://web.archive.org/web/20201209103533id_/https://magic.wizards.com//en/articles/archive/news/magic-story-and-regionally-blocked-stories-2020-12-08
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ymzsacrj

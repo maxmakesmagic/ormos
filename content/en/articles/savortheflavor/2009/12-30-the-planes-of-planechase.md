@@ -58,6 +58,15 @@ sources:
   captured_at: '2013-07-06 04:48:51+00'
   capture_id: 694708
   wayback_url: https://web.archive.org/web/20130706044851id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/71
+- document_id: 60tfn4cj
+  url: https://magic.wizards.com/en/news/feature/planes-planechase-2009-12-30
+  page_key: magic.wizards.com/en/news/feature/planes-planechase-2009-12-30
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:03:35+00'
+  capture_id: 189107
+  wayback_url: https://web.archive.org/web/20240518040335id_/https://magic.wizards.com/en/news/feature/planes-planechase-2009-12-30
+  sha256: 09c1ed3c0a3bf8576f59f90fcef46454e815d1c82e7c36c250a50ae8338d0b09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0vx33asm

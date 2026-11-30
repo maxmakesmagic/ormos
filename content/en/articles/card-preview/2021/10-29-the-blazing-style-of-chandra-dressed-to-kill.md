@@ -49,6 +49,39 @@ sources:
   captured_at: '2024-05-18 01:53:46+00'
   capture_id: 160661
   wayback_url: https://web.archive.org/web/20240518015346id_/https://magic.wizards.com/en/news/card-preview/blazing-style-chandra-dressed-kill-2021-10-29
+- document_id: 1yq76c9s
+  url: https://magic.wizards.com/en/articles/archive/card-preview/blazing-style-chandra-dressed-kill-2021-10-29
+  page_key: magic.wizards.com/en/articles/archive/card-preview/blazing-style-chandra-dressed-kill-2021-10-29
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 01:48:25+00'
+  capture_id: 253744
+  wayback_url: https://web.archive.org/web/20211201014825id_/https://magic.wizards.com/en/articles/archive/card-preview/blazing-style-chandra-dressed-kill-2021-10-29
+  sha256: 8505f51505473b3d655845eb7bde65d0187576cde7fbb372059bcd070f5e84fc
+- document_id: 1yq76c9s
+  url: https://magic.wizards.com//en/articles/archive/card-preview/blazing-style-chandra-dressed-kill-2021-10-29
+  page_key: magic.wizards.com//en/articles/archive/card-preview/blazing-style-chandra-dressed-kill-2021-10-29
+  lang: en
+  template: drupal
+  captured_at: '2021-11-04 10:42:27+00'
+  capture_id: 253740
+  wayback_url: https://web.archive.org/web/20211104104227id_/https://magic.wizards.com//en/articles/archive/card-preview/blazing-style-chandra-dressed-kill-2021-10-29
+- document_id: 1yq76c9s
+  url: https://magic.wizards.com//en/articles/archive/feature/blazing-style-chandra-dressed-kill-2021-10-29
+  page_key: magic.wizards.com//en/articles/archive/feature/blazing-style-chandra-dressed-kill-2021-10-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-30 10:33:21+00'
+  capture_id: 610053
+  wayback_url: https://web.archive.org/web/20211030103321id_/https://magic.wizards.com//en/articles/archive/feature/blazing-style-chandra-dressed-kill-2021-10-29
+- document_id: 1yq76c9s
+  url: https://magic.wizards.com/en/articles/archive/feature/blazing-style-chandra-dressed-kill-2021-10-29
+  page_key: magic.wizards.com/en/articles/archive/feature/blazing-style-chandra-dressed-kill-2021-10-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-30 16:52:06+00'
+  capture_id: 610054
+  wayback_url: https://web.archive.org/web/20211030165206id_/https://magic.wizards.com/en/articles/archive/feature/blazing-style-chandra-dressed-kill-2021-10-29
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: sq7rykj7

@@ -279,7 +279,7 @@ How can you open one of these? Well, they *do* appear in *Commander Legends* Dra
 
 # *Commander Collection: Green*
 
-We also revealed everything, yes everything, in *Commander Collection: Green*! You can read more about that [here](/en/articles/feature/2020/08-22-commander-collection-green-packaging-and-contents).
+We also revealed everything, yes everything, in *Commander Collection: Green*! You can read more about that [here](/en/articles/card-preview/2020/08-22-commander-collection-green-packaging-and-contents).
 
 # One More Thing. . .
 

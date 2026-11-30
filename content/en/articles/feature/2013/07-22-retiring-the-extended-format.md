@@ -50,6 +50,15 @@ sources:
   captured_at: '2022-01-25 19:18:48+00'
   capture_id: 663691
   wayback_url: https://web.archive.org/web/20220125191848id_/https://magic.wizards.com/en/articles/archive/feature/retiring-extended-format-2013-07-22
+- document_id: srtbg23n
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/07222013&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/07222013
+  lang: en
+  template: aspx
+  captured_at: '2014-05-05 13:04:55+00'
+  capture_id: 233233
+  wayback_url: https://web.archive.org/web/20140505130455id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/07222013&print=true
+  sha256: 27ad67bc2ddbb8c94b46e72e8c7274a4db049ff98bb8728beeb44a1a5a47508a
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: jsh1bc94

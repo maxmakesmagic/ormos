@@ -50,6 +50,23 @@ sources:
   captured_at: '2022-08-15 04:57:39+00'
   capture_id: 174620
   wayback_url: https://web.archive.org/web/20220815045739id_/https://magic.wizards.com/en/articles/archive/arcana/lost-wallpapers-2012-12-06
+- document_id: 9g3b9zgc
+  url: https://magic.wizards.com/en/news/feature/lost-wallpapers-2012-12-06
+  page_key: magic.wizards.com/en/news/feature/lost-wallpapers-2012-12-06
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:08:52+00'
+  capture_id: 187093
+  wayback_url: https://web.archive.org/web/20240518040852id_/https://magic.wizards.com/en/news/feature/lost-wallpapers-2012-12-06
+  sha256: 4dcc3a9d9405982a8de69812a44516b6f92811b7c1bf0c4bf5664d4d941ebdb4
+- document_id: 9g3b9zgc
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1119
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1119
+  lang: en
+  template: aspx
+  captured_at: '2013-05-22 11:22:14+00'
+  capture_id: 334670
+  wayback_url: https://web.archive.org/web/20130522112214id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1119
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ff366z7b

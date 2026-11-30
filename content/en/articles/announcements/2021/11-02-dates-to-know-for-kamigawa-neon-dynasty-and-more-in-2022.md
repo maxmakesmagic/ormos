@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:53:32+00'
   capture_id: 129657
   wayback_url: https://web.archive.org/web/20240518015332id_/https://magic.wizards.com/en/news/announcements/dates-know-kamigawa-neon-dynasty-and-more-2022-2021-11-02
+- document_id: ay9w5rf6
+  url: https://magic.wizards.com/en/articles/archive/news/dates-know-kamigawa-neon-dynasty-and-more-2022-2021-11-02
+  page_key: magic.wizards.com/en/articles/archive/news/dates-know-kamigawa-neon-dynasty-and-more-2022-2021-11-02
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 01:38:31+00'
+  capture_id: 1095611
+  wayback_url: https://web.archive.org/web/20211201013831id_/https://magic.wizards.com/en/articles/archive/news/dates-know-kamigawa-neon-dynasty-and-more-2022-2021-11-02
+  sha256: 42aa543c58c9a29eaaf2cf9337c8afb34e818f0f5d77ec9d29ebb80656e50e80
+- document_id: ay9w5rf6
+  url: https://magic.wizards.com//en/articles/archive/news/dates-know-kamigawa-neon-dynasty-and-more-2022-2021-11-02
+  page_key: magic.wizards.com//en/articles/archive/news/dates-know-kamigawa-neon-dynasty-and-more-2022-2021-11-02
+  lang: en
+  template: drupal
+  captured_at: '2021-11-03 02:48:00+00'
+  capture_id: 1095607
+  wayback_url: https://web.archive.org/web/20211103024800id_/https://magic.wizards.com//en/articles/archive/news/dates-know-kamigawa-neon-dynasty-and-more-2022-2021-11-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: b0g3j1r4
@@ -97,7 +114,7 @@ You can see [where to find *Innistrad: Crimson Vow* previews now](/en/articles/f
 
 ***Innistrad: Double Feature*****, *Commander Collection: Black*,** **and Commander Party Events**: January 28, 2022
 
-[*Commander Collection: Black*](/en/articles/feature/2021/08-24-commander-collection-black-packaging-and-contents) and *Innistrad: Double Feature* arrive just in time for Commander Party events! Stay tuned for our Commander Party explainer on November 16 to learn more about this new way to play with your favorite Commander deck at your local game store.
+[*Commander Collection: Black*](/en/articles/announcements/2021/08-24-commander-collection-black-packaging-and-contents) and *Innistrad: Double Feature* arrive just in time for Commander Party events! Stay tuned for our Commander Party explainer on November 16 to learn more about this new way to play with your favorite Commander deck at your local game store.
 
 ![NEO Set Logo](https://media.wizards.com/2021/images/daily/DvfP0kSxSs.png)
 

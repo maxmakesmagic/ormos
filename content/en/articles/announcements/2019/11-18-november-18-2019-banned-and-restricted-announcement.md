@@ -89,6 +89,111 @@ sources:
   captured_at: '2023-09-21 22:57:34+00'
   capture_id: 136500
   wayback_url: https://web.archive.org/web/20230921225734id_/https://magic.wizards.com/en/news/announcements/november-18-2019-banned-and-restricted-announcement?tij
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?1700
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?1700
+  lang: en
+  template: drupal
+  captured_at: '2022-11-06 16:46:41+00'
+  capture_id: 1105201
+  wayback_url: https://web.archive.org/web/20221106164641id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?1700
+  sha256: a4da067b7166e4b619baf9e824b8acbfe4d8ad589e7f8fc51d63849738747af5
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement/
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement/
+  lang: en
+  template: drupal
+  captured_at: '2020-08-05 14:34:49+00'
+  capture_id: 1105133
+  wayback_url: https://web.archive.org/web/20200805143449id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement/
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 22:35:20+00'
+  capture_id: 1105151
+  wayback_url: https://web.archive.org/web/20220123223520id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?%27
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?%27
+  lang: en
+  template: drupal
+  captured_at: '2020-11-11 20:34:29+00'
+  capture_id: 1105200
+  wayback_url: https://web.archive.org/web/20201111203429id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?%27
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?2
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?2
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 04:01:32+00'
+  capture_id: 1105203
+  wayback_url: https://web.archive.org/web/20220627040132id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?2
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?asd
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?asd
+  lang: en
+  template: drupal
+  captured_at: '2020-11-11 20:12:54+00'
+  capture_id: 1105204
+  wayback_url: https://web.archive.org/web/20201111201254id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?asd
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?asdf
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?asdf
+  lang: en
+  template: drupal
+  captured_at: '2022-10-11 00:54:09+00'
+  capture_id: 1105213
+  wayback_url: https://web.archive.org/web/20221011005409id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?asdf
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?dd
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?dd
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 04:18:47+00'
+  capture_id: 1105221
+  wayback_url: https://web.archive.org/web/20220123041847id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?dd
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?ilovepizza
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?ilovepizza
+  lang: en
+  template: drupal
+  captured_at: '2020-11-12 00:49:01+00'
+  capture_id: 1105223
+  wayback_url: https://web.archive.org/web/20201112004901id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?ilovepizza
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?literallywhateveryouwanthere
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?literallywhateveryouwanthere
+  lang: en
+  template: drupal
+  captured_at: '2020-11-11 22:34:45+00'
+  capture_id: 1105225
+  wayback_url: https://web.archive.org/web/20201111223445id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?literallywhateveryouwanthere
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?renuncia
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?renuncia
+  lang: en
+  template: drupal
+  captured_at: '2019-11-19 14:16:23+00'
+  capture_id: 1105227
+  wayback_url: https://web.archive.org/web/20191119141623id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?renuncia
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?tij
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?tij
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 05:43:20+00'
+  capture_id: 1105232
+  wayback_url: https://web.archive.org/web/20220818054320id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?tij
+- document_id: 8hvzk2ec
+  url: https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?wertyui
+  page_key: magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?wertyui
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 22:45:35+00'
+  capture_id: 1105235
+  wayback_url: https://web.archive.org/web/20220524224535id_/https://magic.wizards.com/en/articles/archive/news/november-18-2019-banned-and-restricted-announcement?wertyui
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: bgjfx4zd

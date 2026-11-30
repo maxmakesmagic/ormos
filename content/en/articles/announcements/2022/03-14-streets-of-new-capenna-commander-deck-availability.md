@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:52:49+00'
   capture_id: 143371
   wayback_url: https://web.archive.org/web/20240518015249id_/https://magic.wizards.com/en/news/announcements/streets-new-capenna-commander-deck-availability-2022-03-14
+- document_id: n3nh52fj
+  url: https://magic.wizards.com/en/articles/archive/news/streets-new-capenna-commander-deck-availability-2022-03-14
+  page_key: magic.wizards.com/en/articles/archive/news/streets-new-capenna-commander-deck-availability-2022-03-14
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 12:29:28+00'
+  capture_id: 1119819
+  wayback_url: https://web.archive.org/web/20220526122928id_/https://magic.wizards.com/en/articles/archive/news/streets-new-capenna-commander-deck-availability-2022-03-14
+  sha256: 4987c7f3f8fdb864454f977d753c529bb30c3c23c2b6dfa7cd254a161ae4dd9a
+- document_id: n3nh52fj
+  url: https://magic.wizards.com//en/articles/archive/news/streets-new-capenna-commander-deck-availability-2022-03-14
+  page_key: magic.wizards.com//en/articles/archive/news/streets-new-capenna-commander-deck-availability-2022-03-14
+  lang: en
+  template: drupal
+  captured_at: '2022-03-15 12:53:07+00'
+  capture_id: 1119816
+  wayback_url: https://web.archive.org/web/20220315125307id_/https://magic.wizards.com//en/articles/archive/news/streets-new-capenna-commander-deck-availability-2022-03-14
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g03svw5c

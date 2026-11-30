@@ -66,6 +66,15 @@ sources:
   captured_at: '2008-02-12 04:40:27+00'
   capture_id: 1975294
   wayback_url: https://web.archive.org/web/20080212044027id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr268b
+- document_id: 7e73azcg
+  url: https://magic.wizards.com/en/news/making-magic/nights-round-table-1993-12-06
+  page_key: magic.wizards.com/en/news/making-magic/nights-round-table-1993-12-06
+  lang: en
+  template: contentful
+  captured_at: '2024-04-11 12:34:33+00'
+  capture_id: 224415
+  wayback_url: https://web.archive.org/web/20240411123433id_/https://magic.wizards.com/en/news/making-magic/nights-round-table-1993-12-06
+  sha256: ffa6a860d9e2cf0998ade15c76167227a9939b00632d3ee1f3ade670f7b41ca5
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 9rn270gg

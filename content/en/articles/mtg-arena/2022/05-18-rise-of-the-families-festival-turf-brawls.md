@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:39:46+00'
   capture_id: 243470
   wayback_url: https://web.archive.org/web/20240518013946id_/https://magic.wizards.com/en/news/mtg-arena/rise-of-the-families-festival-turf-brawls
+- document_id: ndkc3ght
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/rise-families-festival-turf-brawls-2022-05-18
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/rise-families-festival-turf-brawls-2022-05-18
+  lang: en
+  template: drupal
+  captured_at: '2022-11-10 10:43:09+00'
+  capture_id: 771393
+  wayback_url: https://web.archive.org/web/20221110104309id_/https://magic.wizards.com/en/articles/archive/magic-digital/rise-families-festival-turf-brawls-2022-05-18
+  sha256: 17acc2e7955cc6ca8ca475e290d5739f2ce91c1701e601e89a4ab92f04c203c0
+- document_id: ndkc3ght
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/rise-families-festival-turf-brawls-2022-05-18
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/rise-families-festival-turf-brawls-2022-05-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 09:33:18+00'
+  capture_id: 771390
+  wayback_url: https://web.archive.org/web/20220519093318id_/https://magic.wizards.com//en/articles/archive/magic-digital/rise-families-festival-turf-brawls-2022-05-18
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: cedfyj9s

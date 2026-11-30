@@ -192,6 +192,6 @@ Snow mana symbol
 
 * * *
 
-[Introduction](/en/articles/feature/2021/02-02-kaldheim-update-bulletin)  
+[Introduction](/en/articles/announcements/2021/02-02-kaldheim-update-bulletin)  
 Comprehensive Rules Changes  
 [Oracle Changes](/en/articles/feature/2021/02-02-oracle-changes)

@@ -154,20 +154,20 @@ Check out the [July Arena Open article](/en/articles/mtg-arena/2022/07-20-july-2
 
 # Dragons & Dungeons Happening Now!
 
-Now until July 28 at 8 a.m. PT, play the [Dragons & Dungeons Historic Singleton All-Access event](/en/articles/uncategorised/2022/07-06-dragons-dungeons-all-access-event)! Dragons with mana value 5+ are cheaper, and every second spell will venture you further into the dungeon.
+Now until July 28 at 8 a.m. PT, play the [Dragons & Dungeons Historic Singleton All-Access event](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event)! Dragons with mana value 5+ are cheaper, and every second spell will venture you further into the dungeon.
 
 This is an All-Access event, so you can use cards that aren't in your collection. Let your creativity run wild! As you plunder, you'll receive rulebook card styles from *Alchemy Horizons: Baldur's Gate*, like these:
 
 ![Baba Lysaga, Night Witch](https://media.wizards.com/2022/images/daily/m2yfm8q2pvb.png)![Cloak of the Bat](https://media.wizards.com/2022/images/daily/eu46a389ert.png)![Goggles of Night](https://media.wizards.com/2022/images/daily/8t5vgatzk2g.png)
 
-Check out all the available card styles and find event details in [the Dragons & Dungeons event article](/en/articles/uncategorised/2022/07-06-dragons-dungeons-all-access-event).
+Check out all the available card styles and find event details in [the Dragons & Dungeons event article](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event).
 
 # Event Schedule
 
 *Events open at 8 a.m. PT (UTC 15:00) and close to new entries at 8 a.m. PT (UTC 15:00) on the dates shown unless otherwise noted.*
 
 *   July 7–29: *Alchemy Horizons: Baldur's Gate* Sealed (Best-of-One and Best-of-Three)
-*   July 18–28: [Dragons & Dungeons](/en/articles/uncategorised/2022/07-06-dragons-dungeons-all-access-event)
+*   July 18–28: [Dragons & Dungeons](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event)
 
 *   August 12–September 1: *Arena Cube* (Best-of-One and Best-of-Three)
 

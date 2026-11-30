@@ -76,7 +76,7 @@ archive_source:
   sha256: 08077c454cdbd951f28d2ba041a690b67c46f3fee7d3b118a176825fdf480e2c
 render_recovery: []
 ---
-To view the regular cards, check out our [*Adventures in the Forgotten Realms* Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms-2).
+To view the regular cards, check out our [*Adventures in the Forgotten Realms* Card Image Gallery](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms).
 
 * * *
 

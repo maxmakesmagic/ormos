@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:09:41+00'
   capture_id: 135743
   wayback_url: https://web.archive.org/web/20240518020941id_/https://magic.wizards.com/en/news/announcements/kaldheim-update-bulletin-2021-02-02
+- document_id: ajcg8dj7
+  url: https://magic.wizards.com/en/articles/archive/news/kaldheim-update-bulletin-2021-02-02
+  page_key: magic.wizards.com/en/articles/archive/news/kaldheim-update-bulletin-2021-02-02
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 17:01:37+00'
+  capture_id: 1100482
+  wayback_url: https://web.archive.org/web/20210928170137id_/https://magic.wizards.com/en/articles/archive/news/kaldheim-update-bulletin-2021-02-02
+  sha256: 84af5b5dcbbb97fa1aa008ce16d40afd8487bbe93766eb25509ff32ae2290656
+- document_id: ajcg8dj7
+  url: https://magic.wizards.com//en/articles/archive/news/kaldheim-update-bulletin-2021-02-02
+  page_key: magic.wizards.com//en/articles/archive/news/kaldheim-update-bulletin-2021-02-02
+  lang: en
+  template: drupal
+  captured_at: '2021-02-03 10:35:27+00'
+  capture_id: 1100473
+  wayback_url: https://web.archive.org/web/20210203103527id_/https://magic.wizards.com//en/articles/archive/news/kaldheim-update-bulletin-2021-02-02
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: h30cpyr9

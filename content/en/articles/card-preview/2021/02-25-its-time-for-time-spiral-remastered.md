@@ -121,4 +121,4 @@ Gaining life quickly suddenly looks a lot better with [Ajani's Pridemate](https:
 
 ![TSR Draft Sleeves](https://media.wizards.com/2021/images/daily/en_TSR-Draft-Sleeves_8sd7ADssDD.png)
 
-*Time Spiral Remastered* releases March 19. Check out [the Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-2), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see even more returning and retro frame cards!
+*Time Spiral Remastered* releases March 19. Check out [the Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see even more returning and retro frame cards!

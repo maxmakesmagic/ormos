@@ -49,6 +49,31 @@ sources:
   captured_at: '2024-05-18 02:08:51+00'
   capture_id: 237393
   wayback_url: https://web.archive.org/web/20240518020851id_/https://magic.wizards.com/en/news/mtg-arena/kaldheim-festival-events-2021-03-16
+- document_id: svxhh6mf
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 16:54:59+00'
+  capture_id: 764646
+  wayback_url: https://web.archive.org/web/20211205165459id_/https://magic.wizards.com/en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16
+  sha256: a0d1c33996fabe0c2d783ce2ecf6eb62ea26f8f124c6f6e3ba1087adda9503d3
+- document_id: svxhh6mf
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16
+  lang: en
+  template: drupal
+  captured_at: '2021-03-17 09:35:48+00'
+  capture_id: 764641
+  wayback_url: https://web.archive.org/web/20210317093548id_/https://magic.wizards.com//en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16
+- document_id: svxhh6mf
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16?src=EnfranchisedNews
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16?src=EnfranchisedNews
+  lang: en
+  template: drupal
+  captured_at: '2021-09-26 07:19:43+00'
+  capture_id: 764648
+  wayback_url: https://web.archive.org/web/20210926071943id_/https://magic.wizards.com/en/articles/archive/magic-digital/kaldheim-festival-events-2021-03-16?src=EnfranchisedNews
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: fkpttwqp

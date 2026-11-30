@@ -60,7 +60,7 @@ archive_source:
   sha256: 8a5f51f936e1cc5b73aea48aa6bdf253c3cc69672836524fdb6643299ce710ed
 render_recovery: []
 ---
-You can follow along with all the latest preview dates and outlets for *Time Spiral Remastered* [right here](/en/articles/feature/2021/02-25-where-to-find-time-spiral-remastered-previews). To view more returning cards, check out our [*Time Spiral Remastered* Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-2).
+You can follow along with all the latest preview dates and outlets for *Time Spiral Remastered* [right here](/en/articles/feature/2021/02-25-where-to-find-time-spiral-remastered-previews). To view more returning cards, check out our [*Time Spiral Remastered* Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered).
 
 * * *
 

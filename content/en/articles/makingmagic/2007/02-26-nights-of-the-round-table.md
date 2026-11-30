@@ -76,6 +76,15 @@ sources:
   captured_at: '2008-03-12 07:15:06+00'
   capture_id: 1975284
   wayback_url: https://web.archive.org/web/20080312071506id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr268
+- document_id: tqkq5tkj
+  url: https://magic.wizards.com/en/news/making-magic/nights-round-table-2007-02-26
+  page_key: magic.wizards.com/en/news/making-magic/nights-round-table-2007-02-26
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 04:13:39+00'
+  capture_id: 224420
+  wayback_url: https://web.archive.org/web/20240518041339id_/https://magic.wizards.com/en/news/making-magic/nights-round-table-2007-02-26
+  sha256: feadc75180b8dc93ffecfddb2e19bc6528b63a88293389870d6f714bf4cfdb43
 source_selection: Kept this article's selected capture and recorded the matching captures.
 archive_source:
   document_id: 2we3afdt

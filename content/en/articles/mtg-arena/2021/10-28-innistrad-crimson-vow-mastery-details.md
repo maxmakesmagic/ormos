@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:53:51+00'
   capture_id: 236178
   wayback_url: https://web.archive.org/web/20240518015351id_/https://magic.wizards.com/en/news/mtg-arena/innistrad-crimson-vow-mastery-details-2021-10-28
+- document_id: xys17czp
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/innistrad-crimson-vow-mastery-details-2021-10-28
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/innistrad-crimson-vow-mastery-details-2021-10-28
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 20:20:02+00'
+  capture_id: 764375
+  wayback_url: https://web.archive.org/web/20211208202002id_/https://magic.wizards.com/en/articles/archive/magic-digital/innistrad-crimson-vow-mastery-details-2021-10-28
+  sha256: 4ca102c86af53e42555842bd76a916f3907ba06dcf1a3595abdc7195acc4132b
+- document_id: xys17czp
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/innistrad-crimson-vow-mastery-details-2021-10-28
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/innistrad-crimson-vow-mastery-details-2021-10-28
+  lang: en
+  template: drupal
+  captured_at: '2021-10-29 09:35:48+00'
+  capture_id: 764371
+  wayback_url: https://web.archive.org/web/20211029093548id_/https://magic.wizards.com//en/articles/archive/magic-digital/innistrad-crimson-vow-mastery-details-2021-10-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: m8ja6nnt

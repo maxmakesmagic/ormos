@@ -99,6 +99,6 @@ Fans can look forward to a weekend of play as Commander Parties now take place J
 
 ![CC2 display](https://media.wizards.com/2021/images/daily/88SJbUIk3y.png)
 
-Featuring powerful cards such as Toxic Deluge and Phyrexian Arena in both non-foil and WPN Premium store exclusive traditional foil, [*Commander Collection: Black*](/en/articles/feature/2021/08-24-commander-collection-black-packaging-and-contents) can supercharge your favorite Commander deck loaded with Swamps—just in time for Commander Parties.
+Featuring powerful cards such as Toxic Deluge and Phyrexian Arena in both non-foil and WPN Premium store exclusive traditional foil, [*Commander Collection: Black*](/en/articles/announcements/2021/08-24-commander-collection-black-packaging-and-contents) can supercharge your favorite Commander deck loaded with Swamps—just in time for Commander Parties.
 
-[Check out everything you can find inside *Commander Collection: Black*](/en/articles/feature/2021/08-24-commander-collection-black-packaging-and-contents) and get ready for its arrival January 28, 2022.
+[Check out everything you can find inside *Commander Collection: Black*](/en/articles/announcements/2021/08-24-commander-collection-black-packaging-and-contents) and get ready for its arrival January 28, 2022.

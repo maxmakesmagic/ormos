@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:08:28+00'
   capture_id: 164070
   wayback_url: https://web.archive.org/web/20240518020828id_/https://magic.wizards.com/en/news/card-preview/tokens-time-spiral-remastered-2021-03-05
+- document_id: g39dppkc
+  url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-time-spiral-remastered-2021-03-05
+  page_key: magic.wizards.com/en/articles/archive/card-preview/tokens-time-spiral-remastered-2021-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 05:23:31+00'
+  capture_id: 266354
+  wayback_url: https://web.archive.org/web/20220129052331id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-time-spiral-remastered-2021-03-05
+  sha256: 3cd5fdf110a3448a2e4ecde8994fc0905629f060849ef8bb31b6d4e3e978b509
+- document_id: g39dppkc
+  url: https://magic.wizards.com//en/articles/archive/card-preview/tokens-time-spiral-remastered-2021-03-05
+  page_key: magic.wizards.com//en/articles/archive/card-preview/tokens-time-spiral-remastered-2021-03-05
+  lang: en
+  template: drupal
+  captured_at: '2021-03-05 18:35:20+00'
+  capture_id: 266345
+  wayback_url: https://web.archive.org/web/20210305183520id_/https://magic.wizards.com//en/articles/archive/card-preview/tokens-time-spiral-remastered-2021-03-05
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 7kwfn3w0
@@ -62,7 +79,7 @@ render_recovery: []
 ---
 Truly timeless art and iconic token creatures combine to make up the fifteen full-art tokens available in *Time Spiral Remastered*. Each of these tokens are single sided with one token on the front face, and you'll find one in each Draft Booster.
 
-If you haven't yet seen the cards that make these tokens, check out the *Time Spiral Remastered* [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-2), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see the returning and retro frame cards that create them.
+If you haven't yet seen the cards that make these tokens, check out the *Time Spiral Remastered* [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see the returning and retro frame cards that create them.
 
 Now, without further ado, here are the tokens of *Time Spiral Remastered*.
 

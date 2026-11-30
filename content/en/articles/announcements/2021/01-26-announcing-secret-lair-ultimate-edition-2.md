@@ -49,6 +49,55 @@ sources:
   captured_at: '2024-07-13 00:17:41+00'
   capture_id: 373126
   wayback_url: https://web.archive.org/web/20240713001741id_/https://magic.wizards.com/en/news/announcements/announcing-secret-lair-ultimate-edition-2-2021-01-26
+- document_id: tfyr5eq2
+  url: https://magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-26
+  page_key: magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-26
+  lang: en
+  template: drupal
+  captured_at: '2022-11-07 19:04:13+00'
+  capture_id: 1087977
+  wayback_url: https://web.archive.org/web/20221107190413id_/https://magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-26
+  sha256: 5241ac762b352de2d018b75ff8d2a67178a9e9293b0e0a31cfc2aa941a9c807b
+- document_id: tfyr5eq2
+  url: https://magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2020-12-03
+  page_key: magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2020-12-03
+  lang: en
+  template: drupal
+  captured_at: '2020-12-04 10:35:18+00'
+  capture_id: 1087854
+  wayback_url: https://web.archive.org/web/20201204103518id_/https://magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2020-12-03
+- document_id: tfyr5eq2
+  url: https://magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2020-12-03
+  page_key: magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2020-12-03
+  lang: en
+  template: drupal
+  captured_at: '2020-12-04 14:03:17+00'
+  capture_id: 1087855
+  wayback_url: https://web.archive.org/web/20201204140317id_/https://magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2020-12-03
+- document_id: tfyr5eq2
+  url: https://magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-14
+  page_key: magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-14
+  lang: en
+  template: drupal
+  captured_at: '2021-01-17 10:36:13+00'
+  capture_id: 1087861
+  wayback_url: https://web.archive.org/web/20210117103613id_/https://magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-14
+- document_id: tfyr5eq2
+  url: https://magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-14
+  page_key: magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-14
+  lang: en
+  template: drupal
+  captured_at: '2021-01-22 13:13:04+00'
+  capture_id: 1087862
+  wayback_url: https://web.archive.org/web/20210122131304id_/https://magic.wizards.com/en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-14
+- document_id: tfyr5eq2
+  url: https://magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-26
+  page_key: magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-26
+  lang: en
+  template: drupal
+  captured_at: '2021-01-26 13:28:37+00'
+  capture_id: 1087868
+  wayback_url: https://web.archive.org/web/20210126132837id_/https://magic.wizards.com//en/articles/archive/news/announcing-secret-lair-ultimate-edition-2-2021-01-26
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 0schbqzz

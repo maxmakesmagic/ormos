@@ -50,6 +50,15 @@ sources:
   captured_at: '2021-10-23 14:19:48+00'
   capture_id: 827521
   wayback_url: https://web.archive.org/web/20211023141948id_/https://magic.wizards.com/en/articles/archive/magic-online/tenth-edition-sale-july-29th-2009-07-22
+- document_id: fzqhnw1c
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/072209a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/072209a
+  lang: en
+  template: aspx
+  captured_at: '2010-01-22 14:00:17+00'
+  capture_id: 662673
+  wayback_url: https://web.archive.org/web/20100122140017id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/072209a
+  sha256: f3e640005f860bf7da9f389955c98cd5cacba75a82578e3793ab4644a4198074
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6xanf35a

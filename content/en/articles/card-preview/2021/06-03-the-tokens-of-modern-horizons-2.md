@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 23:00:36+00'
   capture_id: 164049
   wayback_url: https://web.archive.org/web/20240518230036id_/https://magic.wizards.com/en/news/card-preview/tokens-modern-horizons-2-2021-06-03
+- document_id: v4ygq3sq
+  url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-modern-horizons-2-2021-06-03
+  page_key: magic.wizards.com/en/articles/archive/card-preview/tokens-modern-horizons-2-2021-06-03
+  lang: en
+  template: drupal
+  captured_at: '2021-06-25 13:26:30+00'
+  capture_id: 266231
+  wayback_url: https://web.archive.org/web/20210625132630id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-modern-horizons-2-2021-06-03
+  sha256: 4a9eacf69880215bf6a182df1cad96a45158c95588917f337235b2f019ba0003
+- document_id: v4ygq3sq
+  url: https://magic.wizards.com//en/articles/archive/card-preview/tokens-modern-horizons-2-2021-06-03
+  page_key: magic.wizards.com//en/articles/archive/card-preview/tokens-modern-horizons-2-2021-06-03
+  lang: en
+  template: drupal
+  captured_at: '2021-06-04 09:36:33+00'
+  capture_id: 266230
+  wayback_url: https://web.archive.org/web/20210604093633id_/https://magic.wizards.com//en/articles/archive/card-preview/tokens-modern-horizons-2-2021-06-03
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: nssh5qzd

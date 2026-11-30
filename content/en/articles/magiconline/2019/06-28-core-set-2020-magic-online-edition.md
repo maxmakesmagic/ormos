@@ -80,7 +80,7 @@ In addition, we're making some more tweaks to our event structures for M20's rel
 
 # Pauper Card Paucity
 
-Pauper is one of the most popular formats on *Magic Online*, and we couldn't be happier that it's now formalized into a single format. With this, many cards that were printed in paper at common will now be legal in Pauper, even if they weren't printed in a MTGO set at common. You can see the full announcement [here](/en/articles/feature/2019/06-27-pauper-comes-to-paper).
+Pauper is one of the most popular formats on *Magic Online*, and we couldn't be happier that it's now formalized into a single format. With this, many cards that were printed in paper at common will now be legal in Pauper, even if they weren't printed in a MTGO set at common. You can see the full announcement [here](/en/articles/announcements/2019/06-27-pauper-comes-to-paper).
 
 *Magic Online* has over 18,000 cards implemented and available within the system. For most purposes, this is more than sufficient to allow a full range of brewing and creativity. However, with the expansion of Pauper, we recognize that this might not be true for what this new evolution of the format becomes. There are slightly more than 300 common cards not in the *Magic Online* system. Most of these are probably not going to be relevant to any semi-competitive deck in the format, but *Magic* players tend to be a clever bunch and find unexpected uses for cards. If the format evolves in a direction that includes cards not yet on *Magic Online*, we'll explore ways to deliver them as quickly as we can.
 

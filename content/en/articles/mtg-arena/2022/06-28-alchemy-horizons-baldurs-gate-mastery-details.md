@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:38:26+00'
   capture_id: 235531
   wayback_url: https://web.archive.org/web/20240518013826id_/https://magic.wizards.com/en/news/mtg-arena/alchemy-horizons-baldurs-gate-mastery-details
+- document_id: 1a08w5gq
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/alchemy-horizons-baldurs-gate-mastery-details-2022-06-28
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/alchemy-horizons-baldurs-gate-mastery-details-2022-06-28
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 04:07:54+00'
+  capture_id: 763306
+  wayback_url: https://web.archive.org/web/20220808040754id_/https://magic.wizards.com/en/articles/archive/magic-digital/alchemy-horizons-baldurs-gate-mastery-details-2022-06-28
+  sha256: 7fb5ff88539a48e087e4c1d41d6e08aef600d591cb0d6cc7d39383987db964bf
+- document_id: 1a08w5gq
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/alchemy-horizons-baldurs-gate-mastery-details-2022-06-28
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/alchemy-horizons-baldurs-gate-mastery-details-2022-06-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 10:32:43+00'
+  capture_id: 763304
+  wayback_url: https://web.archive.org/web/20220629103243id_/https://magic.wizards.com//en/articles/archive/magic-digital/alchemy-horizons-baldurs-gate-mastery-details-2022-06-28
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z2kth62x

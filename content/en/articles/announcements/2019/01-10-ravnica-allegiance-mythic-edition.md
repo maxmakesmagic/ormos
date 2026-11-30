@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-06-24 00:58:32+00'
   capture_id: 373176
   wayback_url: https://web.archive.org/web/20240624005832id_/https://magic.wizards.com/en/news/announcements/ravnica-allegiance-mythic-edition-2019-01-10
+- document_id: v6rq163a
+  url: https://magic.wizards.com/en/articles/archive/news/ravnica-allegiance-mythic-edition-2019-01-10
+  page_key: magic.wizards.com/en/articles/archive/news/ravnica-allegiance-mythic-edition-2019-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 23:52:23+00'
+  capture_id: 1106651
+  wayback_url: https://web.archive.org/web/20220929235223id_/https://magic.wizards.com/en/articles/archive/news/ravnica-allegiance-mythic-edition-2019-01-10
+  sha256: bc85027dbc9b4e12dae0fe49f3d14f718b31cc9727462fb4adb25900e46dbdf0
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ztynscya

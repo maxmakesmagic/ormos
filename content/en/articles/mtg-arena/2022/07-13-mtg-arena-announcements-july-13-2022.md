@@ -112,13 +112,13 @@ Get [all of the Dragon Brawl event details](/en/articles/feature/2022/07-06-earn
 
 ## Monday, July 18: Dragons & Dungeons
 
-Delve into dungeons on the backs of Dragons in [the Dragons & Dungeons event July 18–28](/en/articles/uncategorised/2022/07-06-dragons-dungeons-all-access-event)! In this Historic Singleton All-Access event, Dragons with mana value 5+ are cheaper, and every second spell will venture you further into the dungeon.
+Delve into dungeons on the backs of Dragons in [the Dragons & Dungeons event July 18–28](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event)! In this Historic Singleton All-Access event, Dragons with mana value 5+ are cheaper, and every second spell will venture you further into the dungeon.
 
 This is an All-Access event, so you can use cards that aren't in your collection! Let your creativity run wild! As you plunder, you'll receive rulebook card styles of legendary creatures from *Alchemy Horizons: Baldur's Gate*, like these:
 
 ![Gorion, Wise Mentor](https://media.wizards.com/2022/images/daily/2q6agxmqt34.png)![Jan Jansen, Chaos Crafter](https://media.wizards.com/2022/images/daily/gydyevpbt5p.png)![Kagha, Shadow Archdruid](https://media.wizards.com/2022/images/daily/pn5wx49jspm.png)
 
-See all the available card styles and find all the event details in [the Dragons & Dungeons event article](/en/articles/uncategorised/2022/07-06-dragons-dungeons-all-access-event).
+See all the available card styles and find all the event details in [the Dragons & Dungeons event article](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event).
 
 # Event Schedule
 
@@ -127,7 +127,7 @@ See all the available card styles and find all the event details in [the Dragons
 *   July 7–29: *Alchemy Horizons: Baldur's Gate* Sealed (Best-of-One and Best-of-Three)
 *   July 14–18: [Dragon Brawl](/en/articles/feature/2022/07-06-earn-rulebook-card-styles-in-the-dragon-brawl-event)
 *   July 15–18: *Alchemy Horizons: Baldur's Gate* Constructed
-*   July 18–28: [Dragons & Dungeons](/en/articles/uncategorised/2022/07-06-dragons-dungeons-all-access-event)
+*   July 18–28: [Dragons & Dungeons](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event)
 
 ## Quick Draft
 

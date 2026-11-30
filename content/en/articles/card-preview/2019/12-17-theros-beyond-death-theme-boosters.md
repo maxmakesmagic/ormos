@@ -60,7 +60,7 @@ archive_source:
   sha256: bc29662102d591a29b48348fc9d8650268d6c07ab1f745bbf5a46bfedfa462c9
 render_recovery: []
 ---
-You might have noticed [that Collector Boosters can contain "one card from . . . Theme Boosters,"](/en/articles/feature/2019/12-13-theros-beyond-death-collector-booster-contents-2) which is a bit new and different since Theme Boosters have, in the past, merely been collections of cards in the main set.
+You might have noticed [that Collector Boosters can contain "one card from . . . Theme Boosters,"](/en/articles/feature/2019/12-13-theros-beyond-death-collector-booster-contents) which is a bit new and different since Theme Boosters have, in the past, merely been collections of cards in the main set.
 
 Moving forward, Theme Boosters are going to contain unique rares aimed at newer players looking to collect cards in that specific theme. For *Theros Beyond Death*, we're sticking with Theme Boosters based on colors—but who knows what themes we could roll out in the future!
 

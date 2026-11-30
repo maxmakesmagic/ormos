@@ -229,6 +229,6 @@ We've improved the templating of modal abilities over the years. A more recent i
 
 * * *
 
-[Introduction](/en/articles/feature/2021/02-02-kaldheim-update-bulletin)  
+[Introduction](/en/articles/announcements/2021/02-02-kaldheim-update-bulletin)  
 [Comprehensive Rules Changes](/en/articles/feature/2021/02-02-comprehensive-rules-changes)  
 Oracle Changes

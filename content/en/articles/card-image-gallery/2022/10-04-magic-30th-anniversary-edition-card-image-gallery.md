@@ -92,7 +92,7 @@ archive_source:
   sha256: 95869be26d5aa5b8c10e66b35bdaed4f70fca25c67cbeab0b847a4bc30508763
 render_recovery: []
 ---
-Check out [our *Magic 30th Anniversary Edition* announcement](/en/articles/feature/2022/10-04-celebrate-30-years-of-magic-the-gathering-with-30th-anniversary-edition) to learn more.
+Check out [our *Magic 30th Anniversary Edition* announcement](/en/articles/announcements/2022/10-04-celebrate-30-years-of-magic-the-gathering-with-30th-anniversary-edition) to learn more.
 
 ![30th Anniversary Edition Card Back](https://media.wizards.com/2022/30a/en_jiTqp9fC78.png)
 

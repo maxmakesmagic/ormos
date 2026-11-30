@@ -74,7 +74,7 @@ While [we've previously covered how these mechanics work](https://web.archive.or
 
 Last, but not least, to give *Alchemy Horzions: Battle for Baldur's Gate* the full set experience, we included cards from last year's *Dungeons & Dragons: Adventures in the Forgotten Realms* to round out our Draft and Sealed experiences.
 
-It's a good thing this set includes a \[autocard\]Bag of Holding\[/autocard\], because it comes with *a lot*. Whether you're looking to start a Brawl, show off your [Set Mastery](/en/articles/uncategorised/2022/06-28-alchemy-horizons-baldurs-gate-mastery-details), or Draft a d20 deck, *Alchemy Horizons: Baldur's Gate* has something for you—and to think, there's still more to come to keep things fun and exciting until the release of *[Dominaria United](https://web.archive.org/web/20220706000000/https://magic.wizards.com/en/products/dominaria-united)*.
+It's a good thing this set includes a \[autocard\]Bag of Holding\[/autocard\], because it comes with *a lot*. Whether you're looking to start a Brawl, show off your [Set Mastery](/en/articles/mtg-arena/2022/06-28-alchemy-horizons-baldurs-gate-mastery-details), or Draft a d20 deck, *Alchemy Horizons: Baldur's Gate* has something for you—and to think, there's still more to come to keep things fun and exciting until the release of *[Dominaria United](https://web.archive.org/web/20220706000000/https://magic.wizards.com/en/products/dominaria-united)*.
 
 # The Rising Tide of *MTG Arena*
 

@@ -132,4 +132,4 @@ The "legendary Sliver that makes your Slivers way better" and "Slivers that stap
 
 Just maybe you might want to think carefully about when you drop that [Dormant Sliver](https://web.archive.org/web/20210304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dormant+Sliver).
 
-*Time Spiral Remastered* releases March 19. Check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-2), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see even more returning and retro frame cards!
+*Time Spiral Remastered* releases March 19. Check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see even more returning and retro frame cards!

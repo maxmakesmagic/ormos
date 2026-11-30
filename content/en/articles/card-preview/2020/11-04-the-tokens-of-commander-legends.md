@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:15:20+00'
   capture_id: 163986
   wayback_url: https://web.archive.org/web/20240518021520id_/https://magic.wizards.com/en/news/card-preview/tokens-commander-legends-2020-11-04
+- document_id: yxb80b02
+  url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-commander-legends-2020-11-04
+  page_key: magic.wizards.com/en/articles/archive/card-preview/tokens-commander-legends-2020-11-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 23:06:30+00'
+  capture_id: 266044
+  wayback_url: https://web.archive.org/web/20220125230630id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-commander-legends-2020-11-04
+  sha256: 40ffe9d84aae4294045bfa61e9eeef40db25c83ec24867fdc4bfe50a1e8d9998
+- document_id: yxb80b02
+  url: https://magic.wizards.com//en/articles/archive/card-preview/tokens-commander-legends-2020-11-04
+  page_key: magic.wizards.com//en/articles/archive/card-preview/tokens-commander-legends-2020-11-04
+  lang: en
+  template: drupal
+  captured_at: '2020-11-05 10:38:12+00'
+  capture_id: 266034
+  wayback_url: https://web.archive.org/web/20201105103812id_/https://magic.wizards.com//en/articles/archive/card-preview/tokens-commander-legends-2020-11-04
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tt9t8p5s

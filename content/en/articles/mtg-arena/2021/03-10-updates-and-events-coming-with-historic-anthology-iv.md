@@ -112,7 +112,7 @@ You can view the full list of updates and bug fixes [on our official forum](http
 
 # Upcoming *MTG Arena* Events
 
-Historic Shakeup starts this Friday, March 12. To promote creativity, we will be changing the banned list each week, which should make for some surprising off-meta decks. This is a free event that will run throughout the end of March. [Check out the details here](/en/articles/uncategorised/2020/12-21-historic-shakeup).
+Historic Shakeup starts this Friday, March 12. To promote creativity, we will be changing the banned list each week, which should make for some surprising off-meta decks. This is a free event that will run throughout the end of March. [Check out the details here](/en/articles/mtg-arena/2020/12-21-historic-shakeup).
 
 In addition, we have a bunch of events coming in the next few weeks, so get your decks ready.
 

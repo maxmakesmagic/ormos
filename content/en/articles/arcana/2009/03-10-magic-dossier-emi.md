@@ -50,6 +50,15 @@ sources:
   captured_at: '2022-07-07 08:14:19+00'
   capture_id: 175558
   wayback_url: https://web.archive.org/web/20220707081419id_/https://magic.wizards.com/en/articles/archive/arcana/magic-dossier-emi-2009-03-10
+- document_id: n16x2074
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/142
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/142
+  lang: en
+  template: aspx
+  captured_at: '2012-02-29 10:39:44+00'
+  capture_id: 344182
+  wayback_url: https://web.archive.org/web/20120229103944id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/142
+  sha256: 13d48fb89c6323469c7d5d42238746b960fb97b49efae454642a8796607ebaf2
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 4h1tbdzj

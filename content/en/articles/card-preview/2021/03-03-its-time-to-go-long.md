@@ -110,4 +110,4 @@ And for *Time Spiral Remastered*, a retro frame card on the bonus sheet reflects
 
 It's a three-drop. It has a valuable enters-the-battlefield trigger. It's gorgeous in the retro frame. It continues to see Commander play now and, I confidently believe, for years come, too. Anyone planning to take advantage of playing the long game in *Time Spiral Remastered* will appreciate one more way to gain value later and later in the game.
 
-*Time Spiral Remastered* releases March 19. Check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-2), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see even more returning and retro frame cards!
+*Time Spiral Remastered* releases March 19. Check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered), and the [Promo and Bonus Sheet Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet-2), to see even more returning and retro frame cards!

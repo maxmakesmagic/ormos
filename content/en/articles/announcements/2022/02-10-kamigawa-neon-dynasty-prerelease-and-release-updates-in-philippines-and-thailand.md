@@ -49,6 +49,39 @@ sources:
   captured_at: '2024-05-18 01:45:39+00'
   capture_id: 135757
   wayback_url: https://web.archive.org/web/20240518014539id_/https://magic.wizards.com/en/news/announcements/kamigawa-neon-dynasty-prerelease-and-release-updates-philippines-and-thailand
+- document_id: 3yrfxvr9
+  url: https://magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-prerelease-and-release-updates-philippines-and-thailand
+  page_key: magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-prerelease-and-release-updates-philippines-and-thailand
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 10:46:35+00'
+  capture_id: 1100501
+  wayback_url: https://web.archive.org/web/20220814104635id_/https://magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-prerelease-and-release-updates-philippines-and-thailand
+  sha256: 61b9f49a91bd358ba27c4c61d2d3597c8aeac5a851f9f66e20c7a306f3cb2ad8
+- document_id: 3yrfxvr9
+  url: https://magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-delays-thailand-2022-02-04
+  page_key: magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-delays-thailand-2022-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-02-06 23:14:09+00'
+  capture_id: 1100484
+  wayback_url: https://web.archive.org/web/20220206231409id_/https://magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-delays-thailand-2022-02-04
+- document_id: 3yrfxvr9
+  url: https://magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-delays-thailand-2022-02-04
+  page_key: magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-delays-thailand-2022-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-02-08 11:42:15+00'
+  capture_id: 1100485
+  wayback_url: https://web.archive.org/web/20220208114215id_/https://magic.wizards.com/en/articles/archive/news/kamigawa-neon-dynasty-delays-thailand-2022-02-04
+- document_id: 3yrfxvr9
+  url: https://magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-prerelease-and-release-updates-philippines-and-thailand
+  page_key: magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-prerelease-and-release-updates-philippines-and-thailand
+  lang: en
+  template: drupal
+  captured_at: '2022-02-11 10:51:02+00'
+  capture_id: 1100497
+  wayback_url: https://web.archive.org/web/20220211105102id_/https://magic.wizards.com//en/articles/archive/news/kamigawa-neon-dynasty-prerelease-and-release-updates-philippines-and-thailand
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: p1w5zvhs

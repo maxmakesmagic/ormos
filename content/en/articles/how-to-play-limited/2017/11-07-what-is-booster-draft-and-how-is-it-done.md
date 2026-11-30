@@ -49,6 +49,15 @@ sources:
   captured_at: '2021-12-09 05:29:44+00'
   capture_id: 711050
   wayback_url: https://web.archive.org/web/20211209052944id_/https://magic.wizards.com/en/articles/archive/how-play-limited/what-booster-draft-and-how-it-done-2017-11-07
+- document_id: 9tr0x03q
+  url: https://magic.wizards.com/en/news/feature/what-booster-draft-and-how-it-done-2017-11-07
+  page_key: magic.wizards.com/en/news/feature/what-booster-draft-and-how-it-done-2017-11-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:49:17+00'
+  capture_id: 195069
+  wayback_url: https://web.archive.org/web/20240518024917id_/https://magic.wizards.com/en/news/feature/what-booster-draft-and-how-it-done-2017-11-07
+  sha256: f900a00da19a7384d921e0c61680240ba011b4fed88bd89f15881139a1825802
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 2jekprrf

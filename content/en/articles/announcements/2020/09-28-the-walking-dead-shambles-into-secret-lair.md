@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:16:32+00'
   capture_id: 144219
   wayback_url: https://web.archive.org/web/20240518021632id_/https://magic.wizards.com/en/news/announcements/walking-dead-shambles-secret-lair-2020-09-28
+- document_id: 1w4mws4c
+  url: https://magic.wizards.com/en/articles/archive/news/walking-dead-shambles-secret-lair-2020-09-28
+  page_key: magic.wizards.com/en/articles/archive/news/walking-dead-shambles-secret-lair-2020-09-28
+  lang: en
+  template: drupal
+  captured_at: '2022-10-16 23:04:41+00'
+  capture_id: 1121432
+  wayback_url: https://web.archive.org/web/20221016230441id_/https://magic.wizards.com/en/articles/archive/news/walking-dead-shambles-secret-lair-2020-09-28
+  sha256: 85678051fcef2b5326fd1c9b41103e047e8a3fa9f95e01b8eee174eb2711bac7
+- document_id: 1w4mws4c
+  url: https://magic.wizards.com/en/articles/archive/news/walking-dead-shambles-secret-lair-2020-09-28?ub
+  page_key: magic.wizards.com/en/articles/archive/news/walking-dead-shambles-secret-lair-2020-09-28?ub
+  lang: en
+  template: drupal
+  captured_at: '2020-11-04 20:43:18+00'
+  capture_id: 1121434
+  wayback_url: https://web.archive.org/web/20201104204318id_/https://magic.wizards.com/en/articles/archive/news/walking-dead-shambles-secret-lair-2020-09-28?ub
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g3rsp5vy

@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:20:58+00'
   capture_id: 144161
   wayback_url: https://web.archive.org/web/20240518022058id_/https://magic.wizards.com/en/news/announcements/update-kaldheim-australia-and-new-zealand-2021-01-20
+- document_id: 9mjxk95x
+  url: https://magic.wizards.com/en/articles/archive/news/update-kaldheim-australia-and-new-zealand-2021-01-20
+  page_key: magic.wizards.com/en/articles/archive/news/update-kaldheim-australia-and-new-zealand-2021-01-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 22:45:43+00'
+  capture_id: 1121338
+  wayback_url: https://web.archive.org/web/20220123224543id_/https://magic.wizards.com/en/articles/archive/news/update-kaldheim-australia-and-new-zealand-2021-01-20
+  sha256: ab43b72fc29b0e8798530d860be6858236b9d96ee1c1ea3d6bbf7a74a25f8bc4
+- document_id: 9mjxk95x
+  url: https://magic.wizards.com//en/articles/archive/news/update-kaldheim-australia-and-new-zealand-2021-01-20
+  page_key: magic.wizards.com//en/articles/archive/news/update-kaldheim-australia-and-new-zealand-2021-01-20
+  lang: en
+  template: drupal
+  captured_at: '2021-01-21 10:35:37+00'
+  capture_id: 1121334
+  wayback_url: https://web.archive.org/web/20210121103537id_/https://magic.wizards.com//en/articles/archive/news/update-kaldheim-australia-and-new-zealand-2021-01-20
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: tkpfregz

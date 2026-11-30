@@ -49,6 +49,87 @@ sources:
   captured_at: '2023-12-07 01:05:07+00'
   capture_id: 135677
   wayback_url: https://web.archive.org/web/20231207010507id_/https://magic.wizards.com/en/news/announcements/july-21-2021-banned-and-restricted-announcement
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ds232
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ds232
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 22:09:50+00'
+  capture_id: 1099021
+  wayback_url: https://web.archive.org/web/20221005220950id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ds232
+  sha256: d882a0148cf1f3d0144d24c184d4297d4916b4b513e15af0d58d133ed5cdd1f7
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement/
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement/
+  lang: en
+  template: drupal
+  captured_at: '2021-07-21 15:10:47+00'
+  capture_id: 1099001
+  wayback_url: https://web.archive.org/web/20210721151047id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement/
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com//en/articles/archive/news/july-21-2021-banned-and-restricted-announcement
+  page_key: magic.wizards.com//en/articles/archive/news/july-21-2021-banned-and-restricted-announcement
+  lang: en
+  template: drupal
+  captured_at: '2021-07-21 18:19:51+00'
+  capture_id: 1099003
+  wayback_url: https://web.archive.org/web/20210721181951id_/https://magic.wizards.com//en/articles/archive/news/july-21-2021-banned-and-restricted-announcement
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 14:27:45+00'
+  capture_id: 1099014
+  wayback_url: https://web.archive.org/web/20220817142745id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?brainstorm
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?brainstorm
+  lang: en
+  template: drupal
+  captured_at: '2021-07-21 15:06:47+00'
+  capture_id: 1099019
+  wayback_url: https://web.archive.org/web/20210721150647id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?brainstorm
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?efs
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?efs
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 08:28:58+00'
+  capture_id: 1099023
+  wayback_url: https://web.archive.org/web/20220117082858id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?efs
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ert
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ert
+  lang: en
+  template: drupal
+  captured_at: '2021-07-21 15:27:37+00'
+  capture_id: 1099024
+  wayback_url: https://web.archive.org/web/20210721152737id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ert
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?heck
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?heck
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 23:56:19+00'
+  capture_id: 1099026
+  wayback_url: https://web.archive.org/web/20211023235619id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?heck
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ope
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ope
+  lang: en
+  template: drupal
+  captured_at: '2021-07-21 15:19:52+00'
+  capture_id: 1099027
+  wayback_url: https://web.archive.org/web/20210721151952id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement?ope
+- document_id: ky2wz7qj
+  url: https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement/?UB
+  page_key: magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement/?UB
+  lang: en
+  template: drupal
+  captured_at: '2021-07-24 10:00:45+00'
+  capture_id: 1099029
+  wayback_url: https://web.archive.org/web/20210724100045id_/https://magic.wizards.com/en/articles/archive/news/july-21-2021-banned-and-restricted-announcement/?UB
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: r53r3gwf

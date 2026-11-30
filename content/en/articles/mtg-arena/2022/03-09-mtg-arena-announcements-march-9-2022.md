@@ -112,7 +112,7 @@ Prizes include twelve showcase Samurai card styles from *Kamigawa: Neon Dynasty*
 
 # Out of the Shadows, March 25–April 1
 
-After The Unbroken Blade ends, shift into the [Out of the Shadows event](/en/articles/uncategorised/2022/03-02-ninja-card-styles-leap-out-of-the-shadows) to continue filling out your card styles collection—this time the Ninja card styles. From March 25 to April 1, enter the streets of Towashi with the Out of the Shadows emblem that can strengthen your creatures and let them spring from the shadows in surprise attacks on your opponents!
+After The Unbroken Blade ends, shift into the [Out of the Shadows event](/en/articles/mtg-arena/2022/03-02-ninja-card-styles-leap-out-of-the-shadows) to continue filling out your card styles collection—this time the Ninja card styles. From March 25 to April 1, enter the streets of Towashi with the Out of the Shadows emblem that can strengthen your creatures and let them spring from the shadows in surprise attacks on your opponents!
 
 Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, like this one:
 
@@ -149,7 +149,7 @@ Prizes include twelve showcase Ninja card styles from *Kamigawa: Neon Dynasty*, 
 *   March 17–26: Traditional Sealed *Kamigawa: Neon Dynasty*
     *   **Developer's Note**: *We've put Traditional Sealed* Kamigawa: Neon Dynasty *back on our event schedule based on feedback we received from players who were hoping to have more opportunities to practice for the upcoming Qualifier Weekend. While there may be times when we won't be able to make these kinds of adjustments, if we can, we will!*
 *   March 18–25: [The Unbroken Blade](https://web.archive.org/web/20220309000000/https://magic.wizards.com/mtga-neo-unbroken-blade)
-*   March 25–April 1: [Out of the Shadows](/en/articles/uncategorised/2022/03-02-ninja-card-styles-leap-out-of-the-shadows)
+*   March 25–April 1: [Out of the Shadows](/en/articles/mtg-arena/2022/03-02-ninja-card-styles-leap-out-of-the-shadows)
 *   March 25–28: Alchemy Metagame Challenge
     *   Format: Traditional Alchemy (Best-of-Three)
     *   All players who enter get the Neon Ogre Mask sleeve!

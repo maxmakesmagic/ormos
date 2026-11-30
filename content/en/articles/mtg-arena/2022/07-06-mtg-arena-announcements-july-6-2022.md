@@ -104,7 +104,7 @@ Get [all of the Dragon Brawl event details](/en/articles/feature/2022/07-06-earn
 
 ## Dragons & Dungeons
 
-Delve into dungeons on the backs of Dragons in [the Dragons & Dungeons event July 18–28](/en/articles/uncategorised/2022/07-06-dragons-dungeons-all-access-event)! In this Historic Singleton All-Access event, Dragons with 5+ mana value are cheaper, and every second spell will venture you further into the dungeon.
+Delve into dungeons on the backs of Dragons in [the Dragons & Dungeons event July 18–28](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event)! In this Historic Singleton All-Access event, Dragons with 5+ mana value are cheaper, and every second spell will venture you further into the dungeon.
 
 This is an All-Access event, so you can use cards that aren't in your collection! Let your creativity run wild! As you plunder, you'll receive rulebook card styles of legendary creatures from *Alchemy Horizons: Baldur's Gate*, like these:
 
@@ -118,7 +118,7 @@ This is an All-Access event, so you can use cards that aren't in your collection
 *   July 8–11: Alchemy Metagame Challenge
 *   July 14–18: [Dragon Brawl](/en/articles/feature/2022/07-06-earn-rulebook-card-styles-in-the-dragon-brawl-event)
 *   July 15–18: *Alchemy Horizons: Baldur's Gate* Constructed
-*   July 18–28: [Dragons & Dungeons](/en/articles/uncategorised/2022/07-06-dragons-dungeons-all-access-event)
+*   July 18–28: [Dragons & Dungeons](/en/articles/mtg-arena/2022/07-06-dragons-dungeons-all-access-event)
 
 ## Quick Draft
 

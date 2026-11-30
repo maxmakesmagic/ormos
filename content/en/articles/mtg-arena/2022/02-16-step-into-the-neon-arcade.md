@@ -49,6 +49,31 @@ sources:
   captured_at: '2024-05-18 01:45:43+00'
   capture_id: 243528
   wayback_url: https://web.archive.org/web/20240518014543id_/https://magic.wizards.com/en/news/mtg-arena/step-neon-arcade-2022-02-16
+- document_id: nnr880hn
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/step-neon-arcade-2022-02-16
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/step-neon-arcade-2022-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 18:19:03+00'
+  capture_id: 773937
+  wayback_url: https://web.archive.org/web/20220522181903id_/https://magic.wizards.com/en/articles/archive/magic-digital/step-neon-arcade-2022-02-16
+  sha256: d5526374f16112660332972d9fbc943d9b49deb99b20345b32b27f9dcd8ed45f
+- document_id: nnr880hn
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/step-neon-arcade-2022-02-16
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/step-neon-arcade-2022-02-16
+  lang: en
+  template: drupal
+  captured_at: '2022-02-17 10:39:28+00'
+  capture_id: 773935
+  wayback_url: https://web.archive.org/web/20220217103928id_/https://magic.wizards.com//en/articles/archive/magic-digital/step-neon-arcade-2022-02-16
+- document_id: nnr880hn
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/step-neon-arcade-2022-02-16?qq
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/step-neon-arcade-2022-02-16?qq
+  lang: en
+  template: drupal
+  captured_at: '2022-02-16 18:47:47+00'
+  capture_id: 773939
+  wayback_url: https://web.archive.org/web/20220216184747id_/https://magic.wizards.com/en/articles/archive/magic-digital/step-neon-arcade-2022-02-16?qq
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 6pk9wemp

@@ -49,6 +49,31 @@ sources:
   captured_at: '2024-05-18 01:46:35+00'
   capture_id: 126997
   wayback_url: https://web.archive.org/web/20240518014635id_/https://magic.wizards.com/en/news/announcements/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09
+- document_id: jyc5b89y
+  url: https://magic.wizards.com/en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09
+  page_key: magic.wizards.com/en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 11:25:23+00'
+  capture_id: 1094606
+  wayback_url: https://web.archive.org/web/20220526112523id_/https://magic.wizards.com/en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09
+  sha256: 868eba129d5a6976d63d3c0e82d13f0c913cde7ae9c08549f8e5165e5937e4d1
+- document_id: jyc5b89y
+  url: https://magic.wizards.com//en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09
+  page_key: magic.wizards.com//en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-02-10 10:39:14+00'
+  capture_id: 1094605
+  wayback_url: https://web.archive.org/web/20220210103914id_/https://magic.wizards.com//en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09
+- document_id: jyc5b89y
+  url: https://magic.wizards.com/en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09?_ga=2.53294318.797317234.1650519768-1226735005.1648776922
+  page_key: magic.wizards.com/en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09?_ga=2.53294318.797317234.1650519768-1226735005.1648776922
+  lang: en
+  template: drupal
+  captured_at: '2022-04-21 06:05:08+00'
+  capture_id: 1094608
+  wayback_url: https://web.archive.org/web/20220421060508id_/https://magic.wizards.com/en/articles/archive/news/celebrate-year-tiger-apac-league-events-and-promos-2022-02-09?_ga=2.53294318.797317234.1650519768-1226735005.1648776922
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: rzcxaa0n
@@ -60,7 +85,7 @@ archive_source:
   sha256: 8e20a1b9aecc85dcd5c1832ea6c43f2e9a3c78072a64635ed89731fc3f11933e
 render_recovery: []
 ---
-Last year, [we shared some incredible promotional cards themed around the Year of the Ox](/en/articles/feature/2021/05-17-year-of-the-ox-store-challenger-series-2021-promos) that were available through in-store events for players across Asia-Pacific. For 2022, we're excited to share even more awesome promotional cards, this time themed for the Year of the Tiger!
+Last year, [we shared some incredible promotional cards themed around the Year of the Ox](/en/articles/announcements/2021/05-17-year-of-the-ox-store-challenger-series-2021-promos) that were available through in-store events for players across Asia-Pacific. For 2022, we're excited to share even more awesome promotional cards, this time themed for the Year of the Tiger!
 
 APAC League 2022 events begin with a season qualifier, beginning February 25, taking place at [your local Wizards Play Network game store in Asia-Pacific](https://web.archive.org/web/20220209000000/https://locator.wizards.com/). The top two finishing players from each qualifier earn entry into an end-of-year championship event, and players entering a qualifier receive a promotional card while supplies last.
 

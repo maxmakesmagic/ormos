@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:17:31+00'
   capture_id: 160801
   wayback_url: https://web.archive.org/web/20240518021731id_/https://magic.wizards.com/en/news/card-preview/commander-collection-green-packaging-and-contents-2020-08-22
+- document_id: y9n9y0d8
+  url: https://magic.wizards.com/en/articles/archive/news/commander-collection-green-packaging-and-contents-2020-08-22
+  page_key: magic.wizards.com/en/articles/archive/news/commander-collection-green-packaging-and-contents-2020-08-22
+  lang: en
+  template: drupal
+  captured_at: '2022-07-22 23:30:26+00'
+  capture_id: 1095116
+  wayback_url: https://web.archive.org/web/20220722233026id_/https://magic.wizards.com/en/articles/archive/news/commander-collection-green-packaging-and-contents-2020-08-22
+  sha256: 406cc9afd213f9c3aa0ffda73c7fa41824fbabdedd7949c133553930fe694d34
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ppz6rdq6

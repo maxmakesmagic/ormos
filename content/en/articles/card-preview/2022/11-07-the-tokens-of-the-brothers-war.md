@@ -64,7 +64,7 @@ To play out the epic battles of Dominaria's past, you'll need all the tokens you
 
 You can find 12 of these tokens and the emblem in Draft and Set Boosters; in Collector Boosters, you'll find these as double-sided tokens with a Powerstone token on the front face, all in the traditional foil treatment!
 
-[Transformers cards also join the fight in *The Brothers' War*](/en/articles/feature/2022/10-06-transformers-arrives-with-the-brothers-war). You can find the two full-art Transformers tokens, Laserbeak and Ravage, in *The Brothers' War* Set and Collector Boosters.
+[Transformers cards also join the fight in *The Brothers' War*](/en/articles/announcements/2022/10-06-transformers-arrives-with-the-brothers-war). You can find the two full-art Transformers tokens, Laserbeak and Ravage, in *The Brothers' War* Set and Collector Boosters.
 
 The [two Commander decks from *The Brothers' War*](/en/articles/feature/2022/10-28-the-brothers-war-commander-decklists) make up the remaining 13 token types. Each deck includes ten double-sided tokens to back you up on the battlefield.
 

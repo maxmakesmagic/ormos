@@ -49,6 +49,31 @@ sources:
   captured_at: '2024-05-18 01:52:44+00'
   capture_id: 135797
   wayback_url: https://web.archive.org/web/20240518015244id_/https://magic.wizards.com/en/news/announcements/korean-and-chinese-traditional-product-lineup-changes-2021-12-08
+- document_id: j75tsz5d
+  url: https://magic.wizards.com/en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08
+  page_key: magic.wizards.com/en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08
+  lang: en
+  template: drupal
+  captured_at: '2022-07-19 06:59:38+00'
+  capture_id: 1100562
+  wayback_url: https://web.archive.org/web/20220719065938id_/https://magic.wizards.com/en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08
+  sha256: bd04d5e1e6fa88dc419c0073f66c601b405b5069dbc1af518f0dd2bc5645d12c
+- document_id: j75tsz5d
+  url: https://magic.wizards.com//en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08
+  page_key: magic.wizards.com//en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 10:38:09+00'
+  capture_id: 1100558
+  wayback_url: https://web.archive.org/web/20211209103809id_/https://magic.wizards.com//en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08
+- document_id: j75tsz5d
+  url: https://magic.wizards.com/en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08?s=09
+  page_key: magic.wizards.com/en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08?s=09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 20:43:26+00'
+  capture_id: 1100563
+  wayback_url: https://web.archive.org/web/20211208204326id_/https://magic.wizards.com/en/articles/archive/news/korean-and-chinese-traditional-product-lineup-changes-2021-12-08?s=09
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: seznar2b

@@ -50,6 +50,15 @@ sources:
   captured_at: '2022-10-02 07:53:10+00'
   capture_id: 607474
   wayback_url: https://web.archive.org/web/20221002075310id_/https://magic.wizards.com/en/articles/archive/feature/ask-wizards-2011-08-01
+- document_id: 8d3mn7a1
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/766
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/766
+  lang: en
+  template: aspx
+  captured_at: '2013-06-29 03:01:35+00'
+  capture_id: 329219
+  wayback_url: https://web.archive.org/web/20130629030135id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/766
+  sha256: 9c9b5853a816344d2e816a95b1da2ed29e7518034dc3963130a042804419039d
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: crnjatzp

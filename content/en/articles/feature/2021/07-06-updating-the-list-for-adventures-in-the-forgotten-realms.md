@@ -77,7 +77,7 @@ archive_source:
   sha256: 89e8d5f1b7100c921c6c34204aeb0cf9a30ec1d0713583a5e93891e692255eb5
 render_recovery: []
 ---
-*Dungeons & Dragons: Adventures in the Forgotten Realms* arrives in local game stores worldwide on July 23, and this first-time crossover of *Magic: The Gathering* and *Dungeons & Dragons* brings with it [exciting new cards](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms-2) and [Booster Fun](/en/articles/feature/2021/06-29-behind-the-scenes-of-booster-fun-for-adventures-in-the-forgotten-realms) variants for players.
+*Dungeons & Dragons: Adventures in the Forgotten Realms* arrives in local game stores worldwide on July 23, and this first-time crossover of *Magic: The Gathering* and *Dungeons & Dragons* brings with it [exciting new cards](/en/articles/card-image-gallery/2021/07-07-d-d-adventures-in-the-forgotten-realms) and [Booster Fun](/en/articles/feature/2021/06-29-behind-the-scenes-of-booster-fun-for-adventures-in-the-forgotten-realms) variants for players.
 
 It also brings with it another update to *The List*! This is a list of interesting cards selected from across *Magic* history, changing from release to release as it's adjusted for the themes of the set.
 

@@ -92,4 +92,4 @@ You can also see us unboxing a Deluxe Collection in this handy video.
 
 Our new online store, [magicstore.wizards.com](https://web.archive.org/web/20191001000000/https://magicstore.wizards.com/) will assign you a place in line in our queue when you arrive. Once we are sure the storefront is ready for the traffic and there is inventory available to still purchase, you will be let into the shopping cart to buy. The shopping cart is designed to be simple and clear. Our goal is to provide a clean, simple buying experience for a premium product.
 
-For more about the Deluxe Collection and our new online store, [check out the original announcement](/en/articles/feature/2019/09-19-throne-of-eldraine-deluxe-collection). Otherwise, we’ll see you tomorrow at 8 a.m. PT/11 a.m. ET/3 p.m. UTC.
+For more about the Deluxe Collection and our new online store, [check out the original announcement](/en/articles/announcements/2019/09-19-throne-of-eldraine-deluxe-collection). Otherwise, we’ll see you tomorrow at 8 a.m. PT/11 a.m. ET/3 p.m. UTC.

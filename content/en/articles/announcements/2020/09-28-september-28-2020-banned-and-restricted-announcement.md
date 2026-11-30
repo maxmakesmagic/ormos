@@ -57,6 +57,47 @@ sources:
   captured_at: '2023-05-30 22:28:13+00'
   capture_id: 143142
   wayback_url: https://web.archive.org/web/20230530222813id_/https://magic.wizards.com/en/news/announcements/september-28-2020-banned-and-restricted-announcement-2020-09-28?angstschreeuw
+- document_id: 0m0wt8jm
+  url: https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?g
+  page_key: magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?g
+  lang: en
+  template: drupal
+  captured_at: '2022-10-20 00:37:42+00'
+  capture_id: 1107667
+  wayback_url: https://web.archive.org/web/20221020003742id_/https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?g
+  sha256: 82e17eb7e95e21339a3e05ea5c8e77564fdd1f4834f416c7319f5a5191073dc7
+- document_id: 0m0wt8jm
+  url: https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28
+  page_key: magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28
+  lang: en
+  template: drupal
+  captured_at: '2022-09-17 04:55:23+00'
+  capture_id: 1107651
+  wayback_url: https://web.archive.org/web/20220917045523id_/https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28
+- document_id: 0m0wt8jm
+  url: https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?angstschreeuw
+  page_key: magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?angstschreeuw
+  lang: en
+  template: drupal
+  captured_at: '2022-07-25 11:36:32+00'
+  capture_id: 1107658
+  wayback_url: https://web.archive.org/web/20220725113632id_/https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?angstschreeuw
+- document_id: 0m0wt8jm
+  url: https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?nom
+  page_key: magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?nom
+  lang: en
+  template: drupal
+  captured_at: '2022-08-30 05:28:25+00'
+  capture_id: 1107672
+  wayback_url: https://web.archive.org/web/20220830052825id_/https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?nom
+- document_id: 0m0wt8jm
+  url: https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?uba
+  page_key: magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?uba
+  lang: en
+  template: drupal
+  captured_at: '2020-10-30 22:07:09+00'
+  capture_id: 1107674
+  wayback_url: https://web.archive.org/web/20201030220709id_/https://magic.wizards.com/en/articles/archive/news/september-28-2020-banned-and-restricted-announcement-2020-09-28?uba
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: qtzj0ahp

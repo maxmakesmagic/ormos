@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 01:42:23+00'
   capture_id: 135951
   wayback_url: https://web.archive.org/web/20240518014223id_/https://magic.wizards.com/en/news/announcements/magic-the-gathering-pricing-update
+- document_id: je7mhhq0
+  url: https://magic.wizards.com/en/articles/archive/news/magic-gathering-pricing-update-2022-04-19
+  page_key: magic.wizards.com/en/articles/archive/news/magic-gathering-pricing-update-2022-04-19
+  lang: en
+  template: drupal
+  captured_at: '2022-11-09 07:38:06+00'
+  capture_id: 1100970
+  wayback_url: https://web.archive.org/web/20221109073806id_/https://magic.wizards.com/en/articles/archive/news/magic-gathering-pricing-update-2022-04-19
+  sha256: e9dcbdd9ecaa939e3ed33aaf57669faeac33867ef93ab34a36d40c9e36fb07b1
+- document_id: je7mhhq0
+  url: https://magic.wizards.com//en/articles/archive/news/magic-gathering-pricing-update-2022-04-19
+  page_key: magic.wizards.com//en/articles/archive/news/magic-gathering-pricing-update-2022-04-19
+  lang: en
+  template: drupal
+  captured_at: '2022-04-20 09:32:38+00'
+  capture_id: 1100963
+  wayback_url: https://web.archive.org/web/20220420093238id_/https://magic.wizards.com//en/articles/archive/news/magic-gathering-pricing-update-2022-04-19
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: kwnw4hfm

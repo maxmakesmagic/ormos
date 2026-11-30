@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:07:39+00'
   capture_id: 243543
   wayback_url: https://web.archive.org/web/20240518020739id_/https://magic.wizards.com/en/news/mtg-arena/strixhaven-mastery-details-2021-03-30
+- document_id: xvgm6mke
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/strixhaven-mastery-details-2021-03-30
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/strixhaven-mastery-details-2021-03-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 18:47:16+00'
+  capture_id: 773976
+  wayback_url: https://web.archive.org/web/20220126184716id_/https://magic.wizards.com/en/articles/archive/magic-digital/strixhaven-mastery-details-2021-03-30
+  sha256: 5ab849bfc450574d9ecf02603c361a7bdc432a046ae429241506ad20ad558dd1
+- document_id: xvgm6mke
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/strixhaven-mastery-details-2021-03-30
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/strixhaven-mastery-details-2021-03-30
+  lang: en
+  template: drupal
+  captured_at: '2021-03-30 20:35:26+00'
+  capture_id: 773963
+  wayback_url: https://web.archive.org/web/20210330203526id_/https://magic.wizards.com//en/articles/archive/magic-digital/strixhaven-mastery-details-2021-03-30
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 8r6bs20w

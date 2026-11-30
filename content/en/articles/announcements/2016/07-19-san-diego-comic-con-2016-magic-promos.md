@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:59:40+00'
   capture_id: 142945
   wayback_url: https://web.archive.org/web/20240518025940id_/https://magic.wizards.com/en/news/announcements/san-diego-comic-con-2016-magic-promos-2016-07-19
+- document_id: t3dmamgj
+  url: https://magic.wizards.com/en/articles/archive/news/san-diego-comic-con-2016-magic-promos-2016-07-19
+  page_key: magic.wizards.com/en/articles/archive/news/san-diego-comic-con-2016-magic-promos-2016-07-19
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 00:38:02+00'
+  capture_id: 1107145
+  wayback_url: https://web.archive.org/web/20220927003802id_/https://magic.wizards.com/en/articles/archive/news/san-diego-comic-con-2016-magic-promos-2016-07-19
+  sha256: d8027fe55dae4a06e60aee14d9f887ccc45a257d809d7c09610083d43019600e
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: z6r2vjmp

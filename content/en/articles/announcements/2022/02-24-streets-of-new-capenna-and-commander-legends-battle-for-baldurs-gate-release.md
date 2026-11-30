@@ -50,6 +50,23 @@ sources:
   captured_at: '2024-05-18 01:44:54+00'
   capture_id: 143367
   wayback_url: https://web.archive.org/web/20240518014454id_/https://magic.wizards.com/en/news/announcements/streets-new-capenna-and-commander-legends-battle-baldurs-gate-release-dates
+- document_id: 1jgnfahq
+  url: https://magic.wizards.com/en/articles/archive/news/streets-new-capenna-and-commander-legends-battle-baldurs-gate-release-dates
+  page_key: magic.wizards.com/en/articles/archive/news/streets-new-capenna-and-commander-legends-battle-baldurs-gate-release-dates
+  lang: en
+  template: drupal
+  captured_at: '2022-06-04 21:15:32+00'
+  capture_id: 1119811
+  wayback_url: https://web.archive.org/web/20220604211532id_/https://magic.wizards.com/en/articles/archive/news/streets-new-capenna-and-commander-legends-battle-baldurs-gate-release-dates
+  sha256: 34883e60c767df937fb663bdf8c9c2ca5dc97efaa46523c63b65cc55dfb424bb
+- document_id: 1jgnfahq
+  url: https://magic.wizards.com//en/articles/archive/news/streets-new-capenna-and-commander-legends-battle-baldurs-gate-release-dates
+  page_key: magic.wizards.com//en/articles/archive/news/streets-new-capenna-and-commander-legends-battle-baldurs-gate-release-dates
+  lang: en
+  template: drupal
+  captured_at: '2022-02-25 11:32:34+00'
+  capture_id: 1119798
+  wayback_url: https://web.archive.org/web/20220225113234id_/https://magic.wizards.com//en/articles/archive/news/streets-new-capenna-and-commander-legends-battle-baldurs-gate-release-dates
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 5rn87jxr

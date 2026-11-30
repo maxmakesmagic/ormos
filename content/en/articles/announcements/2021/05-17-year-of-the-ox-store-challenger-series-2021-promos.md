@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:03:38+00'
   capture_id: 144626
   wayback_url: https://web.archive.org/web/20240518020338id_/https://magic.wizards.com/en/news/announcements/year-ox-store-challenger-series-2021-promos-2021-05-17
+- document_id: w97t4v2g
+  url: https://magic.wizards.com/en/articles/archive/news/year-ox-store-challenger-series-2021-promos-2021-05-17
+  page_key: magic.wizards.com/en/articles/archive/news/year-ox-store-challenger-series-2021-promos-2021-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-09-04 00:24:37+00'
+  capture_id: 1121900
+  wayback_url: https://web.archive.org/web/20220904002437id_/https://magic.wizards.com/en/articles/archive/news/year-ox-store-challenger-series-2021-promos-2021-05-17
+  sha256: 5b2c6a4c3d2d5827db70332c6f4dccfff3acbd4ea48f66e6e199290f35cd45ef
+- document_id: w97t4v2g
+  url: https://magic.wizards.com//en/articles/archive/news/year-ox-store-challenger-series-2021-promos-2021-05-17
+  page_key: magic.wizards.com//en/articles/archive/news/year-ox-store-challenger-series-2021-promos-2021-05-17
+  lang: en
+  template: drupal
+  captured_at: '2021-05-18 09:35:10+00'
+  capture_id: 1121896
+  wayback_url: https://web.archive.org/web/20210518093510id_/https://magic.wizards.com//en/articles/archive/news/year-ox-store-challenger-series-2021-promos-2021-05-17
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 05p0fyt8

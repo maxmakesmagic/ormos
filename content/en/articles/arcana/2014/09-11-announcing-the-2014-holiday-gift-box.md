@@ -58,6 +58,15 @@ sources:
   captured_at: '2014-12-02 06:47:29+00'
   capture_id: 142126
   wayback_url: https://web.archive.org/web/20141202064729id_/http://magic.wizards.com/en/articles/archive/announcing-2014-holiday-gift-box-2014-09-11
+- document_id: cxwfwn14
+  url: https://magic.wizards.com/en/news/feature/announcing-2014-holiday-gift-box-2014-09-11
+  page_key: magic.wizards.com/en/news/feature/announcing-2014-holiday-gift-box-2014-09-11
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:22:02+00'
+  capture_id: 165611
+  wayback_url: https://web.archive.org/web/20240518032202id_/https://magic.wizards.com/en/news/feature/announcing-2014-holiday-gift-box-2014-09-11
+  sha256: 81efa46e5bf72d90a3f8b7c2863d8d37cb7a73a4f838789c24039c103f73337b
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: c1trdyad

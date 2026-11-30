@@ -49,6 +49,23 @@ sources:
   captured_at: '2024-05-18 02:04:38+00'
   capture_id: 136239
   wayback_url: https://web.archive.org/web/20240518020438id_/https://magic.wizards.com/en/news/announcements/mrbeast
+- document_id: hx5xyng7
+  url: https://magic.wizards.com/en/articles/archive/news/mrbeast
+  page_key: magic.wizards.com/en/articles/archive/news/mrbeast
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 11:41:09+00'
+  capture_id: 1103414
+  wayback_url: https://web.archive.org/web/20220626114109id_/https://magic.wizards.com/en/articles/archive/news/mrbeast
+  sha256: 7ba7002738333af89215a025816f71d09c508ba95758384a94c6957579ba27bd
+- document_id: hx5xyng7
+  url: https://magic.wizards.com//en/articles/archive/news/mrbeast
+  page_key: magic.wizards.com//en/articles/archive/news/mrbeast
+  lang: en
+  template: drupal
+  captured_at: '2021-04-19 19:37:20+00'
+  capture_id: 1103437
+  wayback_url: https://web.archive.org/web/20210419193720id_/https://magic.wizards.com//en/articles/archive/news/mrbeast
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: ynf4kv99

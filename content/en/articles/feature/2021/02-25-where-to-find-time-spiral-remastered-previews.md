@@ -93,7 +93,7 @@ This page will help you follow along with everything coming by giving you the ou
 
 Below, you'll find a list of dates as well as any outlets previewing a card on that date. Once the previews are live, we'll update this article so that you can easily find them. If the link simply goes to the front of a website or social media site, that means they probably haven't previewed the card yet.
 
-And if you just want to see all the cards that have been officially previewed in one place, you can always check out our [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-2) and our [Promo and Bonus Sheet Card Image Gallery](https://web.archive.org/web/20220121134301/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus%20sheet) (which shares the retro frame treatment versions of cards printed in the modern *Magic* frame that are not part of *Time Spiral Remastered* already). Note that the CIGs are updated every morning, so they contain all cards previewed the previous day (and earlier), but not the day of.
+And if you just want to see all the cards that have been officially previewed in one place, you can always check out our [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered) and our [Promo and Bonus Sheet Card Image Gallery](https://web.archive.org/web/20220121134301/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-bonus%20sheet) (which shares the retro frame treatment versions of cards printed in the modern *Magic* frame that are not part of *Time Spiral Remastered* already). Note that the CIGs are updated every morning, so they contain all cards previewed the previous day (and earlier), but not the day of.
 
 For the most up-to-date listings, bookmark this page and check back regularly for all the latest previews from *Time Spiral Remastered*!
 
@@ -229,4 +229,4 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 
 # *Don't Miss a Card*
 
-**Time Spiral Remastered* releases March 19. Check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-2), and the [Promo and Bonus Sheet Card Image Gallery](https://web.archive.org/web/20210225000000/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-promo-bonus-sheet), to see even more returning and retro frame cards!*
+**Time Spiral Remastered* releases March 19. Check out the [Card Image Gallery](/en/articles/card-image-gallery/2021/03-05-time-spiral-remastered), and the [Promo and Bonus Sheet Card Image Gallery](https://web.archive.org/web/20210225000000/https://magic.wizards.com/en/articles/archive/card-image-gallery/time-spiral-remastered-promo-bonus-sheet), to see even more returning and retro frame cards!*

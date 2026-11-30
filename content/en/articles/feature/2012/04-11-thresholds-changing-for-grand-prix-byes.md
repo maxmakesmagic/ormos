@@ -50,6 +50,15 @@ sources:
   captured_at: '2022-01-21 11:23:03+00'
   capture_id: 686718
   wayback_url: https://web.archive.org/web/20220121112303id_/https://magic.wizards.com/en/articles/archive/feature/thresholds-changing-grand-prix-byes-2012-04-11
+- document_id: trn6vphk
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04112012
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/04112012
+  lang: en
+  template: aspx
+  captured_at: '2014-02-18 22:04:37+00'
+  capture_id: 660418
+  wayback_url: https://web.archive.org/web/20140218220437id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04112012
+  sha256: ba3fbe9396f388ff58110843ccfcc8d2147accf0b2c74e9bfe50b890b96f8d7f
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: g3rvdc5j

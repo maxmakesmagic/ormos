@@ -49,6 +49,15 @@ sources:
   captured_at: '2024-05-18 02:29:28+00'
   capture_id: 126775
   wayback_url: https://web.archive.org/web/20240518022928id_/https://magic.wizards.com/en/news/announcements/bringing-mtg-arena-more-players-and-places-winter-2019-08-19
+- document_id: pzpxvc5b
+  url: https://magic.wizards.com/en/articles/archive/news/bringing-mtg-arena-more-players-and-places-winter-2019-08-19
+  page_key: magic.wizards.com/en/articles/archive/news/bringing-mtg-arena-more-players-and-places-winter-2019-08-19
+  lang: en
+  template: drupal
+  captured_at: '2022-08-22 21:44:38+00'
+  capture_id: 1094489
+  wayback_url: https://web.archive.org/web/20220822214438id_/https://magic.wizards.com/en/articles/archive/news/bringing-mtg-arena-more-players-and-places-winter-2019-08-19
+  sha256: 1a4e727678657c543b5745744947e6dd1a6cdec5ea243dfd787ca2e0370bc786
 source_selection: The catalog's primary source rendered.
 archive_source:
   document_id: 78jcg35x
