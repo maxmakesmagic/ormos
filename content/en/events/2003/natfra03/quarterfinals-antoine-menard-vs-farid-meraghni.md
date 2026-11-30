@@ -379,7 +379,7 @@ This match pitted two of the more experienced players in the top eight against e
 
 ### Game 1
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phantom Centaur" src="https://i.ormos.uk/b6/39/b63907223958da33a6e43b5afedd1da90f3ba89a47169e611d79112d05b05046.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phantom Centaur" src="https://i.ormos.uk/b6/39/b63907223958da33a6e43b5afedd1da90f3ba89a47169e611d79112d05b05046.jpg"></a></figure>
 
 Farid got yet another great draw, busting out a first turn Birds of Paradise, two Llanowar Elves on his second turn, and a Phantom Centaur on his third. Antoine just played Aquamoeba and searched for answers with a couple of Careful Studies.
 
@@ -393,7 +393,7 @@ Farid Meraghni 1 – Antoine Menard 0
 
 **Sideboarding**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Call of the Herd" src="https://i.ormos.uk/f6/d0/f6d0e7f3bd2dde245daa5930ce7b41061d8ece55498f7a59c63c51562895ff8f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Call of the Herd" src="https://i.ormos.uk/f6/d0/f6d0e7f3bd2dde245daa5930ce7b41061d8ece55498f7a59c63c51562895ff8f.jpg"></a></figure>
 
 Farid took out all of his Oppositions and Squirrel Nests for a fairly random collection of cards – 1 Duress, 1 Centaur, 2 Envelop, 2 Roar of the Wurm and Quiet Speculation, which was a very good plan as Antoine had brought in Spellbane Centaur and Naturalize.
 

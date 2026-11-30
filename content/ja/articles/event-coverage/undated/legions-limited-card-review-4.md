@@ -408,7 +408,7 @@ render_recovery:
  森田：　どうせ普段は裏向きのカードやし、普通すね。どっちかってと弱いほう？  
  黒田：　まあ我慢できるレベルかな。変異ついてて良かった。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crested Craghorn" src="https://i.ormos.uk/bb/c0/bbc07474fa38de57ff1060d57fda541298f28421dc8463926c8569039ea76d74.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crested Craghorn" src="https://i.ormos.uk/bb/c0/bbc07474fa38de57ff1060d57fda541298f28421dc8463926c8569039ea76d74.jpg"></figure>
 
 《冠毛の岩角獣/Crested Craghorn》
 
@@ -430,7 +430,7 @@ render_recovery:
  黒田：　青よりましかな(笑)  
  森田：　イイ勝負すね(笑)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Grappler" src="https://i.ormos.uk/62/c3/62c3d82002d135a3e25dd5f074db86f1ca85098f07d83ac7e34f20c93347fb8e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Grappler" src="https://i.ormos.uk/62/c3/62c3d82002d135a3e25dd5f074db86f1ca85098f07d83ac7e34f20c93347fb8e.jpg"></figure>
 
 《ゴブリンの闘士/Goblin Grappler》
 
@@ -460,7 +460,7 @@ render_recovery:
  森田：　サイクルあるし、出たら出たでうざい。  
  黒田：　コモンで能力 3 個もあるのは珍しいね。しかも安いからいつでも取れる。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shaleskin Plower" src="https://i.ormos.uk/92/f8/92f834eef97125e0e145ba87d5d4b38b4fabc9ec7558bfbd1bf87428ab5a4524.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Shaleskin Plower" src="https://i.ormos.uk/92/f8/92f834eef97125e0e145ba87d5d4b38b4fabc9ec7558bfbd1bf87428ab5a4524.jpg"></figure>
 
 《泥岩皮の根こそぎ獣/Shaleskin Plower》
 
@@ -490,7 +490,7 @@ render_recovery:
  森田：　結局、こいつだけやと変異と相打ちになるのが悲しいんですよね。けど《板金スリヴァー/Plated Sliver》とか入れたくないし(笑)  
  黒田：　《霧衣のウミツバメ/Mistform Seaswift》なんかとは相性が良いね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Frenetic Raptor" src="https://i.ormos.uk/31/ee/31ee20c119a73a629bfc94e88308a7c8ec7e93210fda84fbc01632a3b5ae477c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Frenetic Raptor" src="https://i.ormos.uk/31/ee/31ee20c119a73a629bfc94e88308a7c8ec7e93210fda84fbc01632a3b5ae477c.jpg"></figure>
 
 《熱狂の猛禽/Frenetic Raptor》
 
@@ -515,7 +515,7 @@ render_recovery:
  森田：　でも赤緑やと別のメリットがありますね。  
  黒田：　こいつを 2 匹並べて、《ゴブリンの働き者/Goblin Dynamo》で 14 点打ったことがあるで(笑)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Dynamo" src="https://i.ormos.uk/20/46/2046ee01785d0c8d45b66be38356e2bc6ae5f3e8170cdc320bfad9dd1df84ced.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Dynamo" src="https://i.ormos.uk/20/46/2046ee01785d0c8d45b66be38356e2bc6ae5f3e8170cdc320bfad9dd1df84ced.jpg"></figure>
 
 《ゴブリンの働き者/Goblin Dynamo》
 
@@ -549,7 +549,7 @@ render_recovery:
  森田：　《タールルーム・ミノタウルス/Talruum Minotaur》がめちゃ強くなった感じ。  
  黒田：　トランプルが嬉しいな。いかにも赤いカード。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Goon" src="https://i.ormos.uk/21/1e/211e200f860515aa30cdbc82c01383f9eaf9ae0bbe4fbf5f6b4f98d40fdf5180.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Goon" src="https://i.ormos.uk/21/1e/211e200f860515aa30cdbc82c01383f9eaf9ae0bbe4fbf5f6b4f98d40fdf5180.jpg"></figure>
 
 《ゴブリンのうすのろ/Goblin Goon》
 
@@ -569,7 +569,7 @@ render_recovery:
  森田：　使うはずないと思ってたのに、海外ではやっちゃった人が出てきましたね(笑)  
  黒田：　ここでも《霧衣の究極体/Mistform Ultimus》が活躍(笑)マナの順番から考えると、究極体を 7 ターン目までハンドに抱えてるってのはありえないけど(笑)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lavaborn Muse" src="https://i.ormos.uk/89/c9/89c9aa831adc387a5534c187d868d3f360e05fd3d101ab4f64b21a1f58586cef.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lavaborn Muse" src="https://i.ormos.uk/89/c9/89c9aa831adc387a5534c187d868d3f360e05fd3d101ab4f64b21a1f58586cef.jpg"></figure>
 
 《溶岩生まれの詩神/Lavaborn Muse》
 
@@ -583,7 +583,7 @@ render_recovery:
  黒田：　パワーが上がって嬉しいのは攻撃したときやのに、なんでタップ能力なんやろうね。  
  森田：　相打ちのためにパワーを上げるのはむなしいすね。やっぱりイリュージョンがいないと嬉しくないなあ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rockshard Elemental" src="https://i.ormos.uk/4b/df/4bdfd8c001891bd9029f1beb8eadceead6463e8c9a386608706f39d0586ccdc6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rockshard Elemental" src="https://i.ormos.uk/4b/df/4bdfd8c001891bd9029f1beb8eadceead6463e8c9a386608706f39d0586ccdc6.jpg"></figure>
 
 《岩片の精霊/Rockshard Elemental》
 

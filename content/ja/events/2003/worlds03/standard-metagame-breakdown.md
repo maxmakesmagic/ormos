@@ -317,7 +317,7 @@ render_recovery:
 
 **Wake – 79**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></figure>
 
 なんと、あの青緑を抜いて最大勢力の座を奪い去ったのは...もっとも胡散臭いデッキと知られる《ミラーリの目覚め/Mirari's Wake》でした。「このデッキをプレイしているとき、それはまるで自分だけが対戦相手とは異なるフォーマットをプレイしているようだ」なんてのはよく言われていることです。これはオランダとドイツという二つの選手権大会を優勝したデッキタイプであり、昔にように秘密のデッキというわけではなくなってしまったということでしょう。そんなわけで、第1ラウンドがはじまってから辺りを見渡すと...対戦相手も、一緒に世界選手権にやってきた兄弟も、ともかく貴方自身を含めたそこら中のプレイヤーが《クローサの境界/Krosan Verge》をサクリファイスしていたわけです。最近のバージョンでは《賛美されし天使/Exalted Angel》はサイドボードにしまわれていることが多く、かわりに《正義の命令/Decree of Justice》がフューチャーされているようですね。また、マナ拘束という意味で《対抗呪文/Counterspell》よりも《マナ漏出/Mana Leak》の方が実際問題このデッキには噛み合っていたのかもしれません。ともあれ、決勝ラウンドでもこのデッキタイプのミラーマッチは少なくないでしょう。（訳注：初日全勝3名のうち2名がこのWakeだった）
 
@@ -331,7 +331,7 @@ render_recovery:
 
 **Red-Green – 28**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phantom Centaur" src="https://i.ormos.uk/b6/39/b63907223958da33a6e43b5afedd1da90f3ba89a47169e611d79112d05b05046.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phantom Centaur" src="https://i.ormos.uk/b6/39/b63907223958da33a6e43b5afedd1da90f3ba89a47169e611d79112d05b05046.jpg"></a></figure>
 
 古き良きロックンロールに勝るものなんてあるわけないですよね。そして、使われ続けてきた伝統的なパワーハウス・デッキにとって《ラノワールのエルフ/Llanowar Elves》がいなくなったことも大きすぎる損失ではなかったのです。《象の導き/Elephant Guide》や《幻影のケンタウロス/Phantom Centaur》といった強力なラインナップは相変わらずですし、このデッキを選択するものも少なくはならなかったようですね。「あまりみかけなかった」という声を会場内で耳にしましたが、やはり変容して不安定なフォーマットで戦うことを考えると、赤緑がつちかってきた歴史というのも大きな武器であるということでしょう。《たい肥/Compost》を失ったことも事実ですが、黒いデッキそのものが減ってしまえばあまり騒ぎ立てなくてもいいですよね。
 
@@ -345,7 +345,7 @@ render_recovery:
 
 **Goblins – 14**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Clickslither" src="https://i.ormos.uk/80/9d/809d6d0994bd1c98c05707a5e3c12519df7c190907aa909ba8e696cbcdc8a2b1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Clickslither" src="https://i.ormos.uk/80/9d/809d6d0994bd1c98c05707a5e3c12519df7c190907aa909ba8e696cbcdc8a2b1.jpg"></a></figure>
 
 《総帥の召集/Patriarch's Bidding》をものともせず、純粋な赤単色のゴブリン・スライを選択したプレイヤーたちが彼らです。火力呪文一揃い、そして強力な《つつき這い虫/Clickslither》を使用できるのがBiddingとの大きな違いでしょう。Bidding型と単色とを併せて「ゴブリン」と単純に括った場合、それは（Wake、青緑に次ぐ）堂々の第三勢力といえます。
 
@@ -359,7 +359,7 @@ render_recovery:
 
 **White-Black Control – 5**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Monastery" src="https://i.ormos.uk/f7/a6/f7a678f90720380fdf4b839f40cfb823ac68f4a4a540ead3a7098c30b94f4778.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Monastery" src="https://i.ormos.uk/f7/a6/f7a678f90720380fdf4b839f40cfb823ac68f4a4a540ead3a7098c30b94f4778.jpg"></a></figure>
 
 Brian Kiblerも絶賛するNassifチューンのhyper-Decreeデッキ。多くのWrath(大量除去)、単体除去、そして手札破壊とによって構成されています。たしかに、《正義の命令/Decree of Justice》と《陰謀団式療法/Cabal Therapy》のシナジーは素晴らしい。
 

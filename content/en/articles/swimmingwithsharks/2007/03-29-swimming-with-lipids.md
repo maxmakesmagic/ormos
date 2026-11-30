@@ -3344,7 +3344,7 @@ I thought it would be fun to run down the list of every creature at every size a
 13/13  
 Krosan Cloudscraper
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Krosan Cloudscraper" src="https://i.ormos.uk/0b/59/0b59c64eec86ba540da656436c085bf85554b81e1bdf374eaa1355946b5c18cd.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Krosan Cloudscraper" src="https://i.ormos.uk/0b/59/0b59c64eec86ba540da656436c085bf85554b81e1bdf374eaa1355946b5c18cd.jpg"></a></figure>
 
 Well... This one is easy because Krosan Cloudscraper is the only one! That said, he's a good man, and has contributed significantly to a number of top level decks, one archetype in particular.
 
@@ -3358,7 +3358,7 @@ Glavin's deck hybridized the Cephalid Breakfast and Loop Junktion ("Life") strat
 Phyrexian Dreadnought  
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Phyrexian Dreadnought" src="https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phyrexian Dreadnought" src="https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg"></a></figure>
 
 There is only one other available 12/12, and it doesn't have the pedigree of Phyrexian Dreadnought. The best Phyrexian Dreadnought deck was probably Adrian Sullivan's Top 32 deck from Pro Tour Rome:
 
@@ -3373,7 +3373,7 @@ The down side is that the combo doesn't work any more due to the errata on Phyre
 11/11  
 Darksteel Colossus
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Darksteel Colossus" src="https://i.ormos.uk/1f/ee/1fee9066fa4471923665e8c989c07e2042b96b59dea0e411dec56ef7e75029b7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Darksteel Colossus" src="https://i.ormos.uk/1f/ee/1fee9066fa4471923665e8c989c07e2042b96b59dea0e411dec56ef7e75029b7.jpg"></a></figure>
 
 Darksteel Colossus only had to beat two other creatures at its size, but even if competition were a bit tighter, this giant robot would probably have done fine. In fact, Darksteel Colossus has replaced the best creature of all time (who starts at 1/2, as you know) as the default kill condition in Vintage. 
 
@@ -3415,7 +3415,7 @@ Back when he was the Single Card Strategies columnist, Adrian Sullivan wrote an 
 9/7  
 Greater Gargadon
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Greater Gargadon" src="https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Greater Gargadon" src="https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg"></a></figure>
 
 Greater Gargadon has no competition at 9/7, but I'm sure that if it did, this big Beast would do just fine. I guess that Greater Gargaton will be one of the most important creatures at the upcoming [*Time Spiral* Block Constructed Pro Tour](/en/events/2007/yokohama07/pro-touryokohama-2007).
 
@@ -3431,7 +3431,7 @@ Zvi Mowshowitz says that the biggest problem with Panglacial Wurm is that some p
 8/8  
 Spectral Force
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Spectral Force" src="https://i.ormos.uk/94/83/9483d81fed93f4410dbc9548b8df5c94a9b75be6d0317d6c04791ec094dc7ce1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spectral Force" src="https://i.ormos.uk/94/83/9483d81fed93f4410dbc9548b8df5c94a9b75be6d0317d6c04791ec094dc7ce1.jpg"></a></figure>
 
 8/8 is a rough mana cost. Iconic monster Force of Nature is an 8/8, as is former Tinker lynchpin Phyrexian Colossus. *In fact*, Phyrexian Colossus, multiple copies, defined the central strategy for Tinker to win against Null Rod. Swing for eight, Tinker the Colossus for another one... It was a hell of a lot better than *no* plan.
 
@@ -3460,7 +3460,7 @@ No, of course this was never played in a competitive Constructed deck. Chris Pik
 7/10  
 Sundering Titan
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sundering Titan" src="https://i.ormos.uk/4e/3f/4e3fcb8bde85a5bcdfa72116c73fa8b6f72cf4a0628a336af12a053a0127e62b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sundering Titan" src="https://i.ormos.uk/4e/3f/4e3fcb8bde85a5bcdfa72116c73fa8b6f72cf4a0628a336af12a053a0127e62b.jpg"></a></figure>
 
 Could there have been any doubt? Monster. Monster!
 
@@ -3477,7 +3477,7 @@ This deck is from the same Top 8 as Lucas Glavin (above), but obviously has a co
 7/7  
 Verdant Force
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img src="https://i.ormos.uk/0a/45/0a45a9478e7a474241f8d5d1927ebca831a1271420c0f2dc942cfd3120c5eeee.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/0a/45/0a45a9478e7a474241f8d5d1927ebca831a1271420c0f2dc942cfd3120c5eeee.jpg"></a></figure>
 
 There is considerable competition at 7/7, including Shivan Wurm, Sliver Queen, Thorn Elemental, and Worldgorger Dragon... But Verdant Force is, according to noted fatty expert Jamie Wakefield, "the best fatty ever printed," and even if you don't agree, that wouldn't make any sense at all if Secret Force's namesake isn't the best at just 7/7.
 
@@ -3507,7 +3507,7 @@ From Gary Wise's [Wise Words: Bans](/en/events/2002/ww/wise-words-bans):
 > 
 > "Gary, you missed a detail or two"
 > 
-> <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Entomb" src="https://i.ormos.uk/ad/27/ad27eb78e7ee9d9bc2e81cd2981dce5e1dacc1ceddcbd2fff73cab0301b59518.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Entomb" src="https://i.ormos.uk/ad/27/ad27eb78e7ee9d9bc2e81cd2981dce5e1dacc1ceddcbd2fff73cab0301b59518.jpg"></a></figure>
 > 
 > Here's that chunk: Bob, playing Angry Hermit (the one with Sutured Ghoul, not the old Blastoderm deck), kept his hand, played a land and pitched another, casting Mox Diamond. He then cast Entomb, retrieved Verdant Force, and Reanimated it. Welcome to the PT kid.
 > 
@@ -3538,7 +3538,7 @@ No big finishes for this guy, but he has been played and might see play in some 
 6/7  
 Bosh, Iron Golem
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Bosh, Iron Golem" src="https://i.ormos.uk/6e/ad/6eadbe24afa65754a1e37aa650a2b06150738eb04e8b3d647e6441d8b33962d6.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bosh, Iron Golem" src="https://i.ormos.uk/6e/ad/6eadbe24afa65754a1e37aa650a2b06150738eb04e8b3d647e6441d8b33962d6.jpg"></a></figure>
 
 It's hard to turn down a giant robot with a Pro Tour win under his belt.
 
@@ -3549,7 +3549,7 @@ Rickard Osterberg actually named his deck after Bosh. Though some sources list t
 6/6  
 Akroma, Angel of Wrath
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/79/c9/79c929d47152852dc871a1a20343b95232462a0d812cb760b96b926acbdf091b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/79/c9/79c929d47152852dc871a1a20343b95232462a0d812cb760b96b926acbdf091b.jpg"></a></figure>
 
 I confess. I didn't actually look. I just assume that Akroma is the best, more significant than Spiritmonger, Mystic Enforcer, Dromar the Banisher, Rith the Awakener, or other standout 6/6s (Chapin says that Akroma is just the best white creature of all time). 
 
@@ -3608,7 +3608,7 @@ Most people had Oli winning this Pro Tour on paper... But Ken Ho's one Tarnished
 5/6  
 Mahamoti Djinn
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img src="https://i.ormos.uk/31/80/31801b4e17e13adc7fba7d696553e13b9b33ff585943ec06c0fdf0e0e56599e0.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/31/80/31801b4e17e13adc7fba7d696553e13b9b33ff585943ec06c0fdf0e0e56599e0.jpg"></a></figure>
 
 Blazing Archon and especially Patron of the Kitsune are fine men, but I think that for best body at 5/6, you have to give it to "Fat Moti." Mahamoti Djinn was always popular over the counters at gaming stores and in the kitchen table metagame, but didn't hit his stride in serious Magic until about 1997 when he first began to appear in the sideboards of "Dallas Type II" blue-white and blue-red PTQ decks. About the same time, Erik Lauer innovated the Big Blue archetype with four Mahamoti Djinns... and the rest is history.
 
@@ -3638,7 +3638,7 @@ Angel was one of the most targeted / hated decks ever, second only to High Tide 
 
 The Ponza quip comes from Angel's 7-8 "Stone Rains," Vindicate and Recoil, which were much better than Stone Rain, of course. Invasion Block was a lot like *Ravnica* Block, with a multicolored theme, but the dual lands were strictly worse... *four* mana land destruction spells were good enough in Charleston! Desolation Angel played cleanup, both Wildfire and finishing "Dragon" for the deck. I know it seems counterproductive to waste cards on mana denial one-for-ones when your plan is to Armageddon everything, but pinning one color – say blue – was not difficult, so the Ponza aspect could be used early to validate Desolation Angel later.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Desolation Angel" src="https://i.ormos.uk/44/94/4494b94160afaec261fe9e11aa9e093d10c3c5a9bf0d811b0270a366cde43262.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Desolation Angel" src="https://i.ormos.uk/44/94/4494b94160afaec261fe9e11aa9e093d10c3c5a9bf0d811b0270a366cde43262.jpg"></a></figure>
 
 There were many fine candidates at 5/4, including mirror-breaking Lumbering Satyr; format-breaking Stampeding Wildebeests; the ubiquitous Ink-Eyes, Servant of Oni; and the defining newcomer Brine Elemental. None of them, in my opinion, are or were good enough to move Desolation Angel from her perch in the murky sky.
 

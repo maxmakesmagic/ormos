@@ -1095,7 +1095,7 @@ This works in much the same way, but in a much more dramatic fashion. Activating
 
 I've heard people talking about using this as part of a Krark-Clan Ironworks combo deck, and it certainly seems like a solid plan. Myr Incubator isn't cheap to cast and activate, especially all in one turn, but it's child's play with a KCI in play.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Salvaging Station" src="https://i.ormos.uk/d7/00/d700b2d10ed4e382d49936729f3977f2c1983a09f84d46266435db4d99eef77c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Salvaging Station" src="https://i.ormos.uk/d7/00/d700b2d10ed4e382d49936729f3977f2c1983a09f84d46266435db4d99eef77c.jpg"></a></figure>
 
 ### Salvaging Station + Pyrite Spellbomb
 
@@ -1149,7 +1149,7 @@ Some other intriguing ideas include Sun Droplet, Aether Vial, Coretapper, Mirrod
 
 Oh yeah-- I almost forgot about this week's theme, Angels! Unfortunately, there are no Angels in *Fifth Dawn*, so I had to figure out *Fifth Dawn* cards that work well with other Angels.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Copper-Leaf Angel" src="https://i.ormos.uk/d6/58/d658c08b5765512f84bdac4858da4d0bebadeeec3500bde4bcba9d17e7aee178.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Copper-Leaf Angel" src="https://i.ormos.uk/d6/58/d658c08b5765512f84bdac4858da4d0bebadeeec3500bde4bcba9d17e7aee178.jpg"></a></figure>
 
 ### Crucible of Worlds + Copper-Leaf Angel
 
@@ -1209,7 +1209,7 @@ Nevermind the colored mana nightmare you'd have to go through to get a blue, a g
 
 No more messy Anarchist tricks for your Rock deck if you're looking to reuse Living Death; Eternal Witness handles that job and more with ease, finesse and on the cheap.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rite of Passage" src="https://i.ormos.uk/ed/9e/ed9edc09f2dc05b6d767de1542781ef73e07de0c9d65a8fba9f9b92e0d21c189.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rite of Passage" src="https://i.ormos.uk/ed/9e/ed9edc09f2dc05b6d767de1542781ef73e07de0c9d65a8fba9f9b92e0d21c189.jpg"></a></figure>
 
 ### Rite of Passage + Thrashing Wumpus
 

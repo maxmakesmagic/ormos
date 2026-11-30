@@ -72,7 +72,7 @@ Flametongue Kavu finished the Familiar off, but Douglas upgraded it to a Psychat
 
 ### Game 2
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nightscape Familiar" src="https://i.ormos.uk/e1/1c/e11cfddd4ee9e7b2a693c960817624088b3d52a2234c0e083945024c8df6e1f6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nightscape Familiar" src="https://i.ormos.uk/e1/1c/e11cfddd4ee9e7b2a693c960817624088b3d52a2234c0e083945024c8df6e1f6.jpg"></a></figure>
 
 Wilson drew one of the best creatures for the matchup – a Yavimaya Barbarian, but Douglas was ready for him, using Force Spike to counter the nasty critter. Douglas summoned a Nightscape Familiar, and Wilson resolved Call of the Herd. Douglas cast Psychatog, and used Circular Logic to counter a Flametongue Kavu.
 
@@ -80,7 +80,7 @@ Douglas went on the offensive uncharacteristically early for the matchup, after 
 
 Douglas got a couple of attack steps in before Wilson drew and cast Kavu Titan with kicker. Douglas topdecked Ghastly Demise, but had only two cards in his graveyard because of the Psychatogs. Douglas blocked with Familiar, taking four points of trample damage, and cast a third Psychatog during his turn!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ghastly Demise" src="https://i.ormos.uk/23/4f/234f8b7e5205e440d3b53507451c49f950eca2015179f8d790554bcf607565f0.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ghastly Demise" src="https://i.ormos.uk/23/4f/234f8b7e5205e440d3b53507451c49f950eca2015179f8d790554bcf607565f0.jpg"></a></figure>
 
 The game was stalled for several turns – which certainly worked in Douglas' advantage. Every card he drew added to the power of the 'Togs and to the potential of Ghastly Demise in his hand. Wilson summoned a Wild Mongrel. Douglas drew and cast Duress. Wilson responded by casting Fire to deal two damage to his opponent, and showed two lands.
 

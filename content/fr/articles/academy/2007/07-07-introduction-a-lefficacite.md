@@ -223,7 +223,7 @@ La plupart de ces conseils s'appliquent directement dans la construction de deck
 
 ### Rentabiliser au maximum l'utilisation du mana
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Blaze" src="https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Blaze" src="https://i.ormos.uk/c5/3d/c53d8cea587a60ab87f1aa959aa35c24d5bdc769a2c06dc2540f3fc07414fa54.jpg"></a></figure>
 
 Le mana est l'unité de base d'énergie dans Magic. Dans la mesure du possible, vous voulez utiliser tout votre mana à chaque tour. Tout mana qui n'est pas utilisé est gaspillé. Construisez votre deck de façon à utiliser tout son mana.
 
@@ -255,7 +255,7 @@ Votre deck contient-il quelques défenses contre un assaut de destruction de mai
 
 Pour résumer, les sorts impliqués dans des stratégies rapides ou difficiles ont plus de valeur.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Shadowmage Infiltrator" src="https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shadowmage Infiltrator" src="https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg"></a></figure>
 
 **Gérer la densité :** Dans "[Paquet scellé en détails](/en/articles/academy/2006/12-16-sealed-deck-walkthrough)", nous avons abordé un concept que j'ai appelé la *densité*. La *densité* est la capacité d'une carte à gagner une partie à elle seule. Shadowmage Infiltrator (Infiltrateur ombremage) est une carte dense ; si elle n'est pas contrée, elle fait rapidement basculer la partie à l'avantage de son propriétaire. Smother (Étouffer) n'est pas une carte dense ; au mieux, elle vous débarrasse d'une petite créature et c'est tout.
 

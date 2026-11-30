@@ -722,7 +722,7 @@ And that brings us up to date. As stated, *Mirrodin* is full of Elementals. Chem
 
 ### I Want To Give Target Elf Forestwalk Too!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Quicksilver Elemental" src="https://i.ormos.uk/13/f7/13f768012339a205426a0d5c173e4bb135829b14de9c501037d2c6734c7666e3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Quicksilver Elemental" src="https://i.ormos.uk/13/f7/13f768012339a205426a0d5c173e4bb135829b14de9c501037d2c6734c7666e3.jpg"></a></figure>
 
 I'm giving Rust Elemental a pass this week. Don't get me wrong: I like the card a lot, and I've [compared](/en/articles/houseofcards/2003/10-02-ornery-ornithopters) it to a half-size Lord of the Pit. I happen to know that it will come up in a future column, so it can sit on the bench this time out.
 
@@ -738,7 +738,7 @@ The deck is rounded out by Forgotten Ancient, a third Elemental that likes to sh
 
 It's at this point that I'd like to remind you that my decks are built to maximize fun, not tournament-level effectiveness and that there are no refunds for the time you spent reading this.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="War Elemental" src="https://i.ormos.uk/14/6b/146b18d0f9124dad72ea5366205a481a8ac2d6a443c635ed359c0ef4cfaf87ec.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="War Elemental" src="https://i.ormos.uk/14/6b/146b18d0f9124dad72ea5366205a481a8ac2d6a443c635ed359c0ef4cfaf87ec.jpg"></a></figure>
 
 ### March into War
 
@@ -776,7 +776,7 @@ Is fermium surprisingly squishy?
 
 Is francium just a sub-element of europium?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Living Hive" src="https://i.ormos.uk/3b/e5/3be5c4a4ff2899835ec92198884a3dc4685739bcae1e7b749ab6e7959948c6ba.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Living Hive" src="https://i.ormos.uk/3b/e5/3be5c4a4ff2899835ec92198884a3dc4685739bcae1e7b749ab6e7959948c6ba.jpg"></a></figure>
 
 ### Hives of the Scale
 

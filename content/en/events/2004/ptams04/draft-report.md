@@ -808,7 +808,7 @@ Christophe first picked Fangren Hunter and showed his intent to go Green/Blue. H
 
 Out of Osamu's pack, Herzog picked up a Talisman and a second Disciple of the Vault, both staples of an affinity based deck. .Haim received only a Battlegrowth.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Oblivion Stone" src="https://i.ormos.uk/01/ee/01ee754833644b409edba253f970615ff4201a8750da7d46654bb5d818c62b4d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oblivion Stone" src="https://i.ormos.uk/01/ee/01ee754833644b409edba253f970615ff4201a8750da7d46654bb5d818c62b4d.jpg"></a></figure>
 
 Fernandez opened a pack with both Oblivion Stone and Icy Manipulator, which went in the obvious order. Zadjner took a Fangren Hunter, seemingly ignoring the fact that Brucker was already Green directly in front of him. Herzog picked up a Pewter Golem and a Welding Jar.
 
@@ -833,7 +833,7 @@ At the end of the first round of packs, the color distribution looked something 
 
 Marc took Crystal Shard out of his second pack and Pabon was happy to receive a Clockwork Dragon. Herzog received a gift in the form of eighth pick Irradiate along with a perfect counterpart of Great Furnace. Haim, on the other hand, seemed to be in trouble, as he was consistently getting nothing out of his late picks.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Platinum Angel" src="https://i.ormos.uk/a2/37/a23750e25d0003dcfbc4d651a8cdbeb0c7926f40cd6b7da48d88261452726b76.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Platinum Angel" src="https://i.ormos.uk/a2/37/a23750e25d0003dcfbc4d651a8cdbeb0c7926f40cd6b7da48d88261452726b76.jpg"></a></figure>
 
 Pabon took Domineer over Quicksilver Elemental, leaving Zadjner to scoop up Deconstruct in front of a frustrated Brucker. Haim finally got a reprieve in the form of the sixth pick Quicksilver Elemental, while Herzog only got an off-color artifact land. Le Campion started showing thoughts towards Green with Turn to Dust and Tel-Jilad Exile.
 
@@ -860,7 +860,7 @@ Interestingly, not a single Spikeshot Goblin had been opened yet.
  7 Jose Pabon - W/U/r  
  8 Marc Le Campion - R/U
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Irradiate" src="https://i.ormos.uk/5a/7a/5a7a745dcd523bda6d1d8accdd6ad66711eefe54ff2f402903a3ef07c136201b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Irradiate" src="https://i.ormos.uk/5a/7a/5a7a745dcd523bda6d1d8accdd6ad66711eefe54ff2f402903a3ef07c136201b.jpg"></a></figure>
 
 Herzog quickly remedied that by busting one open in his third pack. He also opened a gift for Haim in the form of Viridian Shaman. Osamu seems happy to receive Granite Shard and Zadjner picked up an Elf Replica while staring pointedly at Haim and his three Domineers.
 
@@ -887,7 +887,7 @@ The final booster saw Marc selecting Thirst for Knowledge and Herzog taking Frog
  7 Jose Pabon - W/U/r  
  8 Marc Le Campion - R/U
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pentavus" src="https://i.ormos.uk/f6/4f/f64f22b9363a507820c14d174307896d2d9a046780a104ee37c8ff0a4a34faef.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pentavus" src="https://i.ormos.uk/f6/4f/f64f22b9363a507820c14d174307896d2d9a046780a104ee37c8ff0a4a34faef.jpg"></a></figure>
 
 "A bad day for affinity," said Nicolai at the close of the draft. No Myr Enforcers, few Frogmites, no Shriekers, and few Spellbombs meant that the potential for that strategy was definitely hurting. Still, double Bonesplitter and double Spikeshot with solid support should pave the way to at least a 2-1 record.
 

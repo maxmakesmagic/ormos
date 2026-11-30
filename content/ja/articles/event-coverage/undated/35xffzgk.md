@@ -209,7 +209,7 @@ render_recovery:
  森田：　黒同士やともちろん強い、けどさすがに重たいかなー。これが出る頃には勝負が決まってたりするんですよね。  
  黒田：　黒以外の色と当たったときは、重い上に大したことないサイズやから引くとむかつくな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Aphetto Dredging" src="https://i.ormos.uk/3e/1a/3e1a7306537894705c2d978743b09feccf7746ac5f70928ea4057d1229058039.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Aphetto Dredging" src="https://i.ormos.uk/3e/1a/3e1a7306537894705c2d978743b09feccf7746ac5f70928ea4057d1229058039.jpg"></figure>
 
 **《アフェット式底ざらい/Aphetto Dredging》**  
  森田：　1 体回収はさみしい、2 体は強い、3 体は意味わからんぐらい強い。  
@@ -230,7 +230,7 @@ render_recovery:
  黒田：　これもね。あ、100 枚も引いたら死んでまうわ(笑)。あらゆるフォーマットでクズやな(笑)。  
  森田：　インビテーショナルのTwo-Headed Giantでは頑張ってましたよ(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Severed Legion" src="https://i.ormos.uk/6d/9e/6d9e8fb7d32fe55c3851814eeed2fa10ae9ad80bba41715b7af70e23636b3554.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Severed Legion" src="https://i.ormos.uk/6d/9e/6d9e8fb7d32fe55c3851814eeed2fa10ae9ad80bba41715b7af70e23636b3554.jpg"></figure>
 
 **《切り刻まれた軍勢/Severed Legion》**  
  森田：　畏怖は強いー。  
@@ -242,7 +242,7 @@ render_recovery:
  森田：　タフネス 1 のクリーチャーはうざいのが多いから、それを除去できるだけで満足。けど、除去で使うより自分の《切り刻まれた軍勢》や《金切り声のノスリ》につけてしばいてる方が多い気がする。  
  黒田：　そうそう。最後の一撃入れるときはサクるから結構でかいダメージになるんよね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cruel Revival" src="https://i.ormos.uk/e5/35/e53581b6c63b1c1769a56fab71747b50d3ab588e930a0d1c764d2fe083466dcb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cruel Revival" src="https://i.ormos.uk/e5/35/e53581b6c63b1c1769a56fab71747b50d3ab588e930a0d1c764d2fe083466dcb.jpg"></figure>
 
 **《苦難の魔除け/Misery Charm》**  
  森田：　相手か自分か、どっちかが白いデッキのときは使えそう。けどそれ以外のときはクズみたいな 2 点スペル(笑)。  
@@ -255,7 +255,7 @@ render_recovery:
  森田：　それは秘密にしといてって言われてたんじゃ？(笑)  
  黒田：　そんなん知らん(笑)。あとは、種族を変えられるクリーチャーにうっかり打たないように、なんてことを覚えておけば大丈夫かな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Festering Goblin" src="https://i.ormos.uk/5a/8d/5a8dd7f607dd62b158bce9ff554c89eb89c09c4822320d383299bda7b7d3d31f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Festering Goblin" src="https://i.ormos.uk/5a/8d/5a8dd7f607dd62b158bce9ff554c89eb89c09c4822320d383299bda7b7d3d31f.jpg"></figure>
 
 **《戦慄の葬送歌/Dirge of Dread》**  
  森田：　エンドカードのくせにサイクリングが付いてるってなんかせこいなー。強いです。  
@@ -269,7 +269,7 @@ render_recovery:
  森田：　相手が白くてもサイクリング(笑)。  
  黒田：　かわいそうに(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nantuko Husk" src="https://i.ormos.uk/b2/96/b29615d5a725027110118f1de386ff185576a57712c2ea1b69dc3b5eefb1b432.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Nantuko Husk" src="https://i.ormos.uk/b2/96/b29615d5a725027110118f1de386ff185576a57712c2ea1b69dc3b5eefb1b432.jpg"></figure>
 
 **《ナントゥーコの鞘虫/Nantuko Husk》**  
  黒田：　こいつはやばい！  
@@ -284,7 +284,7 @@ render_recovery:
  黒田：　いわゆる「変異ダミー」やね。  
  森田：　やばいクリーチャーやと思って除去打って、こいつやとほんまへこむ(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wretched Anurid" src="https://i.ormos.uk/55/74/5574d9166a4206a79a0da93149b52a167db430abbd8e9b40cc4ac06dc4990eb9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wretched Anurid" src="https://i.ormos.uk/55/74/5574d9166a4206a79a0da93149b52a167db430abbd8e9b40cc4ac06dc4990eb9.jpg"></figure>
 
 **《憑依された死者/Haunted Cadaver》**  
  森田：　攻撃通ると泣きそう。  
@@ -297,7 +297,7 @@ render_recovery:
 
 **《不敬の祈り/Profane Prayers》** 黒田：　白黒専用カードやね。森田：　クレリックを集めてる人なんてそうそういないから、このカード自体が安いのもいい感じですね。2 点入ればまあ普通に使えるし。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Swat" src="https://i.ormos.uk/77/8e/778ed3b4367a06060fa2f96b27fa364099c1ac131953fe67245e18c751b0be03.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Swat" src="https://i.ormos.uk/77/8e/778ed3b4367a06060fa2f96b27fa364099c1ac131953fe67245e18c751b0be03.jpg"></figure>
 
 **《腐敗を導く者/Shepherd of Rot》**  
  黒田：　こいつはムラのあるカード。押してるときはほんとに強いけど劣勢になったとたんにゴミクズと化してまう。  
@@ -314,7 +314,7 @@ render_recovery:
  黒田：　でも、押されてるときはこんな重いカード回してる場合じゃないし、辛いところやんね。  
  森田：　タフネスが 2 しかないから、裏向きクリーチャーも止めれないんすよねー。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Smother" src="https://i.ormos.uk/a7/9a/a79acefbf5f5e805f48fea9abf579f013fc8182782aa5ea01ed3134952abfd67.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Smother" src="https://i.ormos.uk/a7/9a/a79acefbf5f5e805f48fea9abf579f013fc8182782aa5ea01ed3134952abfd67.jpg"></figure>
 
 **《歩き回る冒涜者/Walking Desecration》**  
  黒田：　うーん微妙なカード。  
@@ -329,7 +329,7 @@ render_recovery:
  森田：　これは軽くて対象にも困らない、優れた除去やと思います。  
  黒田：　リミテッドでは 4 マナ以上の重いカードもバンバン使われるから、なんであいつに打てないんやろう、って腹立つとこもありそうやけど・・・って、贅沢言い過ぎやね(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Archon" src="https://i.ormos.uk/77/e4/77e42bd8c3cc03c9f535b449aa6b5fbad10751bd38563ed4eaa1a3c9d03f6aaa.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cabal Archon" src="https://i.ormos.uk/77/e4/77e42bd8c3cc03c9f535b449aa6b5fbad10751bd38563ed4eaa1a3c9d03f6aaa.jpg"></figure>
 
 **《陰謀団の執政官/Cabal Archon》**  
  森田：　クレリックが 2,3 体いるだけでライフ差があっという間に広がってまう。回りだしたら泣きそう。  
@@ -344,7 +344,7 @@ render_recovery:
  黒田：　赤黒専用カードかな。  
  森田：　1,2 ターン目適当なゴブリン召喚、3 ターン目こいつって展開したらめちゃ強そうっすね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Prowling Pangolin" src="https://i.ormos.uk/dd/48/dd486165c04804fc2d615b6d04920e193e3a054236f0a695747a49cd03a1db3d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Prowling Pangolin" src="https://i.ormos.uk/dd/48/dd486165c04804fc2d615b6d04920e193e3a054236f0a695747a49cd03a1db3d.jpg"></figure>
 
 **《うろつくセンザンコウ/Prowling Pangolin》**  
  黒田：　でかー！  
@@ -363,7 +363,7 @@ render_recovery:
 森田：　ツボにはまったら《共生/Symbiosis》みたいな使い方ができるけど、たいがいは使いづらい《巨大化/Giant Growth》。  
  黒田：　シェイドになっても嬉しくないしなー。そもそも、そんなにたくさん黒マナ出ないのよね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blackmail" src="http://www.wizards.com/global/images/magicjp/general/Blackmail.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Blackmail" src="http://www.wizards.com/global/images/magicjp/general/Blackmail.jpg"></figure>
 
 **《記憶の彼方/Fade from Memory》**  
  森田：　素晴らしいサイクリングカード(笑)。
@@ -377,7 +377,7 @@ render_recovery:
  森田：　特に《堕ちたる僧侶》なんかに付いたときがえぐいっすね。6/4 畏怖付きって。  
  黒田：　ブロックしてから自分自身が強くなれるのも強いんよねー。まあ、それはこの急使に限ったことではないけど。とにかく、このカードは自分のデッキが黒かったら即取っていいね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Death Pulse" src="https://i.ormos.uk/ae/f4/aef406d4081c88a4393c753fba17874a7bfd5844779e42adfdc35796533fcd21.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Death Pulse" src="https://i.ormos.uk/ae/f4/aef406d4081c88a4393c753fba17874a7bfd5844779e42adfdc35796533fcd21.jpg"></figure>
 
 **《首を狩る者/Headhunter》**  
  黒田：　《憑依された死者》と違ってこいつは・・・  
@@ -393,7 +393,7 @@ render_recovery:
  森田：　墓地のゾンビも数えるのは反則や、他のやつより 2 倍ぐらいでかくなれる。  
  黒田：　しかもゾンビやから一発除去効かないし、言うことないね。だいたい 4/4 ぐらいにはなれるはず。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Boneknitter" src="http://www.wizards.com/global/images/magicjp/general/Boneknitter.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Boneknitter" src="http://www.wizards.com/global/images/magicjp/general/Boneknitter.jpg"></figure>
 
 **《のたうつ汚泥獣/Thrashing Mudspawn》**  
  黒田：　ライフが減るからって敬遠する人結構いるけど、こいつは強いなー。  
@@ -408,7 +408,7 @@ render_recovery:
  黒田:こいつがおるとゾンビデッキは急激に強くなる。《ナントゥーコの鞘虫》が再生しだしたら全然止まらんよー。  
  森田:そしてこいつもゾンビ・クレリックがせこい。守りも強くなるし、黒白のときもめちゃ活躍しますよ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Infest" src="https://i.ormos.uk/bf/d7/bfd7590a64ba3849ccc5f0f49461e7b0941c130e9b32d14ca5ee7ca1e79534f5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Infest" src="https://i.ormos.uk/bf/d7/bfd7590a64ba3849ccc5f0f49461e7b0941c130e9b32d14ca5ee7ca1e79534f5.jpg"></figure>
 
 **《蔓延/Infest》**  
  森田：　数少ない全体除去の一つ。めちゃ強い。  
@@ -425,7 +425,7 @@ render_recovery:
  森田：　うーん・・・《幸運を祈る者/Wellwisher》と、エルフ 10 体ぐらいいたら使うかな？  
  黒田：　《新たな信仰/Renewed Faith》とか、ぜひ普通に打ってきててほしいね(笑)。けど冷静に考えたら、デッキに入れて使うカードではないよな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rotlung Reanimator" src="https://i.ormos.uk/9d/13/9d13bc355eb151c9fddfcdbaa853131f151b377ae396739efe983155ba7b8a1b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rotlung Reanimator" src="https://i.ormos.uk/9d/13/9d13bc355eb151c9fddfcdbaa853131f151b377ae396739efe983155ba7b8a1b.jpg"></figure>
 
 **《壊疽の大巨人/Gangrenous Goliath》**  
  森田：　墓地から戻ってくるのを見たことはないけど、普通に 5 マナ 4/4 が強いかな？  
@@ -438,7 +438,7 @@ render_recovery:
 **《荒廃の言葉/Words of Waste》**  
  森田：　またライブラリー保護カードっすね。これはほんまにテキストを読む必要もないクズ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></figure>
 
 **《漆黒の刃の死神/Ebonblade Reaper》**  
  森田：　これが炸裂する瞬間を見てみたい。けど実際には変異コストが重すぎて通らないですよねー。  
@@ -451,7 +451,7 @@ render_recovery:
  森田：　プレリの時、7 枚全部土地に交換されてるとこを見たけど、それ以外で爆発したのを見たことないなー。  
  黒田：　かなり状況が限定されるカードやね。5 ターン目やと手札がもう 2 枚ぐらいしか残ってない、なんてこともよくあるし。まあ一応デッキに入れとくかな？っていうぐらいのカード。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Visara the Dreadful" src="https://i.ormos.uk/d2/f1/d2f181453f843c9a0e955bf68c5f06dc1f45ec29308cd5eb5743eeecb52d5924.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Visara the Dreadful" src="https://i.ormos.uk/d2/f1/d2f181453f843c9a0e955bf68c5f06dc1f45ec29308cd5eb5743eeecb52d5924.jpg"></figure>
 
 **《戦慄をなす者ヴィザラ/Visara the Dreadful》**  
  森田：　強すぎ。  
@@ -469,7 +469,7 @@ render_recovery:
 **《力ずくの戦略/Strongarm Tactics》**  
  黒田：　次いきましょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Silent Specter" src="https://i.ormos.uk/ad/d2/add2fca578eaff13eca7d9ecab6617431a981e513e6738b4a7582a07573e2558.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Silent Specter" src="https://i.ormos.uk/ad/d2/add2fca578eaff13eca7d9ecab6617431a981e513e6738b4a7582a07573e2558.jpg"></figure>
 
 **《沈黙の死霊/Silent Specter》**  
  森田：　4/4 飛行ってだけで十分やばいのに、この能力はえげつない。  
@@ -485,7 +485,7 @@ render_recovery:
  森田：　《共生するエルフ》なんかの、昆虫が出るシリーズと特に相性がいいっすね。あと《アフェット式底ざらい》もぐっと強くなる。要は、「クリーチャーカード」を引けなくなった方が負けなんですよね。サイズとかどうでも良くなってまう。  
  黒田：　トーナメントパックやと、これと《定員過剰の墓地》が良く一緒に入ってるから、それだけでコンボってるのよね(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Grinning Demon" src="https://i.ormos.uk/9c/a9/9ca922222b3bc70a613b6dfa81b0169a939db4a9e1095e1c0c241a8f1b63a79e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Grinning Demon" src="https://i.ormos.uk/9c/a9/9ca922222b3bc70a613b6dfa81b0169a939db4a9e1095e1c0c241a8f1b63a79e.jpg"></figure>
 
 **《にやにや笑いの悪魔/Grinning Demon》**  
  森田：　こいつは引いたら嬉しくなるけど、実は大したことないっすね。  

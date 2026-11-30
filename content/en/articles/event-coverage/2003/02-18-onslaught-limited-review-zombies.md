@@ -470,7 +470,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
 ### The Cards
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Visara, the Dreadful" src="https://i.ormos.uk/d6/3e/d63e4a554c1a91dd0cda0cde4fb759407dcc3cc5b7302f1a2c607f1bde5cc294.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Visara, the Dreadful" src="https://i.ormos.uk/d6/3e/d63e4a554c1a91dd0cda0cde4fb759407dcc3cc5b7302f1a2c607f1bde5cc294.jpg"></a></figure>
 
 **Visara, the Dreadful**  
  Do not listen to people who say the following: “Rorix is the best card in *Onslaught*”, “Exalted Angel is the best card in *Onslaught*”, “Silvos is the best card in *Onslaught*”, “Quicksilver Dragon is the best card in *Onslaught*” or “Contested Cliffs is the best card in *Onslaught*”. Those people fall into a category I like to call “wrong”. Lady Visara is the one and only.
@@ -480,7 +480,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Infest" src="https://i.ormos.uk/3e/8a/3e8aafd6c72e5aef1449836af823e467efbea029d106d22cc0a13a7841b36b81.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Infest" src="https://i.ormos.uk/3e/8a/3e8aafd6c72e5aef1449836af823e467efbea029d106d22cc0a13a7841b36b81.jpg"></a></figure>
 
 **Infest**  
  Mass kill is good, and a cheap casting cost on it is quite the bonus. If nothing else, you can cast it turn four, taking out two opposing morphs and most two drops and get massive card advantage out of it, but it’s better than that, allowing you to play fatter creatures and set your opponent up for the ultimate fall. The moment you draft Infest, if your other color hasn’t been decided, try to go green. Fat men and Symbiotic guys should work pretty well here.
@@ -490,7 +490,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Death Pulse" src="https://i.ormos.uk/6b/2d/6b2dc7698c766659340851c697d0fad618b8eedd624e7515e339a1d6d0c6b786.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Death Pulse" src="https://i.ormos.uk/6b/2d/6b2dc7698c766659340851c697d0fad618b8eedd624e7515e339a1d6d0c6b786.jpg"></a></figure>
 
 **Death Pulse**  
  The inability to cope with the bomb it the only reason Pulse sits behind Revival. The cycling is great, either in dealing with Sparkmith and Wellwisher or when used in combat as a trick, while the spell itself is effective for the cost, killing zombies or anything else that isn’t massive. A very strong all-around card, once you have a couple of Revivals, you definitely take Pulse over the third.
@@ -503,7 +503,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Husk" src="https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Husk" src="https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg"></a></figure>
 
 **Nantuko Husk**  
  It looks so innocent, but the reality is that the Husk is a game breaker. Attacking into it is pointless, regardless of which other creatures are out and we haven’t even started on Symbiotic Elf, Symbiotic Beast or Rotlung Reanimator. My personal favorite start in the entire format is turn 2 Wirewood Herald, turn 3 Husk, turn 4 attack, sac the Herald, go get Symbiotic Elf. That, folks, is what we call “broken”.
@@ -518,7 +518,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gluttonous Zombie" src="https://i.ormos.uk/2c/ee/2cee1c6b8f44180e23263f2b937a1e458557bdc2269e726d0f77b6df1294d21c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gluttonous Zombie" src="https://i.ormos.uk/2c/ee/2cee1c6b8f44180e23263f2b937a1e458557bdc2269e726d0f77b6df1294d21c.jpg"></a></figure>
 
 **Gluttonous Zombie**  
  This may be a little high by virtue of the casting cost to size ratio, but its remarkable how often this card has been decisive in the games I’ve played with and against it. Yes, the black or red rule means it’s just a 3/3 against three of the other decks at the table quite often, but ‘Smith usually won’t kill it and neither will Shock, and that translates to big issues for the four red decks under that same rule.
@@ -531,7 +531,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Undead Gladiator" src="https://i.ormos.uk/5b/5c/5b5cc84c774205b25a8c55a476f90146cc751e7e75875f5b8fc56c8b1a8c8955.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Undead Gladiator" src="https://i.ormos.uk/5b/5c/5b5cc84c774205b25a8c55a476f90146cc751e7e75875f5b8fc56c8b1a8c8955.jpg"></a></figure>
 
 **Undead Gladiator**  
  First things first: until you actually bring the Gladiator back to your hand, it’s a poor card, a very bad Spined Basher. That said, the cycling ability and return-to-hand function allow you to motor through your deck, finding your power cards and mean that nothing is useless. Never drawing a bad card ever again, even at the cost of four mana, is pretty sweet once you have seven lands or so. Moves up when you have Lightning Rift.
@@ -544,7 +544,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dirge of Dread" src="https://i.ormos.uk/6e/87/6e87e993bdc85d470d1078f6f40b6af7ee49ce4e7e5d06181396903615ad5d50.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dirge of Dread" src="https://i.ormos.uk/6e/87/6e87e993bdc85d470d1078f6f40b6af7ee49ce4e7e5d06181396903615ad5d50.jpg"></a></figure>
 
 **Dirge of Dread**  
  Meanwhile, Dirge keeps moving up for me. Any card that cycles and does something at the same time has a lot of value, but Dirge is extraordinary in that it is capable of winning a game with either of its abilities while never proving useless or harmful. With *Legions* in, it may pass Legion for me.
@@ -557,7 +557,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wretched Anurid" src="https://i.ormos.uk/63/a8/63a80c7bbe43c7970d14b155cffd948a7e9e512c1d3fadaf3d504a1be99b8e43.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wretched Anurid" src="https://i.ormos.uk/63/a8/63a80c7bbe43c7970d14b155cffd948a7e9e512c1d3fadaf3d504a1be99b8e43.jpg"></a></figure>
 
 **Wretched Anurid**  
  First, everyone loved him. Then, everyone hated him. Well, if you’re still stuck in that second group, I have bad news for you: you’re been playing the Anurid wrong. This card’s function is, hopefully, to get in three to six points before making a trade, an attitude you have to force on your opponents with aggressive play. Don’t give them time to draw that annoying solution. Simply put, you’re getting a zombie and a beast, both of which can reap major benefits for two mana. Oh yeah, and that 3/3 body isn’t bad either.
@@ -570,7 +570,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fallen Cleric" src="https://i.ormos.uk/d2/97/d297ab47471fd38ee6d26e74bd2596b21a2ce6fbe9725efef9c137a1263f6d5c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fallen Cleric" src="https://i.ormos.uk/d2/97/d297ab47471fd38ee6d26e74bd2596b21a2ce6fbe9725efef9c137a1263f6d5c.jpg"></a></figure>
 
 **Fallen Cleric**  
  Nothing special most of the time, the Cleric can really tear right though those black-white cleric decks you’ll be encountering more now with Legions. That, plus its zombie status and high casting cost make it attractive for the little reasons. Don’t pick it with prejudice, but it should make your deck most or the time.
@@ -583,7 +583,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aphetto Vulture" src="https://i.ormos.uk/61/e6/61e6f41d07854eba08c40570b27514fda7193a4d9850a70dae8b4426da6723be.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aphetto Vulture" src="https://i.ormos.uk/61/e6/61e6f41d07854eba08c40570b27514fda7193a4d9850a70dae8b4426da6723be.jpg"></a></figure>
 
 **Aphetto Vulture**  
  Flyers are good and flyers that don’t die are better, but not when they cost six mana and provide a Shockable body. The reason R&D was willing to make the Vulture so good at dying is because it dies so easily and the sad truth is that the Vulture is just too slow. Occasionally, it’ll win you a game by trading for a flyer every turn when your opponent is trying to outrace time, but even that stagnates your game while they get new cards and that means they’ll eventually find a win method.
@@ -596,7 +596,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Unholy Grotto" src="https://i.ormos.uk/64/de/64de36aad2582f20a72f8f3f0fc55e919cc5aca3b22ccee9c6b641c31ef2bfad.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Unholy Grotto" src="https://i.ormos.uk/64/de/64de36aad2582f20a72f8f3f0fc55e919cc5aca3b22ccee9c6b641c31ef2bfad.jpg"></a></figure>
 
 **Unholy Grotto**  
  Unless you have some of the zombies at or near the top of this list, the Grotto isn’t exciting, returning cards you don’t necessarily want to draw. That said, recursive Rotlung Reanimators, Festering Goblins and Nantuko Husks can be an extraordinarily painful thing to see from the other side of the table. Don’t play it if you’re three colors; the strain on your mana isn’t worth it.
@@ -612,7 +612,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fade from Memory" src="https://i.ormos.uk/d9/b6/d9b6ebfc6c88f03a54dc4b30c2a75065cd18e46ebc1e99add93b77b09c29dc5d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fade from Memory" src="https://i.ormos.uk/d9/b6/d9b6ebfc6c88f03a54dc4b30c2a75065cd18e46ebc1e99add93b77b09c29dc5d.jpg"></a></figure>
 
 **Fade from Memory**  
  Possibly the single most underdrafted card in the format, Fade From Memory isn’t entirely useful as a spell, but its very cheap cycling cost in a color low on cycling cards gives it value that most drafters don’t seem to recognize. If you see it 12th or 13th, please pick it up: you won’t regret it when you open the Lightning Rift next pack or find you only have twenty playables.
@@ -622,7 +622,7 @@ Black is notably short on bombs in *Onslaught*, but makes up for that with an ab
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gravespawn Sovereign" src="https://i.ormos.uk/2e/6e/2e6ebbfc14ac6643997ac5acab58f6e766936476ce005a040d11c0c886919122.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gravespawn Sovereign" src="https://i.ormos.uk/2e/6e/2e6ebbfc14ac6643997ac5acab58f6e766936476ce005a040d11c0c886919122.jpg"></a></figure>
 
 **Gravespawn Sovereign**  
  Zombies are aggressive, and as such, they long to attack. At the same time, the Sovereign is a 3/3 for six, suggesting its ability should be more powerful than Morphling and yet that ability is contingent on four other zombies living and the graveyards having something special. Just play the off-color morph.

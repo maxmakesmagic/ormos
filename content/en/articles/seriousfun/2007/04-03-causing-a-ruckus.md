@@ -475,7 +475,7 @@ They looked at me blankly, until they doped out exactly what this all meant. And
 
 Ian flinched. "I'll Lightning Bolt the Predator in response."
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Kavu Predator" src="https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kavu Predator" src="https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg"></a></figure>
 
 "That's fine," I said, lobbing a Healing Leaves at Jack. "Here, Jack, have three life!" But you know, he didn't seem grateful at *all*.
 
@@ -512,7 +512,7 @@ But you know, even with the untuned deck, Jack's transformed the nature of our l
 
 Jack came along, and suddenly there was some real ugly. Either you killed Heartless before it went active, or the game got a lot shorter. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Heartless Hidetsugu" src="https://i.ormos.uk/f1/e8/f1e8f832f26fc01315073e70950b54d284526fd28723892427557e80c0d338d2.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Heartless Hidetsugu" src="https://i.ormos.uk/f1/e8/f1e8f832f26fc01315073e70950b54d284526fd28723892427557e80c0d338d2.jpg"></a></figure>
 
 Mind you, this is not the deck to play if you always want to *win*. Like the Kavu Predator deck, this is often an all-or-nothing gamble: you make the big power play or you wind up praying for [your opportunity to punch through](/en/articles/seriousfun/2007/03-20-go-for-the-gusto). You'll almost always have a crazy big effect upon the game, and you can often play kingmaker, but you don't always get to be the king. And sometimes, especially when everyone's at 3 life or so, you force a lot of draws with an Earthquake.
 

@@ -612,7 +612,7 @@ render_recovery:
  森田：　ナイスブロッカー、ナイスビースト。  
  黒田：　すごい、二言で全部説明できてる(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Snarling Undorak" src="https://i.ormos.uk/47/f5/47f5ad96c6f3d6ba42422158f7c350d584ab635a4493231a01263459988ea6ca.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Snarling Undorak" src="https://i.ormos.uk/47/f5/47f5ad96c6f3d6ba42422158f7c350d584ab635a4493231a01263459988ea6ca.jpg"></figure>
 
 《うなるアンドラック/Snarling Undorak》  
  黒田：　緑のトップコモンはこれかな。  
@@ -629,7 +629,7 @@ render_recovery:
  黒田：　緑の濃いデッキだとやたら強いね。  
  森田：　2マナで2/3が抜群のサイズで、裏向きが出てきてもしばらくは無視して殴れる。いっぱい取れると強いですね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Vitality Charm" src="https://i.ormos.uk/fc/3f/fc3f07882dd7e6096b6dc67edd0e5da6d378f51ade307a3df478ab6c5e6d8607.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Vitality Charm" src="https://i.ormos.uk/fc/3f/fc3f07882dd7e6096b6dc67edd0e5da6d378f51ade307a3df478ab6c5e6d8607.jpg"></figure>
 
 活力の魔除け/Vitality Charm》  
  森田：　どの能力も使えるいいカードだと思います。  
@@ -648,7 +648,7 @@ render_recovery:
  森田：　変異コストが重いけど、まあでかいししょうがないかな。  
  黒田：　でも、こいつを大事にして、後々まで取っておくとしんどくなる。裏向き同士のときに積極的に相打ち取ってもいい気がするなあ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Krosan Tusker" src="https://i.ormos.uk/81/65/81653d2fd8ea2a93375ef32a30ae1cdd607bea03d66a3d93e87c4251a0021888.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Krosan Tusker" src="https://i.ormos.uk/81/65/81653d2fd8ea2a93375ef32a30ae1cdd607bea03d66a3d93e87c4251a0021888.jpg"></figure>
 
 《クローサの大牙獣/Krosan Tusker》  
  森田：　普通に呼ぶことはそんなに無い。サイクリングするだけでアドバンテージだし、その方がいいっすね。  
@@ -660,7 +660,7 @@ render_recovery:
  森田：　僕も最初弱いと思ってたら、うざいのなんの。全然ゲームが終わらないっすね。除去できないと大変なことになる。  
  黒田：　前に使ったとき、ライフが300点を超えて、計算すんのめんどくなって止めたよ(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Barkhide Mauler" src="https://i.ormos.uk/96/a1/96a1132fe5975bcdf2ec82864116a754af13ebc3575720f0519f1a3040847ba7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Barkhide Mauler" src="https://i.ormos.uk/96/a1/96a1132fe5975bcdf2ec82864116a754af13ebc3575720f0519f1a3040847ba7.jpg"></figure>
 
 《樹皮革のやっかいもの/Barkhide Mauler》  
  森田：　わかりやすい。  
@@ -680,7 +680,7 @@ render_recovery:
  森田：　・・・・。  
  黒田：　相手が森を使ってても入れないんやけど。いつ使うの(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wirewood Elf" src="https://i.ormos.uk/b1/a9/b1a91a1304bd987fc4016283d52b1060c56f092a7b41d3574f2c33d96fc793b8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wirewood Elf" src="https://i.ormos.uk/b1/a9/b1a91a1304bd987fc4016283d52b1060c56f092a7b41d3574f2c33d96fc793b8.jpg"></figure>
 
   
 ワイアウッドのエルフ/Wirewood Elf》  
@@ -695,7 +695,7 @@ render_recovery:
  黒田：　普通の《巨大化/Giant Growth》と比べるとやっぱり不安定やね。  
  森田：　でも、+2/+2以上だったらまあ我慢できるかな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wirewood Savage" src="https://i.ormos.uk/f0/04/f00422a7f6cac24b2c822311628c4f10e03e36764f86d96552b607437d716f81.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wirewood Savage" src="https://i.ormos.uk/f0/04/f00422a7f6cac24b2c822311628c4f10e03e36764f86d96552b607437d716f81.jpg"></figure>
 
 《ワイアウッドの野人/Wirewood Savage》  
  森田：　こいつは強い、場にいるだけで相手がビースト呼びたくなくなるし、こっちは呼ぶとむちゃくちゃ強いし。  
@@ -710,7 +710,7 @@ render_recovery:
  森田：　緑やし、でかい奴や！って思って2 体でブロックしたらこいつやって、めちゃへこんだことが何回かありますよ。  
  黒田：　表向きで召喚することはほとんどないね。それやと変異が付いてる意味無くなってまう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elven Riders" src="https://i.ormos.uk/18/8a/188afcc187ec0599a454a1e3d95342629bd42e01b425fb71465b35b61afe216d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Elven Riders" src="https://i.ormos.uk/18/8a/188afcc187ec0599a454a1e3d95342629bd42e01b425fb71465b35b61afe216d.jpg"></figure>
 
 《エルフの騎手/Elven Riders》  
  森田：　ほとんどアンブロッカブルで、3/3。かなり優秀なクリーチャーですね。  
@@ -727,7 +727,7 @@ render_recovery:
  黒田：　これはまだ使ったことがないなー。  
  森田：　《平和な心/Pacifism》とか《争乱の崖地/Contested Cliffs》とか、割りたいカードがあるなら。サイドカードっすね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Symbiotic Beast" src="https://i.ormos.uk/4f/9c/4f9cf1edd73fd48ddfdd70789ef9be7f3afada1106b447ce457486ccc6fbd12d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Symbiotic Beast" src="https://i.ormos.uk/4f/9c/4f9cf1edd73fd48ddfdd70789ef9be7f3afada1106b447ce457486ccc6fbd12d.jpg"></figure>
 
   
 《共生する獣/Symbiotic Beast》  
@@ -746,7 +746,7 @@ render_recovery:
  森田：　能力はあんまりうれしくないけど、ウィザードなとこがポイント。  
  黒田：　ちっこいからいつ除去られてもおかしくないけど、溶岩使いの技/Lavamancer’s Skill》を付けると強いね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Primal Boost" src="https://i.ormos.uk/42/f8/42f873ae9a71688499e321b629231ab4b9f3ac2d0bd7870608e1f9dc4fd01746.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Primal Boost" src="https://i.ormos.uk/42/f8/42f873ae9a71688499e321b629231ab4b9f3ac2d0bd7870608e1f9dc4fd01746.jpg"></figure>
 
   
 《原初の支援/Primal Boost》  
@@ -763,7 +763,7 @@ render_recovery:
  森田：　トランプルはおまけかな。抜けても1点ぐらいだし。  
  黒田：　でも、《エルフの騎手》に付いたときだけはシャレにならんで。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Towering Baloth" src="https://i.ormos.uk/ab/fa/abfa5291c41afefac83c595433b855bf2c538998933c06522186ec018e7a71e1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Towering Baloth" src="https://i.ormos.uk/ab/fa/abfa5291c41afefac83c595433b855bf2c538998933c06522186ec018e7a71e1.jpg"></figure>
 
 そびえ立つベイロス/Towering Baloth》  
  黒田：　やっぱり大雑把なクリーチャーが多いな(笑)。  
@@ -776,7 +776,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Venomspout Brackus" src="https://i.ormos.uk/cc/4f/cc4f58a0a2f1abc128f11da4d6da4b092ade6fd89e97adbdadf34b1ab41b73b8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Venomspout Brackus" src="https://i.ormos.uk/cc/4f/cc4f58a0a2f1abc128f11da4d6da4b092ade6fd89e97adbdadf34b1ab41b73b8.jpg"></figure>
 
 《毒噴きブラッカス/Venomspout Brackus》  
  黒田：　緑のアンコは表返るとへこむのばっかりや。  
@@ -804,7 +804,7 @@ render_recovery:
 
 ### ■　レア
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/ed/51/ed51a8af43120284e9cea44b96e76a701b6319ed85fd0fb9a0cbd9d9e15b3ad2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/ed/51/ed51a8af43120284e9cea44b96e76a701b6319ed85fd0fb9a0cbd9d9e15b3ad2.jpg"></figure>
 
 《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》  
  森田：　簡単、簡単。  
@@ -827,7 +827,7 @@ render_recovery:
 《頑強な決意/Steely Resolve》  
  黒田：　普通は使わんカードやね。一回、エルフ12体と
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Voice of the Woods" src="https://i.ormos.uk/31/f2/31f2bb0aa68a11fe2e221467aff795742c032f293a2726024d8992d8f065bba1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Voice of the Woods" src="https://i.ormos.uk/31/f2/31f2bb0aa68a11fe2e221467aff795742c032f293a2726024d8992d8f065bba1.jpg"></figure>
 
 が入ってるときはさすがに使ったけど。そういう特殊なとき以外はいらないと思う。
 
@@ -847,7 +847,7 @@ render_recovery:
  森田：　まあまあ、こっちは変異が付いてるし、一応我慢できますよ。  
  黒田：　他の裏向きと相打ちになったらすごくうれしい(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Kamahl, Fist of Krosa" src="https://i.ormos.uk/b3/08/b3083d048207280bafea9fddc882841ba41c921a89a797a8267a32b4730f2bc4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Kamahl, Fist of Krosa" src="https://i.ormos.uk/b3/08/b3083d048207280bafea9fddc882841ba41c921a89a797a8267a32b4730f2bc4.jpg"></figure>
 
 クローサの拳カマール/Kamahl, Fist of Krosa》  
  森田：　こいつを呼んで、次のターンまで生きてるかどうかが勝負。生き残ってれば勝ち。  
@@ -862,7 +862,7 @@ render_recovery:
  森田：　5体揃えばねー。  
  黒田：　さっきも言ったけど、《幸運を祈る者》3体を含むエルフ12体に《頑強な決意》まで入れて、3 人と対戦して、能力を起動したのは2 回やった(笑)。所詮こんなもん。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mythic Proportions" src="https://i.ormos.uk/3e/e4/3ee4c7c15b79f05e9eb631e645ab937f863381856464d312c7096a44712fed32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mythic Proportions" src="https://i.ormos.uk/3e/e4/3ee4c7c15b79f05e9eb631e645ab937f863381856464d312c7096a44712fed32.jpg"></figure>
 
   
 《神話的体形/Mythic Proportions》  
@@ -882,7 +882,7 @@ render_recovery:
 《動物の魅了/Animal Magnetism》  
  黒田：　もう1 マナ軽かったら使ったかもしれないけど、5 マナは重い。前に一回使ったら、火力が三枚墓地に落ちて、場に出たのは
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></figure>
 
 。二度と使うか！って思った(笑)。
 
@@ -899,7 +899,7 @@ render_recovery:
  森田：　ライブラリーが切れませんね。それだけかな。  
  黒田：　そうやね。この能力を使うってことは、ライブラリーから1マナ2/2 の熊クリーチャーを引いてるのと同じ。どう考えても、ライブラリーの中にあるカードはそれより強いはず。こんなのをデッキに入れてる場合じゃないね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Arcanis the Omnipotent" src="https://i.ormos.uk/1a/10/1a10db57c554e12ca59bc136e900d8aecf1ad2f9d7dc58b480bacd48b480b600.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Arcanis the Omnipotent" src="https://i.ormos.uk/1a/10/1a10db57c554e12ca59bc136e900d8aecf1ad2f9d7dc58b480bacd48b480b600.jpg"></figure>
 
 でもおるなら話は違うけどね(笑)。
 

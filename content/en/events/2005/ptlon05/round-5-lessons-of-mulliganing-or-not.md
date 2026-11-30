@@ -257,7 +257,7 @@ This game started off very slowly with both players trading Shinen of Star's Lig
 
 Split-Tail Miko took most of the wind out of the Genju's sails and Billy's Mothrider Samurai was sidelined with Cage of Hands, leaving him with the Genju and Shimmering Glasskite to race against the Devouring Greed he knew DeRosa was holding. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Devouring Greed" src="https://i.ormos.uk/d7/35/d735bd05184144482e383dc011a872cbc5626a12ff939c749f981153d5d3641d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Devouring Greed" src="https://i.ormos.uk/d7/35/d735bd05184144482e383dc011a872cbc5626a12ff939c749f981153d5d3641d.jpg"></a></figure>
 
 Silverstorm Samurai ambushed a Dreamcatcher but Billy cashed it in with Hundred-Talon Strike on an unblocked flier. DeRosa cracked back with Harsh Deceiver and the Samurai. Plow through Reito dropped Billy down to nine. When DeRosa played Cruel Deceiver, Billy sighed and said, "Devouring Greed."
 
@@ -317,7 +317,7 @@ DeRosa 1, Postlethwait 1
 
 Osyp rolled his eyes as he looked at the hands each player decided to keep. DeRosa kept a very slow hand with five-drops while Billy decided to keep a hand with three plains and blue creatures. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Innocence Kami" src="https://i.ormos.uk/c5/5b/c55bcaf574dbf93f3b1bf57364a098f4d93555108b4a6640d6638d93f73e0f3c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Innocence Kami" src="https://i.ormos.uk/c5/5b/c55bcaf574dbf93f3b1bf57364a098f4d93555108b4a6640d6638d93f73e0f3c.jpg"></a></figure>
 
 DeRosa made a spirit token end of turn and bashed in for a point. Neither player did anything - Billy had only Plains while DeRosa's curve went from one to five. Eventually DeRosa hit his magic number and began playing out Kami of the Painted Road and Kami of Tattered Shoji. Billy hit an Innocence Kami with five Plains in play which was effectively a quadruple mulligan. 
 

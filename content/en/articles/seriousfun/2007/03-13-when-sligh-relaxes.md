@@ -739,7 +739,7 @@ What the Sligh deck emphasized was the importance of the *mana curve*. Your oppo
 
 What the Sligh deck did was put people on a clock. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblins of the Flarg" src="https://i.ormos.uk/a6/8e/a68e3252ce1fbb3c32034a2027fa58eeeba2f1697d3bc0ea6d3a9854749be348.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblins of the Flarg" src="https://i.ormos.uk/a6/8e/a68e3252ce1fbb3c32034a2027fa58eeeba2f1697d3bc0ea6d3a9854749be348.jpg"></a></figure>
 
 This led to an interesting balance. In the days before the importance of Sligh was recognized, what mattered in Magic was power. Now there was another element: time. Sure, that six-mana spell was awfully potent, but could you guarantee you’d survive to turn 6 to cast it?
 
@@ -779,7 +779,7 @@ If it was just that, then echo *still* wouldn’t be that good. But there are th
 **The “Wider Targets” Rule**  
  In a duel, if you spend a turn to play some echo creature, chances are darned fine that your opponent will kill or bounce it. I mean, why not? What else do they have to do? There’s one guy to kill, and you’re it, so why *not* mess with your dudes? 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Flamecore Elemental" src="https://i.ormos.uk/f0/6a/f06a4143e523746909816fa54a42c97bd1ad29bd59b850c5556c23c90ff7a415.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Flamecore Elemental" src="https://i.ormos.uk/f0/6a/f06a4143e523746909816fa54a42c97bd1ad29bd59b850c5556c23c90ff7a415.jpg"></a></figure>
 
 But in multiplayer? Is that Flamecore Elemental worth wasting a Sudden Death on? Especially when you know that others will be casting more threatening spells later on?
 
@@ -792,7 +792,7 @@ Which means that an echo creature is much more likely to survive and be worth yo
 **The Early Deterrent Rule**  
  In a multiplayer game, it’s good to have an early defense that’s strong but not overwhelming. If you don’t play anything until turn six, there’s a good chance that everyone will puppy-pile your defenseless butt until you’re dead. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mogg_War_Marshal" src="https://i.ormos.uk/e5/25/e52549e41e3fe201d63e7a5ec8ca3118ebe64b367f39f3a3a5d9fc18e155232d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mogg_War_Marshal" src="https://i.ormos.uk/e5/25/e52549e41e3fe201d63e7a5ec8ca3118ebe64b367f39f3a3a5d9fc18e155232d.jpg"></a></figure>
 
 Thus, playing something early on that serves as a deterrent is good. It keeps people off your face, allowing you to build cards in quiet isolation. And in that role, a second-turn Albino Troll or Mogg War Marshal serve admirably. Sure, they can attack you, but why? They’ll lose stuff for no real advantage.
 
@@ -813,7 +813,7 @@ You’re outmatched from the get-go in multiplayer. Thus, your only chance is to
   
 **• Multiplicity[\*](#footer)**: If you can only play one card at a time, make sure that card can do multiple things at once. Howzabout a Firemaw Kavu, which can destroy at least two creatures and block or attack to potentially off a third? Or a Subterranean Shambler, which will destroy all those Saproling tokens not once but twice... Or a Crater Hellion to destroy everything four toughness or less? Or a Bone Shredder to destroy someone’s dude, or a Multani’s Acolyte to draw a card, or a Hunting Moa to make your guys bigger or trigger Simic events, or.... 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Acridian" src="https://i.ormos.uk/b4/c9/b4c9907e8d8bafc24b9661854b61c9845f4905990d084c1f4f9bf372b968b60b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Acridian" src="https://i.ormos.uk/b4/c9/b4c9907e8d8bafc24b9661854b61c9845f4905990d084c1f4f9bf372b968b60b.jpg"></a></figure>
 
 ...oh, you get the idea. Echo creatures often have cool effects when they come into play, meaning that they serve as both a creature *and* a spell, making them extra-efficient for the long haul of multiplayer. That makes them super-good.
 
@@ -849,7 +849,7 @@ This deck has a couple of routes to victory, depending on your style:
   
  3) Attack with your dudes, pounding them with double-striking Stonecloakers. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Magus of the Disk" src="https://i.ormos.uk/59/47/59476c3f730e4284cc6d707289aa54454fbb68a2d0553f10d30b129a86612d2d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Magus of the Disk" src="https://i.ormos.uk/59/47/59476c3f730e4284cc6d707289aa54454fbb68a2d0553f10d30b129a86612d2d.jpg"></a></figure>
 
 There are a fair number of tricks in this deck, including:
 
@@ -881,7 +881,7 @@ The theme is simple:
   
  3) When you’re ready, either hard-cast a big fatty (you’ll have the mana) or attack with a swarm of weenies and Vitalizing Wind them out of existence. They never see it coming, and be sure to use Rancor to maximize that ugly trample damage. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Stampeding Serow" src="https://i.ormos.uk/5a/d2/5ad2e9023b1802e989224d0e48c8cd66edd7583e6e3fa6caa22b8d308afc9b6c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stampeding Serow" src="https://i.ormos.uk/5a/d2/5ad2e9023b1802e989224d0e48c8cd66edd7583e6e3fa6caa22b8d308afc9b6c.jpg"></a></figure>
 
 That’s it. This deck is a one-trick pony that comes blazing out of the gates, but it’s quite the pony. You’d think it’d be vulnerable to Wrath of God, but the whole “draw cards with the critters that comes into play” makes it surprisingly resilient; there have been a lot of times where I’ve had a massive army on the table and seven cards in hand, ready to reload in an instant at the slightest whiff of destruction.
 

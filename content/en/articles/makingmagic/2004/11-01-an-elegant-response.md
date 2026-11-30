@@ -289,7 +289,7 @@ It would be educational and enlightening but possibly quite annoying. This is wh
 > 
 > **Con:** But not in execution.
 > 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ice Cauldron" src="https://i.ormos.uk/6d/d1/6dd1c3e12bf847e3b5302ae3de795067a5de112fc6ee4d7b3db117642e97bc14.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Ice Cauldron" src="https://i.ormos.uk/6d/d1/6dd1c3e12bf847e3b5302ae3de795067a5de112fc6ee4d7b3db117642e97bc14.jpg"></a></figure>
 > 
 > **Pro:** Correct.
 > 
@@ -353,7 +353,7 @@ As with any grouping, be aware that some people fall between the above groups. B
 
 Whenever a designer sits down to design a card, his ultimate goal is a card that is elegant in both concept and execution. And sometimes, he pulls both off. Sometimes he pulls off just one. And sometimes, he pulls off neither. Let’s examine: 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Time Walk" src="https://i.ormos.uk/0b/53/0b53bd077673dc60c268bddc8514049bf4f8d3b483da29f24896e172690a9fa8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Time Walk" src="https://i.ormos.uk/0b/53/0b53bd077673dc60c268bddc8514049bf4f8d3b483da29f24896e172690a9fa8.jpg"></a></figure>
 
 **Group #1 – Cards Elegant in Concept and Execution**
 
@@ -365,7 +365,7 @@ These are the cards that do something very cool, but are a bit clunky in some wa
 
 This category is the domain of Camp A. The Camp A crowd is willing to put up with a lot to get cool effects. It’s important to note that as R&D’s design technology improves we are finding to ways to turn Group #2 cards into Group #1 cards. For example, several years back both Mindslaver and Time Stop would have fallen in this group (although at the other end of the spectrum than Ice Cauldron). But advances in templating have allowed us to adopt much shorter, cleaner templates. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/c7/bd/c7bd912039f7af3482ca09513f78f3a15f0d8a4a82ee1478c1e73b6de9bcc3c3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/c7/bd/c7bd912039f7af3482ca09513f78f3a15f0d8a4a82ee1478c1e73b6de9bcc3c3.jpg"></figure>
 
 **Group #3 – Cards Elegant in Execution But Not Concept**
 

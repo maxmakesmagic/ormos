@@ -217,7 +217,7 @@ In terms of pride, Justin Gary had the most on the line in the finals. Back in 1
 
 The World Championships was the first chance for the pros to showcase exactly what they would do with the post-*Eighth Edition* metagame. It appears the answer was Mirari's Wake. It was clearly the best deck in the field, as five of the six undefeated players at the end of the day were running it. However, the player to win Day 1 was France's Sylvain Lauriol with Goblin Bidding. The Japanese-made deck made its first appearance at Grand Prix-Bangkok where it absolutely dominated the metagame. This weekend the goblins were back in force, played among others by Jon Finkel (monored version), Zvi Mowshowitz, and Top 8 finisher Wolfgang Eder. Other popular decks included black-white control (similar to Nassif's build from European Championship) and blue-green madness.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Patriarch's Bidding" src="https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Patriarch's Bidding" src="https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg"></a></figure>
 
 Day 2 featured Rochester Draft and was won by none other than Kai Budde. Budde, who finished 17th overall, favored a white-blue soldier archetype. He managed to draft that once, and a black-red deck another time to go undefeated.
 
@@ -270,7 +270,7 @@ The demo failed to truly impress, but again, it was an early beta copy. Those wh
 
 ### Play of the Week
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Frontline Strategist" src="https://i.ormos.uk/76/d0/76d0cbc270fbcf3bf58d8e6d79701cab4483476d203410780d63f62d40f4ae2b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Frontline Strategist" src="https://i.ormos.uk/76/d0/76d0cbc270fbcf3bf58d8e6d79701cab4483476d203410780d63f62d40f4ae2b.jpg"></a></figure>
 
 Justin Gary played against Arho Toikka during the first round of team competition at worlds this year. It looked grim for the Americans as Gabe Walls had already lost his match and Justin was down a game to Toikka's bomb-laden red-green deck.
 
@@ -280,7 +280,7 @@ Toikka delivered the killing blow when he cast Wave of Indifference, preventing 
 
 ### Bad Play of the Week
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phage, the Untouchable" src="https://i.ormos.uk/9d/19/9d1917d4526f578866ddc3dee1ea7f96f2fc733519afda54e59876a43ec8097f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phage, the Untouchable" src="https://i.ormos.uk/9d/19/9d1917d4526f578866ddc3dee1ea7f96f2fc733519afda54e59876a43ec8097f.jpg"></a></figure>
 
 Raphael Levy's u-g deck met Christopher Gibbons's Sneak Attack build in the second round of Day 3 at Worlds. Levy knew it did not bode well for him when he Sneak Attack hit play. He attacked with Wild Mongrel and left three mana open to summon an Arrogant blocker if need arose. His opponent tapped one red mana and put into play… Phage, the Untouchable.
 
@@ -292,7 +292,7 @@ Moral of the story – always double-check any weird combo tricks you might try 
 
 Rafaelle Lo Moro was playing a Feature Match in the Extended portion of Worlds – something he hates because of the additional pressure of the crowd of spectators and the problems it creates for his concentration. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Careful Study" src="https://i.ormos.uk/60/81/608126616a8d5705f1c1005d5b5fe95283d63e28379bd7bf75806e0835611080.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Careful Study" src="https://i.ormos.uk/60/81/608126616a8d5705f1c1005d5b5fe95283d63e28379bd7bf75806e0835611080.jpg"></a></figure>
 
 He was winning on the table as his Wild Mongrel and Roar of the Wurm squared off against an Arrogant Wurm. There were no cards in either player's hand, and no Wonders in either graveyard. This was the fifth of the extra turns and Lo Moro had but one draw to find a way to kill his opponent, who was at four life.
 

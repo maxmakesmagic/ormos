@@ -439,7 +439,7 @@ render_recovery:
 ---
 * * *
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mystical Teachings" src="https://i.ormos.uk/63/ce/63cede77ff7ede3c4f7828280b434860b3383a52a225473cbfbd561a5b9ccef8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mystical Teachings" src="https://i.ormos.uk/63/ce/63cede77ff7ede3c4f7828280b434860b3383a52a225473cbfbd561a5b9ccef8.jpg"></a></figure>
 
 So you're a time-bending chronomancer, consulting with a being from some dimension outside of time, and this being is about to let you in on one of its chronomantic secrets. In other words, you have Mystical Teachings on the stack—what kinds of cards can you tutor up?
 
@@ -450,7 +450,7 @@ Since *Time Spiral*, the flash keyword has shortened the Oracle text of several 
 
 ### *Creatures*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Simian Grunts" src="https://i.ormos.uk/ef/f4/eff46106918cb76bbb50ae01e2c7a98deabb0f44a98a68d778255e1eef3e776e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Simian Grunts" src="https://i.ormos.uk/ef/f4/eff46106918cb76bbb50ae01e2c7a98deabb0f44a98a68d778255e1eef3e776e.jpg"></a></figure>
 
 Want to Mystically Teach yourself a creature spell? There are plenty of nimble monsters up for the job. Assemble your instant-speed army during combat, at the end of your opponent's turn, or in response to an annoying spell.
 
@@ -474,7 +474,7 @@ Want to Mystically Teach yourself a creature spell? There are plenty of nimble m
 
 ### *Enchantments*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Uncontrollable Anger" src="https://i.ormos.uk/28/63/28636d1e903378748a25ed93350d278f677ea5a1c4b9bcafc01d6f39439c0fdc.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Uncontrollable Anger" src="https://i.ormos.uk/28/63/28636d1e903378748a25ed93350d278f677ea5a1c4b9bcafc01d6f39439c0fdc.jpg"></a></figure>
 
 **Magic** has seen a plethora of tricky auras castable as combat tricks and pseudo-counterspells. Mystical Teachings for Uncontrollable Anger after your opponent declares his blocks—or show it off *before* blockers and let him figure out how to block!
 
@@ -499,7 +499,7 @@ Want to Mystically Teach yourself a creature spell? There are plenty of nimble m
 
 ### *Artifacts*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Grifter's Blade" src="https://i.ormos.uk/79/58/79586248eae7f631e96273e48fbe628a04baf9069035dafe40dd0c2267d5f997.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Grifter's Blade" src="https://i.ormos.uk/79/58/79586248eae7f631e96273e48fbe628a04baf9069035dafe40dd0c2267d5f997.jpg"></a></figure>
 
 Artifacts with flash? There are more than you expect nowadays. They come out of nowhere and throw off combat math better than regular-speed machines.
 
@@ -515,7 +515,7 @@ Artifacts with flash? There are more than you expect nowadays. They come out of 
 
 ### *Honorable Mentions*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Winding Canyons" src="https://i.ormos.uk/b9/dc/b9dcc2b44eef9d32cc5343e97176983471d08f9e36985c055406e644559c219b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Winding Canyons" src="https://i.ormos.uk/b9/dc/b9dcc2b44eef9d32cc5343e97176983471d08f9e36985c055406e644559c219b.jpg"></a></figure>
 
 These cards aren't tutorable with Mystical Teachings, but if you're building a deck around the flash mechanic, their new wording is worth another look.
 

@@ -462,7 +462,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 
 ### The Cards
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rorix Bladewing" src="https://i.ormos.uk/ac/12/ac1227b5054735ef24dbab3f36fa6661386a9808066941e99106cc42d8c8230b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rorix Bladewing" src="https://i.ormos.uk/ac/12/ac1227b5054735ef24dbab3f36fa6661386a9808066941e99106cc42d8c8230b.jpg"></a></figure>
 
 **Rorix Bladewing**  
  Rorix is unbelievable. Triple red not withstanding, you give him -2/-1 and it’d still be a virtually automatic first pick. My love for green at present has knocked this big toothy teddy bear down to 3rd on my depth chart for cards I’d most like to open (Visara’s #1 and Silvos is now #2), but I don’t see many problems concerning having to choose between the two of them arising.
@@ -472,7 +472,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sparksmith" src="https://i.ormos.uk/ec/bf/ecbf5e0bc8cda58e9d61ed90d6a188e6ca01790136e2bd3111024b63471629ae.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sparksmith" src="https://i.ormos.uk/ec/bf/ecbf5e0bc8cda58e9d61ed90d6a188e6ca01790136e2bd3111024b63471629ae.jpg"></a></figure>
 
 **Sparksmith**  
  As ridiculous as Sparksmith was before *Legions*, it’s clearly better now. There’s less creature kill available to take it out, more creatures to kill and far more quality, playable goblins in Legions than you’d ever have found in that third pack of *Onslaught*. Better than most of the bombs that follow because it wins the game eight turns sooner.
@@ -480,7 +480,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 **Menacing Ogre**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  I love the Ogre and it’s hard to put it behind Sparky, but *Legions* weakened it to the point where I have to. The Ogre is either a ridiculously cheap 5/5 trample haste creature or a bigger, cheaper, hastened Goretusk Firebeast. Just a brutally powerful card.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Butcher Orgg" src="https://i.ormos.uk/7b/74/7b7454007df289315e844cca118e312e16ab3488ec3df2ba52cc4bb9a041df6f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Butcher Orgg" src="https://i.ormos.uk/7b/74/7b7454007df289315e844cca118e312e16ab3488ec3df2ba52cc4bb9a041df6f.jpg"></a></figure>
 
 **Butcher Orgg**  
  The Orgg gets a tiny bit better in one sense: Crown of Fury is far more playable now because of provoke creatures. That said, it’s far less likely that the big guy will survive past its first attack because of the sheer number of creatures your opponent will be playing, but really, who cares: if it hits, you’re almost definitely winning anyways.
@@ -493,7 +493,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Shock" src="https://i.ormos.uk/fa/85/fa855dc3ad9c9522fcd7a57d94ed4968b6165c4880f9b360cfc83808e9dfa8b6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shock" src="https://i.ormos.uk/fa/85/fa855dc3ad9c9522fcd7a57d94ed4968b6165c4880f9b360cfc83808e9dfa8b6.jpg"></a></figure>
 
 **Shock**  
  The exact opposite of the big bombs, Shock’s strength comes from its power:cost ratio rather than its end result. Simply, Shock will trade for a creature that costs three times as much or more, allowing you to cast other spells in the same turn while doing so. A tremendous tempo card, Shock will even get you a little card advantage on occasion when your opponent seeks to enchant their creatures.
@@ -503,7 +503,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Words of War" src="https://i.ormos.uk/a9/b0/a9b0260a33368708e798bd5b15452f72558c3d1c0b84ce141ceaa4dd4c5ec4c6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Words of War" src="https://i.ormos.uk/a9/b0/a9b0260a33368708e798bd5b15452f72558c3d1c0b84ce141ceaa4dd4c5ec4c6.jpg"></a></figure>
 
 **Words of War**  
  One trick a lot of people don’t know with regards to WoW is that as a replacement effect, if the intended target is protected in some way during upkeep, you can activate it a second time, replacing the replacement effect so that your efforts will kill another creature or at least deal two damage to your opponent where the two to the protected creature in question will do nothing. Knowing that makes this card quite a bit better.
@@ -514,7 +514,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 **Pinpoint Avalanche**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  This is a lot higher than it used to be, because while it was once a high-cost spell that usually traded one for one with a cheaper card, it’s now a potent member of a most exclusive club: effective instant-speed creature elimination. With so many more creatures and so much less elimination, this stuff is at a premium. That means that you sometimes have to forgive the drawback of a high casting cost for the more obvious dividends.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skirk Commando" src="https://i.ormos.uk/6e/2a/6e2a78952e26b49b5a1b5f32a3aa5ecf0b6264b9c1aa0c5c9069330a31460b6f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skirk Commando" src="https://i.ormos.uk/6e/2a/6e2a78952e26b49b5a1b5f32a3aa5ecf0b6264b9c1aa0c5c9069330a31460b6f.jpg"></a></figure>
 
 **Skirk Commando**  
  Filling a spot on this list hotly contested by the Firecat and Machinist that follow, Skirk Commando wins out because of the lack of reasons to block red morphs in *Legions* as well as the value of its particular utility: creature elimination. Don’t get me wrong, if I’m keeping the cards in a draft with little on the line, I’ll take the Firecat and the cash, but I’d say the Skirk is the better card by the narrowest of margins.
@@ -527,7 +527,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Festering Goblin" src="https://i.ormos.uk/8c/20/8c202a4efdf1414b693773bf642908f9890fd44c76f742faac93b15f9181f8f1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Festering Goblin" src="https://i.ormos.uk/8c/20/8c202a4efdf1414b693773bf642908f9890fd44c76f742faac93b15f9181f8f1.jpg"></a></figure>
 
 **Festering Goblin**  
  I love Fester. His low cost usually results in the trading for a more expensive card, occasionally more than one. It inhibits opposing Sparksmiths, enhancing your own in the process; it’s a first-turn play that trades with a morph; it’s the ideal victim of the Nantuko Husk and target of Cruel Revival… that’s a whole lot of power for one measly mana.
@@ -540,7 +540,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Threaten" src="https://i.ormos.uk/47/6d/476dd60782922330e47376a7561f762b94b271598da2f12e74a407ab7d0c4087.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Threaten" src="https://i.ormos.uk/47/6d/476dd60782922330e47376a7561f762b94b271598da2f12e74a407ab7d0c4087.jpg"></a></figure>
 
 **Threaten**  
  While I didn’t lose to Threaten as much as some pre-*Legions*, I’ve now joined the ranks of the converted. What’s the difference? One word: provoke. Take your Vorine, attack, provoking your morph, they both die. Seems pretty good, doesn’t it? Throw in the few ways in the format to sacrifice creatures and you have a card that will seldom just read ‘do a few extra points’.
@@ -553,7 +553,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Commando Raid" src="https://i.ormos.uk/4d/83/4d8377bda0cb7d766dd195a701fb0dbdf56d8b1751d1dd6ba3b10459ade19dca.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Commando Raid" src="https://i.ormos.uk/4d/83/4d8377bda0cb7d766dd195a701fb0dbdf56d8b1751d1dd6ba3b10459ade19dca.jpg"></a></figure>
 
 **Commando Raid**  
  I’ve never liked this card, but I have to admit it’ll make more decks of mine than not now. Because there are so few reasons to block a morph in this environment, the Raid becomes more effective now than it was. That said, I’m pretty convinced it isn’t as good as the Sledder: you need an unblocked creature, its ensured survival and three mana to make this work.
@@ -566,7 +566,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Taskmaster" src="https://i.ormos.uk/f1/18/f118430b17936fe15fee5935a255b77de89e12fda320c7d884239beb775f8f2f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Taskmaster" src="https://i.ormos.uk/f1/18/f118430b17936fe15fee5935a255b77de89e12fda320c7d884239beb775f8f2f.jpg"></a></figure>
 
 **Goblin Taskmaster**  
  In the late, late game, the Taskmaster can trade with a much larger creature, but until then, it won’t do much aside from performing as an off-color morph. Treat it that way, though it’s value increases a tad if you have a ‘Smith and no other goblins.
@@ -580,7 +580,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 **Fever Charm**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  A strong sideboard card against decks running islands or unusual numbers of nonblue wizards, I still don’t view the Charm as being of maindeck quality. Please guys, stop casting it turn two on your one casting cost creatures. I laugh so hard it hurts.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Piledriver" src="https://i.ormos.uk/ce/c3/cec312c5a1f5a39c178338e3ae6e91805ffba066ddd7705d27a854ed302bb980.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Piledriver" src="https://i.ormos.uk/ce/c3/cec312c5a1f5a39c178338e3ae6e91805ffba066ddd7705d27a854ed302bb980.jpg"></a></figure>
 
 **Goblin Piledriver**  
  If your deck is heavy on the tribal side of things, the ‘Driver becomes more viable, but even then it’s only going to trade for a morph, no matter how large it gets. If you want it for your Constructed decks or trade binder, that’s fine. Just don’t pick it with the intention to win.
@@ -591,7 +591,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 **Goblin Pyromancer**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  Another solid sideboard card for the mirror, the Pyromancer is seldom maindeckable, though Imagecrafter or a large number of goblins can change that. I once got taken out by a fourth turn kill in this format. Pyromancer was the culprit.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lay Waste" src="https://i.ormos.uk/86/b6/86b6c1669c1fd44b7cc67163d3aa6a64503e84024d8d5e1458a1f1f09438c8c3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lay Waste" src="https://i.ormos.uk/86/b6/86b6c1669c1fd44b7cc67163d3aa6a64503e84024d8d5e1458a1f1f09438c8c3.jpg"></a></figure>
 
 **Lay Waste**  
  Excusing the lands of the mana screwed mage, there are still very few situations where you’ll want to cast Lay Waste instead of cycling it, but the fact it cycles gives it value in that you may need playables or open a Lightning Rift. If your deck is fast, the option of stunting opposing development by casting it is a viable one.
@@ -605,7 +605,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 **Custody Battle**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  A solid sideboard option against ‘Smith, Timberwatch Elf and other early threats. Later on in the game, the Battle does very little unless your opponent has Invokers, which might otherwise influence the game in a big way. I’d suggest leaving it in the board unless you’re desperate.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cabal Slaver" src="https://i.ormos.uk/f5/1d/f51dc75ecf61db105c0b1ef49f8f9f707351eb5e7de846fb0ac920fa0112e082.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cabal Slaver" src="https://i.ormos.uk/f5/1d/f51dc75ecf61db105c0b1ef49f8f9f707351eb5e7de846fb0ac920fa0112e082.jpg"></a></figure>
 
 **Cabal Slaver**  
  Actually pretty playable in a red-black deck, it moves up the list when those colors are established. Until then though, it’s just a 2/1 for three that allows your opponent’s goblins to turn pretty lethal.
@@ -616,7 +616,7 @@ Red’s greatest strength is likely its ability to mesh with any of the other fo
 **Goblin Sky Raider**  ![](http://www.wizards.com/sideboard/images/cardback.jpg)  
  Evasion creatures with a power of one are virtually pointless; the point of evasion is to outrace your opponent, but the race from twenty to zero takes far too long when you’re running it one very small step at a time. Pass it; maybe the next guy will make the mistake of putting it in their deck.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skirk Fire Marshal" src="https://i.ormos.uk/fb/b3/fbb3b189ea09c04bf9861e43eccdfb1e3e9a491e6961cf0af067af3d06cd4544.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skirk Fire Marshal" src="https://i.ormos.uk/fb/b3/fbb3b189ea09c04bf9861e43eccdfb1e3e9a491e6961cf0af067af3d06cd4544.jpg"></a></figure>
 
 **Skirk Fire Marshal**  
  2/2 creatures in this format should cost three, not five. Yes, there are more playable goblins now, but not that many more and it seems a shame to kill them all just when you’ve gotten them on the table.

@@ -509,7 +509,7 @@ render_recovery:
 
 《残響の追跡者/Echo Tracer》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Echo Tracer" src="https://i.ormos.uk/71/35/71356f955be133770e243eeec051e82230fe4827ffd232318b5340f45644de88.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Echo Tracer" src="https://i.ormos.uk/71/35/71356f955be133770e243eeec051e82230fe4827ffd232318b5340f45644de88.jpg"></figure>
 
 黒田：　 ようやくまともになってきたね。こないだのドラフトでは、これ 2 枚で《スカークの匪賊/Skirk Marauder》 2 枚を回して圧勝したで。  
  森田：　強いですね。表向いても 2 / 2 のままで良かった。  
@@ -523,7 +523,7 @@ render_recovery:
 
 《脱走魔術師/Fugitive Wizard》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fugitive Wizard" src="https://i.ormos.uk/83/93/8393dd85d5038e52768f308f68656620910fb5888fcae0136e27978854af7870.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Fugitive Wizard" src="https://i.ormos.uk/83/93/8393dd85d5038e52768f308f68656620910fb5888fcae0136e27978854af7870.jpg"></figure>
 
 黒田：　青はほんますごい！  
  森田：　 2 ターン目に《溶岩使いの技/Lavamancer’s Skill》貼れます。  
@@ -536,7 +536,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Imagecrafter" src="https://i.ormos.uk/ec/dc/ecdc0b997b7c9ee606b07521e66480ddd54e30197cf1a5905f9b7d942cf4fd13.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Imagecrafter" src="https://i.ormos.uk/ec/dc/ecdc0b997b7c9ee606b07521e66480ddd54e30197cf1a5905f9b7d942cf4fd13.jpg"></figure>
 
 《きらめく翼の発動者/Glintwing Invoker》
 
@@ -557,13 +557,13 @@ render_recovery:
 
 《秘密の商人/Merchant of Secrets》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Merchant of Secrets" src="https://i.ormos.uk/f7/e0/f7e092858a01da146252cf4fa024b6b5bb96b44a604dcce143dac1f3c36af9ac.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Merchant of Secrets" src="https://i.ormos.uk/f7/e0/f7e092858a01da146252cf4fa024b6b5bb96b44a604dcce143dac1f3c36af9ac.jpg"></figure>
 
 黒田：　またかっこいいのがきた。森田：　《花の壁/Wall of Blossoms》復活ですよ。黒田：　全然ちゃうやろ。花壁が怒るで(笑) 森田：　あはは(笑) 黒田：　次のセットで、ウィザードがたくさんいるようなカードが出てきたら使うかも。:《セファリッドの皇帝アボシャン/Aboshan, Cephalid Emperor》とセファリッドいっぱい、みたいに。でも、そうでなかったら、このブロックが落ちるまで一度も使うことはないやろう。森田：　《霊体の地滑り/Astral Slide》とコンボになる、貴重なカードっすよ。黒田：　おおー。それはあり・・なのか？森田：　わかんない、適当に言った。黒田：　なんやねんそれ(笑)やっぱり弱いんやん。じゃあ次いこ。
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wall of Blossoms" src="https://i.ormos.uk/6f/65/6f652a0a21e01be38970a3c1ccfad5b866dbbf74eb950597fc48f100d29b0ca2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wall of Blossoms" src="https://i.ormos.uk/6f/65/6f652a0a21e01be38970a3c1ccfad5b866dbbf74eb950597fc48f100d29b0ca2.jpg"></figure>
 
 《霧衣のウミツバメ/Mistform Seaswift》
 
@@ -594,7 +594,7 @@ render_recovery:
 
 ### ―――――　アンコモン　――――
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crookclaw Elder" src="https://i.ormos.uk/11/a7/11a7589d9cecea417ef1fe22e62dba2e1238868ce9c6d4727c54e9e13094732b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crookclaw Elder" src="https://i.ormos.uk/11/a7/11a7589d9cecea417ef1fe22e62dba2e1238868ce9c6d4727c54e9e13094732b.jpg"></figure>
 
 《歪んだ爪の古老/Crookclaw Elder》
 
@@ -623,7 +623,7 @@ render_recovery:
  森田：　うん。序盤は 4 マナ 2 / 3 な感じ。やっぱこの環境タフネス 3 が硬いすね。  
  黒田：　表返して、裏向けて、もう 1 回・・・ってのは夢やな。そんなことをしてる暇はほとんどない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mistform Wakecaster" src="https://i.ormos.uk/2e/ee/2eeecf317bc8b0eac96bc7e7aaa8e0b97eb1b779cc180f9f1e63f3801ad38960.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mistform Wakecaster" src="https://i.ormos.uk/2e/ee/2eeecf317bc8b0eac96bc7e7aaa8e0b97eb1b779cc180f9f1e63f3801ad38960.jpg"></figure>
 
 《霧衣の覚醒者/Mistform Wakecaster》
 
@@ -656,7 +656,7 @@ render_recovery:
  黒田：　だっさ(笑)究極体活躍しすぎ(笑)  
  森田：　あいつおもろすぎますよ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wall of Deceit" src="https://i.ormos.uk/c7/e8/c7e8ce09c6ea289383e4e1604c3384b9fee9ece864a66d5901ab4e7497f7f8de.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wall of Deceit" src="https://i.ormos.uk/c7/e8/c7e8ce09c6ea289383e4e1604c3384b9fee9ece864a66d5901ab4e7497f7f8de.jpg"></figure>
 
 《詐欺の壁/Wall of Deceit》
 
@@ -675,7 +675,7 @@ render_recovery:
  黒田：　サイクリングランドを続けて引いたのがせこかった。まあ、タフネス 4 あるし、普通に使えるね。  
  森田：　 いろいろ止まる。 3 / 3 と 3 / 4 はえらい違いやなー。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Willbender" src="https://i.ormos.uk/56/bf/56bfbf110afe0e73a95ff48d8d5dc92f29d29d62c9f1d24bce6c08cc1ee58725.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Willbender" src="https://i.ormos.uk/56/bf/56bfbf110afe0e73a95ff48d8d5dc92f29d29d62c9f1d24bce6c08cc1ee58725.jpg"></figure>
 
 《意志を曲げる者/Willbender》
 
@@ -690,7 +690,7 @@ render_recovery:
 
 ### ―――――　レア　――――
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Chromeshell Crab" src="https://i.ormos.uk/56/e9/56e9473154552abb52dc8906c31f3a622782faeb78c45bdd7a4f0df2f15e45c7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Chromeshell Crab" src="https://i.ormos.uk/56/e9/56e9473154552abb52dc8906c31f3a622782faeb78c45bdd7a4f0df2f15e45c7.jpg"></figure>
 
 《金属殻のカニ/Chromeshell Crab》
 
@@ -735,7 +735,7 @@ render_recovery:
  黒田：　そのデュエルはさすがに負けた。けど、もうこんなことはないやろうって笹沼さんが自分で言ってた(笑)  
  森田：　そらそうや(笑)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mistform Ultimus" src="https://i.ormos.uk/a8/b7/a8b74d3850d4b06b32fa6fefc3d5f24f99c1b57a7b62a4e166a0e55c8968be5a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mistform Ultimus" src="https://i.ormos.uk/a8/b7/a8b74d3850d4b06b32fa6fefc3d5f24f99c1b57a7b62a4e166a0e55c8968be5a.jpg"></figure>
 
 《霧衣の究極体/Mistform Ultimus》
 
@@ -780,7 +780,7 @@ render_recovery:
  黒田：　でも、これは《残響の追跡者/Echo Tracer》が同じパックにいたら絶対そっち取る。  
  森田：　そうですね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Weaver of Lies" src="https://i.ormos.uk/a0/d4/a0d4bb848ac6fa6e055c85f555a22c569af90808cd695e1ab5ff4a18c0032a69.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Weaver of Lies" src="https://i.ormos.uk/a0/d4/a0d4bb848ac6fa6e055c85f555a22c569af90808cd695e1ab5ff4a18c0032a69.jpg"></figure>
 
 《嘘の織り手/Weaver of Lies》
 

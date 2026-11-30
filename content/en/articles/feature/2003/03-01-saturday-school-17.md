@@ -510,7 +510,7 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 ### Beginner Questions
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Viashino Cutthroat" src="https://i.ormos.uk/f4/af/f4afc579a2cf2eb872110114e2f5a239db0749ccfa8a54060e0959fa9d97d989.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Viashino Cutthroat" src="https://i.ormos.uk/f4/af/f4afc579a2cf2eb872110114e2f5a239db0749ccfa8a54060e0959fa9d97d989.jpg"></a></figure>
 
 **Q:** I have a **Vampire Hounds** in play and three **Viashino Cutthroat**s in my hand. I discard them to pump the Hounds up, then they go back to my hand and I do the same thing next turn. My friend says I can't do that because the Viashinos have to be in play for them to go back to my hand. Who's right?  
  --Greg Hartwig
@@ -555,7 +555,7 @@ The creature won't get tapped until the shield is actually used. Most of the tim
 
 ### *Legions* Questions
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ward Sliver" src="https://i.ormos.uk/b3/c8/b3c88aadd3b5d12b6aaf16bae51d3730da245d368a59b24f3fa58edc050010a8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ward Sliver" src="https://i.ormos.uk/b3/c8/b3c88aadd3b5d12b6aaf16bae51d3730da245d368a59b24f3fa58edc050010a8.jpg"></a></figure>
 
 **Q:** If I have a **Shifting Sliver** or a **Ward Sliver** (protection from green) and a **Hunter Sliver**, is it possible to force a green Elf to block a Sliver?  
  --Ward van Hoof
@@ -590,7 +590,7 @@ The creature won't get tapped until the shield is actually used. Most of the tim
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Laccolith Rig" src="http://www.wizards.com/global/images/magic/general/Laccolith_Rig.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Laccolith Rig" src="http://www.wizards.com/global/images/magic/general/Laccolith_Rig.jpg"></a></figure>
 
 **Q:** Is there a difference between combat and first strike damage? The situation I am referring to is what would happen if a **Ridgetop Raptor** enchanted with **Laccolith Rig** was blocked?  
  --Fred
@@ -636,7 +636,7 @@ Can you explain why?
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ichorid" src="https://i.ormos.uk/34/b9/34b9418b597e384cab8371b8c23a24971ed9e0d88876027f964426ba89775834.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ichorid" src="https://i.ormos.uk/34/b9/34b9418b597e384cab8371b8c23a24971ed9e0d88876027f964426ba89775834.jpg"></a></figure>
 
 **Q:** If I have an **Undead Gladiator** and an **Ichorid** in my graveyard, can I respond to Ichorid's effect by activating Undead Gladiator's ability by discarding a black creature card, then remove that card when Ichorid's effect resolves? I think that since Ichorid's ability never says "target black creature card," and says "may," I can determine the card to be removed when Ichorid's effect resolves.
 
@@ -709,7 +709,7 @@ However, even after the blockers are gone, the Warhounds will still count as blo
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Read the Runes" src="https://i.ormos.uk/97/78/97785c75e2f96407ea3ee05836a42d701f0e5ee6b94e0408ddab237b18a07069.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Read the Runes" src="https://i.ormos.uk/97/78/97785c75e2f96407ea3ee05836a42d701f0e5ee6b94e0408ddab237b18a07069.jpg"></a></figure>
 
 **Q:** In your December 7th column, you answered a question about **Read the Runes**. Here was your answer:
 

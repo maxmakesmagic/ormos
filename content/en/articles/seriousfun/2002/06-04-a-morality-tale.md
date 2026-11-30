@@ -409,7 +409,7 @@ render_recovery:
 
 Many players learn the game of **Magic** without ever realizing what the play zones are. And in most cases, we're none the worse for wear. While understanding the zones will help you greatly with applying certain rules more consistently, it rarely figures into strategy.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Morality Shift" src="https://i.ormos.uk/09/f5/09f55f09f099cc319f3e16e1f2a78b7b4a233585d59c6717b4823de973673d5b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Morality Shift" src="https://i.ormos.uk/09/f5/09f55f09f099cc319f3e16e1f2a78b7b4a233585d59c6717b4823de973673d5b.jpg"></a></figure>
 
 Unless you find a card like Morality Shift. Then you should probably learn your zones, fairly quickly.
 

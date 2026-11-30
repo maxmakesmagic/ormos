@@ -367,7 +367,7 @@ render_recovery:
 
 　黒ほどではないが、オレはレギオンの緑が好きだ。その理由は、一言で言えば《森林守りのエルフ/Timberwatch Elf》ということになる。セット内でダントツの強さを持つコモンである《森林守りのエルフ/Timberwatch Elf》は、それだけで緑をやるだけの価値がある。オンスロートの緑のコモンにはファーストピック級のカードが少ない分、多くのドラフトプレイヤーは別方向に向かっているからだ。ドラフトの出だしで一歩下がる分、このゲームをぶっ壊すやつを３ピック目なり４ピック目で手に入れるのを狙うってのは、十分意義のあることだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Krosan Vorine" src="https://i.ormos.uk/63/95/6395e657bb1dc31892d9ca4a5792b6eb0bf8aff878708acbe156df15e4713685.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Krosan Vorine" src="https://i.ormos.uk/63/95/6395e657bb1dc31892d9ca4a5792b6eb0bf8aff878708acbe156df15e4713685.jpg"></figure>
 
 　もちろん、緑をドラフトする意義はこのエルフばかりじゃない。クリーチャーはでかくて腰が据わってるし、挑発能力は相手が誰であろうと何を使ってようと厄介なものだ。《クローサのむさぼり獣/Krosan Vorine》は、このフォーマットにおいて単体で十分強いコモンだし、こいつは本当にやり手だ。《針撃ちゴルナ/Needleshot Gourna》や《岩石樹の発動者/Stonewood Invoker》は、コモンスロットにさらなる力を与えてくれる。
 
@@ -375,7 +375,7 @@ render_recovery:
 
 ### カード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Timberwatch Elf" src="https://i.ormos.uk/eb/6e/eb6ed0842f66d0a551f7d3e0491c03f0ac7e625f28e7a597d42fb7e88ee8ceae.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Timberwatch Elf" src="https://i.ormos.uk/eb/6e/eb6ed0842f66d0a551f7d3e0491c03f0ac7e625f28e7a597d42fb7e88ee8ceae.jpg"></figure>
 
 《森林守りのエルフ/Timberwatch Elf》  
  　ランディ、マーク、ブライアン、マイク、それと残りの開発部の面々よ、ドラフトの仲間に成り代わって一言。ホント感謝してるともさ。《火花鍛冶/Sparksmith》はこの環境を制圧している本当にイカレたカードだが、少なくともそのコントローラーがミスをやらかして、ライフを下げすぎちまうって可能性が残っている。《森林守りのエルフ/Timberwatch Elf》は、勝利に至るまで実質的に相手のクリーチャーを片っ端から制圧するだけの能力があるのに、一方で反動がないと来ている。絶対にどこかおかしいぜ。
@@ -383,7 +383,7 @@ render_recovery:
 《残忍な先祖返り/Feral Throwback》  
  　《森林守りのエルフ/Timberwatch Elf》と同じぐらいゲームをぶち壊すやつだし、同じぐらい殺すのが大変だが、ヤツより場に出てこないという点だけが劣っている。とは言うものの、ほとんどの6マナ増幅クリーチャーが、クリーチャーを出せる端から出していくリミテッドの傾向からするとたいしたことがないのに対し、《残忍な先祖返り/Feral Throwback》の「増幅 ２」は十分評価に値する。一言で言って、こいつが7/7だの9/9だの《The Abyss》になっちまったら、もう負けるもんじゃないだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Canopy Crawler" src="https://i.ormos.uk/7a/48/7a48b97ae0227fc7722e89577685936d132bcf64714d682b39e6dcdfb0abe3e8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Canopy Crawler" src="https://i.ormos.uk/7a/48/7a48b97ae0227fc7722e89577685936d132bcf64714d682b39e6dcdfb0abe3e8.jpg"></figure>
 
 《梢を這うもの/Canopy Crawler》  
  　この順位にだまされるなよ。順位こそ3番手だが、お前の手元にこいつを活用するだけの十分なビーストがいれば、こいつは１番手だ。もちろん、デッキの中にはそれなりの数のビーストを入れなきゃいけない。そうだな、引いた状況にもよるが、6体ってあたりが妥当な分かれ目だろう。覚えておいて欲しいのは、こいつは2/2のままでもタップ能力を持ってるって事だ。2/2の状態で挑発の対象になっても、能力を起動してそいつを逃れることができるのさ。
@@ -393,7 +393,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Seedborn Muse" src="https://i.ormos.uk/64/c3/64c3555577d3ceb0b710964421630be3c979f06d546bd124da11d50dd1a8af8f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Seedborn Muse" src="https://i.ormos.uk/64/c3/64c3555577d3ceb0b710964421630be3c979f06d546bd124da11d50dd1a8af8f.jpg"></figure>
 
 《種子生まれの詩神/Seedborn Muse》  
  　俺の中のパワー・ゲーマーが醜い鎌首をもたげてきたぜ。《種子生まれの詩神/Seedborn Muse》がもたらした可能性を思うに、オレは邪悪な笑いがこみ上げてくるのを抑えられないね。プレリリースのとき、オレはありがたい事に《種子生まれの詩神/Seedborn Muse》と《クローサの大牙獣/Krosan Tusker》と《争乱の崖地/Contested Cliffs》をいっぺんに場に出すことができたことがある。まあ、こんな気分になっても勘弁してもらえるだろうな。話は簡単だ。お前のクリーチャーは攻撃に参加してもタップしないし、軌道コストを2回使える。マナが2倍になるのは言うまでもない。余計なことを言わなくたって、こいつが非常に素晴らしいのがわかるだろう。
@@ -406,7 +406,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elvish Soultiller" src="https://i.ormos.uk/48/16/4816bc913a9307bb020257a99d87086c16896c5cdafea656e29f2e22536a04c9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Elvish Soultiller" src="https://i.ormos.uk/48/16/4816bc913a9307bb020257a99d87086c16896c5cdafea656e29f2e22536a04c9.jpg"></figure>
 
 《魂を養うエルフ/Elvish Soultiller》  
  　一般的に言って、同じ色に中心となるビーストがいる場合、プレイヤーはわざわざデカいエルフを入れる必要が無いわけだが、時にはボーナスでそれが入るときもある。《魂を養うエルフ/Elvish Soultiller》はデカい。事実、そのデカさは相当なもんだし、そいつが死んだときにデッキの中身を肥やしてくれる能力は、今後のお前のドローステップを確実に良くしてくれるだろう。ぱっとしないかもしれないが、ものすごく確実に強いやつだぜ。
@@ -414,7 +414,7 @@ render_recovery:
 《部族の腕力魔道士/Tribal Forcemage》  
  　こいつは変異持ちだから、単体でもまあプレイできる。しかし、お前のデッキが部族にからんで組まれてるとしたら、《部族の腕力魔道士/Tribal Forcemage》はクリーチャーを《蔓延/Infest》や《生命を破滅させるもの/Bane of the Living》や大規模の戦闘の中を生き残らせ、ゲームをひっくり返すだけの力を持つだろう。少なくとも、こいつは自分自身を強化してブロッカーを排除することが可能だ。ただし、注意すること。お前の相手にもそのタイプのクリーチャーはいるかもしれない。そうなると、相手もボーナスを得ることになる。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Stonewood Invoker" src="https://i.ormos.uk/34/13/341386ed17ea620d758dc2e99bed8f558c67c95331366cbcd1ccb9e30a63c1ee.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Stonewood Invoker" src="https://i.ormos.uk/34/13/341386ed17ea620d758dc2e99bed8f558c67c95331366cbcd1ccb9e30a63c1ee.jpg"></figure>
 
 《岩石樹の発動者/Stonewood Invoker》  
  　こいつも《宝石の手の徘徊者/Gempalm Strider》同様、少なくとも２マナ2/2クリーチャーなわけで、つまりは“十分強い"ってだけじゃないってことになる。《宝石の手の徘徊者/Gempalm Strider》と比べたら、こいつは8マナ貯まるまでは本当に“ただの"2/2で、その点は見劣りする。もちろん、そこまで達してしまえば、正しく使えば《岩石樹の発動者/Stonewood Invoker》は場を完全にコントロールしてくれる。総じて確実に強いカードだ。
@@ -425,7 +425,7 @@ render_recovery:
 《ワイアウッドの媒介者/Wirewood Channeler》  
  　ヴェネチアで《爆発的植生/Explosive Vegetation》がどれだけ強かったかはご存知の通りだが、《ワイアウッドの媒介者/Wirewood Channeler》はその上を行く。こいつはさらに多くのマナを生み出すポテンシャルを持ち、《爆発的植生/Explosive Vegetation》のように選択肢に悩むことも無く、さらには胴体も持ってる非常に良いカードだ。そいつの居場所がエルフデッキだっていうならなおさらだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Needleshot Gourna" src="https://i.ormos.uk/b7/9f/b79fff3dd9cb85597dc47d7f39153bb22081cdb3852cf1a29cfb99a46a58c67e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Needleshot Gourna" src="https://i.ormos.uk/b7/9f/b79fff3dd9cb85597dc47d7f39153bb22081cdb3852cf1a29cfb99a46a58c67e.jpg"></figure>
 
 《針撃ちゴルナ/Needleshot Gourna》  
  　オレは……デカいケツが好きだ！ いやいや、まあ調子に乗りすぎたかもしれないが、とにかくこのビーストちゃんの臀部はほめとかなきゃいけないだろうな。《針撃ちゴルナ/Needleshot Gourna》は重いし緑マナが2ついるし、攻撃にはそんなに役に立たないが、相手の攻撃を１体だけできっちり止めてくれるヤツは、そうどこにでも転がってるものじゃない。黒に対しては畏怖能力やら直接除去やらで、他の色ほどうまくやるってわけにはいかないだろうが、ほとんどの状況で《針撃ちゴルナ/Needleshot Gourna》は非常に強いカードだ。あまり成層圏に呪文を打ち上げすぎないように気をつけな。
@@ -435,7 +435,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nantuko Vigilante" src="https://i.ormos.uk/07/46/0746efada3154d922e35703b6f5dc69977ded26cc5a19a7df0b598a873d449e5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Nantuko Vigilante" src="https://i.ormos.uk/07/46/0746efada3154d922e35703b6f5dc69977ded26cc5a19a7df0b598a873d449e5.jpg"></figure>
 
 《ナントゥーコ自警団/Nantuko Vigilante》  
  　この環境にはなんで昆虫に関係する種族効果が無いんだ？ つまり、やつらは「スターシップ・トルーパーズ」ではうまいことやってたし、例え親玉のブレイン・バグが捕獲されちまったとしても、やつらは相変わらず脅威だろう。使える上玉のやつがそれなりの数いるならなおさらだ。もし部族効果が存在するのなら、《ナントゥーコ自警団/Nantuko Vigilante》は実に素晴らしいカードになったろう。現状では、その変異誘発の対象が無かったとしたら、こいつはそこそこのクリーチャーに過ぎない。それでも《帰化/Naturalize》よりは間違いなく強い。
@@ -445,7 +445,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Brontotherium" src="https://i.ormos.uk/cf/38/cf3871f638b6c97aebdd0e80945f3274bb02d02ee8a0240319837203076f7d26.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Brontotherium" src="https://i.ormos.uk/cf/38/cf3871f638b6c97aebdd0e80945f3274bb02d02ee8a0240319837203076f7d26.jpg"></figure>
 
 《ブロントセリウム/Brontotherium》  
  　ああ、確かに《ブロントセリウム/Brontotherium》がデカくて色々といい感じの能力を持ってるのはわかっちゃいるが、こいつはタフネスに対するマナ・コストの比率がしょぼくて、6マナクリーチャーとしてはとにかく死にやすいんだ。だからと言って使えないってわけじゃない。こいつ自身の能力も意義があるし、強化系の呪文や能力がたくさんあればさらに良くなる。ただ、繰り返すことになるが、この環境には6マナなり7マナなりのクリーチャーは数多くいる。もっと良いのを選ぼうぜ。
@@ -458,7 +458,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Enormous Baloth" src="https://i.ormos.uk/29/58/295885b42f0694979a866d9c0b675616642a141709406ff2b6cb4c52ad13c9f2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Enormous Baloth" src="https://i.ormos.uk/29/58/295885b42f0694979a866d9c0b675616642a141709406ff2b6cb4c52ad13c9f2.jpg"></figure>
 
 《超大なベイロス/Enormous Baloth》  
  　なんと超大な！ パワーも超大、タフネスも超大、場に5マナなり6マナなり並んでるときにこいつが手札に来た日にゃ頭痛も超大だ。ああ、確かに7マナ出るんならこいつはかなりのデカブツだが、それだったらもう少し小さめの化け物を出すか、さらに小さく変異クリーチャーを出すだろうな。
@@ -468,7 +468,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glowering Rogon" src="https://i.ormos.uk/e9/cd/e9cd42dd86f0a384d025b75508fcce04b192389f58fb94ade1925c94b8ba3499.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Glowering Rogon" src="https://i.ormos.uk/e9/cd/e9cd42dd86f0a384d025b75508fcce04b192389f58fb94ade1925c94b8ba3499.jpg"></figure>
 
 《にらむローガン/Glowering Rogon》  
  　オレの基本戦略は毎ターン呪文をプレイすることで、《梢を這うもの/Canopy Crawler》なり《ダールのとげ刺し/Daru Stinger》なりのような起動型能力でもあれば、増幅のためにカードを取っておいたりもするだろうが、単なる+1/+1のためならそうはしない。つまり、こいつは基本的に6マナ4/4だ。デッキが悪くなることはあっても、普通はこいつをプレイしなきゃいけないことはない。
@@ -481,7 +481,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Brood Sliver" src="https://i.ormos.uk/74/8b/748b0e1d50d06731e14fbfd8b22c33dc7d6b4dab3a92960263fd3d72935e6844.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Brood Sliver" src="https://i.ormos.uk/74/8b/748b0e1d50d06731e14fbfd8b22c33dc7d6b4dab3a92960263fd3d72935e6844.jpg"></figure>
 
 《繁殖スリヴァー/Brood Sliver》  
  　このカードは青緑でなら非常に強い。《霧衣のウミツバメ/Mistform Seaswift》なり《霧衣の夢幻/Mistform Dreamer》がスリヴァーになれるってのは、他の色の組み合わせよりも有利だろう。それじゃ納得しないか？ ５マナ3/3は別に世界の終わりってわけじゃないし、攻撃が２回も通せれば状況はこっちのもんだ。だがまあ、実際には疑問だな。高く見積もりすぎちゃいけないぜ。

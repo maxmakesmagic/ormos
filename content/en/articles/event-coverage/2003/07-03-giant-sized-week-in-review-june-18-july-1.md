@@ -836,7 +836,7 @@ Event coverage can be found [here](/en/articles/event-coverage/2003/06-19-live-c
 
 A couple years ago, Argentina was almost non-existent on the pro **Magic** map. Now it is a fountain of talent, having spawned names like Ostrovich, Barbero, and Ostrovich Maher Jr.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Shade" src="https://i.ormos.uk/ba/71/ba71d140bd2ff1b8e63e2ce5c40f104688efae4179b778581514ea04548c9951.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Shade" src="https://i.ormos.uk/ba/71/ba71d140bd2ff1b8e63e2ce5c40f104688efae4179b778581514ea04548c9951.jpg"></a></figure>
 
 The tournament used the now very much outdated six rounds of Rochester Draft followed by six rounds of Standard format.
 
@@ -856,7 +856,7 @@ Very detailed event coverage can be found [here](https://web.archive.org/web/200
 
 ### Nationals: Uruguay
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Jeska, Warrior Adept" src="https://i.ormos.uk/a9/a1/a9a17c0c4f5f859cbc2ae83eb709a6d789afaeb5a902d30fad31ff2d0c8856c3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Jeska, Warrior Adept" src="https://i.ormos.uk/a9/a1/a9a17c0c4f5f859cbc2ae83eb709a6d789afaeb5a902d30fad31ff2d0c8856c3.jpg"></a></figure>
 
 Uruguay Nationals took place this past Sunday, with 29 of the 45 qualified players turning up. The tournament was three rounds of Rochester Draft followed by thee rounds of Standard. Only three u-g madness decks were present. Three. That’s only twelve measly copies of Careful Study in the entire Nationals.
 
@@ -1008,7 +1008,7 @@ Richard Hoaen, I award you Good Play of the Week!
 
 This Bad Play of the Week took place at the Grand Prix-Detroit Trial the weekend before last at Canadian Nationals.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Complicate" src="https://i.ormos.uk/d3/0d/d30da4288ffeb1587386c9989cbe48dc370ff6f654ef1aefc374a8cdc8b85284.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Complicate" src="https://i.ormos.uk/d3/0d/d30da4288ffeb1587386c9989cbe48dc370ff6f654ef1aefc374a8cdc8b85284.jpg"></a></figure>
 
 Paul Pieczonka (Slide, splashing blue) was playing against Tony Paschos (Slide). Pieczonka had the advantage with a Rift on the table, and Paschos at a precarious 10 life. Paschos knew time was of the essence, and fist-bonked the top of his deck... he drew his card carefully, and it was what he needed! An eighth land, which allowed him to slam down Akroma, Angel of Wrath. Pieczonka was stunned. He took his 6 damage, and then, during the end-step, clearly said “I can’t believe how lucky you are, now I have to dig for answers,” before cycling his *Complicate*. I repeat, he cycled *Complicate*. He lost the game, and match, and finished 9th place.
 

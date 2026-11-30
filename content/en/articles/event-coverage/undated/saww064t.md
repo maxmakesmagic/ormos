@@ -955,7 +955,7 @@ render_recovery:
 
 では、黒を足してまで入れたカードについてそれぞれ解説していきたいと思います。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zombie Infestation" src="https://i.ormos.uk/d1/2f/d12fe5bb03fdeaaed19b5424a0fa1e5d45f45a7cf8cebb6e426205cd9143bc0c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Zombie Infestation" src="https://i.ormos.uk/d1/2f/d12fe5bb03fdeaaed19b5424a0fa1e5d45f45a7cf8cebb6e426205cd9143bc0c.jpg"></figure>
 
   
 《ゾンビの横行/Zombie Infestation》
@@ -975,7 +975,7 @@ render_recovery:
 
 《棺の追放/Coffin Purge》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Coffin Purge" src="https://i.ormos.uk/92/c7/92c7fce5eea7bbe4a9fb5c3ce35673e2df81659a09f355d05ed1d5d68fc3cd63.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Coffin Purge" src="https://i.ormos.uk/92/c7/92c7fce5eea7bbe4a9fb5c3ce35673e2df81659a09f355d05ed1d5d68fc3cd63.jpg"></figure>
 
   
 《クローサ流再利用/Krosan Reclamation》と比べてどっちがいいか悩むところですが、《生き埋め/Buried Alive》や《物静かな思索/Quiet Speculation》また再び落とされることの無い《棺の追放/Coffin Purge》を採用しました。
@@ -1082,7 +1082,7 @@ Out
 
 1本目　相手は2ターン目《エイヴンの遠見/Aven Farseer》からどんどん飛行軍団を展開。こっちはそれが全く止まらない状態で、早く《絹鎖の蜘蛛/Silklash Spider》引いて～と思っていたら、ジャッジがこちらに来ていきなりサイドボードをチェック。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Ark of Blight" src="https://i.ormos.uk/f7/b8/f7b8108edf8229dd0e38e1337acd2916007fdadd870fda5901c6383e5958d397.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Ark of Blight" src="https://i.ormos.uk/f7/b8/f7b8108edf8229dd0e38e1337acd2916007fdadd870fda5901c6383e5958d397.jpg"></figure>
 
   
  まさかデッキ登録ミスかと思ってドキドキしていたら、なんと、サイドボードにあるはずの《荒廃の箱/Ark of Blight》が土地を支給していたテーブルに置いてあったとの事。それで1本目は負けになりました。  
@@ -1141,7 +1141,7 @@ Out
 
 10回戦　石田格さん（青白緑コントロール）
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></figure>
 
   
  1本目　相手の色マナが事故気味で2ターン目に出した《マーフォークの物あさり/Merfolk Looter》で大量に展開。あと1歩のところで《神の怒り/Wrath of God》が通ってしまい場は一掃。次のターン《激動/Upheaval》を引いてそれで場をリセットして再び展開したらなんとか勝てました。  

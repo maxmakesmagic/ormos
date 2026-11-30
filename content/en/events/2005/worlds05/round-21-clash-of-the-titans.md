@@ -545,7 +545,7 @@ So how did it turn out? Game 1 was all Neil. Both players took mulligans, but Oi
 
 Game 2 was Neil's turn for frustration. His draw was clunky in the early turns, and by the time he hit four mana, he had a grip of double green spells but only one forest. Oiso's deck got to play according to its own game plan, using a series of tricks likes Wizened Snitches + Lurking Informant (as well as Dimir Guildmage) to keep Neil from getting to play his game fully enough. Once Neil's hand was empty, Ethereal Usher transmuted for Hex and that was all she wrote. It was a lopsided beating, but this could easily have gone the other way if Neil had had the second forest when he needed it. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Hex" src="https://i.ormos.uk/78/52/78525ac5ec3596c2ab98805601419de9ab609fdaeaa1f7622e511efa11181e14.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hex" src="https://i.ormos.uk/78/52/78525ac5ec3596c2ab98805601419de9ab609fdaeaa1f7622e511efa11181e14.jpg"></a></figure>
 
 Neil mulliganned again in Game 3, throwing back a hand of two land and five spells that cost four or more mana. Shuffling, he joked about having to play against Japanese players. 
 
@@ -581,7 +581,7 @@ The two started drawing action spells, and Morofuji threw out Devouring Light to
 
 "Well, I'm happy my teammates have been supporting me, and I am having a great time being here playing at this level of **Magic**," came the answer. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Viashino fangtail" src="https://i.ormos.uk/64/d9/64d937ac7ac1f6ad9e8ecf81e430ba3d3f93aa9fdb98318199dac82ef222b75e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Viashino fangtail" src="https://i.ormos.uk/64/d9/64d937ac7ac1f6ad9e8ecf81e430ba3d3f93aa9fdb98318199dac82ef222b75e.jpg"></a></figure>
 
 Morofuji's sincerity caused the American to roll his eyes another time.
 

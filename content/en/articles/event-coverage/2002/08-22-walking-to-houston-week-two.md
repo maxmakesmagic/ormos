@@ -826,7 +826,7 @@ render_recovery:
   - Still Life
   occurrences: 1
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Grizzly Fate" src="https://i.ormos.uk/63/7b/637ba52e2fdb42b61bf8f60e585df1be6af4716e95be42e9970bbf3a6ca223f3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Grizzly Fate" src="https://i.ormos.uk/63/7b/637ba52e2fdb42b61bf8f60e585df1be6af4716e95be42e9970bbf3a6ca223f3.jpg"></a></figure>
 
 There were two PTQs within striking distance this past weekend: one in Boston and the other in Harrisburg. The plan was to hook with either Paul Jordan or Justin Polin and attend both. This would have involved leaving NY/NJ Friday night (or so early on Saturday morning that it would still have been Friday night) and making the 4-5 hour trek up to Boston. From there, the plan was to drive to Harrisburg which was South and West of our point of origin.
 
@@ -999,7 +999,7 @@ For those of you looking for decklists, I will include these and the Harrisburg 
 
 **Game one**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Centaur Chieftain" src="https://i.ormos.uk/e8/db/e8dbb7b4c058a758f21a06459e338096486209ad15c3dce9f2d0bc4c8b042213.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Centaur Chieftain" src="https://i.ormos.uk/e8/db/e8dbb7b4c058a758f21a06459e338096486209ad15c3dce9f2d0bc4c8b042213.jpg"></a></figure>
 
 Arrrgh! There is nothing worse than throwing away a game by not paying attention to your instincts. I had a Wild Mongrel and a Roar of the Wurm token in play. Jeremy had not dealt any damage to me yet this game but had a Roar token and four Grizzly Fate tokens and he was at 15. I pitched Wonder and two other cards to deal 11 points of damage. I knew that if he played a Centaur Chieftain I would lose to 23 points of attackers so why didn't I leave a Roar token back to absorb six points? It was my worst play of the day and even now I still don't know why I sent the Roar token in. He, of course, had the Chieftain.
 
@@ -1023,7 +1023,7 @@ Adam - 0 Jeremy - 1
 
 Adam sided in 2 Krosan Reclamation and 4 Aether Burst. More importantly he drew a hand that he could keep the first time around. Jeremy was not so lucky and had to double mulligan.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Careful Study" src="https://i.ormos.uk/60/81/608126616a8d5705f1c1005d5b5fe95283d63e28379bd7bf75806e0835611080.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Careful Study" src="https://i.ormos.uk/60/81/608126616a8d5705f1c1005d5b5fe95283d63e28379bd7bf75806e0835611080.jpg"></a></figure>
 
 Adam opened with Careful Study discarding a Moment's Peace and an island. Jeremy also cast Careful Study - which is like a triple mulligan - but he discarded Roar and Aether Burst. Both players added mana accelerators on turn two; Adam played a Werebear and Jeremy made a Millikin.
 
@@ -1037,7 +1037,7 @@ Jeremy started looking at his sideboard after his next draw step.
 
 Adam - 1 Jeremy - 1
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Krosan Reclamation" src="https://i.ormos.uk/9a/84/9a8428fbe61c464f2c394660f3d77f8d4e8974e05181290385e55016c2333649.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Krosan Reclamation" src="https://i.ormos.uk/9a/84/9a8428fbe61c464f2c394660f3d77f8d4e8974e05181290385e55016c2333649.jpg"></a></figure>
 
 Both players keep their opening hands and open with second turn Werebears. Jeremy uses his Werebear to cast Wonder on turn three while Adam's turn is a little more explosive. He cast Quiet Speculation for 2 Roars and a Reclamation. He then cast Careful Study discarding another Roar and an island. At this point his Bear has threshold and is able to attack for 4. Jeremy could block with his Wonder but is fearful of having it Reclaimed.
 
@@ -1051,7 +1051,7 @@ Jeremy cast a Wild Mongrel on his next turn and Adam replays a Werebear.
 
 Jeremy attacks with his Wild Mongrel and Adam is unwilling to trade his Werebear for it. A discarded Roar of the Wurm takes Adam to 7 and Jeremy replays his Werebear. Adam plays an island, Aether Bursted Jeremy's team and takes him down to 4.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Millikin" src="https://i.ormos.uk/c9/dc/c9dcb993ee66b0c8b4218cbc455da20b9074edd96ad0639f8b7fe1c44ef7ebcb.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Millikin" src="https://i.ormos.uk/c9/dc/c9dcb993ee66b0c8b4218cbc455da20b9074edd96ad0639f8b7fe1c44ef7ebcb.jpg"></a></figure>
 
 Jeremy plays an island and passes the turn to Adam. Adam attacks and has his side Bursted. He replays Werebear and adds a Millikin.
 
@@ -1079,7 +1079,7 @@ Mike suggested renting a car and went to the Avis page and arranged to pick up a
 
 I get up at 5 AM and hopped in the shower. When I got out there was a message from Mike asking me to call him. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Solitary Confinement" src="https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Solitary Confinement" src="https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg"></a></figure>
 
 Frown.
 

@@ -638,7 +638,7 @@ Now despite the many different decks that showed up at that year's PT-New York, 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Thrashing Wumpus" src="https://i.ormos.uk/e3/e9/e3e91b62a94713098a9170cfddfbe70cb3361550fee654aa9904837aa0f7d2f6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Thrashing Wumpus" src="https://i.ormos.uk/e3/e9/e3e91b62a94713098a9170cfddfbe70cb3361550fee654aa9904837aa0f7d2f6.jpg"></a></figure>
 
 As was his custom with off-center green decks in those days, the best finish for Roshambo was a 9th place for Squee-Bind innovator Mike Hron.
 
@@ -656,7 +656,7 @@ That was the theory anyway.
 
 > *"The reason Mike did so well was that he was the only one who figured out to sideboard out his artifacts and enchantments in games two and three. The rebel decks could bring in Disenchant and Seal of Cleansing to fight cards like Death Pit Offering, and then our deck wouldn't necessarily beat them anymore."* -Bob Maher
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Death Pit Offering" src="https://i.ormos.uk/d7/1d/d71d0158cae916305a0a686cf1b88113d3c3fde0a45dee4183c61147f3382cbf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Death Pit Offering" src="https://i.ormos.uk/d7/1d/d71d0158cae916305a0a686cf1b88113d3c3fde0a45dee4183c61147f3382cbf.jpg"></a></figure>
 
 Though Roshambo did include five parts of Ramos for artifact-based mana acceleration, which gave it some play against a resolved Rising Waters, the deck's almost total lack of early game disruption and expensive threat base made it a poor choice against Counterspell decks like those that Sigurd Eskeland and Mike Bregoli brought to the Top 8. As blue became increasingly popular in the PTQ season, with free counters and aggressive flyers both readily available, Roshambo became less and less a viable choice, eventually giving way to Joel Priest's Snuff-O-Derm descendent.
 
@@ -676,7 +676,7 @@ Chimeric Idol
 
 , as there were in Masques Block Constructed), the environmental elements that made Roshambo a powerful choice in the first place seem to be reappearing, while those that drove it away all seem to be leaving the Standard environment.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Natural Affinity" src="https://i.ormos.uk/82/69/826998d3de6780ca7142ad3f87c058429fba71b87caf64e1b209829f2674befe.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Natural Affinity" src="https://i.ormos.uk/82/69/826998d3de6780ca7142ad3f87c058429fba71b87caf64e1b209829f2674befe.jpg"></a></figure>
 
 Much ado has been made of the return of Savannah Lions in *Eighth Edition*. Along with Onslaught Block creatures like Deftblade Elite and Silver Knight, Savannah Lions may help return white weenie return to its days of bygone glory when wielded by such Magicians as Randy Buehler, Matt Linde, Brian Hacker, and Kyle Rose. That being said, this new incarnation of White Weenie will have no access to Disenchant, and as good as its components are, not one of these creatures measures up to Ramosian Sergeant in the dangerous department.
 
@@ -698,7 +698,7 @@ Temple of the False God
 
 .
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skeletal Scrying" src="https://i.ormos.uk/16/5f/165f58ce476e52f81a96a5cc8a9e48a38cc5b1db270bd9a61bcecafaa0332301.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skeletal Scrying" src="https://i.ormos.uk/16/5f/165f58ce476e52f81a96a5cc8a9e48a38cc5b1db270bd9a61bcecafaa0332301.jpg"></a></figure>
 
 I am aware that Roshambo is essentially a combination deck, and that Diabolic Tutor is available both in *Odyssey* and *Eighth Edition*. But because I expect a fast format with Eighth Edition, cycling into appropriate response cards seems like a better plan than tapping four mana at sorcery speed when I might need to at least bluff a Smother. At the same time, the natural synergies between cycling creatures, Skeletal Scrying, and Unholy Grotto - while still plowing through the deck to assemble the key elements of the combination - should be obvious.
 

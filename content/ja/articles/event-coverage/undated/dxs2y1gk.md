@@ -500,7 +500,7 @@ render_recovery:
 ![](https://i.ormos.uk/bf/d4/bfd43b24025127c033efe3c9646c66ab78ab0be411dc744529ed6ccc3179a234.jpg)はじめまして皆さん。今回初めてSBJにて記事を書かせてもらうことになりました檜垣です。今年こそは優勝をと思いましたが、結果は皆さんもご存知ように今年も準優勝でした残念。  
  さて今回掲載させてもらう内容は2002 Finalsで私が使用したスタンダードデックについてです。私自身このデックにとても愛着を持っていたので、皆さんにこのデックを紹介できる機会をくださったSBJに感謝いたします。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></figure>
 
 前置きはこの辺で終了として本題のデック紹介に入りたいとおもいます。まずこのデックの基本コンセプトは《定員過剰の墓地/Oversold Cemetery》(《起源/Genesis》でも可能)、《憤怒/Anger》《宿命のネクロマンサー/Doomed Necromancer》を使用したリアニメイトエンジンです。《生き埋め/Buried Alive》《野生の雑種犬/Wild Mongrel》などで墓地に送った大型クリ-チャーをリアニメイトし殴ったり、コントロールしていくといった大味なデックです。
 
@@ -510,7 +510,7 @@ render_recovery:
 
 このデックの原型は地元で一緒にマジックをしている東　鉄兵（1999日本選手権出場）がファンデックとして作っていたもので、この時点では赤黒の二色で構成されていました。はじめてこのデックを目にしたとき《定員過剰の墓地/Oversold Cemetery》《宿命のネクロマンサー/Doomed Necromancer》《憤怒/Anger》のコンボは、最近めっきり見ない強力なデック中核エンジンと確信し、「今年のFinalsは、このデックを持ち込もう！」とかなり早い段階から気張って調整を始めました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Oversold Cemetery" src="https://i.ormos.uk/4a/54/4a541da46214948a35c1bb2c157383304ba625065a59132b9be3a1172ba4cc44.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Oversold Cemetery" src="https://i.ormos.uk/4a/54/4a541da46214948a35c1bb2c157383304ba625065a59132b9be3a1172ba4cc44.jpg"></figure>
 
 初段階では赤黒二色形を疑うことなく調整し、ある程度の形になりましたが何か今ひとつ足りない感じで、自分が納得いくものには仕上がる見込みはこの頃はありませんでした。この頃のデックはコントロール系統にはすこぶる強いが、ビートダウン系に対し最速で決まらないと勝てず、また決まっても対策カード、ブレイクカード1枚あると勝てないことが多々あり、クリーチャーデックに勝つ時は10：0負けるときも10：0の不安定なデックになっていました。また墓地にクリーチャーカードが4枚無い事が多く、《定員過剰の墓地/Oversold Cemetery》を生かしきれていないことも問題に感じていました。クリーチャー対策カードを増やしたりしてもみましたが、どうもしっくりこず、このころはやればやるほどデックの弱点が目に付くようになり、デックの大幅な改造を大会二週間前にして余儀なくされました。
 

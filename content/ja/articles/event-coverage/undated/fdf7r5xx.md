@@ -307,7 +307,7 @@ render_recovery:
 
 それではまず、せっかくですから新規参入のレギオンを見ていきましょう。ご存知のとおり、レギオンは145種類のカード全てがクリーチャーで構成されているという斬新なエキスパンションです。ですから、当然クリーチャー戦のスペシャリストである「エルフ単」に入るカードもいくつか存在します。と、いうわけで注目株を一枚ずつ見ていきます。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gempalm Strider" src="https://i.ormos.uk/ce/a1/cea1e24294e4d5c0b8a9c876f80068b9d56c0445e2a445d9011db06d268e3d45.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gempalm Strider" src="https://i.ormos.uk/ce/a1/cea1e24294e4d5c0b8a9c876f80068b9d56c0445e2a445d9011db06d268e3d45.jpg"></figure>
 
 ・《宝石の手の徘徊者/Gempalm Strider》
 
@@ -315,7 +315,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Caller of the Claw" src="https://i.ormos.uk/29/ab/29ab7bf2ee0614779c4725ffc605b2dfb88bf2e4252f3208fbe1bd143cee31b0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Caller of the Claw" src="https://i.ormos.uk/29/ab/29ab7bf2ee0614779c4725ffc605b2dfb88bf2e4252f3208fbe1bd143cee31b0.jpg"></figure>
 
 ・《鉤爪の統率者/Caller of the Claw》
 
@@ -325,7 +325,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Tribal Forcemage" src="https://i.ormos.uk/7b/b2/7bb2c778844badcafc4254383096520d0ae01e93a1d1d13b89c65a5dbe1350d6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Tribal Forcemage" src="https://i.ormos.uk/7b/b2/7bb2c778844badcafc4254383096520d0ae01e93a1d1d13b89c65a5dbe1350d6.jpg"></figure>
 
 ・《部族の腕力魔道士/Tribal Forcemage》
 
@@ -337,7 +337,7 @@ render_recovery:
 
 以上のことから、《部族の腕力魔道士/Tribal Forcemage》を使うよりは《宝石の手の徘徊者/Gempalm Strider》のほうがいいと思われます。まあクリーチャーとしては及第点ですので、全く使えないというわけでもありませんが。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wirewood Hivemaster" src="https://i.ormos.uk/d2/7c/d27c1821539476aff7f5e786c81d0383e8c2a24bc614e121ffc70963c65cd2e6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wirewood Hivemaster" src="https://i.ormos.uk/d2/7c/d27c1821539476aff7f5e786c81d0383e8c2a24bc614e121ffc70963c65cd2e6.jpg"></figure>
 
 ・《ワイアウッドの養虫人/Wirewood Hivemaster》
 
@@ -351,7 +351,7 @@ render_recovery:
 
 ### ・既存のカードではいるもの
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Slate of Ancestry" src="https://i.ormos.uk/b9/62/b962ddbc26c981634e908d935965972305279148074aec7c51cc892b1ef0d4cd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Slate of Ancestry" src="https://i.ormos.uk/b9/62/b962ddbc26c981634e908d935965972305279148074aec7c51cc892b1ef0d4cd.jpg"></figure>
 
 次は前回のデッキには入らなかったけど、今回採用してみたいカードをあげてみます。まずやはり《系図の石版/Slate of Ancestry》でしょう。上手く使えば絶大なカードアドバンテージを得ることができるこのカード。ビートダウン系での4マナ拘束はテンポという点ではやや引っかかりますが、それでもカードアドバンテージを考えれば、採用していいと思われます。
 

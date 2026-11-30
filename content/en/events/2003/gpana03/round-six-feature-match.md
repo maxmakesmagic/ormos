@@ -495,7 +495,7 @@ Rob chose to search for a Whhipcorder in response and handed priority back to Br
 
 "Goblins? Legends? Beebles?"
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lin-Sivvi, Defiant Hero" src="https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lin-Sivvi, Defiant Hero" src="https://i.ormos.uk/ab/57/ab571146b8f3921aaf6a84ffe48e29b9c4bc863d1f528db109550b34ac756f4c.jpg"></a></figure>
 
 He was wrong on all counts but when Kibler named Rebels it did not stop the YMG leader from playing a 0/2 Lin-Sivvi on the next turn. "When was the last time I played against Lin-Sivvi?"
 
@@ -513,7 +513,7 @@ The Tog got in for one on the next turn and Brian played another. Rob played a M
 
 Finally-after much math-remember Rob could 'prevent' a point with Stifle-he began to pump one of his Togs. When he started removing cards from his graveyard with no cards in hand Rob did Stifle the tenth pump and took twelve leaving Brian with nothing in hand and two cards in the yard. Rob was at two.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Meddling Mage" src="https://i.ormos.uk/ff/f4/fff414a078a085728a8bff07905edd034a8d9fb64ac2475ec74442c3aa72c25a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Meddling Mage" src="https://i.ormos.uk/ff/f4/fff414a078a085728a8bff07905edd034a8d9fb64ac2475ec74442c3aa72c25a.jpg"></a></figure>
 
 He sent the turn back with no action and Kibler did the same. On Rob's next turn he played a Soltari Priest. Rib actually got his beat on for one turn before Kibler sent all of his men into the red zone again with three cards in hand and two in the bin. Rob put a man in front of each and saved his Mage with the Mother when the Tog was pumped. 
 

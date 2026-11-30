@@ -313,7 +313,7 @@ render_recovery:
 
 At the first pre-release some weeks ago I had the pleasure of opening up this bad boy, and I couldn't have been more impressed at the kind of craziness that ensued every time I had it in play. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></figure>
 
 (Toshiro) Umezawa's Jitte, my friends, is a very impressive card.
 
@@ -343,7 +343,7 @@ Three other cheap *Mirrodin* creatures also sprung to mind after thinking the Ji
 
 ### On First Strike
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Auriok Glaivemaster" src="https://i.ormos.uk/9a/b9/9ab99da09f4eb87f985af6e51169ba6471f2d2afec503936a4ee24d8615b2976.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Auriok Glaivemaster" src="https://i.ormos.uk/9a/b9/9ab99da09f4eb87f985af6e51169ba6471f2d2afec503936a4ee24d8615b2976.jpg"></a></figure>
 
 Since the Jitte gains the counters during combat damage, a creature with first strike is even better suited to equip it than any other. Hence the thought of a card like Auriok Glaivemaster. With the first strike resolved, a Glaivemaster (or any other first-striker with a Jitte) can then cruelly pick off other combatants before they get a chance to fully affect combat.
 
@@ -357,7 +357,7 @@ This is the case with any creature with Vigilance, even far more powerful cards 
 
 ### On Flying (and other evasion)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lantern Kami" src="https://i.ormos.uk/50/25/5025d6ed3806e53a76929ba4a34d69bee3bd7481ab2b664e53a8204ba4ace59d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lantern Kami" src="https://i.ormos.uk/50/25/5025d6ed3806e53a76929ba4a34d69bee3bd7481ab2b664e53a8204ba4ace59d.jpg"></a></figure>
 
 Another new thing to come from *Betrayers* is Ninjas. So far, the Ninjutsu mechanic is generally being exploited by cards like Lantern Kami that can dodge a block. With the Jitte, who needs a Ninja? If your guy can dodge blockers, it can become a reusable killer just like Throat Slitter. Sure, your creature can be a killer just by getting into combat, but there is something really heartening about not losing your own creature in the process. Besides, as I've already mentioned above, the Jitte can greatly accelerate someone's demise if they are forced to let its wielder through again and again.
 

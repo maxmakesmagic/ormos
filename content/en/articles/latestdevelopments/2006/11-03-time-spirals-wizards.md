@@ -421,7 +421,7 @@ They aren't the theme of a current set, so there aren't any rules about how to d
 
 But many Wizards are interesting cards on their own, so I figured I'd take that angle this week. Below are paragraphs on every Wizard card in *Time Spiral* – where they came from, how they changed, all that good stuff! And I saved a whopper of a story for the end… check it out!
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Crookclaw Transmuter" src="https://i.ormos.uk/98/97/989758501ef3159127d894025b5641aa6023cb48d82536c7650f0cff62e72407.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Crookclaw Transmuter" src="https://i.ormos.uk/98/97/989758501ef3159127d894025b5641aa6023cb48d82536c7650f0cff62e72407.jpg"></a></figure>
 
 Crookclaw Transmuter
 
@@ -430,7 +430,7 @@ For a very long time, this card was merely a 3/1 flier with flash (called “Fri
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Drifter il-Dal" src="https://i.ormos.uk/b7/2d/b72d214e7c8c068f222ea63c5cce0bf1534678b146ae0309c7eabec0672350d1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Drifter il-Dal" src="https://i.ormos.uk/b7/2d/b72d214e7c8c068f222ea63c5cce0bf1534678b146ae0309c7eabec0672350d1.jpg"></a></figure>
 
 Drifter il-Dal
 
@@ -441,7 +441,7 @@ We argued in R&D for a while as to which card was better, the flying Drake or th
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Endrek Sahr, Master Breeder" src="https://i.ormos.uk/36/db/36dba194ccd6f2bf1baab8bb25957cfde7c7c736c78f2bb66e83fa7fac0307cf.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Endrek Sahr, Master Breeder" src="https://i.ormos.uk/36/db/36dba194ccd6f2bf1baab8bb25957cfde7c7c736c78f2bb66e83fa7fac0307cf.jpg"></a></figure>
 
 Endrek Sahr, Master Breeder
 
@@ -483,7 +483,7 @@ The funniest anecdote I have for this card, however, is the flavor text that was
 
 > *“But… but vol. II says you're dead!”*
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ith, High Arcanist" src="https://i.ormos.uk/69/cd/69cd71f1ec9aceebd2e3ac78ad688c4acabc95b7b95bc253e113d56243fd6923.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Ith, High Arcanist" src="https://i.ormos.uk/69/cd/69cd71f1ec9aceebd2e3ac78ad688c4acabc95b7b95bc253e113d56243fd6923.jpg"></a></figure>
 
 Ith, High Arcanist
 
@@ -503,7 +503,7 @@ With the possibility of the card being cut from the set, I came to the conclusio
 
 I've seen people bemoaning Ith as being a bad card, but I think he has a chance of seeing a little Constructed play before his time in Standard is done.
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Lim-Dul the Necromancer" src="https://i.ormos.uk/cf/74/cf74c19d23f70bfd0d6a237bcc55ab8a4694c0915af743c09c3f2c89114b61a1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Lim-Dul the Necromancer" src="https://i.ormos.uk/cf/74/cf74c19d23f70bfd0d6a237bcc55ab8a4694c0915af743c09c3f2c89114b61a1.jpg"></a></figure>
 
 Lim-Dûl the Necromancer
 
@@ -519,7 +519,7 @@ Matt Place: “Not a fan of this version. Wish there was a hoop to jump through 
 
 Then Randy Buehler: “As I was reading I kept waiting for the catch ... but it never came. The result in my case was a raised eyebrow, not disappointment.”
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mangara of Corondor" src="https://i.ormos.uk/cb/e2/cbe200973623acb3b105ee57944fa88dbe4de41fa752cff33f29362da8061e1e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Mangara of Corondor" src="https://i.ormos.uk/cb/e2/cbe200973623acb3b105ee57944fa88dbe4de41fa752cff33f29362da8061e1e.jpg"></a></figure>
 
 Mangara of Corondor
 
@@ -529,7 +529,7 @@ I imagine there is supposed to be some kind of flavor to Mangara's ability, but 
 
 Some of you have already figured out that Mangara's ability is worded such that he doesn't remove himself from the game as a cost, so if you can untap him or remove him from play via some other means (Tolarian Sentinel, Momentary Blink, etc.), or if the target of his ability becomes illegal (and thus his effect is countered on resolution), you'll get to use him more than once. This odd template was a conscious decision by R&D to enable such trickery. I'll admit to being against that template at the time, but I've grown to love Mangara for all of his combo potential.
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Pit Keeper" src="https://i.ormos.uk/b8/6e/b86ec1e65e6ebcc410022e9d2875d5b5dc62052bbc891811fc748cce3d5439f1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Pit Keeper" src="https://i.ormos.uk/b8/6e/b86ec1e65e6ebcc410022e9d2875d5b5dc62052bbc891811fc748cce3d5439f1.jpg"></a></figure>
 
 Pit Keeper
 
@@ -542,7 +542,7 @@ Pit Keeper is a great common card for *Time Spiral*. It has a nostalgic ability 
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sage of Epityr" src="https://i.ormos.uk/8d/0f/8d0ff96063089e57bbeab8b78d5b6e1751a3ac80de31044533b55f9418c2bc8f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Sage of Epityr" src="https://i.ormos.uk/8d/0f/8d0ff96063089e57bbeab8b78d5b6e1751a3ac80de31044533b55f9418c2bc8f.jpg"></a></figure>
 
 Sage of Epityr
 
@@ -553,7 +553,7 @@ I was surprised to see that some very good **Magic** players were including this
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></figure>
 
 Teferi, Mage of Zhalfir
 
@@ -567,7 +567,7 @@ As development dragged on, Teferi's mana cost was lowered from ![3 Mana](https:/
 
 We wrestled with that knowledge for awhile, and there was some discontent with the fact that Teferi did all these things that weren't spelled out on the card and that the full impact of his power wouldn't be clear to most players, but in the end we let the Master of Time do his thing.
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Voidmage Husher" src="https://i.ormos.uk/ce/bf/cebf1f512249d509bd6b80df65faf44db47920ef2cf67fe3ad79ab2059ad7673.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Voidmage Husher" src="https://i.ormos.uk/ce/bf/cebf1f512249d509bd6b80df65faf44db47920ef2cf67fe3ad79ab2059ad7673.jpg"></a></figure>
 
 Voidmage Husher
 

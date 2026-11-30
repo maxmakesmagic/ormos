@@ -858,7 +858,7 @@ Finals'02 2 日目（エクステンデッド）ベスト 8 デッキのレシ�
 
 初日 4-1 の八朔人平と野道英穀を手堅くベスト 8 に導き、 3-2 、 2-1-2 と追い込まれた中村修平と浅原晃を救い上げたという事実は、エクステンデッドのメタゲームに少なからぬ影響を及ぼしたと言えます。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></figure>
 
 ではなぜサイカトグがここまで勝てたのでしょうか？
 
@@ -878,7 +878,7 @@ Finals'02 2 日目（エクステンデッド）ベスト 8 デッキのレシ�
 確かに Malka-Death の持てるコントロール能力は盤面のほとんどのデッキに有効です。  
  最近急上昇中の青緑マッドネスに対しても当初は《不可思議/Wonder》に苦しめられたものの、赤を追加しての《火炎舌のカヴー/Flametongue Kavu》であったり、《燻し/Smother》《貪欲なるベイロス/Ravenous Baloth》などで対クリーチャーを強化することで簡単には負けなくなりました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></figure>
 
 しかしここに落とし穴があります。  
  対クリーチャーを強化するという事はその分割を食ったスロットがあるということになり、当然コントロール対策がおろそかになってしまい・・・・サイカトグに食われてしまうという結果が生まれることになってしまったのです。
@@ -907,7 +907,7 @@ Finals'02 2 日目（エクステンデッド）ベスト 8 デッキのレシ�
 
 例えば八朔人平のサイカトグは他のサイカトグのほとんどが採用している《直観/Intuition》《蓄積した知識/Accumulated Knowledge》エンジンを放棄して《綿密な分析/Deep Analysis》を使用していました。 《綿密な分析》がカウンターされづらいドローサポートでミラーマッチに効果的なことは、大抵のサイカトグのサイドボードに入っていることからも証明済みの事実ですし、メダリオン能力を持つ《夜景学院の使い魔/Nightscape Familiar》との相性は抜群です。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Deep Analysis" src="https://i.ormos.uk/94/58/9458fe883616a6b5706587fcf569d57d8e06b4c354535e37414fdd1d5c4bab32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Deep Analysis" src="https://i.ormos.uk/94/58/9458fe883616a6b5706587fcf569d57d8e06b4c354535e37414fdd1d5c4bab32.jpg"></figure>
 
 また青緑マッドネスに対しては《燻し/Smother》に加えて《排撃/Repulse》《不実/Treachery》と用意されているなど、まさにマルカ、サイカ、青緑と言われた Finals'02 のメタゲームに合致していると言えるでしょう。
 
@@ -947,7 +947,7 @@ Malka-Death 、サイカトグといったコントロール主体に、青緑�
 以下は調整相手用に最適と思えるデッキレシピです。  
  いずれもほとんど改良点が見つからないほど完成されたものであり、ぜひスパーリングパートナーに使ってみてください。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gush" src="https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gush" src="https://i.ormos.uk/67/36/67363fe16c04dd4f523859287404efb0ad5b980d615016666d6a0bf0423cbdee.jpg"></figure>
 
 ただサイカトグだけは《噴出/Gush》なども試しておいた方がいいかもしれません。  
  普通に使うには不満の残るドロースペルなのですが、特に青緑マッドネス相手の時などの《嘘か真か》と絡めた瞬殺は目を見張るものがあります。

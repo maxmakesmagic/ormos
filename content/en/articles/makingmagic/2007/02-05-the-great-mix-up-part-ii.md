@@ -248,7 +248,7 @@ T[wo weeks ago](/en/articles/makingmagic/2007/01-22-the-great-mix-up-part-i), I 
 
 **Why Red**: Red is about short-term advantage. Red acts for the here and now. Red doesn’t think through what it’s doing. If it answers the current problem, good enough. Aggressive bounce (bounce their stuff) fits this to a tee. It gets rid of it for now. The fact that the creature will come back soon isn’t something red’s going to focus on. Remember that blue has counterspelling. This means that for blue, there is a plan of action after bouncing the opponent’s permanents. Red’s plan is just to use the opportunity to hit them again. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="harmonize" src="https://i.ormos.uk/c9/0f/c90fac226a8eb605cf8f5062aa8bb6a84f6f8f27ff5842f57f28ef139bd5e550.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="harmonize" src="https://i.ormos.uk/c9/0f/c90fac226a8eb605cf8f5062aa8bb6a84f6f8f27ff5842f57f28ef139bd5e550.jpg"></a></figure>
 
 ### Card Drawing
 
@@ -264,7 +264,7 @@ T[wo weeks ago](/en/articles/makingmagic/2007/01-22-the-great-mix-up-part-i), I 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mana Tithe" src="https://i.ormos.uk/6c/b2/6cb205d8d132fac2a13566e265ecd8eddadea25c10490287ac77bd6ad865f769.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mana Tithe" src="https://i.ormos.uk/6c/b2/6cb205d8d132fac2a13566e265ecd8eddadea25c10490287ac77bd6ad865f769.jpg"></a></figure>
 
 ### Counterspells
 
@@ -275,7 +275,7 @@ T[wo weeks ago](/en/articles/makingmagic/2007/01-22-the-great-mix-up-part-i), I 
 
 **Why Blue & White**: One of the things the *Planar Chaos* design team did when colorshifting abilities was to look for different ways to mix things up. One such way was to find an ability that rested in one color and stretch it to two. Counterspells worked perfectly. Because counterspells are such a core part of blue’s identity, we felt it would be too hard to completely remove them. Instead we looked for a second color that could take over part of the counterspell repertoire. White was the obvious choice as white has a very defensive nature, even more defensive than blue. White is all about protecting itself and its “boys.” (One of R&D’s shorthand takes on white is “don’t mess with me and my boys.”) The trick is to figure out what aspects of counterspells made the most sense in white. Two things stood out. One, white is very protective of its permanents. This means that it should be able to have counterspells that are used to protect its permanents. Two, white is the taxing color. This means that white should be able to counter spells if the opponent is unable to pay the tax (usually mana). 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Healing Leaves" src="https://i.ormos.uk/30/4c/304c654b82eb4567c0faa3a005a0fd7f4140228bf745faf4b5876794214bc646.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Healing Leaves" src="https://i.ormos.uk/30/4c/304c654b82eb4567c0faa3a005a0fd7f4140228bf745faf4b5876794214bc646.jpg"></a></figure>
 
 ### Damage Prevention
 
@@ -293,7 +293,7 @@ Why Green: Green also has its share of healing. Most often it’s expressed thro
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Imps Mischief" src="https://i.ormos.uk/9f/d9/9fd9480cd3661dd8f3bf560dbf0bca9331ade0f9b106ef793fc16f78cc444d2f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Imps Mischief" src="https://i.ormos.uk/9f/d9/9fd9480cd3661dd8f3bf560dbf0bca9331ade0f9b106ef793fc16f78cc444d2f.jpg"></a></figure>
 
 ### “Deflection” (“Change the target of target spell.”)
 
@@ -307,7 +307,7 @@ Why Green: Green also has its share of healing. Most often it’s expressed thro
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Melancholy" src="https://i.ormos.uk/78/0d/780d33ae667ecf6cecd7e60e6f8045948ead745dbb1fd2c641d634f9c88a519f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Melancholy" src="https://i.ormos.uk/78/0d/780d33ae667ecf6cecd7e60e6f8045948ead745dbb1fd2c641d634f9c88a519f.jpg"></a></figure>
 
 ### Dehydration Effects (“Enchanted creature does not untap during its controller’s untap step.”)
 
@@ -318,7 +318,7 @@ Why Green: Green also has its share of healing. Most often it’s expressed thro
 
 **Why Black**: This flavor is pretty easy to explain, because the game has already had it in Alpha. The card was called Paralyze. Like blue, black has a flavor of manipulation. While blue tends to warp perceptions of its victims, black has no qualms with just physically messing with them. Black will make use of toxins or poisons or whatever dark magic is needed to cause others pain. The flavor used in *Planar Chaos* is that black is using its magic to crush the spirit of the creature being enchanted. The creature is so sad that it doesn’t have the energy or desire to fight.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Riptide Pilferer" src="https://i.ormos.uk/df/da/dfda892fbe5dcb17271f5ed4ed61c4c43e08e98ae9937e9cdaa04eba0b811083.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Riptide Pilferer" src="https://i.ormos.uk/df/da/dfda892fbe5dcb17271f5ed4ed61c4c43e08e98ae9937e9cdaa04eba0b811083.jpg"></a></figure>
 
 ### Discard
 
@@ -329,7 +329,7 @@ Why Green: Green also has its share of healing. Most often it’s expressed thro
 
 **Why Blue**: Blue also messes with the opponent’s mind. Unlike black though, blue does it by warping perceptions. Blue doesn’t destroy the opponent’s brain as much as it confuses it. Shifting discard into blue is playing into this mental manipulation flavor of blue. Black might lobotomize you. Blue simply makes you forget things. Blue doesn’t remove the memory as much as it keeps you from being able to access it. Note that discard and card drawing overlap in how they achieve card advantage. Blue having discard plays directly into its desire to seek advantage subtly over time.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Whitemane Lion" src="https://i.ormos.uk/5b/e4/5be4eba29acb8da879a6d0a2e12e0b0d4b0affe7e4aabedcda912dc229e96834.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Whitemane Lion" src="https://i.ormos.uk/5b/e4/5be4eba29acb8da879a6d0a2e12e0b0d4b0affe7e4aabedcda912dc229e96834.jpg"></a></figure>
 
 ### “Gating” (“When this comes into play, return a creature you control to its owner’s hand.”)
 
@@ -340,7 +340,7 @@ Why Green: Green also has its share of healing. Most often it’s expressed thro
 
 Why White: In looking for mechanics we could “fix” in *Planar Chaos*, we stumbled upon gating. We liked the drawback of gating but wanted to find a way to make the mechanic more positive, The answer was the use of flash (formerly known as “You may play this spell anytime you could play an instant”). By adding flash to gating, the unsummon turned from a mostly drawback to a net positive ability. Now you can not only get a new creature in play but you could do so at a time that would save the creature you’re returning to your hand. As I explained above with bounce, we wanted to move defensive bounce to white so this mechanic seemed to want to follow suit. The flavor is that white is using its defensive magic to exchange an endangered creature for a freshly summoned one.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Brute Force" src="https://i.ormos.uk/fc/a7/fca7b518fd139d49333cf12f530ec103424f8f2c2f5eaa2e6a80557bc3513035.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Brute Force" src="https://i.ormos.uk/fc/a7/fca7b518fd139d49333cf12f530ec103424f8f2c2f5eaa2e6a80557bc3513035.jpg"></a></figure>
 
 ### Giant Growth Effects (“Target creature gets +N/+N until end of turn.”)
 
@@ -351,7 +351,7 @@ Why White: In looking for mechanics we could “fix” in *Planar Chaos*, we stu
 
 **Why Red**: Red is king of the short-term gain. Red also likes short bursts of adrenalin. Giant Growth-style effects play into this mindset. The big difference in flavor is that red isn’t making the creature any bigger. Rather red is infusing the creature with some kind of emotional stimuli. It’s making the creature angrier or more passionate or more berserk. The change will be short-lived, but the quick adrenalin kick hopefully will be enough for the short-term needs.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Damnation" src="https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Damnation" src="https://i.ormos.uk/08/8d/088d5b345d9733384d8a905759a5ccb37ad5c482ac122eec38e7a1c010bac470.jpg"></a></figure>
 
 ### Mass Creature Destruction
 
@@ -366,7 +366,7 @@ Why White: In looking for mechanics we could “fix” in *Planar Chaos*, we stu
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Utopia Vow" src="https://i.ormos.uk/99/7a/997a0ff20f9326a74aeeac72879178a73ed6d15fe86f1cd10eb0df130c6cae2b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Utopia Vow" src="https://i.ormos.uk/99/7a/997a0ff20f9326a74aeeac72879178a73ed6d15fe86f1cd10eb0df130c6cae2b.jpg"></a></figure>
 
 ### “Pacifism” (“Enchanted creature cannot attack or block”)
 
@@ -380,7 +380,7 @@ Why White: In looking for mechanics we could “fix” in *Planar Chaos*, we stu
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Shaper Parasite" src="https://i.ormos.uk/33/8b/338bbb55676f93e9a93407d904a87089a73039d1dc00b79a21614ae5385c456a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shaper Parasite" src="https://i.ormos.uk/33/8b/338bbb55676f93e9a93407d904a87089a73039d1dc00b79a21614ae5385c456a.jpg"></a></figure>
 
 ### Power/Toughness Changing
 
@@ -393,7 +393,7 @@ Why Black/Red: Both black and red are fine with “gain through pain,” black b
 
 **Why Blue**: Blue is about change. In the traditional color pie, blue most often changes itself. This is why blue is the home of the shapeshifters. Cards like Morphling use +X/-X and -X/+X as a means to change their own shape. *Planar Chaos* uses the idea of change more aggressively. If blue can change the shape of things, why not use it aggressively on others? If blue can polymorph its own guys, what’s to keep it from using the same magic on its enemies? 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Temporal Extortion" src="https://i.ormos.uk/88/ad/88ad486c95a0043e171514495e08d157f3303e7ea9ce1fe9a1727b6405279d2c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Temporal Extortion" src="https://i.ormos.uk/88/ad/88ad486c95a0043e171514495e08d157f3303e7ea9ce1fe9a1727b6405279d2c.jpg"></a></figure>
 
 ### “Punisher” (“Do thing X or take damage/lose life.”)
 
@@ -404,7 +404,7 @@ Why Black/Red: Both black and red are fine with “gain through pain,” black b
 
 **Why Black**: Black is also a bullying color. Why? Because bullying works and black is willing to do anything if it works. From a flavor standpoint, black is less threatening than it’s blackmailing. It’s not a street thug as much as a member of the mafia. It doesn’t yell in an attempt to intimidate, rather it calmly explains what bad things might happen if you for some reason fail to comply. It’s interesting to note that more spells can prevent red’s damage than black’s life loss.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Evolution Charm" src="https://i.ormos.uk/69/75/6975dd0396bf3db93c0f989438b4a4dcdfba295201d778329c5803990db372bb.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Evolution Charm" src="https://i.ormos.uk/69/75/6975dd0396bf3db93c0f989438b4a4dcdfba295201d778329c5803990db372bb.jpg"></a></figure>
 
 ### Raise Dead Effects (“Return target creature card from your graveyard to your hand.”)
 
@@ -422,7 +422,7 @@ Why Black/Red: Both black and red are fine with “gain through pain,” black b
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Enslave" src="https://i.ormos.uk/65/56/6556217029b117a07daea4da286675dafc19660ed229a17f3b4451acf133b1d3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Enslave" src="https://i.ormos.uk/65/56/6556217029b117a07daea4da286675dafc19660ed229a17f3b4451acf133b1d3.jpg"></a></figure>
 
 ### Stealing Creatures
 
@@ -439,7 +439,7 @@ Why Black/Red: Both black and red are fine with “gain through pain,” black b
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rathi Trapper" src="https://i.ormos.uk/cb/cd/cbcd9748c4fa75fbede12fd2fd0691924dc61907363318b5069e56f626ea7830.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rathi Trapper" src="https://i.ormos.uk/cb/cd/cbcd9748c4fa75fbede12fd2fd0691924dc61907363318b5069e56f626ea7830.jpg"></a></figure>
 
 ### Tapping Creatures
 

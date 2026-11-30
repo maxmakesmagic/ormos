@@ -339,7 +339,7 @@ Canali was on the play but had to wait as Siron started with a mulligan. The pai
 
 Siron stared at his second hand and didn't appear to be pleased but kept in any case. Canali began the game with an Aether Vial while Siron played a Chrome Mox and a Careful Study. The study was strong as he madnessed a Basking Rootwalla into play and placed a Roar of the Wurm in his graveyard.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Basking Rootwalla" src="https://i.ormos.uk/c9/07/c907675a7eb027009b9b82c14778b1313f325e25d765cb479da1b293b37c2e79.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Basking Rootwalla" src="https://i.ormos.uk/c9/07/c907675a7eb027009b9b82c14778b1313f325e25d765cb479da1b293b37c2e79.jpg"></a></figure>
 
 Canali played out an Arcbound Ravager and left the Aether Vial up as a threat to be used on Siron's turn. Siron attacked with his Basking Rootwalla so Canali put an Arcbound Worker into play and blocked. 
 
@@ -377,7 +377,7 @@ Siron found green mana on turn three and played a Wild Mongrel. The Somber Hover
 
 Somber Hoverguard ran into Aquamoeba that had gained flying when Siron pitched Aquamoeba. Masticore came out for Siron that threatened Canali's whole team.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Masticore" src="https://i.ormos.uk/7f/77/7f77abf05ce387be61540f1b13eb3afaaf4a9bff1d6b5bf2ae1dcef10e30f805.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Masticore" src="https://i.ormos.uk/7f/77/7f77abf05ce387be61540f1b13eb3afaaf4a9bff1d6b5bf2ae1dcef10e30f805.jpg"></a></figure>
 
 Canali found an Arcbound Worker and Arcbound Ravager that had Siron start talking to himself in French. Cranial Plating worked its way onto an Arcbound Worker. Wild Mongrel traded with the Worker.
 
@@ -398,7 +398,7 @@ The next turn Canali played a Frogmite and then a Thoughtcast. After the Thought
 
 All the other matches had finished, so the cameras turned on the two Europeans as they battled their way forward. Siron started Game 3 with a first-turn Basking Rootwalla. Canali had Aether Vial. Siron sent in the Rootwalla for one and played Wild Mongrel. A Chromatic Sphere, an Arcbound Worker, two Frogmites and a Somber Hoverguard all come out for Canali on his second turn. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Circular Logic" src="https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Circular Logic" src="https://i.ormos.uk/d8/87/d887fd1e83bdc0da0fb55c38d7d2bfeee6ffa8ff89e3cdcb613fe76f78198978.jpg"></a></figure>
 
 Siron kept his creatures back and killed the Aether Vial with an Oxidize. Aether Vial had already done its damage though. Canali sacrificed the Chromatic Sphere and played an Arcbound Ravager. Siron didn't want to see that Ravager enter play, however, and pitched both a Thought Courier and a Circular Logic to prevent the Ravager from coming out. Somber Hoverguard went in for three.
 

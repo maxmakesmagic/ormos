@@ -1165,7 +1165,7 @@ First, though, let's step back and see how Tribal Wars has evolved since its off
 
 ### Rhymes with "Zoomin'"...
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Trinket Mage" src="https://i.ormos.uk/d5/9a/d59a55018283c7eb77ddaa4e58bab9be87cf49d42136b84c685ed68e9ae76d3d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Trinket Mage" src="https://i.ormos.uk/d5/9a/d59a55018283c7eb77ddaa4e58bab9be87cf49d42136b84c685ed68e9ae76d3d.jpg"></a></figure>
 
 Let's take a look at two of the tribes spawned by *Mirrodin* and start with Humans. Humans are *the* **Magic** tribe, or at least they will be. I expect that every future **Magic** block will have Humans now that **Magic** R&D has decided humans are, in fact, Human. As a result, Humans are a tribe that will have increasingly more deckbuilding options as time goes by. Until *Champions of Kamigawa* comes to ***Magic** Online* (October 25th, baby!), only twenty-five Humans are available spread across all five colors. Sounds like a nice deckbuilding challenge to me.
 
@@ -1187,7 +1187,7 @@ My opponent began the game sighing with how nice it was to play a deck with rare
 
 **Humans vs. Zombies - Round 2 (black)**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Call to the Grave" src="https://i.ormos.uk/23/f5/23f56738a18ceca260372b8ed38aae824dfbc71d2c3b44b968f5108378d6eb2d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Call to the Grave" src="https://i.ormos.uk/23/f5/23f56738a18ceca260372b8ed38aae824dfbc71d2c3b44b968f5108378d6eb2d.jpg"></a></figure>
 
 Back for more, you fleshless drones? New opponent, same tribe. This time, though, the combination of two cards dragged the Humans into soiled graves. Withered Wretch (two, actually) kept my graveyard clear of cogs while Call to the Grave kept the table clear of Humans. Noxious Ghoul putrified two Disciple of the Vaults, which were my only hope to win. Shortly thereafter an army of undead shambled over to tear me limb from limb. Don't worry, though: We haven't seen the last of the Humans vs. Zombies war.
 
@@ -1201,7 +1201,7 @@ Alright, the grudge match! Have I mentioned what a bummer Withered Wretch is for
 
 **Humans vs. Beasts (red)**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aether Charge" src="http://www.wizards.com/global/images/magic/general/Aether_Charge.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aether Charge" src="http://www.wizards.com/global/images/magic/general/Aether_Charge.jpg"></a></figure>
 
 You know where Human ingenuity is useless? When Engineered Explosives face off against an Aether Charge. You know when those crafty Aether Spellbombs Humans love so much look like junk? When *two* Aether Charges are on the table. Meekstone can only do so much. How come Humans never learned to Disenchant anything? Hm... Disenchant. Good idea. (JMS scribbles notes)
 

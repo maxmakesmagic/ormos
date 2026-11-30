@@ -1431,7 +1431,7 @@ render_recovery:
 
 It's taken me a long time to get used to drafting *Lorwyn*. It has been one of those formats that just takes getting used to. Somehow, just like triple *Champions of Kamigawa* felt, it's very hard to place your finger on exactly what makes decks win and when your draft picks are actually correct and insightful and not just what you think is best. My win ratio for the first forty or so drafts was way worse than normal and I was losing rating points like a split rice packet.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Stinkdrinker Daredevil" src="https://i.ormos.uk/95/30/95301b8dc82800b915cec2135ccac9b35798499ce055784bedf1e5dcfc5c80da.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stinkdrinker Daredevil" src="https://i.ormos.uk/95/30/95301b8dc82800b915cec2135ccac9b35798499ce055784bedf1e5dcfc5c80da.jpg"></a></figure>
 
 One of the main problems though is that I still find it hard to pinpoint exactly what changed that has ensured my recent success (I've won around 85% of my last twenty drafts). As someone who prides himself on his analytical skills, especially as I need them to bring my insights to this column, it has been frustrating. The biggest change has been that I think my pick evaluation is finally as close to correct as it can be. My pick orders have slotted and meshed together to produce a cohesive draft strategy, so that I can now identify cross-tribal picks well. This means that the key commons for each tribe need to be taken when you get passed them because they represent the strongest signal. What I mean is that if you get passed a Stinkdrinker Daredevil or a Lys Alana Huntmaster fourth, take it and go.
 
@@ -1485,7 +1485,7 @@ Axegrinder Giant, Lignify, Quill-Slinger Boggart, Bog-Strider Ash, Amoeboid Chan
 
 Pick: Axegrinder Giant
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Arbiter of Knollridge" src="https://i.ormos.uk/5d/2f/5d2f276e87a3f3505f8c8f46bb4b3b7ebffef205180ee7b53bec40ab3d36e773.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Arbiter of Knollridge" src="https://i.ormos.uk/5d/2f/5d2f276e87a3f3505f8c8f46bb4b3b7ebffef205180ee7b53bec40ab3d36e773.jpg"></a></figure>
 
 **Pack 1, Pick 6**
 
@@ -1601,7 +1601,7 @@ If your Giant draft heads towards the slower version, then Mudbutton Torchrunner
 
 Pick: Avian Changeling
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Oblivion Ring" src="https://i.ormos.uk/26/56/26565174e22bf4f13f2b4d9a29f89062b44377ef4d0906549a6e31b86a9b9036.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oblivion Ring" src="https://i.ormos.uk/26/56/26565174e22bf4f13f2b4d9a29f89062b44377ef4d0906549a6e31b86a9b9036.jpg"></a></figure>
 
 **Pack 2, Pick 6**
 
@@ -1701,7 +1701,7 @@ Well, those first three picks certainly didn't require any thought. I've already
 
 Pick: Springleaf Drum
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Kinsbaile Balloonist" src="https://i.ormos.uk/fe/f1/fef104c05026130c740abccdedb6b8845a9d9cbab7df5e980a92714509226fd0.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kinsbaile Balloonist" src="https://i.ormos.uk/fe/f1/fef104c05026130c740abccdedb6b8845a9d9cbab7df5e980a92714509226fd0.jpg"></a></figure>
 
 **Pack 3, Pick 5**
 

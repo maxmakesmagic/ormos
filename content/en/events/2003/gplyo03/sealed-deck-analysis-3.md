@@ -399,7 +399,7 @@ I wake up for the second time when Jeroen Remie takes the seat next to me. He is
 
 To impress opponents even more, Jeroen will do this Grand Prix "Gangsta Style"; he has about 2 kilos of gold around his neck and wears a red Reebok t-shirt of the Alanta Falcons.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Loxodon Warhammer" src="https://i.ormos.uk/b5/99/b599fce950b66ebd3aa9547f31eb84999afd193c153cbbe083921856a1f2e5e7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Loxodon Warhammer" src="https://i.ormos.uk/b5/99/b599fce950b66ebd3aa9547f31eb84999afd193c153cbbe083921856a1f2e5e7.jpg"></a></figure>
 
 He first makes 7 piles: Colors, mono color artifacts and crap. The artifacts with colored activation costs go with each of their colors. He mentions the Loxodon Warhammer. According to Jeroen they reprinted both Rancor and Armadillo Cloak in the Warhammer and made it a bit better too, due to the fact it's an equipment.
 
@@ -415,7 +415,7 @@ With about 15 minutes in Construction Time, Jeroen decides Blue and Green are hi
 
 Red as a splash gives Jeroen the Replica and the Pyrite Spellbomb, so he gets his white from the board. Maybe that will give him a little more than his red.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Taj-Nar Swordsmith" src="https://i.ormos.uk/8e/f4/8ef496af8b36907c5477c680fe6db19da3eab3e1305d78a21bb53c95b5d657c8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Taj-Nar Swordsmith" src="https://i.ormos.uk/8e/f4/8ef496af8b36907c5477c680fe6db19da3eab3e1305d78a21bb53c95b5d657c8.jpg"></a></figure>
 
 With red as a splash, he has a deck of 24 cards, but he's still thinking about his White options; White gives him a Taj-Nar Swordsmith to find him the Warhammer and could also be a viable splash.
 

@@ -901,7 +901,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Psychatog is Dead?</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></figure><br><i>Psychatog is Dead?</i></td>&#10;</tr>&#10;</tbody></table>
 
 サイカトグというデッキにはこの純系青黒 2 色の他にも、タッチ赤のクローシスカラーやタッチ緑の《破滅的な行為/Pernicious Deed》入りのもの、場合によっては補色に白が入っていることまでありました。
 
@@ -911,7 +911,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fact or Fiction" src="https://i.ormos.uk/38/1b/381b73ad207922372b69ba27a61ea286a3934cd8d159e20c014aec026805566c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>間違いなくインベイジョンブロック最強のカード-その力はタイプ 1 にまで及ぶ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Fact or Fiction" src="https://i.ormos.uk/38/1b/381b73ad207922372b69ba27a61ea286a3934cd8d159e20c014aec026805566c.jpg"></figure><br><i>間違いなくインベイジョンブロック最強のカード-その力はタイプ 1 にまで及ぶ</i></td>&#10;</tr>&#10;</tbody></table>
 
 登場した当時こそ《蓄積した知識/Accumulated Knowledge》という 4 枚定番のドロー補助スペルが居座っていたために 4 枚投入されていなかったこともありましたが、その《蓄積した知識》がマスクスブロックの退場と共に姿を消すと同時に《嘘か真か》の全盛時代がやってきました。
 
@@ -927,7 +927,7 @@ render_recovery:
 
 さてもちろん失ったものは《嘘か真か》だけではありません。 次に重要だったといえるのは、やはり《夜景学院の使い魔/Nightscape Familiar》でしょうか。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nightscape Familiar" src="https://i.ormos.uk/e1/1c/e11cfddd4ee9e7b2a693c960817624088b3d52a2234c0e083945024c8df6e1f6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>生ける青赤メダリオン</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Nightscape Familiar" src="https://i.ormos.uk/e1/1c/e11cfddd4ee9e7b2a693c960817624088b3d52a2234c0e083945024c8df6e1f6.jpg"></figure><br><i>生ける青赤メダリオン</i></td>&#10;</tr>&#10;</tbody></table>
 
 このメダリオン能力こそがサイカトグのコントロールデッキらしからぬスピードを提供している、ということもまた事実です。 ブロッカーとしての役割こそ《不可思議/Wonder》の登場によって意味が薄くなりましたが、裏返せばそれでもサイカトグに必要とされたクリーチャーということにもなります。
 
@@ -953,7 +953,7 @@ render_recovery:
 
 **-《燻し/Smother》**
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Smother" src="https://i.ormos.uk/a7/9a/a79acefbf5f5e805f48fea9abf579f013fc8182782aa5ea01ed3134952abfd67.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>あの犬に復讐の時が来た</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Smother" src="https://i.ormos.uk/a7/9a/a79acefbf5f5e805f48fea9abf579f013fc8182782aa5ea01ed3134952abfd67.jpg"></figure><br><i>あの犬に復讐の時が来た</i></td>&#10;</tr>&#10;</tbody></table>
 
 これは近年の個別除去カードのものでは最高のものです。
 
@@ -967,7 +967,7 @@ render_recovery:
 
 このカウンターは《吸収/Absorb》であって、《蝕み/Undermine》では無いという評価が適切かと思われます。つまりは《サイカトグ/Psychatog》のようなマッドネスエンジンを備えているデッキであれば、《堂々巡り/Circular Logic》に優先して使われることは少ないでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Complicate" src="https://i.ormos.uk/c1/54/c154751d21ce712fbe34b70efebcadafb7100b35893e1c07d54912bd7f429d96.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>良いカウンターではあるがサイカトグには向かない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Complicate" src="https://i.ormos.uk/c1/54/c154751d21ce712fbe34b70efebcadafb7100b35893e1c07d54912bd7f429d96.jpg"></figure><br><i>良いカウンターではあるがサイカトグには向かない</i></td>&#10;</tr>&#10;</tbody></table>
 
 理由としては、トーメント以降のサイカトグに《蝕み》がほとんど使われなかったと言えば分かってもらえるでしょうか。《野生の雑種犬》《マーフォークの物あさり/Merfolk Looter》など、 2 マナ域のテンポデッキである青緑に対して 3 マナカウンターで対抗していたのでは展開負けが必至だということです。
 
@@ -999,7 +999,7 @@ render_recovery:
 
 そもそもマナに余裕があれば《激動》した方がいいとは思いませんか？
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Read the Runes" src="https://i.ormos.uk/24/54/24544f6062ba867accee7b73f1ad9e7f387352a96ef4d16ff15e0274f05d82e0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i> X 青のドロースペルが無条件に強いわけではない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Read the Runes" src="https://i.ormos.uk/24/54/24544f6062ba867accee7b73f1ad9e7f387352a96ef4d16ff15e0274f05d82e0.jpg"></figure><br><i> X 青のドロースペルが無条件に強いわけではない</i></td>&#10;</tr>&#10;</tbody></table>
 
 とはいえ潜在的な能力は高いので、いずれこのカードがキーとなったデッキが現れるかもしれません。
 
@@ -1017,7 +1017,7 @@ render_recovery:
 
 結論から言うとサイカトグに必要なものはブロッカー or アタッカーであり、残念ながらマナのかかる置き《対抗呪文/Counterspell》を用意する余裕は無いのが実情です。サイカトグに必要なものはパーマネントに対抗する手段であって、カウンターを持ち合わせている以上はマナ効率の悪い《非凡な虚空魔道士》に割くスペースはありません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Voidmage Prodigy" src="https://i.ormos.uk/27/93/27930fb483ca2e57f964deb561f5847400b585ccca1aa49ecd88f0d2f525b357.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>性能と汎用性は必ずしも比例しない -例え Budde であっても</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Voidmage Prodigy" src="https://i.ormos.uk/27/93/27930fb483ca2e57f964deb561f5847400b585ccca1aa49ecd88f0d2f525b357.jpg"></figure><br><i>性能と汎用性は必ずしも比例しない -例え Budde であっても</i></td>&#10;</tr>&#10;</tbody></table>
 
 かのフィンケル-《影魔道士の浸透者》も非常に強力なカードであるのに、あまりに早い青緑の存在ゆえかほとんど使われてはいないという事実があります。
 
@@ -1063,7 +1063,7 @@ render_recovery:
 
 恐らく問題になるのは相手が《サイカトグ》、もしくは《野生の雑種犬》をコントロールしている上に、こちらに《サイカトグ》が出ていない場合-さすがにこういう状況での《企業秘密》はありったけの《堂々巡り》を握られてしまうので紙屑ですが。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Trade Secrets" src="https://i.ormos.uk/2a/a9/2aa9b60da9cbb8c7a1b8f419888254c6c9f2ee0adb06dee627b767b9e33c876b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>青い《樫の力》の後継者</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Trade Secrets" src="https://i.ormos.uk/2a/a9/2aa9b60da9cbb8c7a1b8f419888254c6c9f2ee0adb06dee627b767b9e33c876b.jpg"></figure><br><i>青い《樫の力》の後継者</i></td>&#10;</tr>&#10;</tbody></table>
 
 こういったデメリットを考慮して《企業秘密》を評価していない人たちもいるでしょう。しかしこのカードによって《サイカトグ》による瞬殺の恐怖は依然として存在しており、それは《ルーンの解読》などよりも早く訪れることになります。
 
@@ -1077,7 +1077,7 @@ render_recovery:
 
 これらのカードはサイカトグには致命的に成り得るカードたちではありますが、《仕組まれた疫病》の前にはひとたまりもありません。《ミラーリの目覚め》デッキでも無ければ、《仕組まれた疫病》が無駄カードになってしまうことはないと思います。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Engineered Plague" src="https://i.ormos.uk/f2/0e/f20e6e628094835cbc5343464a4ffafc6d46d0086ba2eafb030ef5b523899067.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>メタゲーム次第では有効な 1 枚</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Engineered Plague" src="https://i.ormos.uk/f2/0e/f20e6e628094835cbc5343464a4ffafc6d46d0086ba2eafb030ef5b523899067.jpg"></figure><br><i>メタゲーム次第では有効な 1 枚</i></td>&#10;</tr>&#10;</tbody></table>
 
 さてここまで説明しておいて何ですが、このデッキは致命的な弱点を抱えています。
 

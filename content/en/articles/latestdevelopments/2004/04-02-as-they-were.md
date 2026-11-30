@@ -254,7 +254,7 @@ render_recovery:
 
 ### Turn the Tables
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Turn the Tables" src="https://i.ormos.uk/fc/16/fc16d65da1b4a4c4c45cb2a5a3cc84be26999e17aed40b69df211d0eff79c260.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Turn the Tables" src="https://i.ormos.uk/fc/16/fc16d65da1b4a4c4c45cb2a5a3cc84be26999e17aed40b69df211d0eff79c260.jpg"></a></figure>
 
 Turn the Tables is a bad card, no doubt about it. Sure, it has some decent uses, and sometimes can do what the overpowered Kor Chant from *Exodus* did back in the day. But the card actually started out a *tad* bit cheaper:
 
@@ -307,7 +307,7 @@ HS 2/7 lowered power by 1 because a) this guy was a total beating in limited, an
 
 Over the development life of the set, the power was lowered once more to keep green from having too many gigantic guys at common (counting Tangle Golem as green). The end result is a fine one, as the card is still very playable:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Tangle Spider" src="https://i.ormos.uk/c3/52/c35225df378efc04410d548473e189de52e82656dd5278243c48b08af04bca42.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tangle Spider" src="https://i.ormos.uk/c3/52/c35225df378efc04410d548473e189de52e82656dd5278243c48b08af04bca42.jpg"></a></figure>
 
 ### Trinisphere
 
@@ -347,7 +347,7 @@ Symmetry did prevail in the long run, but the all the numbers on the card droppe
 
 Give a round of applause to our lead editor, Del Laugel. She noticed that this template didn't really do what the card was intended to do, so she shopped around some alternatives. Although the card as printed needed reminder text, it made the intent of the card very clear and kept the intended functionality:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Trinisphere" src="https://i.ormos.uk/91/ec/91ec4ec9fef380e76ff6f6c798de1b47e9fe9b770a7d755e98b1f7e6365bbdae.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Trinisphere" src="https://i.ormos.uk/91/ec/91ec4ec9fef380e76ff6f6c798de1b47e9fe9b770a7d755e98b1f7e6365bbdae.jpg"></a></figure>
 
 ### Mana Assistant Producer
 

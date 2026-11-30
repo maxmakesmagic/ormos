@@ -1048,7 +1048,7 @@ I'm pretty sure you'll have problems with this call, too.
 
 Why? Because I'm going to start off why telling you why the most popular choice for "The Most Fun Card In *Planar Chaos*" is not actually that fun. That's right – it's time to trash....
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Braids, Conjurer Adept" src="https://i.ormos.uk/3a/5d/3a5d2ac47c7a8f431aa676cc24879309eec318e07ce78c449f1b605264f5ea54.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Braids, Conjurer Adept" src="https://i.ormos.uk/3a/5d/3a5d2ac47c7a8f431aa676cc24879309eec318e07ce78c449f1b605264f5ea54.jpg"></a></figure>
 
 **Braids, Conjurer Adept (10 Votes)**
 
@@ -1158,7 +1158,7 @@ So sorry. Braids, you're off the island.
 > 
 > --Alex S.
 > 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Braids, Cabal Minion" src="https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Braids, Cabal Minion" src="https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg"></a></figure>
 > 
 > *My nomination for Planar Chaos's most Fun card is Braids, Conjurer Adept.*
 > 
@@ -1184,7 +1184,7 @@ So sorry. Braids, you're off the island.
 > 
 > --Nathan, Lowly Card Player
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dichotomancy" src="https://i.ormos.uk/a6/87/a68754b85e6ffc510b4577505923ef258577ed135f3ae6295068bc1b58570aa5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dichotomancy" src="https://i.ormos.uk/a6/87/a68754b85e6ffc510b4577505923ef258577ed135f3ae6295068bc1b58570aa5.jpg"></a></figure>
 
 **Dichotomancy (9 votes)**
 
@@ -1194,7 +1194,7 @@ Or maybe we revamp the whole challenge from the get-go. If you have any suggesti
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Chronozoa" src="https://i.ormos.uk/03/89/03897fbac77cbbc440e5ae733e703af97d2ee33c99e3aaae39b555d4342606dd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chronozoa" src="https://i.ormos.uk/03/89/03897fbac77cbbc440e5ae733e703af97d2ee33c99e3aaae39b555d4342606dd.jpg"></a></figure>
 
 **Chronozoa (6 votes)**
 
@@ -1210,7 +1210,7 @@ But let's discuss the fun that other people had.
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Muck Drubb" src="https://i.ormos.uk/a6/15/a615bbdc05037cbaf5f6b01bb2d1157782df5c467a4e17ab0c332f88aa5a7f17.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Muck Drubb" src="https://i.ormos.uk/a6/15/a615bbdc05037cbaf5f6b01bb2d1157782df5c467a4e17ab0c332f88aa5a7f17.jpg"></a></figure>
 
 **Muck Drubb (1 vote)**
 
@@ -1232,7 +1232,7 @@ But let's discuss the fun that other people had.
 > 
 > --Avi R.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kavu Predator" src="https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kavu Predator" src="https://i.ormos.uk/6f/bc/6fbc43958b8863034fe07c84c016e8ec209aa73fbd8489139bd0a065fb7ae2ca.jpg"></a></figure>
 
 **Kavu Predator (1 Vote)**
 
@@ -1256,7 +1256,7 @@ But let's discuss the fun that other people had.
 > 
 > --Joshua R.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fungal Behemoth" src="https://i.ormos.uk/e4/46/e44679708bbea3f42e589f65f156280adbe4bf32a5f6ebd7e7a4c7fe84eb338c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fungal Behemoth" src="https://i.ormos.uk/e4/46/e44679708bbea3f42e589f65f156280adbe4bf32a5f6ebd7e7a4c7fe84eb338c.jpg"></a></figure>
 
 **Fungal Behemoth? (1 vote)**
 
@@ -1275,7 +1275,7 @@ But let's discuss the fun that other people had.
 > *I doubt I will win this, but if I do, I would like your signature on the card.*  
 >  --Kyle K.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Magus of the Arena" src="https://i.ormos.uk/f1/8d/f18d8a7de2f4e7d1a5cc40c8b3d3ad5953bdbb751459a94670a6198ee59296f7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Magus of the Arena" src="https://i.ormos.uk/f1/8d/f18d8a7de2f4e7d1a5cc40c8b3d3ad5953bdbb751459a94670a6198ee59296f7.jpg"></a></figure>
 
 **Magus of the Arena? (1 vote)**
 
@@ -1302,7 +1302,7 @@ But let's discuss the fun that other people had.
 > 
 > --Walker M.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dust Elemental" src="https://i.ormos.uk/02/00/0200a538ac29d75005b4190e243777d4f87846d87928d5088e7b63ccd753d9b3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dust Elemental" src="https://i.ormos.uk/02/00/0200a538ac29d75005b4190e243777d4f87846d87928d5088e7b63ccd753d9b3.jpg"></a></figure>
 
 **Dust Elemental (2 votes)**
 
@@ -1330,7 +1330,7 @@ But there is one card that I have a weakness for. Those who paid attention to th
 
 **Pongify (6 votes)**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pongify" src="https://i.ormos.uk/a1/5d/a15de672e80ab40d15a3771b896456b81376ebc4218a99ef71d37b8a26405fad.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pongify" src="https://i.ormos.uk/a1/5d/a15de672e80ab40d15a3771b896456b81376ebc4218a99ef71d37b8a26405fad.jpg"></a></figure>
 
 Come on. Let's face it. You know you love this card. Witness the reader reactions!
 
@@ -1357,7 +1357,7 @@ Come on. Let's face it. You know you love this card. Witness the reader reaction
 > 
 > *Yep, Pongify. This was kind of a hard decision to come up with at first, because "fun" is a relative term. What is fun for one person or group may not be fun to another person or group and vice versa. However, I think Pongify is the type of card that is fun for most people and groups largely in part due to its versatility. Let's explore ...*
 > 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ornithopter" src="https://i.ormos.uk/94/79/947943c83f521376b4e9887b94c8ba6edd88bdd667ce8e0264647f416d30911b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Ornithopter" src="https://i.ormos.uk/94/79/947943c83f521376b4e9887b94c8ba6edd88bdd667ce8e0264647f416d30911b.jpg"></a></figure>
 > 
 > *First-turn Ornithopter (or other zero-cost creature) and then Pongify it. Just because you can.*
 > 

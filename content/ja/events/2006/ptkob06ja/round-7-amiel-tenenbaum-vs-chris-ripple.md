@@ -286,7 +286,7 @@ Rippleは《雲を追うケストレル/Cloudchaser Kestrel》で細々と攻撃
 
 **Amiel –0 Ripple –1**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fortify" src="https://i.ormos.uk/fd/b2/fdb20198ad3967150fa0b2ba0cd2547cab1b1b2370aa6fda475d96bc2526208d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fortify" src="https://i.ormos.uk/fd/b2/fdb20198ad3967150fa0b2ba0cd2547cab1b1b2370aa6fda475d96bc2526208d.jpg"></a></figure>
 
 《補強/Fortify》は、プロプレイヤーの中でも人気が高かったカードである。攻防自在の汎用性に加え、上記のように《アイケイシアの触れ役/Icatian Crier》との分かりやすい決め技が存在する。これからは、このカードが白いドラフトの鍵と見てよいかもしれない。
 
@@ -302,7 +302,7 @@ Rippleも《流動石の媒介者/Flowstone Channeler》をプレイ、Amielは�
 
 Rippleの後続は《アムローの求道者/Amrou Seekers》、さらに《疾風衣の騎兵/Gustcloak Cavalier》が続く。ここで一気に攻め倒したいRippleだが、《疾風衣の騎兵》で《セラの報復者》が寝かされての攻撃に対し、Amielは《一瞬の瞬き/Momentary Blink》で《セラの報復者》を起こし（正確には一度取り除いて再度場に出し）、《アムローの求道者》をブロックして葬ることで対応した。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Momentary Blink" src="https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Momentary Blink" src="https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg"></a></figure>
 
 この《一瞬の瞬き/Momentary Blink》は効果こそ地味だが、相手の呪文・効果をかわす以外にも、いわゆる『CIP能力（場に出たときに～する、という効果）』を使いまわすことにも使えるため、観戦記事でも頻出した印象がある。覚えておくことをお勧めしたい。
 
@@ -323,7 +323,7 @@ Rippleは《広漠なる変幻地/Terramorphic Expanse》で圧縮してから�
 対してAmielは《彩色の星/Chromatic Star》から《ヴェク追われの盲信者/Zealot il-Vec》、ちっぽけな1/1に見えるこのクリーチャーが徐々にRippleの戦力を奪っていく。  
  Rippleも、デッキの《沼/Swamp》を利して《菅草スリヴァー/Sedge Sliver》を出すが、《監視スリヴァー/Watcher Sliver》で止められつつ《ヴェク追われの盲信者》が走り出し、結局のところどうにもならない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Zealot il-Vec" src="https://i.ormos.uk/25/e2/25e20b7c6f07f188c4f37028ba562152c4c3e778dea98f51333afab1a0c0e13e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Zealot il-Vec" src="https://i.ormos.uk/25/e2/25e20b7c6f07f188c4f37028ba562152c4c3e778dea98f51333afab1a0c0e13e.jpg"></a></figure>
 
 「シャドー」は、数ある回避能力の中でも対処しにくい部類に入る。《ヴェク追われの盲信者》は見た目こそ3マナ1/1だが、クリーチャーへの直接対処に欠ける白にとって貴重な手段なのである。また、このカードは『レベル』であり、《アムローの偵察兵/Amrou Scout》があればそこから呼び出すことも可能となる。
 

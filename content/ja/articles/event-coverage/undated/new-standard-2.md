@@ -855,7 +855,7 @@ render_recovery:
 
 さてまずは黒い歴史を紐解いていくことにしましょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dark Ritual" src="http://www.wizards.com/global/images/magicjp/general/Dark_Ritual.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>黒だけに許された特権</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Dark Ritual" src="http://www.wizards.com/global/images/magicjp/general/Dark_Ritual.jpg"></figure><br><i>黒だけに許された特権</i></td>&#10;</tr>&#10;</tbody></table>
 
 そもそもが黒いデッキというのは、《黒騎士/Black Knight》《アーグの盗賊団/Erg Raiders》《不吉の月/Bad Moon》という超速攻の色でした。 すでにエクステンデッドからも禁止となった《暗黒の儀式/Dark Ritual》の力を借りて、どの色にも不可能なスピードでクリーチャーを展開することが売りだったのです。
 
@@ -872,7 +872,7 @@ render_recovery:
 
 その後も黒い色自体が否定されたわけでは無かったのですが（ マシンヘッドや Void ）、 Nether-Go やサイカトグのような、どちらかといえばパーミッションのパートナーとしての色としての側面が強くなってしまっていた・・・・のがトーメント以前の話です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nantuko Shade" src="https://i.ormos.uk/ed/b5/edb51300610a7c191c7109ff42ec3d41abc6e95e395a7dc4f194a7abe7232cc7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>黒使いの救世主？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Nantuko Shade" src="https://i.ormos.uk/ed/b5/edb51300610a7c191c7109ff42ec3d41abc6e95e395a7dc4f194a7abe7232cc7.jpg"></figure><br><i>黒使いの救世主？</i></td>&#10;</tr>&#10;</tbody></table>
 
 ところが黒いセット-トーメントが発売されるやいなや情勢は大きく変わりました！  
 《チェイナーの布告/Chainer's Edict》は黒に効率の良い除去能力をもたらし、《もぎとり/Mutilate》はこの上なく黒単色のコントロールを正当化して、《ナントゥーコの影/Nantuko Shade》は黒使いにとって待望の軽量クリーチャーでした。
@@ -901,7 +901,7 @@ render_recovery:
 もとより《火炎舌のカヴー/Flametongue Kavu》と並んでタッチ赤の代表的な候補でしたが、《燃え立つ願い/Burning Wish》を得たクローシスサイカがメタの先鋒に急浮上したということもあり、タフネス 1 クリーチャーの生存率がかなり低くなってしまっていました。  
  デッキに入るクリーチャーのほとんどが《火+氷》で焼けるサイズのうえ、《催眠の悪鬼/Mesmeric Fiend》《ナントゥーコの影》が一度に焦げてしまっては目も当てられません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fire/Ice" src="https://i.ormos.uk/c8/35/c8358916da6910ceb221a05e3dc01a7436eb5b9b88ac40022aade6f1f9b106f4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>この便利すぎるカードが選択肢を狭めていたのだ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Fire/Ice" src="https://i.ormos.uk/c8/35/c8358916da6910ceb221a05e3dc01a7436eb5b9b88ac40022aade6f1f9b106f4.jpg"></figure><br><i>この便利すぎるカードが選択肢を狭めていたのだ</i></td>&#10;</tr>&#10;</tbody></table>
 
 幸いにもこの《火+氷》というユーティリティカードはスタンダードからは姿を消したので、安心してか細いクリーチャー群を並べられるというものです。
 
@@ -920,7 +920,7 @@ render_recovery:
 まず《クローサの大牙獣/Krosan Tusker》や《ミラーリの目覚め/Mirari's Wake》デッキなどのために《神の怒り/Wrath of God》が増えつつあること。  
  これは豊富な手札破壊とマナ拘束能力があるためにそこまで問題になるとは思えませんが、青緑などに対するクリーチャー除去とは矛盾するので、そのあたりのカード選択に折り合いをつけることが必要です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Compost" src="https://i.ormos.uk/a4/37/a437ea83910bee2b1aebc7c7b0b8cd4e2df17f5ec73b11d372d88281e8e6cd59.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>頭痛の種</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Compost" src="https://i.ormos.uk/a4/37/a437ea83910bee2b1aebc7c7b0b8cd4e2df17f5ec73b11d372d88281e8e6cd59.jpg"></figure><br><i>頭痛の種</i></td>&#10;</tr>&#10;</tbody></table>
 
 もう一つは《たい肥/Compost》。  
  OBC の黒コントロールの印象からサイドボードに多く用意されることが多いと予想されます。  
@@ -936,7 +936,7 @@ render_recovery:
 手札破壊の選択肢ですが、定番の《強迫/Duress》《催眠の悪鬼》に加えて《陰謀団式療法/Cabal Therapy》。  
  後手でも《野生の雑種犬/Wild Mongrel》に対処できるというのは頼もしい限りですね。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rotlung Reanimator" src="https://i.ormos.uk/9d/13/9d13bc355eb151c9fddfcdbaa853131f151b377ae396739efe983155ba7b8a1b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>アドバンテージ内蔵系</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Rotlung Reanimator" src="https://i.ormos.uk/9d/13/9d13bc355eb151c9fddfcdbaa853131f151b377ae396739efe983155ba7b8a1b.jpg"></figure><br><i>アドバンテージ内蔵系</i></td>&#10;</tr>&#10;</tbody></table>
 
 そしてオンスロートならではのカードとして《腐れ肺の再生術師/Rotlung Reanimator》がブレイズにはうってつけです。  
  もともと《貪欲なるネズミ/Ravenous Rats》《ファイレクシアの憤怒鬼/Phyrexian Rager》などブレイズのサクリファイスにうってつけなクリーチャーの退場もあって、ほぼ互換性を持つ《腐れ肺の再生術師》はこのスロットにちょうどいい存在でしょう。  
@@ -952,7 +952,7 @@ render_recovery:
 
 やや毛色の異なるカードは《卑劣なアヌーリッド/Wretched Anurid》でしょうか。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wretched Anurid" src="https://i.ormos.uk/55/74/5574d9166a4206a79a0da93149b52a167db430abbd8e9b40cc4ac06dc4990eb9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>これぞスーサイド</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Wretched Anurid" src="https://i.ormos.uk/55/74/5574d9166a4206a79a0da93149b52a167db430abbd8e9b40cc4ac06dc4990eb9.jpg"></figure><br><i>これぞスーサイド</i></td>&#10;</tr>&#10;</tbody></table>
 
 これは序盤の展開力という点を補うというにはややスパイスの効いた選択ですが、実際問題このサイズはバカになりません。  
  とかく手札破壊～《陰謀団の先手ブレイズ/Braids, Cabal Minion》につなげる過程では《ナントゥーコの影》の活躍はあまり期待できないので、 2 マナ以下の殴り屋としては彼が最適に思えました。
@@ -986,7 +986,7 @@ render_recovery:
  さらには青緑系に押され出した時のために《もぎとり》《イチョリッド/Ichorid》という変形パターンも備えるという、なかなかに頷ける構成でした。  
  他にも《もぎとり》で《にやにや笑いの悪魔》が残ったりするのも面白いところです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mutilate" src="https://i.ormos.uk/96/ac/96ac5cc72d8338c59467c19260dc1034b88f4fd439a30867cee15c923ec5cb6a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>困ったら流してしまえ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Mutilate" src="https://i.ormos.uk/96/ac/96ac5cc72d8338c59467c19260dc1034b88f4fd439a30867cee15c923ec5cb6a.jpg"></figure><br><i>困ったら流してしまえ</i></td>&#10;</tr>&#10;</tbody></table>
 
 土地が少なめであるなど気になる点はややありますが、オンスロートがスタンダード入りする前にこれだけのレシピを練り上げたことは評価すべきでしょう。
 
@@ -1011,7 +1011,7 @@ render_recovery:
 とにかく手札破壊が多過ぎたので、汎用性の高い《催眠の悪鬼》《陰謀団式療法》を残して《強迫》 2 枚をサイドに引き上げました。  
  また手札破壊の過多は中盤以降の息切れを意味するのですが、ドロー能力を上げることでこれを補うことも可能です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shadowmage Infiltrator" src="https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ブレイズにこれほどマッチしたカードも無い</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Shadowmage Infiltrator" src="https://i.ormos.uk/8c/79/8c790dcd10c74051fa2f0acabe8ab5ec8f131ad0fb459c58df3042fa8a656f1a.jpg"></figure><br><i>ブレイズにこれほどマッチしたカードも無い</i></td>&#10;</tr>&#10;</tbody></table>
 
 ちなみに調整を始めた時は《霊気の噴出/AEther Burst》がメインに入っていたり、サイドに《送還/Unsummon》など青ならではのバウンススペルも試していたのですが、手札破壊とのシナジーや《幻影のケンタウルス》に対処できるのは魅力なものの、《燻し》の追加から除去は十分なのでサイドボードの《冬眠/Hibernation》以外は用意していません。 とはいえ場に出てしまった《幻影のケンタウルス》は致命的なので、メタ次第ではメインからバウンスを用意しておいた方がよいでしょう。
 

@@ -1373,7 +1373,7 @@ Today, I will feature two formats that aren't heavily influenced by *Future Sigh
 
 ### Singleton
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Vampiric Tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vampiric Tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></a></figure>
 
 Singleton is a format with one special rule: your deck can only contain a maximum of one copy of any card except basic land. The card pool of online Singleton encompasses all available online card sets and the usual rule of minimum 60 cards also applies of course. Singleton is also known as Highlander. There is a Premier Event every weekend. 
 
@@ -1406,7 +1406,7 @@ Even though decks are always different, ranging from five-color domain to blue-r
 
 **OnlineTech:** Do you see any cards in *Future Sight* shaking up the format?
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Delay" src="https://i.ormos.uk/d2/f9/d2f96996715f1d73569d5265d75e19f7e744ad37245adeaae8bc71a105fc947e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Delay" src="https://i.ormos.uk/d2/f9/d2f96996715f1d73569d5265d75e19f7e744ad37245adeaae8bc71a105fc947e.jpg"></a></figure>
 
 **prolepsis9:** I don't know about shaking up the format, since it's a deep pool, but there are some nice cards for any deck, like Delay (I have one in my deck), the duals, and Magus of the Moon.
 
@@ -1430,7 +1430,7 @@ First, I can imagine that Ichorid decks want to include elements from the new Na
 
 Furthermore, I can think of the inclusion of Bitter Ordeal in Affinity, as a sideboard card versus combo that can be better than Cranial Extraction. You sacrifice some lands to Arcbound Ravager and remove all of their win conditions. It is a very specific application though, since it is only good if a "small" Bitter Ordeal (for about four copies) wrecks the opposing deck and they don't hold a win condition in their hand. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Tarmogoyf" src="https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tarmogoyf" src="https://i.ormos.uk/a1/af/a1af85e8f0e9d25243ab6fd828ee91fb371522ab3d3fa8664c59b35618978a93.jpg"></a></figure>
 
 You can also consider Tarmogoyf. It seems like an interesting possibility for Aggro Loam, easily becoming a 4/5 for 2 mana. Then I realized that this is very similar to Werebear, and current Aggro Loam versions don't play that either. However, even though Tarmogoyf would probably not fit in the current Aggro Loam versions, you might want to rethink the deck completely and focus more on speedy beatdown with Werebear *and* Tarmogoyf. 
 

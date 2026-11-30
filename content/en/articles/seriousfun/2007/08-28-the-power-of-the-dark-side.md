@@ -574,7 +574,7 @@ Say hello to Cabal Coffers.
 
 Yes, Cabal Coffers can pump out insane amounts of mana, particularly if you have two of them on the board at the same time. Now, it takes a while for Cabal Coffers to get online—you really need to have at least five Swamps for it to function—but with the Innocent Bloods and Barters and mass removal, you *have* that time. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Cabal Coffers" src="https://i.ormos.uk/8e/52/8e52d014a831eb808eedea12f9b4dc64e43bdc9e516db01eb6d0d78ccb8b9951.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cabal Coffers" src="https://i.ormos.uk/8e/52/8e52d014a831eb808eedea12f9b4dc64e43bdc9e516db01eb6d0d78ccb8b9951.jpg"></a></figure>
 
 Once you have, say, twelve mana floating about, spells like Drain Life or Mirari-doubled Corrupts suddenly serve two purposes: Your opponent is now down 11 life, and you're *up* 11 life. That life makes it that much harder to kill you.
 
@@ -649,7 +649,7 @@ Still, there are a couple of ways of beating mono-black.
 
 **Enchantments**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ivory Mask" src="https://i.ormos.uk/4b/ba/4bba85c891dfebe819df4cd85422d559a2a8767fa30fe1c4f4e9197d5a5514fd.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ivory Mask" src="https://i.ormos.uk/4b/ba/4bba85c891dfebe819df4cd85422d559a2a8767fa30fe1c4f4e9197d5a5514fd.jpg"></a></figure>
 
 You know what MBC decks hate? Enchantments. They can barely do a thing about 'em. And spells like Ivory Mask or Imperial Mask shut down classic Mono-Black in its tracks—they can't hit you with Corrupt, Drain Life, Mind Sludge, or Mind Twist, making it really hard to kill you.
 
@@ -665,7 +665,7 @@ If you can build a deck around global land destruction like Armageddon or Boom /
 
 **Misdirection**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Misdirection" src="https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Misdirection" src="https://i.ormos.uk/72/54/72547e52dbb0bc7b69593b3515abfd11e9a1f25937ec650365973b02ef359ff1.jpg"></a></figure>
 
 I don't mean to say that a single card can shut down a whole deck, but Misdirection—a card that people seem to have forgotten about these days—can play havoc with MBC if used right. It doesn't cost you any mana, and it ensures that those gigantamous Drain Lifes and Corrupts will be headed at someone else (or, more likely, just rebounding harmlessly off of the MBC player's skull).
 

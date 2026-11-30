@@ -432,7 +432,7 @@ render_recovery:
 
 橋本は《疾風衣の侵略者/Gustcloak Harrier》、変異クリーチャー、《急降下爆撃兵/Dive Bomber》と遅れながらに並べるが、中村は《霧衣の壁/Mistform Wall》をゴブリンに変更した上での《思慮無き者/Reckless One》で特攻する。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Glarecaster" src="https://i.ormos.uk/7c/1b/7c1b2306f7f04ba9124a88984160d08f97594d2ebbab1e6ae6e30ea4fc1e2ac4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>自己完結する完全生命体-その起動コストは決して高くは無い</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Glarecaster" src="https://i.ormos.uk/7c/1b/7c1b2306f7f04ba9124a88984160d08f97594d2ebbab1e6ae6e30ea4fc1e2ac4.jpg"></a></figure><br><i>自己完結する完全生命体-その起動コストは決して高くは無い</i></td>&#10;</tr>&#10;</tbody></table>
 
 橋本はそれに対抗して 2 体目の《急降下爆撃兵/Dive Bomber》を投入した上で航空戦力で反撃を始めるのだが、《急降下爆撃兵/Dive Bomber》によって攻めにくくなった中村は《燃えさし魔道ゴブリン/Embermage Goblin》をプレイ。  
  加えての《霧衣の壁/Mistform Wall》で《思慮無き者/Reckless One》が肥大化したため、前のターンに出した《鞭縄使い/Whipcorder》を起動できない橋本はやむを得ず《疾風衣の侵略者/Gustcloak Harrier》でチャンプブロックすることにしたのだが、次のターンに姿を現したのは《輝きを放つ者/Glarecaster》！
@@ -465,7 +465,7 @@ render_recovery:
 
 だがその返しで早くも登場する《ドラゴンの休息地/Dragon Roost》。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dragon Roost" src="https://i.ormos.uk/05/6a/056aeff1d8b2461a7c4faa299c482b4667791ddc50862e03f800dc33f2ab3042.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>レアクラスのクリーチャーが生産されるなんてアリですか？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Dragon Roost" src="https://i.ormos.uk/05/6a/056aeff1d8b2461a7c4faa299c482b4667791ddc50862e03f800dc33f2ab3042.jpg"></a></figure><br><i>レアクラスのクリーチャーが生産されるなんてアリですか？</i></td>&#10;</tr>&#10;</tbody></table>
 
 これにより早期決着を余儀なくされる中村は《本質の裂け目/Essence Fracture》でブロッカーを排除して、《ゴブリンの監督官/Goblin Taskmaster》によって強引に橋本のライフを削り落とそうとする。  
   

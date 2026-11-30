@@ -274,7 +274,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="War Elemental" src="https://i.ormos.uk/14/6b/146b18d0f9124dad72ea5366205a481a8ac2d6a443c635ed359c0ef4cfaf87ec.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="War Elemental" src="https://i.ormos.uk/14/6b/146b18d0f9124dad72ea5366205a481a8ac2d6a443c635ed359c0ef4cfaf87ec.jpg"></a></figure>
 
 In the long history of the **Magic** game, there have been many Elementals. Some preferred Water, some Fire, some Wind or Earth. As **Magic** evolved, so have its elementals. Some elementals go rogue, like Silvos. We, as players, even created our own elemental in the form of Forgotten Ancient. One day I'll probably make an elemental deck depicting the evolution of **Magic** Elementals, but today I want to talk about one in particular--War Elemental.
 
@@ -299,7 +299,7 @@ You're probably asking yourself where is the deck? Sure War Elemental is an inte
 
 ### Playing The Deck
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Slith Firewalker" src="https://i.ormos.uk/3d/f0/3df041cc277b08c47554d0ad2d563974d128b4efcf3223fa20e70f65fb05306d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Slith Firewalker" src="https://i.ormos.uk/3d/f0/3df041cc277b08c47554d0ad2d563974d128b4efcf3223fa20e70f65fb05306d.jpg"></a></figure>
 
 For as much as I rambled on about War Elemental, I could go on for just as long about Slith Firewalker. This will be the best Slith in Constructed--even seeing play in Extended. Ideally, you'll be attacking it on turn two. Once you do that, just clear the way for the Firewalker with burn and watch it grow. You can also use Goblin Grappler to clear the path--preferably trading the Grappler for a larger creature via Bonesplitter.
 
@@ -327,7 +327,7 @@ Fireshrieker, while difficult to cast and equip without losing tempo, is your be
 
 ### Adding Money To The Deck
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Grim Lavamancer" src="https://i.ormos.uk/4b/f7/4bf75e9a23c699596e49a035dc5352ff7b7412325d36dd2f752bbeaf32096c21.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Grim Lavamancer" src="https://i.ormos.uk/4b/f7/4bf75e9a23c699596e49a035dc5352ff7b7412325d36dd2f752bbeaf32096c21.jpg"></a></figure>
 
 The first card I would add to this deck is Grim Lavamancer, taking out the Barbarian Rings. The Lavamancer gives you long-term burning power, which is exactly what the deck needs.
 

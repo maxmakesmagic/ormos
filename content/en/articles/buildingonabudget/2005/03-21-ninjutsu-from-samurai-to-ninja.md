@@ -845,7 +845,7 @@ Like all preconstructed decklists, you're sure to see aspects of this deck that 
 
 For Ninjutsu, I see the themes as...
 
-*   <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Higure, the Still Wind" src="https://i.ormos.uk/c0/2c/c02c6a4dabd3caa6ed7437de8c5d0fa565019e673e173b6d4d0f409b3b996172.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+*   <figure class="card-frame"><a><img alt="Higure, the Still Wind" src="https://i.ormos.uk/c0/2c/c02c6a4dabd3caa6ed7437de8c5d0fa565019e673e173b6d4d0f409b3b996172.jpg"></a></figure>
 
     Major theme: Ninja. Using the mechanic ninjutsu to sneak through Ninja for some cool effect (bouncing creatures, drawing cards, looking at an opponent's hand, and finding more Ninja). Shuriken is also a card that benefits from the presence of Ninja in the decklist.
 *   Major theme: Weenies. This is similar to Ninja, but different insofar as the deck cares less about the creature type or mechanics and more about casting quick creatures to deal damage and win the game. Ronin Warclub wouldn't be in the deck without this theme.
@@ -874,7 +874,7 @@ Here we go...
 
 *Game 1: Red/Black Aggro*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Tomorrow, Azami's Familiar" src="https://i.ormos.uk/ab/8a/ab8a4dadd74c0df085cc3908535735316ddbf6a613a1c306df6a63fd4a7331ee.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tomorrow, Azami's Familiar" src="https://i.ormos.uk/ab/8a/ab8a4dadd74c0df085cc3908535735316ddbf6a613a1c306df6a63fd4a7331ee.jpg"></a></figure>
 
 I made the mistake of not advertising a post-Banned list Standard game, so when my opponent played Great Furnace and Vault of Whispers in his first two turns, I thought "Ugh... Affinity." Turns out he was a bit more creative than I thought, using Atogs, Slith Firewalkers, Loxodon Warhammer, and such to bring the beatdown. I had a dream beginning: First-turn Teardrop Kami, second-turn Ninja of the Deep Hours, and I was off to the races. I used Shuriken on his Atog to eat up some of his lands, and found Phantom Wings to protect my Ninja. On the sixth turn I played Tomorrow, Azami's Familiar, which in combination with the Deep Hours was incredible. I cycled through the majority of my deck and won at eighteen life, countering and tapping his creatures when needed. The only trouble was that until my last turn, I only found one Ninja amidst a sea of Spirits and Moonfolk.
 
@@ -890,7 +890,7 @@ Okay, 3-0 with a preconstructed deck. It's as weird as me showing up on Monday!
 
 *Game 4: Blue/Red Spirit/Arcane*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ronin Warclub" src="https://i.ormos.uk/84/0b/840b294eebfc589668e60404efda2514c951795e85f902a250cdc39fcbedf7c2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ronin Warclub" src="https://i.ormos.uk/84/0b/840b294eebfc589668e60404efda2514c951795e85f902a250cdc39fcbedf7c2.jpg"></a></figure>
 
 Ah, back to reality. The good news is that I had a River Kaijin which once again snuck a Ninja of the Deep Hours into play. The bad news is that my Ninja only got in one hit before dying to Glacial Ray. His Hearth Kami got in a few hits before killing my Ronin Warclub, then he snuck his own Ninja of the Deep Hours into play. I put Mystic Restraints on his Ninja, but his combination of bounce and burn kept my creatures off the board and killed me when I tapped out to play Tomorrow, Azami's Familiar. My opponent ended the game at thirteen life.
 
@@ -911,7 +911,7 @@ With these observations in mind, let's make some changes...
 
 ### Must... Have... Ninja!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ninja of the Deep Hours" src="https://i.ormos.uk/0b/73/0b737077856284a9a39ef0b577fa8bf5b46822ad181c16dc82cb8075e70c903a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ninja of the Deep Hours" src="https://i.ormos.uk/0b/73/0b737077856284a9a39ef0b577fa8bf5b46822ad181c16dc82cb8075e70c903a.jpg"></a></figure>
 
 Sometimes I see cards I want out of the deck and look for replacements. Sometimes I see cards I want into the deck and look for what to drop in order to make room. After five early games, all I can think is that I want more Ninja in my Ninja deck.
 
@@ -929,7 +929,7 @@ I have only drawn one Walker of Secret Ways and never played it, so I am not rea
 
 That's three Ninja into the deck. What comes out to make room?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Field of Reality" src="https://i.ormos.uk/29/94/299401fec72b03c4652d567abe719b2a8f6da200ffbcbd851336a8fff2fcb0d2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Field of Reality" src="https://i.ormos.uk/29/94/299401fec72b03c4652d567abe719b2a8f6da200ffbcbd851336a8fff2fcb0d2.jpg"></a></figure>
 
 *OUT*: 1 Field of Reality
 
@@ -959,7 +959,7 @@ I have some time to play some more games before my first Building On A Budget de
 
 I'm not sure what my opponent was up to, but I felt like I was a turn or two away from some big combo death. He played Kodama's Reach after Journey of Discovery after Rampant Growth. I thought maybe it was a Dampen Thought deck when he used Wrath of God to clear away my Mistblade Shinobi (equipped with Ronin Warclub), but then he played Glorious Anthem. Hm. Maybe a Rude Awakening deck? I'm not sure. Anyway, another Shinobi and a Genju of the Falls finished him off before he ever played an offensive-minded spell.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crucible of Worlds" src="https://i.ormos.uk/05/cf/05cf7b963bbbd459bdfbaff7064dcb279e6502393225cab451a2d16113b18b49.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crucible of Worlds" src="https://i.ormos.uk/05/cf/05cf7b963bbbd459bdfbaff7064dcb279e6502393225cab451a2d16113b18b49.jpg"></a></figure>
 
 *Game 7: Mono-red Crucible of Worlds deck*
 
@@ -975,7 +975,7 @@ His deck used Rhox and Lone Wolf, alongside Giant Growth, Predator's Strike, and
 
 *Game 10: Red/Black Burn*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Genju of the Falls" src="https://i.ormos.uk/d8/c3/d8c3f4aa6f6409283de76b966c641b1222fcc8a8ed7bf289d3417f5d23acef78.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Genju of the Falls" src="https://i.ormos.uk/d8/c3/d8c3f4aa6f6409283de76b966c641b1222fcc8a8ed7bf289d3417f5d23acef78.jpg"></a></figure>
 
 My opponent used Battle-Mad Ronin and lots of burn like Shock, Volcanic Hammer, and Lightning Blast. His black allowed him access to Rend Flesh and Barter in Blood. He emptied his hand to stave off my early onslaught, but I was still able to sneak Higure, the Still Wind in for the first time, which in turn grabbed a Ninja of the Deep Hours. He killed Higure and I never cast my Ninja, since both Genju of the Falls showed up to end the game with a few swings. On the turn before he died, my opponent cast Furnace of Rath (shudder).
 
@@ -985,7 +985,7 @@ A couple more quick changes of cards that are driving me nuts...
 
 *OUT*: 2 Kaijin of the Vanishing Touch
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kaijin of the Vanishing Touch" src="https://i.ormos.uk/1b/1f/1b1fb99020ed5eada93b0e2a5adc7aad25bc85a2953c0a9a7787e5a9b254ceaa.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kaijin of the Vanishing Touch" src="https://i.ormos.uk/1b/1f/1b1fb99020ed5eada93b0e2a5adc7aad25bc85a2953c0a9a7787e5a9b254ceaa.jpg"></a></figure>
 
 Why, oh why, would a deck that wants to send unblocked attackers into the red zone want a creature that *can't attack*? I've appreciated the Kaijin's ability to mess up creatures like Slith Firewalker or an enchanted creature, but this deck doesn't need defense that badly, especially defense that doesn't fly and can't survive a three-damage burn spell. Keep in mind that Wall of Air costs just one more mana and it can kill stuff. For this deck, I would rather have a counterspell, or bounce, or another quick attacker, or... or... pretty much anything that doesn't have defender.
 

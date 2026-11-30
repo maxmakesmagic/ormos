@@ -578,7 +578,7 @@ In [my Feature Article](/en/articles/feature/2006/10-02-piecing-together-the-tim
 
 Below are the sorry tales of fifteen beloved (or at the very least “famous”) **Magic** cards that ended up ultimately not invited to the great Magical reunion that is *Time Spiral*. I shed many tears for each of them.
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Concordant Crossroads" src="https://i.ormos.uk/86/81/8681da4c0f7c9d17e48db1c4a2c8073dd012ab9370a2d49a0c2a8682a3fb2123.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Concordant Crossroads" src="https://i.ormos.uk/86/81/8681da4c0f7c9d17e48db1c4a2c8073dd012ab9370a2d49a0c2a8682a3fb2123.jpg"></a></figure>
 
 15) Concordant Crossroads
 
@@ -587,7 +587,7 @@ For each new keyword or mechanic we were willing to bring back, we wanted to mak
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Takklemaggot" src="https://i.ormos.uk/59/23/5923bc270780b1ab94b0c202d2cdc5ff883431b0b4c92b9d54e1b70cb50ca5f2.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Takklemaggot" src="https://i.ormos.uk/59/23/5923bc270780b1ab94b0c202d2cdc5ff883431b0b4c92b9d54e1b70cb50ca5f2.jpg"></a></figure>
 
 14) Takklemaggot
 
@@ -596,7 +596,7 @@ Takklemaggot was a magnificent card, both for how it played and for its whimsica
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Crookshank Kobolds" src="https://i.ormos.uk/f2/10/f210b581edd92734907780567b10ac01cd30c07b1526cfa96e6ff4fbccf4b2c9.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Crookshank Kobolds" src="https://i.ormos.uk/f2/10/f210b581edd92734907780567b10ac01cd30c07b1526cfa96e6ff4fbccf4b2c9.jpg"></a></figure>
 
 13) Crookshank Kobolds
 
@@ -607,7 +607,7 @@ When I initially made the card Cloudstone Curio for *Ravnica*, lead developer Br
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Granger Guildmage" src="https://i.ormos.uk/ac/23/ac23613bb2daef6329eecb969cd0c40db56ee8873b4216f00f3888ed78af4e45.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Granger Guildmage" src="https://i.ormos.uk/ac/23/ac23613bb2daef6329eecb969cd0c40db56ee8873b4216f00f3888ed78af4e45.jpg"></a></figure>
 
 12) Granger Guildmage
 
@@ -622,7 +622,7 @@ While attempting to puzzle out which one to cut, Matt Cavotta happened by the pi
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Whipcorder" src="https://i.ormos.uk/4e/3b/4e3b63b4d615d21b8ac404a62ece36b8fe7d4657b724feb18322333a63d40805.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Whipcorder" src="https://i.ormos.uk/4e/3b/4e3b63b4d615d21b8ac404a62ece36b8fe7d4657b724feb18322333a63d40805.jpg"></a></figure>
 
 11) Whipcorder
 
@@ -633,7 +633,7 @@ Once upon a time, during *Onslaught* development, someone thought it would be cu
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Contagion" src="https://i.ormos.uk/75/98/7598554fc127e58a3236599181beeb146295f64ba6d94250a243d5aff60be6c2.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Contagion" src="https://i.ormos.uk/75/98/7598554fc127e58a3236599181beeb146295f64ba6d94250a243d5aff60be6c2.jpg"></a></figure>
 
 10) Contagion
 
@@ -644,7 +644,7 @@ And I had so looked forward to -2/-1 counters.
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Anger" src="https://i.ormos.uk/78/d3/78d3c4d6d0abdb2679795b9073b7d50c15a4416ad18460a67d29bd5a60c3a8a1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Anger" src="https://i.ormos.uk/78/d3/78d3c4d6d0abdb2679795b9073b7d50c15a4416ad18460a67d29bd5a60c3a8a1.jpg"></a></figure>
 
 9) Anger
 
@@ -655,7 +655,7 @@ Anger, in our playtesting, was *too* much better than the last time he was print
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Armadillo Cloak" src="https://i.ormos.uk/a7/01/a7015bcbfc56d80969b343c7ad6108ae835374c5bbb94050db185e4badfc8064.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Armadillo Cloak" src="https://i.ormos.uk/a7/01/a7015bcbfc56d80969b343c7ad6108ae835374c5bbb94050db185e4badfc8064.jpg"></a></figure>
 
 8) Armadillo Cloak
 
@@ -666,7 +666,7 @@ Similarly, a Paladin en-Vec can make Armadillo Cloak almost as scary as Umezawa'
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Capsize" src="https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Capsize" src="https://i.ormos.uk/8d/a5/8da51858c5bc0f29fd479eb07d078226aa07b28940f5af9357f3b922a3bb9466.jpg"></a></figure>
 
 7) Capsize
 
@@ -675,7 +675,7 @@ One thing we tried to avoid with our selection of reprints were cards that would
 I had Capsize in the set for awhile mainly because it was a “famous” buyback spell, not because anyone here in R&D remembered actually enjoying the card. Quickly the first Seedborn Muse decks were built with abusing Capsize in mind, mimicking the Awakening-based decks of days gone by. Many of our decks even included Heidar, Rimewind Master as a poor substitute for Tradewind Rider. It didn't take many games of one player having no permanents in play on turn seven or eight for us to ask, “Did anyone enjoy this the first time around?” A couple of us sheepishly raised our hands, but even the griefers among us agreed it was better not to enable that same method of winning again with the exact same card.  
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Urza's Rage" src="https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Urza's Rage" src="https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg"></a></figure>
 
 6) Urza's Rage
 
@@ -684,7 +684,7 @@ It should be pretty obvious that Urza's Rage would be competing with Demonfire�
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Spiritmonger" src="https://i.ormos.uk/2c/57/2c570707e14d0370f0198bcf0c7d5c9948c5beac1257996491f31d4170360f48.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Spiritmonger" src="https://i.ormos.uk/2c/57/2c570707e14d0370f0198bcf0c7d5c9948c5beac1257996491f31d4170360f48.jpg"></a></figure>
 
 5) Spiritmonger
 
@@ -695,7 +695,7 @@ On that note, some tough cuts had to be made, and Spiritmonger was one of them. 
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Maze of Ith" src="https://i.ormos.uk/e8/85/e885bfbce1f5f66ed4458b7ec29fe3840529519d8063d97242e80b29ba96b255.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Maze of Ith" src="https://i.ormos.uk/e8/85/e885bfbce1f5f66ed4458b7ec29fe3840529519d8063d97242e80b29ba96b255.jpg"></a></figure>
 
 4) Maze of Ith
 
@@ -706,7 +706,7 @@ I will admit, having been on the wrong end of many decks packing many copies of 
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Serendib Efreet" src="https://i.ormos.uk/76/4a/764ada9440c1e1e260c5d206bbd9d4f41a06cf67541562e124a92f6ec763c5ca.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Serendib Efreet" src="https://i.ormos.uk/76/4a/764ada9440c1e1e260c5d206bbd9d4f41a06cf67541562e124a92f6ec763c5ca.jpg"></a></figure>
 
 3) Serendib Efreet
 
@@ -717,7 +717,7 @@ That's right: Serendib had to go and Psionic Blast got to stay. That should spea
   
   
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Crystalline Sliver" src="https://i.ormos.uk/dd/27/dd2744b77b123b3e2d9f3e258213a2c024d6a05547e63952c412521534db3ffd.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Crystalline Sliver" src="https://i.ormos.uk/dd/27/dd2744b77b123b3e2d9f3e258213a2c024d6a05547e63952c412521534db3ffd.jpg"></a></figure>
 
 2) Crystalline Sliver
 

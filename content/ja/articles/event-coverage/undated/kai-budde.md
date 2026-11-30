@@ -400,7 +400,7 @@ render_recovery:
 
 ・ライブラリ操作が多い
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cunning Wish" src="https://i.ormos.uk/48/b5/48b56c817b1ee44ef58505bb42597a3c33d43f193ea686beb02d16467ce54f32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cunning Wish" src="https://i.ormos.uk/48/b5/48b56c817b1ee44ef58505bb42597a3c33d43f193ea686beb02d16467ce54f32.jpg"></figure>
 
 《狡猾な願い/Cunning Wish》理論を用いるためにも、ライブラリ操作は多く必要である。なぜなら手札破壊呪文が蔓延するこの環境では、《狡猾な願い/Cunning Wish》そのものよりも、そのカードをトップデッキできる能力の方が重要であるからだ。このデッキでは《渦巻く知識/Brainstorm》《蓄積した知識/Accumulated Knowledge》に加えて《孤立した砂州/Lonely Sandbar》まで投入されている。このライブラリ操作能力により、最速で必要なカードを探し出すことが出来るだろう。
 
@@ -416,7 +416,7 @@ render_recovery:
 
 ・勝手に相手のライフが減っている
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Vampiric Tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Vampiric Tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></figure>
 
 そもそも16点しか与えられないコンボなのに、なんでこんなに勝ててしまうのか。それは、新環境の有力デッキのほとんどが、自らライフを減らす構成をとっているからである。リアニメイトは《吸血の教示者/Vampiric Tutor》や《再活性/Reanimate》、ティンカーなら《ファイレクシアの処理装置/Phyrexian Processor》。アルーレンはペインランドだらけだし、サイカトグはもちろんスライにまで新フェッチランドが入ってる。ライフが20点のまま勝利するデッキはほぼ皆無と言って良い。そういうわけで、こちらが手を下さずとも相手が勝手に射程圏内に入ってくれていることが多い。
 
@@ -430,7 +430,7 @@ render_recovery:
 
 ### ■ ＰＴヒューストン
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Portcullis" src="https://i.ormos.uk/56/66/5666c57f7f1d856fea7aad8c07926ad568d2411bedff728c876afb7b13a3ce38.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Portcullis" src="https://i.ormos.uk/56/66/5666c57f7f1d856fea7aad8c07926ad568d2411bedff728c876afb7b13a3ce38.jpg"></figure>
 
 そういうわけで、俺にとってドラコは理想のデッキ「Trix」だった。このデッキは破壊力、安定性、コントロール力すべてにおいて申し分がない。また、このデッキを知らない人にとっては正に地雷。意外性にも優れていると言えるだろう。だが、実はこの意外性についてはあまり期待していなかった。前編の冒頭にも述べた通り、世界中がドラコのことを知っていて、Trix大好きなKai Buddeがドラコをひっさげてやってくるかもしれない…まあ、それは言い過ぎにしても、こんなに強いんだからメタゲームの一部には入ってるに違いない。きっとアルーレンのコンボと同じぐらい、会場のあちこちでドラコが爆発してるだろう、とそんな風に予想していた。だからGP仙台のモリカツ型Trixよろしく、メイン《変異種/Morphling》を投入したり、何度もミラーマッチの練習をしたりして、対ドラコに関しても準備万端。少なくとも例の《落とし格子/Portcullis》には負けないぞ！って気分で出撃したんだよね。
 

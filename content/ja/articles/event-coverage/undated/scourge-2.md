@@ -445,7 +445,7 @@ render_recovery:
 《紅蓮光電の柱/Pyrostatic Pillar》  
  エクステンデッドの《魔の魅惑/Aluren》デッキやエンチャントレスデッキなど、同じターンに何度もスペルを唱えるタイプのコンボデッキに良く効く対策カードです。今のところスタンダードでそのようなデッキはありませんが、今後そういうデッキが現れると使う機会もでてくるでしょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Decree of Annihilation" src="https://i.ormos.uk/a0/88/a08810a10970b403a492d80a860d0de378f04af7bb8280bb139cf2aff9792fa9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Decree of Annihilation" src="https://i.ormos.uk/a0/88/a08810a10970b403a492d80a860d0de378f04af7bb8280bb139cf2aff9792fa9.jpg"></figure>
 
 《滅殺の命令/Decree of Annihilation》  
 《ハルマゲドン/Armageddon》は赤くなって復活しました。今回のゲドンは普通にはカウンターされなくて、しかも１枚ドローが出来ます。一見するとパワーアップしてるように見えます。が７マナとはこれいかに？７マナというコストはハルマゲドンを起こすには少々重たすぎる様におもえます。往年のDjinnゲドンやSerraゲドンの様に場を有利にして、逆転の芽を摘むためにうつってのは７マナでやるにはどうでしょうか？  
@@ -463,7 +463,7 @@ render_recovery:
 最後の《対立/Opposition》デッキとして活躍する姿も見てみたいものです。  
  某NACさんに期待といきましょうか。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sulfuric Vortex" src="https://i.ormos.uk/aa/fe/aafe62c68e3066b9577e5bae53409b1cf348e8187c42a54ccb2ba8b8696498d6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sulfuric Vortex" src="https://i.ormos.uk/aa/fe/aafe62c68e3066b9577e5bae53409b1cf348e8187c42a54ccb2ba8b8696498d6.jpg"></figure>
 
 《硫黄の渦/Sulfuric Vortex》  
  このカードはやばいです。最初《絶望の荒野/Forsaken Wastes》が復活しただけでたいしたことなんじゃないの？と見くびっていましたが、そんなことは全く無くてこのセット最高のレアの一つでしょう。  
@@ -488,7 +488,7 @@ render_recovery:
 《ワイアウッドの共生虫/Wirewood Symbiote》  
  新たなエルフデッキの候補カード、《最上位/Alpha Status》は異常なパワーを、《ワイアウッドの共生虫/Wirewood Symbiote》はエルフの安全と能力の再起動をもたらしてくれますが、今のエルフデッキの何と入れかえるかが問題です。特に《ワイアウッドの共生虫/Wirewood Symbiote》の方はかなりの潜在能力を秘めてると思うのでエルフデッキ好きの方はぜひ試してみてください。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Forgotten Ancient" src="https://i.ormos.uk/8f/b0/8fb0c3fa16dd43d10ed359e5bfb82891d2ab3dcde901f7d89b8df079c6ae0208.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Forgotten Ancient" src="https://i.ormos.uk/8f/b0/8fb0c3fa16dd43d10ed359e5bfb82891d2ab3dcde901f7d89b8df079c6ae0208.jpg"></figure>
 
 《忘れられた古霊/Forgotten Ancient》  
  今回の貧弱な緑唯一の希望の星です。とにかく３ターン目か４ターン目にこれをクリーチャーデッキ（特に赤系の）に呼ぶとあっと言う間に手におえないサイズに成長してしまいます。こいつの強いところはその強くなったカウンターを他のクリーチャーに割り振れるので、こいつ自身の除去が少しでも遅れると、軍勢全てが強化されるのでどれを除去しても同じって状況を作れるところです。  
@@ -513,7 +513,7 @@ render_recovery:
 
 戦長
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Warchief" src="https://i.ormos.uk/ec/37/ec37b536eb3b186d773875cd3bfc7bd57b6e07b5b5f65a4dcae1cb3f4120772e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Warchief" src="https://i.ormos.uk/ec/37/ec37b536eb3b186d773875cd3bfc7bd57b6e07b5b5f65a4dcae1cb3f4120772e.jpg"></figure>
 
 《ゴブリンの戦長/Goblin Warchief》  
  こいつはやばい強いです。ブロック、スタンダードどちらにおいても今後良く見かけるでしょう。４ターンキルがバシバシ起こっちゃいます。  
@@ -526,7 +526,7 @@ render_recovery:
 
 ### ストーム
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wing Shards" src="https://i.ormos.uk/27/40/2740d505a032e2a17b1de46bb4af0e0c77bf1e6917caf563f12624fd9cb19b8e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wing Shards" src="https://i.ormos.uk/27/40/2740d505a032e2a17b1de46bb4af0e0c77bf1e6917caf563f12624fd9cb19b8e.jpg"></figure>
 
 カウンターデッキにとっては悪夢のような能力です。事実上打ち消せないって書いてあるようなもんですから。構築で見かける可能性のあるストームは  
 《翼の破片/Wing Shards》  
@@ -540,7 +540,7 @@ render_recovery:
 
 ### 土地サイクリング
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Oversold Cemetery" src="https://i.ormos.uk/4a/54/4a541da46214948a35c1bb2c157383304ba625065a59132b9be3a1172ba4cc44.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Oversold Cemetery" src="https://i.ormos.uk/4a/54/4a541da46214948a35c1bb2c157383304ba625065a59132b9be3a1172ba4cc44.jpg"></figure>
 
 前にも書きましたが悪くないカードと思います（たぶん）。《定員過剰の墓地/Oversold Cemetery》とのコンボが強いです（たぶん）。と言う訳でこれも絶対組んでみたいデッキなので「土地サイクリングデッキのレポート希望係」までどしどしご応募を。
 
@@ -548,27 +548,27 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bladewing the Risen" src="https://i.ormos.uk/6a/82/6a82a3f653a8b7c942ca6159c92ff4b2f91d047fc30ddd164811d6e23f513de6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Bladewing the Risen" src="https://i.ormos.uk/6a/82/6a82a3f653a8b7c942ca6159c92ff4b2f91d047fc30ddd164811d6e23f513de6.jpg"></figure>
 
 最後に恒例のスカージのカードを使った出来るかなスペシャルコンボを紹介します。今回もルール的にびみょ～なので、またお詫びが入るかもしれませんが…  
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Buried Alive" src="https://i.ormos.uk/ca/5e/ca5e413af57478cfa0bcb33a7495e91907c45b5f1457bf7386e43f503fa1665a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Buried Alive" src="https://i.ormos.uk/ca/5e/ca5e413af57478cfa0bcb33a7495e91907c45b5f1457bf7386e43f503fa1665a.jpg"></figure>
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bladewing the Risen" src="https://i.ormos.uk/6a/82/6a82a3f653a8b7c942ca6159c92ff4b2f91d047fc30ddd164811d6e23f513de6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Bladewing the Risen" src="https://i.ormos.uk/6a/82/6a82a3f653a8b7c942ca6159c92ff4b2f91d047fc30ddd164811d6e23f513de6.jpg"></figure>
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Sharpshooter" src="https://i.ormos.uk/ea/f6/eaf66533dbb5619867f0435b2dd88177b15282f2c22f9195e9be0d25d640ed07.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Sharpshooter" src="https://i.ormos.uk/ea/f6/eaf66533dbb5619867f0435b2dd88177b15282f2c22f9195e9be0d25d640ed07.jpg"></figure>
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zombify" src="https://i.ormos.uk/5a/11/5a11d2d7b3d7ea6368bc2df58f4e82b61c3a33f84a4b31c5f7ec5ceca5ec547b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Zombify" src="https://i.ormos.uk/5a/11/5a11d2d7b3d7ea6368bc2df58f4e82b61c3a33f84a4b31c5f7ec5ceca5ec547b.jpg"></figure>
 
   
  まず《生き埋め/Buried Alive》で《帰ってきた刃の翼/Bladewing the Risen》２体を埋めます。で、《ゴブリンの名手/Goblin Sharpshooter》を場に出している状態で、一体の《帰ってきた刃の翼/Bladewing the Risen》を《ゾンビ化/Zombify》で吊り上げると、  

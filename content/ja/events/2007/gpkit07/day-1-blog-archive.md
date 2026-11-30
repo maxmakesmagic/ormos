@@ -1853,7 +1853,7 @@ PTサンディエゴ。
 
 ### 高橋 優太(東京)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mulldrifter" src="https://i.ormos.uk/90/db/90dbbeba29f42b72adbce912e9f252b9b4e05294c6029229ec557c88565ea476.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mulldrifter" src="https://i.ormos.uk/90/db/90dbbeba29f42b72adbce912e9f252b9b4e05294c6029229ec557c88565ea476.jpg"></a></figure>
 
 さて、まずは先日行われた日本選手権でもTop 8入りを果たし、その地位を確固たるものとした高橋に話を聞いてみよう。
 
@@ -2132,7 +2132,7 @@ Game 1を《誘惑蒔きSower of Temptation》によるボードアドバンテ�
 
 **Game 2**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Shields of Velis Vel" src="https://i.ormos.uk/50/17/50170424d93b7817af817c60db5de9f3b3b5bae2fef1b10850188e0155f3e53f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shields of Velis Vel" src="https://i.ormos.uk/50/17/50170424d93b7817af817c60db5de9f3b3b5bae2fef1b10850188e0155f3e53f.jpg"></a></figure>
 
 コインブラは、《葉光らせ》《鋸歯傷の射手》《ナースの精鋭》とエルフ軍団をマナカーブに沿って綺麗に展開する理想的な回りを見せる。
 
@@ -2252,7 +2252,7 @@ Levyは具体例を挙げながら説明してくれた。
 
 **Game 2**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Dread" src="https://i.ormos.uk/b0/72/b072395c0485c039c115a1fb0f81e31488793157567bf44a12a9618a021718e1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dread" src="https://i.ormos.uk/b0/72/b072395c0485c039c115a1fb0f81e31488793157567bf44a12a9618a021718e1.jpg"></a></figure>
 
 不戦勝ボーナス三回戦（3 Bye）のあいだの練習で、「サイドボードから色変更すべきことに気がついた」という黒田 正城は赤青黒から緑青白に大きくシフトチェンジ。再起をはかる。
 
@@ -2305,7 +2305,7 @@ Levyは具体例を挙げながら説明してくれた。
 
 **Game 2**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Liliana Vess" src="https://i.ormos.uk/34/19/341916d64f94fd04b67b1480d346b25714bc7e93b3bbf3bb7b5c89de3c89aa18.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Liliana Vess" src="https://i.ormos.uk/34/19/341916d64f94fd04b67b1480d346b25714bc7e93b3bbf3bb7b5c89de3c89aa18.jpg"></a></figure>
 
 変形サイドボードを行い、ここから巻き返したい田中だが、ここで痛恨のダブルマリガンを喫してしまう。  
  しかし、サイドボーディングの意図通りといった感じに田中はダブルマリガンを感じさせない展開を見せてみせる。
@@ -2383,7 +2383,7 @@ Levyは具体例を挙げながら説明してくれた。
 
 《リス・アラナの狩りの達人》を《名も無き転置/Nameless Inversion》で対処すると、《ボガートの丸太運び》を《変わり身の勇士/Changeling Hero》で覇権。
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Vigor" src="https://i.ormos.uk/51/c8/51c8560d79604a2194663c097154a7f6275dac4b5f1b84e6bb65f49acd0ac650.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vigor" src="https://i.ormos.uk/51/c8/51c8560d79604a2194663c097154a7f6275dac4b5f1b84e6bb65f49acd0ac650.jpg"></a></figure>
 
 この《変わり身の勇士》が除去されないのを見ると、渾身の《活力/Vigor》キャストからの《変わり身の勇士》アタック。
 
@@ -2444,7 +2444,7 @@ Tsaiは《川床の水大工》《炎族の火吐き》と展開し、《霊気�
 浅原の攻めを受ける一方の展開となったTsaiだが、《眼腐りの終焉/Eyeblight's Ending》で《湿地に潜むもの》を除去、《霊気撃ち》で浅原のテンポを阻害しながら応戦してみせる。  
  場に残っている戦線が細い浅原はビートダウンが止まらないよう、《忘却の輪/Oblivion Ring》で《霊気撃ち》をリムーブしてビートダウンを続けるが、Tsaiも《忘却の輪》をプレイし、浅原の《忘却の輪》をリムーブすることによって《霊気撃ち》が場に戻ってきて《光り葉の予見者》をバウンス。
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Squeaking Pie Sneak" src="https://i.ormos.uk/04/3c/043c7010ea438b64f16ef861778a9d7605e5332d5651d7d24cd3e1d64b54a5e7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Squeaking Pie Sneak" src="https://i.ormos.uk/04/3c/043c7010ea438b64f16ef861778a9d7605e5332d5651d7d24cd3e1d64b54a5e7.jpg"></a></figure>
 
 浅原は大きくテンポを崩され、更には《幽霊の変わり身》を《タール火》で除去されて、場に残るのは1/1のゴブリントークン2体と《光り葉の予見者》だけと嫌なムードが漂うが、浅原は次のターンに《チューパイくすね》をトップデッキして場に追加。Tsaiの残りライフが少ない現状において、畏怖を持つ《チューパイくすね》は非常に強力だ。
 
@@ -2499,7 +2499,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 
 **Game 2**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Vigor" src="https://i.ormos.uk/51/c8/51c8560d79604a2194663c097154a7f6275dac4b5f1b84e6bb65f49acd0ac650.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vigor" src="https://i.ormos.uk/51/c8/51c8560d79604a2194663c097154a7f6275dac4b5f1b84e6bb65f49acd0ac650.jpg"></a></figure>
 
 《エルフの先触れ/Elvish Harbinger》《雲冠の樫/Cloudcrown Oak》と展開する三田村に対して、《忘却の輪/Oblivion Ring》《沼うろつきのトネリコ/Bog-Strider Ash》で対抗する朴。
 
@@ -2632,7 +2632,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 
   
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Fertile Ground" src="https://i.ormos.uk/84/15/84153b0e30ad71683b0c5d7254be4b879578132545e5bc876208f76fd119d010.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fertile Ground" src="https://i.ormos.uk/84/15/84153b0e30ad71683b0c5d7254be4b879578132545e5bc876208f76fd119d010.jpg"></a></figure>
 
 森田は、デッキの多色化をサポートできる《肥沃な大地/Fertile Ground》が2枚あるので、メインに据えた2色をベースに3色目のカードは多少色拘束の厳しいカードでも積極的にデッキに入れてゆくといった方向になりそうだ。
 
@@ -2679,7 +2679,7 @@ Tsaiは苦笑しながら「ありがとうございました」と投了を宣�
 *R6 vs.マエダ ケンタロウさん（赤青タッチ白）*  
 *勝ち（×○○）*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Thoughtseize" src="https://i.ormos.uk/b7/0c/b70c0738c4970a546bd6049d9d68b30a8881457b9d053fc989b634bed87f3874.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Thoughtseize" src="https://i.ormos.uk/b7/0c/b70c0738c4970a546bd6049d9d68b30a8881457b9d053fc989b634bed87f3874.jpg"></a></figure>
 
 **森田**　「1ゲーム目を《焼夷の命令》で負け、サイドインした《思考囲い》が大活躍でした。後の2ゲームで、都合よく《チャンドラ・ナラー》を《思考囲い》でハンデスできたのが勝因ですね」
 

@@ -653,7 +653,7 @@ This method is called *breaking the symmetry of a card --* everyone gets a benef
 
 Breaking the symmetry is nothing new to seasoned players, but newer players may need some practice with this. I'd like to take a moment to suggest some advice to those players as they try this skill for the first time. Consider this an episode of *Martha Stewart Living,* without the Wall Street connections. We'll use Dual Nature, a near-forgotten rare from the rant-inspiring *Prophecy* set, as our test subject.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dual Nature" src="https://i.ormos.uk/5e/69/5e69d0630be5bc74ae7d65f7a36d136b1ed299506477d091d1ed6e033539ea3b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dual Nature" src="https://i.ormos.uk/5e/69/5e69d0630be5bc74ae7d65f7a36d136b1ed299506477d091d1ed6e033539ea3b.jpg"></a></figure>
 
 **Step One: Read every word on the card.**
 
@@ -718,7 +718,7 @@ The Legend bit is a good place to start. Get yourself to a database and type "cr
 
 Well, I don't think we have to look any further, do you? Unnatural Selection is already at the front of many casual players' minds, given the *Onslaught* bent. And the cheap "Legend trick" is already well known. So we know the center of the deck: You'll use Unnatural Selection's ability to turn both your opponent's creature card and the token into Legends. Presto! For 2 mana, you nullify the trick for an entering creature and it collapses like a cheap soufflé. (I'm still on the Martha metaphor, people. Try to keep up.)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Unnatural Selection" src="https://i.ormos.uk/ea/91/ea91af2810f55707fe03e3d505bc6708649c5bcdd04713e354ca7ba58f676b4e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Unnatural Selection" src="https://i.ormos.uk/ea/91/ea91af2810f55707fe03e3d505bc6708649c5bcdd04713e354ca7ba58f676b4e.jpg"></a></figure>
 
 Now all we have to do is fill out the supporting cast.
 

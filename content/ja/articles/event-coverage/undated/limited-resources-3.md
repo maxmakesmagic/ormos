@@ -520,7 +520,7 @@ render_recovery:
 まあ当たり前といえば当たり前。  
  全てがクリーチャーのセットにスペルを期待する方が間違っています。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></figure>
 
 確かに《スカークの匪賊/Skirk Marauder》《皮を剥ぐ者/Skinthinner》がレギオンにもありますが、《スカークの匪賊》はともかく《皮を剥ぐ者》を除去スペルと考えるのはやめておいた方がいいでしょう。  
  なぜなら変異コストがかなり重いため使いたい時に使うためにはあらかじめ出しておく必要があるわけで、どうしてもテンポを損ねることになりやすいのです。
@@ -536,7 +536,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lavamancer's Skill" src="https://i.ormos.uk/9d/31/9d310ef47da789e8e226a533cd357b2f659cd6193dd4ec35ac5ccc5aea696366.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lavamancer's Skill" src="https://i.ormos.uk/9d/31/9d310ef47da789e8e226a533cd357b2f659cd6193dd4ec35ac5ccc5aea696366.jpg"></figure>
 
 **・《溶岩使いの技/Lavamancer's Skill》**
 
@@ -572,7 +572,7 @@ render_recovery:
 新たに追加された変異トリックは主にアドバンテージに特化したもの。  
  代表的な《スカークの匪賊》《皮を剥ぐ者》はもとより、《ダールの奉納者/Daru Sanctifier》《ナントゥーコ自警団/Nantuko Vigilante》なども破壊できる対象があるならばアドバンテージに直結しますし、《虚空魔道士の弟子/Voidmage Apprentice》《野生の守護人/Patron of the Wild》も一応 1/1 が残ります。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Marauder" src="https://i.ormos.uk/33/e4/33e4ffd532fd7496420ea417958f126fda664cfcbcd016087842a410bfa8c879.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Marauder" src="https://i.ormos.uk/33/e4/33e4ffd532fd7496420ea417958f126fda664cfcbcd016087842a410bfa8c879.jpg"></figure>
 
 まず変異として出すことが条件となるだけに相応のテンポ（マナ）は要求してきますが、大抵はそれに見合っただけの見返りはあるはずです。
 
@@ -586,7 +586,7 @@ render_recovery:
 いつの間に緑がこんなに堅くなったのかはよく分かりませんが、それにしても《針撃ちゴルナ/Needleshot Gourna》のがっちり感はやばいくらいです。  
  昔は無意味にタフネスが高いのは白の十八番だったはずなんですが・・・・
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Needleshot Gourna" src="https://i.ormos.uk/b7/9f/b79fff3dd9cb85597dc47d7f39153bb22081cdb3852cf1a29cfb99a46a58c67e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Needleshot Gourna" src="https://i.ormos.uk/b7/9f/b79fff3dd9cb85597dc47d7f39153bb22081cdb3852cf1a29cfb99a46a58c67e.jpg"></figure>
 
 オンスロートブロックの緑はあまりテンポが良くないために、巨大クリーチャーをチャンプなどで凌がれて回避クリーチャーに殴り負けることが結構あります。  
  そういう状況を防ぐためにも《毒吐きゴルナ/Spitting Gourna》は重要だったわけで、レギオンでも《蜘蛛/Spider》系クリーチャーを計算できるのは心強いところです。
@@ -612,7 +612,7 @@ render_recovery:
  何しろ《皮を剥ぐ者》はテンポ面での損失を埋めるに十分なアドバンテージ獲得能力の上に、ゾンビという便利な種族を兼ね備えたかなりのやり手。  
 《残酷な蘇生/Cruel Revival》のついでに回収されたり、《冥府の世話人/Infernal Caretaker》《アフェット式底ざらい/Aphetto Dredging》（昔はサイクリング専用だった《背教/Backslide》も便利です）。 使いまわすカードは十分に揃っているわけで、昔の《火炎舌のカヴー/Flametongue Kavu》を彷彿とさせる活躍が期待できるはずです（《溶岩のゾンビ/Lava Zombie》のゲーティングや、《排撃/Repulse》《復活/Recover》などでぐるぐる回る《火炎舌のカヴー》はまさに悪夢でした。もっともテンポ面での性能が違いすぎますが）。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skinthinner" src="https://i.ormos.uk/dc/e8/dce8ab38005f204aa50da608b8dac5bbc9c6bd958543c96128b30d84001f4bd7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skinthinner" src="https://i.ormos.uk/dc/e8/dce8ab38005f204aa50da608b8dac5bbc9c6bd958543c96128b30d84001f4bd7.jpg"></figure>
 
 一方のテンポ戦略はかなり難しくなってしまいました。  
  白が優秀な 2 マナ域を失ったことに加えて、優秀な 1 マナゴブリンがいなくなった赤。 オンスロートのみで最も速攻に適していた白赤の組み合わせが使いづらくなってしまったのです。
@@ -626,7 +626,7 @@ render_recovery:
  真木孝一郎がプチ《群集の寵児/Crowd Favorites》と言ったのはまさに的を得た発言で、マナが揃ったらゲームを支配する能力を持ちつつ悪くないコストパフォーマンス。  
  言わば《群集の寵児》が変異を持っているようなものでしょうか？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Forgotten Cave" src="https://i.ormos.uk/bb/4c/bb4c19f70b7e9f3b74a5f487ba94b99dde78ea9206fea85709e9d7599be3e7a2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Forgotten Cave" src="https://i.ormos.uk/bb/4c/bb4c19f70b7e9f3b74a5f487ba94b99dde78ea9206fea85709e9d7599be3e7a2.jpg"></figure>
 
 この《発動者》シリーズを最大限に生かすためにも、レギオン後は土地を 18 枚に設定するのがいいと思います。  
  ただもちろん多い土地は諸刃の剣。  

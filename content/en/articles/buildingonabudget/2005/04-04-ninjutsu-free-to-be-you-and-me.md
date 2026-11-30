@@ -715,7 +715,7 @@ After seeing this version of the deck, Stephen Sloboda wrote me an e-mail, sayin
 
 Bravo! It turns out that Stephen is a prophet (albeit one who should be posting on the Message Boards instead of sending me e-mail), because...
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Genju of the Falls" src="https://i.ormos.uk/d8/c3/d8c3f4aa6f6409283de76b966c641b1222fcc8a8ed7bf289d3417f5d23acef78.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Genju of the Falls" src="https://i.ormos.uk/d8/c3/d8c3f4aa6f6409283de76b966c641b1222fcc8a8ed7bf289d3417f5d23acef78.jpg"></a></figure>
 
 *OUT*: 2 Genju of the Falls
 
@@ -753,7 +753,7 @@ My next game was one of those in which I had answers for every one of my opponen
 
 *Game 28: Monoblack Ninja*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Throat Slitter" src="https://i.ormos.uk/cd/15/cd1599b6abfe0715696aa403c9521c8c572aa9e02b3a19f0ecc69c55fc672fda.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Throat Slitter" src="https://i.ormos.uk/cd/15/cd1599b6abfe0715696aa403c9521c8c572aa9e02b3a19f0ecc69c55fc672fda.jpg"></a></figure>
 
 Ah, how far I've come. You may recall that I got utterly decimated by Rat Ninja in my early games. Now at least the matchup is interesting. I used Condescend on his Ravenous Rats, then played Spire Golem. The Golem, surviving via Echoing Truth despite two attempts to kill it, became a Ninja of the Deep Hours to start reloading my hand, which in turn allowed me to Condescend his Skullsnatcher. Spire Owl appeared, bouncing his hard-cast Throat Slitter with Mistblade Shinobi, then killing it with Shuriken. Patron of the Nezumi bounced once, then twice, to hand, and my opponent conceded at 5 life. I ended the game at 18 life.
 
@@ -763,7 +763,7 @@ Hey look... A mirror match! His deck was an earlier version, with Genju of the F
 
 *Game 30: Blue/White Control*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Echoing Truth" src="https://i.ormos.uk/2b/2c/2b2ced89b7b2cf47fbd1d39a6af04e35f17a303703c66a4791c90b2e1d832db8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Echoing Truth" src="https://i.ormos.uk/2b/2c/2b2ced89b7b2cf47fbd1d39a6af04e35f17a303703c66a4791c90b2e1d832db8.jpg"></a></figure>
 
 My opponent played Cloudpost, Island, Plains, Ghostly Prison. My early turns consisted of Teardrop Kami, Ninja of the Deep Hours, and Sage Owl. I played Echoing Truth when he dropped a second Ghostly Prison, allowing me to keep up the attack without slowing down. By the time he replayed both Prisons, I had found another Echoing Truth with a replayed Sage Owl (which had turned into Higure, the Still Wind wielding a Ronin Warclub). He tried to Mana Leak my Truth, but I used Condescend and that was game.
 
@@ -808,7 +808,7 @@ When I started Building on a Budget, I received lots of feedback that one thing 
 
 Two things that are true about Ninja decks in general is that they want to start quickly and they often have a full hand. Chrome Mox enables a quick start and loooves full hands, so it's a natural addition to the deck. Unlike a lot of people, I don't think they automatically replace Islands on a one-to-one basis, but I do think they allow you to lessen the total Island count.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Vedalken shackles" src="http://www.wizards.com/global/images/magic/general/Vedalken_shackles.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vedalken shackles" src="http://www.wizards.com/global/images/magic/general/Vedalken_shackles.jpg"></a></figure>
 
 *Vedalken Shackles*
 
@@ -824,7 +824,7 @@ Both Umezawa's Jitte and Sword of Fire and Ice are terrific pieces of equipment 
 
 ### Paths Not Taken
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Trinket Mage" src="https://i.ormos.uk/d5/9a/d59a55018283c7eb77ddaa4e58bab9be87cf49d42136b84c685ed68e9ae76d3d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Trinket Mage" src="https://i.ormos.uk/d5/9a/d59a55018283c7eb77ddaa4e58bab9be87cf49d42136b84c685ed68e9ae76d3d.jpg"></a></figure>
 
 Finally, it's worth mentioning that I have been honing the deck to *my* particular vision these past three weeks. At many points in the process I could have made decisions that would have led to wildly different decklists. Below I'll touch briefly on a few of the other ways I think you could make a Ninja deck starting with the Ninjutsu precon as a base. Expect this “Path Not Taken” section to also be a regular feature of these deck evolutions. Also expect me to draw heavily on decklists posted on the Message Boards here.
 

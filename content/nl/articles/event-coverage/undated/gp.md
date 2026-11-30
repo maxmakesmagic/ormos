@@ -762,13 +762,13 @@ GP京都行ってきました。ラストチャンスPTQ があるものの、�
 なにはともあれシールドです。ここを抜けないとドラフトすらできないのでドキドキしながらパックを開封。すると、幸先のよいことにオンスロートのレアが2枚しかない模様。しょんぼり。ジャッジに言ってみると、ひとまずはそのままで、ということなので、デッキ構築を始めたところ、実はオンスロートの強いこと強いこと。火力一式と優秀ビースト達に《クローサの拳カマール/Kamahl, Fist of Krosa》と非のうちどころが無い感じ。レギオンは《スカークの匪賊/Skirk Marauder》や《森林守りのエルフ/Timberwatch Elf》が無く、重たいので正直見劣りするけど、オンスロートと噛み合っているのでそこまで問題はなさそうでした。  
  ところが、今日はついているなぁとデッキを眺めていると、向こうからジャッジが。なんかいやな予感がします。「すいませんが、パック交換します」とのこと、う～ん、残念だけどルールだし文句は言えないですね。「オンスロートだけでいいので」、オンスロートだけかよ！。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Kamahl, Fist of Krosa" src="https://i.ormos.uk/b3/08/b3083d048207280bafea9fddc882841ba41c921a89a797a8267a32b4730f2bc4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Kamahl, Fist of Krosa" src="https://i.ormos.uk/b3/08/b3083d048207280bafea9fddc882841ba41c921a89a797a8267a32b4730f2bc4.jpg"></figure>
 
 結局、再度しょんぼりしながら新たなオンスロートを開けたのですが、なんとそこにはまたしても《クローサの拳カマール/Kamahl, Fist of Krosa》が！、しかも《刃の翼ロリックス/Rorix Bladewing》までセットです。なんかのドッキリかと思いましたがそうじゃないようで、正直びっくりしました。でも、よく見ると火力一式と優秀ビースト達が跡形もありません、これにもびっくり。デッキリストは[こちら](https://web.archive.org/web/20041230194251/http://www.wizards.com/default.asp?x=x=sideboard/gpkyo03/d1undef)参照。
 
 最終的に完成したデッキは大味な印象の緑赤といった感じ。除去が薄いので、《森林守りのエルフ/Timberwatch Elf》などのシステムクリーチャーや挑発が怖いところ。あと、《不毛化/Lay Waste》はメインに取るべきでした、反省。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></figure>
 
 結果の方は、何故か8勝0敗と最高の結果で初日をおりかえすことができました。最低でも１敗はすると思っていたのですが、危惧したようなシステムにやられることもなく、トップデッキもしたりと、正直、運が良かったとおもいます。特に《刃の翼ロリックス/Rorix Bladewing》はほんといい所で飛んでいってくれました、感謝感謝。
 
@@ -785,7 +785,7 @@ GP京都行ってきました。ラストチャンスPTQ があるものの、�
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glarecaster" src="https://i.ormos.uk/97/ec/97ec5681a5a0a8d787b3a284376d671b3bde420ea1a39577e747d90029bae5ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Glarecaster" src="https://i.ormos.uk/97/ec/97ec5681a5a0a8d787b3a284376d671b3bde420ea1a39577e747d90029bae5ff.jpg"></figure>
 
 ただ、協調できたことで、2枚の《輝きを放つ者/Glarecaster》を筆頭にデッキ全体のカードパワーは高かったです。大磯君の《火花鍛冶/Sparksmith》にきっちりやられるものの、なんとか2勝1敗でドラフトを終えることができました。
 
@@ -793,7 +793,7 @@ GP京都行ってきました。ラストチャンスPTQ があるものの、�
 
 ### ■ 2nd ドラフト
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/ed/51/ed51a8af43120284e9cea44b96e76a701b6319ed85fd0fb9a0cbd9d9e15b3ad2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/ed/51/ed51a8af43120284e9cea44b96e76a701b6319ed85fd0fb9a0cbd9d9e15b3ad2.jpg"></figure>
 
 2nd ドラフトは初手が《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》だったことで、当初の予定どおり緑赤へ。緑のクリーチャーが全く流れてこない展開に不安を感じながらも、赤いクリーチャーと《活力の魔除け/Vitality Charm》をひたすら集めてデッキ完成。  
  2パック目に《賛美されし天使/Exalted Angel》が出た時には、結構悩みましたが、今回は1勝することがノルマだったのでリスクを負わない選択肢を選びました。これが3勝しなければいけない時ならば確実に取っていたと思います。
@@ -810,7 +810,7 @@ GP京都行ってきました。ラストチャンスPTQ があるものの、�
 
 ### ■ 決勝ドラフト
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Quicksilver Dragon" src="https://i.ormos.uk/33/a3/33a3718f27f5bc1b31fc7ce070e38ef77900744b6cd9b5255e7f6f8ab820bdb6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Quicksilver Dragon" src="https://i.ormos.uk/33/a3/33a3718f27f5bc1b31fc7ce070e38ef77900744b6cd9b5255e7f6f8ab820bdb6.jpg"></figure>
 
 初めてのGPベスト８進出。緊張のファーストパックには銀色に輝く《水銀のドラゴン/Quicksilver Dragon》が。この日は三度が三度ともレア発進でした。どうもどこかでゴージャスの神を拾ってきたかもしれません。その後は《上昇するエイヴン/Ascending Aven》、《うつろう爆発/Erratic Explosion》と取って青赤に狙いを定めたものの、それから赤いカードはとれず、流れてくる白を適度にピックしつつ１パック目終了。
 
@@ -861,7 +861,7 @@ GP京都行ってきました。ラストチャンスPTQ があるものの、�
 
 3本目  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Erratic Explosion" src="https://i.ormos.uk/9a/ef/9aefa69ae64aa65c868b66fff56c8bc065fa9fa10c1259182d0b23e8ab656be4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Erratic Explosion" src="https://i.ormos.uk/9a/ef/9aefa69ae64aa65c868b66fff56c8bc065fa9fa10c1259182d0b23e8ab656be4.jpg"></figure>
 
 《雲に届く騎兵部隊/Cloudreach Cavalry》から《九つの強風の守り手/Keeper of the Nine Gales》と絶好のスタート。と、思ったのも束の間《霧衣の壁/Mistform Wall》に《溶岩使いの技/Lavamancer’s Skill》が付いてしまい、《九つの強風の守り手/Keeper of the Nine Gales》はあえなく昇天。そして返しのターン、手札には《うつろう爆発/Erratic Explosion》があるものの、《霧衣の壁/Mistform Wall》のタフネスは4、結構微妙なライン。ハンフリーズ博士のポーズ（集中できる）で小考してみたところ、やらなきゃやられるという分かりやすい結論に。しかし、これがちょうど4点で炸裂。2枚目の《溶岩使いの技/Lavamancer’s Skill》も《陽光の突風/Solar Blast》で処理し、満を持して《水銀のドラゴン/Quicksilver Dragon》を場に。ところが、3枚目の《溶岩使いの技/Lavamancer’s Skill》に加えて、飛行クリーチャー2体を展開され、何故かまたピンチに。ここでのドロー、
 
@@ -883,7 +883,7 @@ PT シカゴ最高位の田中久也さんの赤緑と。同じ神奈川県勢�
 
 3本目  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Keeper of the Nine Gales" src="https://i.ormos.uk/d7/1c/d71c11980ec22c7e430da034bb8ce47e4dd5a25ae3ac77055e26652a18007686.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Keeper of the Nine Gales" src="https://i.ormos.uk/d7/1c/d71c11980ec22c7e430da034bb8ce47e4dd5a25ae3ac77055e26652a18007686.jpg"></figure>
 
 久也さんが重いところしか引かず、事故気味。《鎚鉾尾のヒストロドン/Macetail Hystrodon》をサイクリングしている間に、わらわらと飛行を展開。そして、《九つの強風の守り手/Keeper of the Nine Gales》を出した時、全17回戦の長かった戦いが終わりました。
 

@@ -481,7 +481,7 @@ If you have a thick binder of cards, by all means use it. You can come up with i
 
 Well, no. Sorry about that, but this isn't a deck clinic. My strength is coming up with new decks from scratch, not tuning decks to perfection.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ward Sliver" src="https://i.ormos.uk/b3/c8/b3c88aadd3b5d12b6aaf16bae51d3730da245d368a59b24f3fa58edc050010a8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ward Sliver" src="https://i.ormos.uk/b3/c8/b3c88aadd3b5d12b6aaf16bae51d3730da245d368a59b24f3fa58edc050010a8.jpg"></a></figure>
 
 ### Chopped Sliver
 
@@ -503,7 +503,7 @@ The best advantages white offers red lie in some of white's other strengths. Bot
 
 The white Slivers don't pair up in a very interesting way with the blue ones because Ward Sliver's ability and Shifting Sliver's ability are mostly redundant. And while white and black work out decently, their abilities aren't especially complementary. As we'll see, black has more intriguing options.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Spectral Sliver" src="https://i.ormos.uk/c9/e4/c9e4e77690828731bffd245dd9326a44fdf48ff2f5e8a86f621ee6eda7c485e4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spectral Sliver" src="https://i.ormos.uk/c9/e4/c9e4e77690828731bffd245dd9326a44fdf48ff2f5e8a86f621ee6eda7c485e4.jpg"></a></figure>
 
 **Red & Black**  
  This is where Slivers start to get nasty. Red provides extra power and the ability to hunt down specific blockers. Crypt Sliver accentuates the aggression by letting the overzealous Slivers regenerate: as long as another Sliver has their back, the attacking forces can charge in as recklessly as they like. Spectral Sliver, perhaps the best non-rare *Legions* Sliver, provides a further power and toughness boost to make provoke even more dangerous . . . and unblocked Slivers more deadly still. These critters can get very big very fast, mow down blockers, and be annoyingly difficult to kill.

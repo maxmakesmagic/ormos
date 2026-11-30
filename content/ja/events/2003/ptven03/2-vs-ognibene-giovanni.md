@@ -184,7 +184,7 @@ render_recovery:
 
 序盤は藤田が猛攻を仕掛ける。《スカークの探鉱者/Skirk Prospector》、《ゴブリンの群衆追い/Goblin Piledriver》、《ゴブリンの穴ぐら/Goblin Burrows》が強烈なビートダウン。 Ognibene が《星の嵐/Starstorm》で場を綺麗にするまでに、14 点のダメージを与えた。残りライフは 6 。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Solar Blast" src="https://i.ormos.uk/6c/1b/6c1b231f1568ca57fb30380beceb972106202cd50d9180e6af1eef7123bbe2bb.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Solar Blast" src="https://i.ormos.uk/6c/1b/6c1b231f1568ca57fb30380beceb972106202cd50d9180e6af1eef7123bbe2bb.jpg"></a></figure>
 
 スタンダードの赤単であればここで息切れしてしまうのだが、限定構築のデッキは、ここから《アヴァラックス/Avarax》で流れを引き戻す。 5 マナのカードというのは、場をリセットされてから召喚するのに最適のマナ域だ。勢いが尽きることの無いビートダウンというのは、理想的なデッキである。
 
@@ -210,7 +210,7 @@ Ognibene の場は《アヴァラックス》 2 枚、《大群を産むナン�
 
 次のターン、 Ognibene は《アヴァラックス》 3 体で突撃。《アヴァラックス》を 3 回パンプできるため、最低でも 2 体をブロックしなければならない状況になってしまった。藤田はここで全てのクリーチャーをブロックし、場が《大群を産むナントゥーコ》と《テフラダーム》 1 体という綺麗な場に。《暴動》による勝利がかなり遠のいてしまった。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Insurrection" src="https://i.ormos.uk/47/06/47066a804a092b22a683ea486cd861167eb66a2155ce9ebdce9942a422c4df53.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Insurrection" src="https://i.ormos.uk/47/06/47066a804a092b22a683ea486cd861167eb66a2155ce9ebdce9942a422c4df53.jpg"></a></figure>
 
 個人的には、ここは選択ミスだったと思われる。前のターンで《アヴァラックス》同士の相打ちを取っていると、藤田のライフは 11 。 Ognibene はおそらく追加の《アヴァラックス》を出していただろう。藤田は《テフラダーム》を引かなかったとしても、《アヴァラックス》を出す。これで場のパワー合計は 14 。次のターンのアタックを通して、 Ognibene が最後の《アヴァラックス》を出せば、パワー合計が 17 になり、目的どおりになる。
 
@@ -222,7 +222,7 @@ Ognibene の場は《アヴァラックス》 2 枚、《大群を産むナン�
 
 **Game 3**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Avarax" src="https://i.ormos.uk/5e/ce/5ecef9b2615cd9673efd39a8164baf127e957c44522f56e5dd79c48dfa4a8073.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Avarax" src="https://i.ormos.uk/5e/ce/5ecef9b2615cd9673efd39a8164baf127e957c44522f56e5dd79c48dfa4a8073.jpg"></a></figure>
 
 正念場の 3 本目なのだが、藤田は初手が思わしくなく、ダブルマリガン。 5 枚のハンドも《ゴブリンの群衆追い》、《ショック》、土地 3 枚という微妙なものだ。
 

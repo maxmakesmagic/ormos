@@ -385,7 +385,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lord of the Pit" src="https://i.ormos.uk/f0/4b/f04b33027e3973bff6cf3ce8949db4741d95bbb9d67a8182a33de5d36357551c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lord of the Pit" src="https://i.ormos.uk/f0/4b/f04b33027e3973bff6cf3ce8949db4741d95bbb9d67a8182a33de5d36357551c.jpg"></a></figure>
 
 There aren't that many demons in **Magic**. Back when I first started playing, no one really owned a huge amount of cards, and so it was exciting when people played a big rare. I had seen a Shivan Dragon or two in my time, and I thought that was big, but I hadn't seen anything yet. One day, I was playing with some friends when out came the Lord of the Pit.
 
@@ -401,7 +401,7 @@ We must truly live in evil times.
 
 In an election year, every vote counts and if I had to make up my mind and vote for the Best Demon of 2004, it wouldn't be hard to vote for a sorcery, Promise of Power.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Promise of Power" src="https://i.ormos.uk/8a/10/8a10ef34d75eb58731d0c6bb4ff1fa7d33ac66ef8aff687c6899b658816d9681.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Promise of Power" src="https://i.ormos.uk/8a/10/8a10ef34d75eb58731d0c6bb4ff1fa7d33ac66ef8aff687c6899b658816d9681.jpg"></a></figure>
 
 It seems like one of the defining characteristics of the various demon cards is that they are all ready to cause pain. And of all the demon cards, Promise of Power really feels like the pain is most worth it from a power perspective. 
 

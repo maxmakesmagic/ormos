@@ -363,7 +363,7 @@ Another Sophisticate from Mark earned the two for one Pyroclasm that everyone - 
 
 Osyp made Meloku and looked like he should even things up but Burning-Tree Shaman made using the legend a pricey proposition.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Char" src="https://i.ormos.uk/4a/45/4a4525553bbf6f4016b7e7a5c1c6371a1d781c62c1cf4d842d08b6a44af46a43.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Char" src="https://i.ormos.uk/4a/45/4a4525553bbf6f4016b7e7a5c1c6371a1d781c62c1cf4d842d08b6a44af46a43.jpg"></a></figure>
 
 Osyp dug for cards with Compulsive Research and then tapped an Urza land to activate Meloku and began picking up the same land. Osyp quickly realized that he wanted to reset his Tendo Ice Bridge and but Mark was adamant that Osyp had picked up the Urza land and a judge who had been watching the match agreed with Mark. As a result Osyp could not Remand or Mana Leak the Char that Mark used to clear the path of the flier. 
 
@@ -383,7 +383,7 @@ Mark looked back, "What about me?"
 
 "I guess you have to think positive," Mark agreed. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="scorched Rusalka" src="https://i.ormos.uk/28/90/2890b56b229d00a6d5eaf45c4f9fac98a407a7e72b6da3aa5e68241c5aa52bcc.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="scorched Rusalka" src="https://i.ormos.uk/28/90/2890b56b229d00a6d5eaf45c4f9fac98a407a7e72b6da3aa5e68241c5aa52bcc.jpg"></a></figure>
 
 Kird Ape was almost too much for Osyp to bear. "It must be nice," he clucked but the Ape only nibbled away for one and added Scorched Rusalka as his follow-up. Osyp Repealed the Ape at the end of the turn. Mark considered fizzling it but decided to pick it up instead. 
 

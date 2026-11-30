@@ -551,7 +551,7 @@ render_recovery:
 ---
 ### 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mirari's Wake" src="https://i.ormos.uk/06/2d/062d4a4ddfd0f7a926fe21f4fed27efaacbad292d3fb90bf3164412e1be0f8db.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mirari's Wake" src="https://i.ormos.uk/06/2d/062d4a4ddfd0f7a926fe21f4fed27efaacbad292d3fb90bf3164412e1be0f8db.jpg"></figure>
 
 　そろそろファイナルも近づいてきて、スタンダードの熱も上がってきたころでしょう。そこで今回紹介するのは、この環境には珍しいアドバンテージと汎用性に優れている《ミラーリの目覚め／Mirari's Wake》が中心となったデッキ・ウェイクを解説していこうと思います。
 
@@ -561,7 +561,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elephant Ambush" src="https://i.ormos.uk/73/c9/73c9d830c02928bf028ea8b8dcf063ef01a0a623b2799d275c136785581e9af9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Elephant Ambush" src="https://i.ormos.uk/73/c9/73c9d830c02928bf028ea8b8dcf063ef01a0a623b2799d275c136785581e9af9.jpg"></figure>
 
 　こちらは基本的な3色のバージョン。勝ち手段はサイドボードに入っている《象の待ち伏せ/Elephant Ambush》が唯一のフィニッシャー。これを勝負の大勢が決まった所で《狡猾な願い/Cunning Wish》を使い持ってきます。このデッキは《ミラーリの目覚め》が張れて次のターンまで生きていれば、かなりの確率で勝つことができるはずです。ということで求められるのは、序盤を耐える・《ミラーリの目覚め》を引くの2つに要約されると思われます。そのために《神の怒り/Wrath of God》や《一瞬の平和/Moment's Peace》で、序盤の脅威から身を守れるようにし、《記憶の欠落/Memory Lapse》で相手の展開を遅らせたりします。これで生き残れば、大量のマナと《ミラーリ/Mirari》が繰り出す圧倒的なアドヴァンテージで勝利することができるでしょう。また、《ミラーリの目覚め》を引くために、引いた後安定させるために《綿密な分析/Deep Analysis》と《強制/Compulsion》が入っていますが、カウンター系デッキに強いのも計算に入れての構築でしょう。とにかく《ミラーリの目覚め》を張ることが、このデッキで勝つことの条件になっています。
 
@@ -569,7 +569,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crush of Wurms" src="https://i.ormos.uk/9c/de/9cdec9d7478041b9f97991aebbc767eb073e6ee9812ee57bf908eaf9f5771384.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crush of Wurms" src="https://i.ormos.uk/9c/de/9cdec9d7478041b9f97991aebbc767eb073e6ee9812ee57bf908eaf9f5771384.jpg"></figure>
 
 　そしてこちらは少し変わって変形4色バージョンです。基本的には同じなんですが、採用されている願いとフィニッシャーが違います。上手く回れば《燃え立つ願い/Burning Wish》からの《時間の伸長/Time Stretch》に繋げて《ワームの突進／Crush of Wurms》で圧殺するプランになっています。どちらかと言えばやや強引な感じがしますが、これだけ豪快だとゲームを終わらせるのも早くて良いのかもしれませんね。また、特色としては《不屈の自然/Rampant Growth》や《クローサの大牙獣／Krosan Tusker》がマナを安定させるために採用されていることでしょう。なんにせよこちらのバージョンも《ミラーリの目覚め》がキーカードになっていると言えます。
 
@@ -577,11 +577,11 @@ render_recovery:
 
 ### ◆　願い
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cunning Wish" src="https://i.ormos.uk/48/b5/48b56c817b1ee44ef58505bb42597a3c33d43f193ea686beb02d16467ce54f32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cunning Wish" src="https://i.ormos.uk/48/b5/48b56c817b1ee44ef58505bb42597a3c33d43f193ea686beb02d16467ce54f32.jpg"></figure>
 
 　さて上記のように2つのバージョンを簡単に説明しましたが、大きな違いとしては採用されている願いとそれに合わせたサイドボードの構成です。実の所メインボードだけ見ても中身はスカスカで、何がしたいのか良く解らないと思います。そうなのです。このデッキで最も重要なのは実はサイドボードだったのです。そこで、両願いで持ってくるべきと思われるカードについて考察します。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Burning Wish" src="https://i.ormos.uk/52/f6/52f6a5a08c3b14dfc69281d2feb5e1892eb4b18fd32610f717889230a04227ad.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Burning Wish" src="https://i.ormos.uk/52/f6/52f6a5a08c3b14dfc69281d2feb5e1892eb4b18fd32610f717889230a04227ad.jpg"></figure>
 
 《狡猾な願い/Cunning Wish》の場合
 
@@ -601,7 +601,7 @@ render_recovery:
 
 　サンプルレシピには含まれていないのですが、サイカトグなどのカウンターデッキが浮上してきた今となっては、このカードに頼る必要性も出てきたのではないでしょうか？　すでに《枯渇》がもたらす優位性については過去のデッキがそれを証明しています。しかもこのデッキには、そうまでして通したい呪文が幾つか搭載されていることも見過ごせないでしょう。この様に環境の変化によって、《狡猾な願い》で持ってくるべきカードの候補は変更していったほうがよいと思います。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mana Short" src="https://i.ormos.uk/c3/16/c316ebf0dfd71fc016056e1042083a2924c914c07cb7de2a223d404224a177e9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mana Short" src="https://i.ormos.uk/c3/16/c316ebf0dfd71fc016056e1042083a2924c914c07cb7de2a223d404224a177e9.jpg"></figure>
 
 《燃え立つ願い/Burning Wish》の場合
 
@@ -621,7 +621,7 @@ render_recovery:
 
 　《燃え立つ願い》との相性は抜群です。なぜサンプルレシピのサイドボードに用意されていないのかは疑問ですが、特にすることの無いターンやカウンター系デッキとの対戦で役に立つこと間違いありません。おすすめです。今すぐサイドボードに投入しましょう。 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Deep Analysis" src="https://i.ormos.uk/94/58/9458fe883616a6b5706587fcf569d57d8e06b4c354535e37414fdd1d5c4bab32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Deep Analysis" src="https://i.ormos.uk/94/58/9458fe883616a6b5706587fcf569d57d8e06b4c354535e37414fdd1d5c4bab32.jpg"></figure>
 
 ### ◆　目覚め
 

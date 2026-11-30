@@ -476,7 +476,7 @@ render_recovery:
 ---
 For me, the process of qualification for the Invitational started many months before Worlds, in February. After spending summer vacation with some other **Magic** players, we decided to create a new team, with the best players of the country, which finally ended consisting on Matias Gabrenja, Jose Barbero, Gabriel Caligaris and me, and we started testing for our Nationals by March. Since we were friends of some guys from Chile, we decided to start testing with them, and then a testing group from Brazil joined us, and we ended up with a b-u-g madness deck that won me my second National Championship in a row, and Gabriel the 3rd spot on the National Team. After this tourney, we tested a lot of Standard for Grand Prix-Sao Paulo, but the alliance between the countries was broken, so we tested on our own.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></figure>
 
 We finished with a u-b Psychatog that Gabriel Caligaris used to take the crown, and after that, we talked with some other guys and we created the mailing list that's still working. The list consisted of all the players we knew were qualified for Worlds, and nowadays, I add the players that are qualified for the Pro Tours and take out the ones that are not qualified.
 
@@ -497,7 +497,7 @@ For the Two-Headed Giant portion, all of us were teammed with our roomates, so i
 
 ### 2nd round: Einvind Nitter-me vs. Carlos-Gary
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Weathered Wayfarer" src="https://i.ormos.uk/7b/31/7b31a7f2dfe5e86d0a6940e21a463c8cda7112e03a37439d6378db1e584b6fc3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Weathered Wayfarer" src="https://i.ormos.uk/7b/31/7b31a7f2dfe5e86d0a6940e21a463c8cda7112e03a37439d6378db1e584b6fc3.jpg"></a></figure>
 
 In this game, by accident, they decided we should go first, which ended up being just the best because of Carlos´s Weathered Wayfarer, which was a huge advantage during the whole game.
 
@@ -511,7 +511,7 @@ I really don´t have much to say about this game, but we got completly destroyed
 
 So I really liked the format, despite each round being only one game, and I thought that I was bringing down whoever played with me.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Future Sight" src="https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Future Sight" src="https://i.ormos.uk/92/79/9279b221a3f1b483796b2aa1f25032a33b14bd120c6df28d5099e489b30ba1db.jpg"></a></figure>
 
 For the Extended portion, I decided to use a Psychatog deck similar to the one I played at Worlds, but with the addition of cards like Smother, Future Sight (I love this card) and Read the Runes in the sideboard.
 
@@ -530,7 +530,7 @@ His deck was supposed to absolutely crush Psychatog, since it had Persecute, Dee
 
 ### 6th round: Oliver Ruel - Battle of Wits
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wild Research" src="https://i.ormos.uk/75/70/7570a88a496a16d1194524dbf7a437924d2b05255008db5f6a9d69bffa88ff1b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wild Research" src="https://i.ormos.uk/75/70/7570a88a496a16d1194524dbf7a437924d2b05255008db5f6a9d69bffa88ff1b.jpg"></a></figure>
 
 In the first game, he went under 200 cards before getting the Battle, which makes things much easier, but that doesn´t mean I won, as the game went on, he played a Wild Research and he triple searched Urza's Rage with me at 10, but lucky for me, he discards the three of them and then he also loses like three Terminates the same way triyng to kill my Psychatog, which he finally does, but I still had two more in the deck which I drew fast, considering I had less than 10 cards left in my deck.
 
@@ -545,7 +545,7 @@ I ended up with the ¨P¨ deck which was nice, at the cost of 6-20. The problem 
 
 ### 7th round: Brian Davis - ¨C¨deck - 6/13
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cephalid Constable" src="https://i.ormos.uk/86/e4/86e4ccd9baaa2ecc628dd1feea3ff55933be44c1dfd807d32f098360f8bdb977.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>There's one you don't see every day.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Cephalid Constable" src="https://i.ormos.uk/86/e4/86e4ccd9baaa2ecc628dd1feea3ff55933be44c1dfd807d32f098360f8bdb977.jpg"></a></figure><br><i>There's one you don't see every day.</i></td>&#10;</tr>&#10;</tbody></table>
 
 In the first game, he mulliganed his hand and he only played City of Brass and a Tarnished Citadel. He died soon from his own damage with only a little of my help.  
  For the second game, he played a fifth turn Llawan that resolved against my almost monoblue deck with no bounce...  
@@ -562,7 +562,7 @@ I win the first game by racing of my 2/2 unblockable Phantom against his never-e
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Possessed Aven" src="https://i.ormos.uk/ff/d9/ffd9b2c61e724abd387f5d44dd47b0187ed1ecceecb13f20223b711cad26366c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Possessed Aven" src="https://i.ormos.uk/ff/d9/ffd9b2c61e724abd387f5d44dd47b0187ed1ecceecb13f20223b711cad26366c.jpg"></a></figure>
 
 His deck was very good. If he resolved a Visara, I would lose. Otherwise, we would fight for the game. We tested the decks a few times during the Auction and I think we split 2 games each.  
  In the first game, I mulliganed and he played a second turn Verdict. After one more Verdict and a Void, he finished me off with a Voice of All.  
@@ -576,7 +576,7 @@ For the Rochester Draft, I ended up with a decent green-red deck with some good 
 
 ### 10th round: Brian Kibler - blue-red
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crown of Suspicion" src="https://i.ormos.uk/2b/31/2b31bda339454d8f1f23f0fd20b5d9c77b02f0154c7ad7502e9443c1861100b4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crown of Suspicion" src="https://i.ormos.uk/2b/31/2b31bda339454d8f1f23f0fd20b5d9c77b02f0154c7ad7502e9443c1861100b4.jpg"></a></figure>
 
 In the first game, I had mana screw and he killed three of my 1/1 elves with a Crown of Suspicion on my Elvish Warrior, and then he just controlled the game and finished me with flyers.
 
@@ -590,7 +590,7 @@ For the first game, I take a mulligan but I got a decent hand and he stalled at 
 
 ### 12th round: David Humpreys - red-white
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Slice and Dice" src="https://i.ormos.uk/d3/5b/d35b87fa2c81ddf9991c7a96b4fe2fcad71c4369f92746cd0e2348a411b74fb4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Slice and Dice" src="https://i.ormos.uk/d3/5b/d35b87fa2c81ddf9991c7a96b4fe2fcad71c4369f92746cd0e2348a411b74fb4.jpg"></a></figure>
 
 In the first game, I cleared the board with Slice and Dice and some huge creatures in my hand, but he managed to play one Sparksmith and two more goblins in a row but I killed them all with Lavamancer's Skill and finished him with the beasts.  
  In the second game, I was a little short on mana at the beginning, but then I drew nothing but lands and well, guess you know how the story of the game ends.  
@@ -610,7 +610,7 @@ In the second game, I choose not to draw the second white mana again to cast the
 
 ### Round 14 - Jon Finkel - Battle of Wits
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mobilization" src="https://i.ormos.uk/17/8f/178f5c3a0483854c51995a7413d14e30c354e9c83d43c790c3fc0962510f5da8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mobilization" src="https://i.ormos.uk/17/8f/178f5c3a0483854c51995a7413d14e30c354e9c83d43c790c3fc0962510f5da8.jpg"></a></figure>
 
 In the first game, I never drew the Mobilization and the games got really slow. He destroyed my hand with Duress and filled his with Insipiration, Deep Analysis and Opportunity, then killed me with Upheaval/Psychatog.  
  For the second, I got an early Mobilization, but stalled at four lands. He didn´t get any answers for the tokens and dies after I counter a Battle of Wits.  
@@ -619,7 +619,7 @@ In the first game, I never drew the Mobilization and the games got really slow. 
 
 ### Round 15 - Gabriel Nassif - blue-black-green Braids-Opposition deck
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Akroma's Vengeance" src="https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Akroma's Vengeance" src="https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg"></a></figure>
 
 In the first game, I took control with a few Wraths of God early and I drew a Mobilization with tons of counters in my hand and won easily.  
  In the second game, he resolved an Opposition early and kept tapping me and drawing cards with Shadowmage Infiltrator. I try to Aether Burst for three at the end of his turn and play Wrath of God, but it was Lapsed and I lost on the Infiltrator's beatdown.  

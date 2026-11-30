@@ -838,7 +838,7 @@ Rob: “Do you work with a team up in Maine?”
 
 Aaron: “ No. I play some at Crossroad Games, but most of my preparation came from reading coverage of PT-Houston and GP-Reims and articles on Brainburst, Star City, and the Sideboard.”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Genesis" src="https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Genesis" src="https://i.ormos.uk/1a/6b/1a6b91c1e1eb90bafc5b08dad103379e9909f2c9dc2bb76492b21af637a70074.jpg"></a></figure>
 
 Rob: “So why The Rock?”
 
@@ -850,7 +850,7 @@ Aaron “ Yeah. In the main deck, I added 1 Genesis, 1 Buried Alive, 1 Terror, 2
 
 Rob: “ So why the changes?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Living Death" src="https://i.ormos.uk/df/5d/df5dbdf598214957763b4ff657ccfdc42a3aa4b131d4ea6ceeb13d31c4808462.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Living Death" src="https://i.ormos.uk/df/5d/df5dbdf598214957763b4ff657ccfdc42a3aa4b131d4ea6ceeb13d31c4808462.jpg"></a></figure>
 
 Aaron: “I wanted to be better prepared for the mirror with the Filth and main deck Genesis. Last week, it was a toss-up between main deck Haunting Echoes or Living Death. I chose Echoes, but by the end of that event, I wanted to switch to the Death.”
 
@@ -892,7 +892,7 @@ Rob: “So how do you test?”
 
 Kush: “The internet.”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></figure>
 
 Rob: “Why did you choose to play Psychatog?”
 
@@ -908,7 +908,7 @@ Kush: “Win a Friday Night **Magic**.”
 
 Rob: “Right. Could you tell your strategy with ‘Tog?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cunning Wish" src="https://i.ormos.uk/b2/a5/b2a57a434eedc1f8327146a2ee5cafe25dc912e1dcfb59106a23e50620914394.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cunning Wish" src="https://i.ormos.uk/b2/a5/b2a57a434eedc1f8327146a2ee5cafe25dc912e1dcfb59106a23e50620914394.jpg"></a></figure>
 
 Kush: “The main win condition is Upheaval plus Psychatog, However, these cards aren’t the primary reason as to why this deck wins. The disruption of Duress combined with counters stall the game long enough for the ‘Tog to come into play. That makes this deck viable.  
  Against Oath, you have Cunning Wish for Mana Short, which ends the game, as it is all about having the uncontested Upheaval with ‘Tog to follow it up. Against the Rock, the Fact or Fiction along with the second Upheaval and three Deep Analyses allows you to control the game with card advantage. Against blue-green madness, Smothers, Powder Kegs and Terrors allow you to have an abundance of removal to stall until you can either Upheaval with ‘Tog or just play a ‘Tog and swing for the win.”
@@ -920,7 +920,7 @@ Kush: “The main win condition is Upheaval plus Psychatog, However, these cards
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Argothian Enchantress" src="https://i.ormos.uk/2e/6c/2e6cdb8a23df7763dcf36bce8eba5985bd3f958f7a70683a2fa257d21c2dcd60.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Argothian Enchantress" src="https://i.ormos.uk/2e/6c/2e6cdb8a23df7763dcf36bce8eba5985bd3f958f7a70683a2fa257d21c2dcd60.jpg"></a></figure>
 
 JJ loves his Enchantress decks. While he has never qualified for the Pro Tour, he has made multiple PTQ Top 8s playing Enchantress in Extended. Besides the PTQ finishes, JJ’s claims to **Magic** fame are qualifying for U.S. Nationals in 1999 and being the 1998 Connecticut State Champion.
 
@@ -948,7 +948,7 @@ JJ: “Well, I guess you could consider Enchantress a combo deck. In that case, 
 
 Rob: “How do you win with Enchantress?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Auratog" src="https://i.ormos.uk/76/98/76980cc833c79ed77a672d281f662d7aff6fa3bfa671beb6ed330682b27c1279.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Auratog" src="https://i.ormos.uk/76/98/76980cc833c79ed77a672d281f662d7aff6fa3bfa671beb6ed330682b27c1279.jpg"></a></figure>
 
 JJ: “You get a turn two Enchantress in play. Then play lots of enchantments, play more enchantments, then attack for 60 with a Rancored Bird or Auratog.”
 
@@ -973,7 +973,7 @@ Brian: “To win, and to see my friends”.
 
 Rob: “Do you have a team?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></a></figure>
 
 Brian: “My best friend and sweet girlfriend Melissa J DeTora. Awwww...”
 
@@ -999,7 +999,7 @@ Brian: “Sligh’s the hardest matchup. Next is ‘Tog.”
 
 Rob: “And the card you most fear?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dust Bowl" src="https://i.ormos.uk/61/fc/61fcc9fb85b5b92db10491bc744fca05d09e1a7373af9936d4249d28f09b1618.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dust Bowl" src="https://i.ormos.uk/61/fc/61fcc9fb85b5b92db10491bc744fca05d09e1a7373af9936d4249d28f09b1618.jpg"></a></figure>
 
 Brian: “Dust Bowl.”
 

@@ -802,7 +802,7 @@ And who doesn't want to? Who *doesn't* feel that shiver of delight when they whi
 
 Pull up a seat, my friend. There's a monster movie on the tube, and you're invited to watch Clash of the Titans. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/35/1e/351e40e20dd0f131efad1755241a0148abb836f289f2aa8ce1e9861a37c20c45.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/35/1e/351e40e20dd0f131efad1755241a0148abb836f289f2aa8ce1e9861a37c20c45.jpg"></figure>
 
 \] I'll bet that almost everyone remembers the first big guy they opened in a booster pack – mine was Rock Hydra, OMG, IT'S SO BIG! – and they secretly still wanna break it out. (G'wan, tell me what yours was in the forums. You know you're burning to share that first huge rare you opened, and how it worked out in real life. Believe it or not, I *like* hearing these tales.)
 
@@ -840,7 +840,7 @@ Which I will do. With one exception. And so, may I present to you...
 
 **Top 10 Multiplayer Fatties That Aren't Tournament Staples, Except For One That's So Crazy It Had To Be On There!**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Krosan Cloudscraper" src="https://i.ormos.uk/0b/59/0b59c64eec86ba540da656436c085bf85554b81e1bdf374eaa1355946b5c18cd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Krosan Cloudscraper" src="https://i.ormos.uk/0b/59/0b59c64eec86ba540da656436c085bf85554b81e1bdf374eaa1355946b5c18cd.jpg"></a></figure>
 
 **10\. Krosan Cloudscraper**
 
@@ -859,7 +859,7 @@ But because Contested Cliffs seems to confuse everybody, as does morph, two thin
 
 Also, if you're playing this deck, keep a close eye on everyone else's creature types if you have a Savage out. There are a lot of Beasts out there, and a lot of them are "stealth Beasts" – hey, *I* wouldn't think that Aquamoeba or Fledgling Mawcor was a Beast, but they are, so draw your card. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Spiritmonger" src="https://i.ormos.uk/2c/57/2c570707e14d0370f0198bcf0c7d5c9948c5beac1257996491f31d4170360f48.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spiritmonger" src="https://i.ormos.uk/2c/57/2c570707e14d0370f0198bcf0c7d5c9948c5beac1257996491f31d4170360f48.jpg"></a></figure>
 
 **9\. Spiritmonger**
 
@@ -871,7 +871,7 @@ But it doesn't take much to make Spiritmonger a ruthless madman – and because 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sol'Kanar the Swamp King" src="https://i.ormos.uk/24/3b/243b131777b2bc3bbdcaee752901a4dba18f269a7eba3d800ad6093dd86a8b06.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sol'Kanar the Swamp King" src="https://i.ormos.uk/24/3b/243b131777b2bc3bbdcaee752901a4dba18f269a7eba3d800ad6093dd86a8b06.jpg"></a></figure>
 
 **8\. Sol'Kanar the Swamp King**
 
@@ -885,7 +885,7 @@ One of the joys of fatties is that you want to feel like you're sending somethin
 
 Now that's a minion, baby. You're not cowering from this nut in a darkened alleyway; no, *he's* working for you. And that is the miracle of the fatty. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Gleancrawler" src="https://i.ormos.uk/49/c4/49c46e1b28920d8bfeb268068592bcb782e560e50286bb7a62f5d1f3397b1e56.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Gleancrawler" src="https://i.ormos.uk/49/c4/49c46e1b28920d8bfeb268068592bcb782e560e50286bb7a62f5d1f3397b1e56.jpg"></a></figure>
 
 **7\. Gleancrawler**
 
@@ -897,7 +897,7 @@ The reason Dredge works so well is that you can reuse your cards; whereas your o
 
 It's all good. Trust me. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Avatar of Woe" src="https://i.ormos.uk/3b/14/3b1474bb780cd45e89f32f206f41ddfbf7cf53e22d9a99acf5a89bdf87398cf6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Avatar of Woe" src="https://i.ormos.uk/3b/14/3b1474bb780cd45e89f32f206f41ddfbf7cf53e22d9a99acf5a89bdf87398cf6.jpg"></a></figure>
 
 **6\. Avatar of Woe**
 
@@ -907,7 +907,7 @@ Sure, Visara's good in duels, where paying six mana for something that kills any
 
 Once she's on the board, of course, she is walking devastation. In fact, she's so devastating that she rarely survives, which is the interesting thing about power; the better the creature, the *less* likely it is to survive in the long run. But that's a topic for another time.... 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Forgotten Ancient" src="https://i.ormos.uk/54/a5/54a5abe9856030f3f6c8a44e1fb2e60411f0d561cdc25209f9adc9ef96f9c355.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Forgotten Ancient" src="https://i.ormos.uk/54/a5/54a5abe9856030f3f6c8a44e1fb2e60411f0d561cdc25209f9adc9ef96f9c355.jpg"></a></figure>
 
 **5\. Forgotten Ancient**
 
@@ -923,7 +923,7 @@ You know what's really mean? Forgotten Ancient and Triskelion. Oh, don't even th
 
 Best not to think about it. It's *too* evil. Really. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Multani, Maro-Sorcerer" src="https://i.ormos.uk/f8/e4/f8e493d549bc86e4a2f577df2dd949858146fe50d74dd818a643a196b4f7521b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Multani, Maro-Sorcerer" src="https://i.ormos.uk/f8/e4/f8e493d549bc86e4a2f577df2dd949858146fe50d74dd818a643a196b4f7521b.jpg"></a></figure>
 
 **4\. Multani, Maro-Sorcerer**
 
@@ -935,7 +935,7 @@ Are you playing with Mister Blue "I Counter Everything" Guy? You can punish him 
 
 Multani is one of those creatures that scales *very* well, becoming *psychotically* dominant in the early game (especially if you cheat and pop him out with something like Natural Order, as I do). He may not trample, but this is green; I'm sure you have ways of giving trample to everything, or perhaps you'll just use him as a nigh-unkillable blocker. I myself am inordinately fond of the Incarnations. Brawn seems pretty nifty right about now.... 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crater Hellion" src="https://i.ormos.uk/c2/7b/c27be7bcf5c12efe18fefa7275a5583ee0266326df749412f096fdfd02239f54.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crater Hellion" src="https://i.ormos.uk/c2/7b/c27be7bcf5c12efe18fefa7275a5583ee0266326df749412f096fdfd02239f54.jpg"></a></figure>
 
 **3\. Crater Hellion**
 
@@ -957,7 +957,7 @@ The best Crater Hellion play I ever had?
 
 Don't get me wrong; in a pinch, I'd definitely use Volcanic Hellion, since that is one awesome card (especially if you can bounce it). It's not a bad substitute at all. But while Volcanic Hellion hits one guy, the mighty Crater hits 'em all. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Verdant Force" src="https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Verdant Force" src="https://i.ormos.uk/45/e6/45e692ab90fb47132781cf3e176b4fbbab2f29cd1e99d845932d70a5a5b29a6f.jpg"></a></figure>
 
 **2\. Verdant Force**
 
@@ -971,7 +971,7 @@ There are a lot of uses for Verdant Force, and for seven mana he's cheap for his
 
 Remember, the Force is with you. But alas.... The Dark Side is stronger. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kokusho, the Evening Star" src="https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kokusho, the Evening Star" src="https://i.ormos.uk/70/d3/70d3428dd332ce2ac26fdc265d25ce43a074f70c021c9da1ca454e824a7c20b7.jpg"></a></figure>
 
 **1\. Kokusho, the Evening Star**
 
@@ -1021,7 +1021,7 @@ And two extra-special lists!
 5\. Taniwha  
  I'm sure *someone* can do something creative with its drawback. The rest of us can marvel at the way it takes our land away from us. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Veldrane of Sengir" src="https://i.ormos.uk/fb/3f/fb3fc0bfe034c96a492bd625b87649312caf31ff064c59ad69c750ec02e1eaee.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Veldrane of Sengir" src="https://i.ormos.uk/fb/3f/fb3fc0bfe034c96a492bd625b87649312caf31ff064c59ad69c750ec02e1eaee.jpg"></a></figure>
 
 4\. Lichenthrope  
  An interesting way to try to create a creature that regenerates from combat... But it's still not very good.

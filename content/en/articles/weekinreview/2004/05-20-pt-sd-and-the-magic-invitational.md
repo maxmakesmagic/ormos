@@ -1328,7 +1328,7 @@ This may be the first time that I am posting both Play of the Week and Bad Play 
 
 **Play of the week:**  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Grab the Reins" src="https://i.ormos.uk/31/55/31558ff7eb526424715aae25f38c4df21c701d29dcd49412fc3064696ef05311.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Grab the Reins" src="https://i.ormos.uk/31/55/31558ff7eb526424715aae25f38c4df21c701d29dcd49412fc3064696ef05311.jpg"></a></figure>
 
 I was at the end of a long, tight game where I had been under pressure most of the game. I was at two life, my opponent at ten.
 
@@ -1338,7 +1338,7 @@ My opponent apparently couldn't wait and ping me to death, so he attacked with t
 
  **Bad play of the week;**  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wall of Blood" src="https://i.ormos.uk/a5/e8/a5e8037b8854b9e5e87c8558004856a9b9e9ea13f267ca0a20212a7d0a1e8840.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wall of Blood" src="https://i.ormos.uk/a5/e8/a5e8037b8854b9e5e87c8558004856a9b9e9ea13f267ca0a20212a7d0a1e8840.jpg"></a></figure>
 
 Again, I was under heavy pressure as my deck was providing me with far more lands than is usually healthy - I was to change my feelings on that as you will see. I was at three life, my opponent at twenty. I only had one card (my tenth land) left in hand. The last couple of turns I had been in chump-blocking mode as three huge creatures attacked me every turn, and every effort to get rid of any of them had been met by some combat trick to foil my efforts. He had just attacked and cleared away my last blocker in his attack phase, went into his second main phase ... and made the bad play of the week.
 

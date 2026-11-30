@@ -283,7 +283,7 @@ The first such list was published on USENET way back in January of 1994. The ful
 
 (originally called the "Limited" list: these are cards of which you were only allowed one copy in your deck)
 
-<table><tbody><tr><td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img src="https://i.ormos.uk/7e/98/7e98a962c968a64ffeea64f1d74e34f2323aff94d9abc9f7a4d71c08b953ada8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table><i>Yes, cards like <a>Dingus Egg</a> and <a>Orcish Oriflamme</a> were considered troublesome enough that they were restricted to one copy.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/7e/98/7e98a962c968a64ffeea64f1d74e34f2323aff94d9abc9f7a4d71c08b953ada8.jpg"></a></figure><i>Yes, cards like <a>Dingus Egg</a> and <a>Orcish Oriflamme</a> were considered troublesome enough that they were restricted to one copy.</i></td>&#10;</tr>&#10;</tbody></table>
 
 *   Ali from Cairo
 *   Ancestral Recall
@@ -309,7 +309,7 @@ The first such list was published on USENET way back in January of 1994. The ful
 
 (cards that you weren't allowed at all in your deck)
 
-<table><tbody><tr><td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img src="https://i.ormos.uk/37/9f/379f8bb060c4d2e2aa74512e446853beb9f59be0d9873848a7322f23a1105eac.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table><i>Ante cards like <a>Jeweled Bird</a> were banned from tournaments since the beginning.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/37/9f/379f8bb060c4d2e2aa74512e446853beb9f59be0d9873848a7322f23a1105eac.jpg"></a></figure><i>Ante cards like <a>Jeweled Bird</a> were banned from tournaments since the beginning.</i></td>&#10;</tr>&#10;</tbody></table>
 
 *   Contract from Below
 *   Darkpact

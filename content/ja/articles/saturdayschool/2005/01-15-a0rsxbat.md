@@ -97,7 +97,7 @@ render_recovery:
 
 ### 謀叛の前
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Soilshaper" src="https://i.ormos.uk/41/23/4123e3f01d4d26471b15602606adc7102b29ba4ed862584417232cfc78952b85.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Soilshaper" src="https://i.ormos.uk/41/23/4123e3f01d4d26471b15602606adc7102b29ba4ed862584417232cfc78952b85.jpg"></a></figure>
 
 **Ｑ**：私が、《遥か忘れられし御幣／Long-Forgotten Gohei》と《泥穿ち／Soilshaper》、《南の樹の木霊／Kodama of the South Tree》を場に出しています。ここで、もし《忌まわしい笑い》をプレイしたら《泥穿ち》は生き残りますか？　つまり、《南の樹の木霊》による強化と《忌まわしい笑い》の解決はどちらが先になるんですか？
 
@@ -143,7 +143,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Dark Triumph" src="https://i.ormos.uk/61/5d/615d01bee91009789ed2a47e148a71936b23a7793c42e3818bf25cccaa0cbdd8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dark Triumph" src="https://i.ormos.uk/61/5d/615d01bee91009789ed2a47e148a71936b23a7793c42e3818bf25cccaa0cbdd8.jpg"></a></figure>
 
 **Ｑ**：《暗黒の凱歌／Dark Triumph》をプレイして、その後で直前にプレイしたクリーチャー（例えば《眠れぬ死者／Restless Dead》とか《蠢く骸骨／Drudge Skeletons》とか）を再生することで生け贄に捧げる代わりにすることはできますか？
 
@@ -230,7 +230,7 @@ render_recovery:
 
 ### いよいよ謀叛
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Fumiko the Lowblood" src="https://i.ormos.uk/c9/dc/c9dcf4ca9c5c9ee6d0b85ae18e591dc6ed61ba48932cd5c7e6ae0d6dc7338028.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fumiko the Lowblood" src="https://i.ormos.uk/c9/dc/c9dcf4ca9c5c9ee6d0b85ae18e591dc6ed61ba48932cd5c7e6ae0d6dc7338028.jpg"></a></figure>
 
 **Ｑ**：《卑血の芙巳子／Fumiko the Lowblood》だけで攻撃した後、ブロックされて武士道で +1/+1 されて、4/3 になりますよね。その後、もう１回攻撃してブロックされたら、２回ブロックされたので +2/+2 されて 6/5 になるんでしょうか？
 
@@ -276,7 +276,7 @@ render_recovery:
 
 * * *
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Abeyance" src="https://i.ormos.uk/b3/ff/b3ffd131e71c455a2b5ac7ac984a92d99cdf42f73ec9371c988e3afdd7560818.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Abeyance" src="https://i.ormos.uk/b3/ff/b3ffd131e71c455a2b5ac7ac984a92d99cdf42f73ec9371c988e3afdd7560818.jpg"></a></figure>
 
 **Ｑ**：そのターンに、対戦相手が《中断／Abeyance》をプレイしていたらどうなりますか？
 

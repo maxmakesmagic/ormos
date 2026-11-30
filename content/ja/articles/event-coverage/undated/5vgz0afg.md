@@ -655,7 +655,7 @@ render_recovery:
 
 ### ■　コモン
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Erratic Explosion" src="https://i.ormos.uk/9a/ef/9aefa69ae64aa65c868b66fff56c8bc065fa9fa10c1259182d0b23e8ab656be4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Erratic Explosion" src="https://i.ormos.uk/9a/ef/9aefa69ae64aa65c868b66fff56c8bc065fa9fa10c1259182d0b23e8ab656be4.jpg"></figure>
 
 《うつろう爆発/Erratic Explosion》  
  黒田：　初めて使ったときは、6点、7点がバンバン飛んでたんやけどなー。  
@@ -673,7 +673,7 @@ render_recovery:
 《こじ開け/Break Open》  
  黒田：　早くも2枚目のクズカード。キャントリップもサイクリングもないなんて最低。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Taskmaster" src="https://i.ormos.uk/d1/b1/d1b1ef3430401845c0bb8f8298e425a3736e4293a59192257b4cae3077570e1b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Taskmaster" src="https://i.ormos.uk/d1/b1/d1b1ef3430401845c0bb8f8298e425a3736e4293a59192257b4cae3077570e1b.jpg"></figure>
 
 《ゴブリンの監督官/Goblin Taskmaster》  
  森田：　変異が付いてるし単体の能力もいい感じ。赤使うなら1枚はあっていいカードですね。  
@@ -688,7 +688,7 @@ render_recovery:
  森田：　横にいるだけで、結構相手を威圧してくれるいい奴。  
  黒田：　特に裏向きの2/2が向かい合ったときに心強いね。こいつ自身じゃなくて、ゴブリンなら何でもサクれるってのも強い。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Shock" src="https://i.ormos.uk/bd/1b/bd1b18b529005124528d6a26ec2dd984ca613a064ffcd7626bc75a70f5027d83.jpg"></figure>
 
 《ショック/Shock》  
  森田：　１マナ除去大好き。  
@@ -707,7 +707,7 @@ render_recovery:
  黒田：　最初、タップだけで殺せると思ってた。そしたらサクリファイスもコストやって、なんじゃこの弱いカード！ってなって(笑)。  
  森田：　タップだけやったら強すぎるし(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Charging Slateback" src="https://i.ormos.uk/2e/3e/2e3eb7eb8baef9286c6146cafbd2983c652c534eb51e20d68490cbdc2cad0b77.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Charging Slateback" src="https://i.ormos.uk/2e/3e/2e3eb7eb8baef9286c6146cafbd2983c652c534eb51e20d68490cbdc2cad0b77.jpg"></figure>
 
 《突進する石背獣/Charging Slateback》  
  黒田：　変異コストが結構重いけど、でかいね。  
@@ -723,7 +723,7 @@ render_recovery:
  森田：　ほぼ何でも除去できる火力、けど重いなー。  
  黒田：　《圧倒する防衛者/Daunting Defender》を除去してるときはほんとに嬉しいのよね。これでないと軽減されて除去できない状況が多い。けど土地が4枚で止まってたり、赤赤が出なかったりで打てないことも確かに多いな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 《火花鍛冶/Sparksmith》  
  黒田：　こいつはほんまに強い！  
@@ -740,7 +740,7 @@ render_recovery:
  森田：　僕もこれは結構気に入ってる。パワーが上がるから、これを貼ったクリーチャーは大抵止まらなくなりますよね。  
  黒田：　《うねるバジリスク/Serpentine Basilisk》の裏向きに貼って、複数ブロックしてくれると最高やね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wave of Indifference" src="https://i.ormos.uk/af/0e/af0e4a85417ada538ff4075004c5f78719a3da2bfa9ae74126db3e6fc79e3393.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wave of Indifference" src="https://i.ormos.uk/af/0e/af0e4a85417ada538ff4075004c5f78719a3da2bfa9ae74126db3e6fc79e3393.jpg"></figure>
 
 《無頓着の波/Wave of Indifference》  
  黒田：　最も安いエンドカード。  
@@ -765,7 +765,7 @@ render_recovery:
  黒田：　こいつはかなりの奇襲効果を持ってる。突破力もすごい。  
  森田：　先制攻撃がついたらシャレにならないっすね。あまり現実的じゃないけど、おかわりを持って来れたら最高。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></figure>
 
 《稲妻の裂け目/Lightning Rift》  
  黒田：　今回の俺的スペシャル(笑)。  
@@ -789,7 +789,7 @@ render_recovery:
  森田：　使われるとめんどくさそうだけど、自分で使おうとは思わないなあ。  
  黒田：　序盤に貼ると、大抵そのクリーチャーが行ったり来たり。後半に引いてもただのクズ。いまいちやねー。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Machinist" src="https://i.ormos.uk/a7/d2/a7d2c3ff255e005e5358d166fc5ba9cf19df5428fac0022775a9622d26d26694.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Machinist" src="https://i.ormos.uk/a7/d2/a7d2c3ff255e005e5358d166fc5ba9cf19df5428fac0022775a9622d26d26694.jpg"></figure>
 
 《ゴブリンの機械技師/Goblin Machinist》  
  森田：　起動コストがちょっと重いけど、タフネスが 5 もあるのはなかなかいいですね。  
@@ -800,7 +800,7 @@ render_recovery:
  森田：　相手が青くなかったら本当に強い。  
  黒田：　そして青と当たる確率は低いと。メインで入れていいカードやと思う。タフネス 3 が心強いね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lightning Blast" src="https://i.ormos.uk/be/8e/be8e931d38b3581b723e5dd9d9894fbf62809468c15a174a6a62e42a8acc9320.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lightning Blast" src="https://i.ormos.uk/be/8e/be8e931d38b3581b723e5dd9d9894fbf62809468c15a174a6a62e42a8acc9320.jpg"></figure>
 
 《思慮無き者/Reckless One》  
  黒田：　アバターの中では弱い方かな？  
@@ -824,7 +824,7 @@ render_recovery:
  黒田：　それ以外でも、一応ただの 2/2 として入れるかなあ？  
  森田：　完全にダミーっすね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Airdrop Condor" src="https://i.ormos.uk/b5/2c/b52c3175e0652d9a12e46d04f4c220fd1e144b5702973bef1e371de479c8225f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Airdrop Condor" src="https://i.ormos.uk/b5/2c/b52c3175e0652d9a12e46d04f4c220fd1e144b5702973bef1e371de479c8225f.jpg"></figure>
 
 《投げ落とすコンドル/Airdrop Condor》  
  森田：　まずこいつ自身が赤の飛行クリーチャーということでなかなか。そして能力も強い。  
@@ -838,7 +838,7 @@ render_recovery:
  黒田：　2マナ3点火力。普通に使えるね。  
  森田：　ほとんど跳ね返ってこないし、軽いし、むちゃ評価高いです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Slice and Dice" src="https://i.ormos.uk/aa/1c/aa1c0c1366e3456193d30b90b54196f12a6ce028d122a9818e1237c28db60f10.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Slice and Dice" src="https://i.ormos.uk/aa/1c/aa1c0c1366e3456193d30b90b54196f12a6ce028d122a9818e1237c28db60f10.jpg"></figure>
 
 《めった切り/Slice and Dice》  
  森田：　さすがにやばい強さっすね。ほとんど全滅してまう。  
@@ -858,7 +858,7 @@ render_recovery:
  森田：　《ゴブリンの紅蓮術士/Goblin Pyromancer》ですよ。  
  黒田：　・・・ああそう、じゃあお前は今度からあいつ出して《溶岩使いの技/Lavamancer’s Skill》貼るんやな、違うヤツに貼ったら許さんぞ(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skittish Valesk" src="https://i.ormos.uk/fc/c6/fcc6c177658e1a60e2ce8ff6ba308c69b7b2117d9b6bbdc5ac4557a1fb13cbfb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skittish Valesk" src="https://i.ormos.uk/fc/c6/fcc6c177658e1a60e2ce8ff6ba308c69b7b2117d9b6bbdc5ac4557a1fb13cbfb.jpg"></figure>
 
 《物怖じするヴァレスク/Skittish Valesk》  
  黒田：　こいつは最初バカにしてたけど、かなり強いカード。  
@@ -879,7 +879,7 @@ render_recovery:
  黒田：　今までの連続攻撃シリーズよりはだいぶ強そうやけど、それでも使いづらいね。むしろタッパーメタ(笑)。  
  森田：　攻撃に参加してないクリーチャーも起きるのは強い。クリーチャーのタップ能力を2回使えるようになるし。エンチャントになってるから奇襲効果はあんまりないけど、起動できるようになると相手をかなり牽制できますね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Butcher Orgg" src="https://i.ormos.uk/a8/27/a827f5ed963e0d808271c58a0766d5c4a8dc4230d08fc103ec9f403220a8d2ee.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Butcher Orgg" src="https://i.ormos.uk/a8/27/a827f5ed963e0d808271c58a0766d5c4a8dc4230d08fc103ec9f403220a8d2ee.jpg"></figure>
 
 《解体するオーグ/Butcher Orgg》  
  森田：　でかくて能力がえぐい。先制攻撃か畏怖が付くともう最悪。  
@@ -900,7 +900,7 @@ render_recovery:
  黒田：　これはまだ使ったこと無いけど、ゴブリンデッキだとまあまあの強さだと思う。  
  森田：　Ｐ青も地味に効きそう。《霧衣の壁/Mistform Wall》なんかを無視できるのはうれしい。あ、でもまわりのゴブリンは大抵アタックに行けないから1/2のままか(笑)。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Sharpshooter" src="https://i.ormos.uk/ea/f6/eaf66533dbb5619867f0435b2dd88177b15282f2c22f9195e9be0d25d640ed07.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Sharpshooter" src="https://i.ormos.uk/ea/f6/eaf66533dbb5619867f0435b2dd88177b15282f2c22f9195e9be0d25d640ed07.jpg"></figure>
 
 《ゴブリンの名手/Goblin Sharpshooter》  
  森田：　さすがレアって思える強さのティムですね。  
@@ -915,7 +915,7 @@ render_recovery:
  森田：　ゴブリンが 5 体揃って、自分のライフが 11 以上ある状態・・・ほとんど考えられないっすねえ。  
  黒田：　ゴブリンやからなー。すぐ死んで、そんなに並ばない気がする。起動するところは見てみたいけど。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Words of War" src="https://i.ormos.uk/be/ad/bead116cccb2a6b526eeb0a04473352b0a00d6bf6b4373ef4245287dec2bd501.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Words of War" src="https://i.ormos.uk/be/ad/bead116cccb2a6b526eeb0a04473352b0a00d6bf6b4373ef4245287dec2bd501.jpg"></figure>
 
 《戦争の言葉/Words of War》  
  森田：　ドローが好きなときに《ショック》になる。弱いわけがないですね。  
@@ -932,7 +932,7 @@ render_recovery:
 《ドカーン！/Kaboom!》  
  森田：　名前がおもろい。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dragon Roost" src="https://i.ormos.uk/b3/b9/b3b93e8ad604c9b6288323cd787cba15c4ce15dae936a247877b04adc99cb1f7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dragon Roost" src="https://i.ormos.uk/b3/b9/b3b93e8ad604c9b6288323cd787cba15c4ce15dae936a247877b04adc99cb1f7.jpg"></figure>
 
 《ドラゴンの休息地/Dragon Roost》  
  森田：　トークンでかすぎ！  
@@ -949,7 +949,7 @@ render_recovery:
 《マナの残響/Mana Echoes》  
  黒田：　スタンダードでは面白いかもしれんけど、残念ながらリミテッドではね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rorix Bladewing" src="https://i.ormos.uk/26/9a/269a4bab10b4a4c34428879372828b9ca29f1dd07bab8e367a4c929942292bbd.jpg"></figure>
 
 《刃の翼ロリックス/Rorix Bladewing》  
  森田：　簡単に勝てるカード。  

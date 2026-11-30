@@ -616,7 +616,7 @@ render_recovery:
 
 とかもう愚痴の嵐でした（ちなみにそのデュエルは私が《火花鍛冶》で完封してたんですが）。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Sparksmith" src="https://i.ormos.uk/b6/36/b636b906f387b8c8e9c638f3065dcec8d9246f2d4f9e50178ee905c4f902eb82.jpg"></figure>
 
 まずこいつを起動するだけでハンドアドバンテージが容易に生まれてしまいます。  
  また《火花鍛冶》をタップするだけでクリーチャーが死んでしまうという事は、そのクリーチャーのコスト分のテンポアドバンテージを獲得していることにもつながるのです。
@@ -636,7 +636,7 @@ render_recovery:
 
 これぞ青赤の代名詞。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lavamancer's Skill" src="https://i.ormos.uk/9d/31/9d310ef47da789e8e226a533cd357b2f659cd6193dd4ec35ac5ccc5aea696366.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lavamancer's Skill" src="https://i.ormos.uk/9d/31/9d310ef47da789e8e226a533cd357b2f659cd6193dd4ec35ac5ccc5aea696366.jpg"></figure>
 
 タップするだけで 2 点飛ばせるその凶悪っぷりは、《投鎖獣》の能力と比較してもらえれば分かると思います。  
  何より変異クリーチャーが基軸となっているこの環境において、タフネス 2 以下の存在を許さない《溶岩使いの技》は他の色にとって脅威的な存在です。  
@@ -662,7 +662,7 @@ render_recovery:
 マジックオンラインのクリックミス？  
  いやいやたぶんこのコンボを狙っているはずです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Skirk Commando" src="https://i.ormos.uk/06/cc/06cc12739ba8e1c6e076b7184a675be19105aba43ff108d73b33801b064424cd.jpg"></figure>
 
 何しろこの組み合わせは序盤では回避しづらいのが厄介なもので、かといってたかだか 2/1 クリーチャーに 2 体ブロッカーを残すのも嫌なもの。  
 《うつろう爆発/Erratic Explosion》や《疑惑の冠/Crown of Suspicion》のような安い除去があれば、とっとと《スカークの猛士》を排除しておくのが理想です。
@@ -700,7 +700,7 @@ render_recovery:
 そもそもが青赤の苦手とする大型クリーチャー - ビーストに対する防波堤として重宝されている《激浪の生物学者》をさらに堅固なものにするのが《映像の造形者》。  
  変異クリーチャーだろうが何だろうが全部ビーストに変えてシャットアウトしてしまいます。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Riptide Biologist" src="https://i.ormos.uk/07/9b/079b70ef50596d318cd34bd1259640336fb5fa3e4018ea9c8dcefb0ede0ec35a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Riptide Biologist" src="https://i.ormos.uk/07/9b/079b70ef50596d318cd34bd1259640336fb5fa3e4018ea9c8dcefb0ede0ec35a.jpg"></figure>
 
 ただしこの 2 枚コンボも便利ではありますが、実際問題除去に対してはほとんど無防備ですし（《映像の造形者》を使ってしまうので《残酷な蘇生/Cruel Revival》すらかわせないはず）、 2 体のクリーチャーを使っているわりにはブロックしたクリーチャーも倒せません。  
  あくまで保険程度に考えていた方がいいでしょう。
@@ -726,7 +726,7 @@ render_recovery:
 そして青赤のドラフトで重視したいのが防御面。  
 《上昇するエイヴン/Ascending Aven》や《霧衣の夢幻/Mistform Dreamer》でのフライングビートも戦略の一環ではありますが、システム中心の構築を心がけるならば《霧衣の壁》は外せないところでしょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mistform Wall" src="https://i.ormos.uk/b1/09/b10967cb5cf11f4448e43e7686c3704e7ad429d570dc796d0e8790e26037684a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mistform Wall" src="https://i.ormos.uk/b1/09/b10967cb5cf11f4448e43e7686c3704e7ad429d570dc796d0e8790e26037684a.jpg"></figure>
 
 ちなみに私は《上昇するエイヴン》より先に《霧衣の壁》をドラフトすることも結構あります。  
  序盤の変異クリーチャーを安心してブロックできる《霧衣の壁》を設置することによって、システム構築の余裕を作るというわけです。  
@@ -758,7 +758,7 @@ render_recovery:
 また順位表には入れていないカードとして《背教/Backslide》と《流水の長魚》などのサイクリングカードがあります。  
  これらはカードスロットの穴埋めやデッキ圧縮の代わりとしてテンポを要求してくるのですが、《魔道士の悪知恵》や《背教》などの 1 マナというコストはかなり気軽なものになっており、水準以下のカードを入れるならサイクリングを入れるべきでしょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Forgotten Cave" src="https://i.ormos.uk/bb/4c/bb4c19f70b7e9f3b74a5f487ba94b99dde78ea9206fea85709e9d7599be3e7a2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Forgotten Cave" src="https://i.ormos.uk/bb/4c/bb4c19f70b7e9f3b74a5f487ba94b99dde78ea9206fea85709e9d7599be3e7a2.jpg"></figure>
 
 ちなみにサイクリングといえばサイクリングランドがありますが、これは想像以上に役立ちます。  
  仮に 2 枚サイクリングランドを入れた場合、土地が 15 枚しか入っていないように動かせるため中盤以降の展開がスムーズになるのです。  
@@ -784,7 +784,7 @@ render_recovery:
 これまたコモンには見当たらないカウンター（このさい《イクシドールの意思/Ixidor's Will》は気にしない方向で）。  
  特に《紛糾》は先攻の場合、大体変異クリーチャーをサイクリングでカウンターできるためかなり強力と言えるでしょう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Complicate" src="https://i.ormos.uk/c1/54/c154751d21ce712fbe34b70efebcadafb7100b35893e1c07d54912bd7f429d96.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Complicate" src="https://i.ormos.uk/c1/54/c154751d21ce712fbe34b70efebcadafb7100b35893e1c07d54912bd7f429d96.jpg"></figure>
 
 気をつけたいのがマナの重さ。  
  例えば《まごつき》は変異中心の環境にはとても重過ぎます。  
@@ -807,7 +807,7 @@ render_recovery:
 
 緑系統のデッキだったりするといくらでもファッティに困らないので、殴りづらいこれらのクリーチャーの評価は若干下がるものになります。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Machinist" src="https://i.ormos.uk/a7/d2/a7d2c3ff255e005e5358d166fc5ba9cf19df5428fac0022775a9622d26d26694.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Machinist" src="https://i.ormos.uk/a7/d2/a7d2c3ff255e005e5358d166fc5ba9cf19df5428fac0022775a9622d26d26694.jpg"></figure>
 
 しかし青赤にとってはこのサイズはとても貴重。  
  特に《ゴブリンの機械技師》はマナが無くても 0/5 の壁として対戦相手の前に立ちふさがってくれるでしょう。
@@ -821,7 +821,7 @@ render_recovery:
 このサイクリングカードをキャントリップの《ショック》に変えてしまう《稲妻の裂け目》は基本的に対処のしようがありません。  
  エンチャントの少ないこの環境ではエンチャント破壊をメインから入れることは珍しく、対戦相手にできることはこちらのサイクリングが枯渇するのを待つことだけになってしまいます。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lightning Rift" src="https://i.ormos.uk/65/4c/654c3208e2f8aae3f6b56d3b39ab8db1b73bf84b4aa460a6dfcfc0f65cf728ff.jpg"></figure>
 
 余談ですが私は 3 手目まで黒緑をドラフトしながら、 4 手目の《稲妻の裂け目》で青赤に移行したことがあったりしました。  
  最も極端な時はサイクリングカードが 16 枚（ 6 枚のサイクリングランドを含む）とクリーチャーより多くなったり。

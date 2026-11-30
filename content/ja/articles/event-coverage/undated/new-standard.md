@@ -606,7 +606,7 @@ render_recovery:
   
  さて、それ以外の3枚ですが、《樺の知識のレインジャー/Birchlore Rangers》が採用されます。往年の《クウィリーオン・レインジャー/Quirion Ranger》+《ラノワールのエルフ/Llanowar Elves》のマナ加速には遠く及びませんが、それでもそこそこの加速度を見せてくれます。《ラノワールのエルフ/Llanowar Elves》だけでしか加速できないよりは全然ましですので、使用に耐えうると思います。また加速する必要の無いときは変異として出してもかまいません。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Birchlore Rangers" src="https://i.ormos.uk/18/fc/18fc31b6109d45aaf6ed2019e1825b5fceddaf1ab96d6742ea0941b65161efce.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Birchlore Rangers" src="https://i.ormos.uk/18/fc/18fc31b6109d45aaf6ed2019e1825b5fceddaf1ab96d6742ea0941b65161efce.jpg"></figure>
 
   
  それから《エルフの潰し屋/Elvish Scrapper》と《嘲るエルフ/Taunting Elf》。この2枚は前述した連中と比べると、やや劣ります。《エルフの潰し屋/Elvish Scrapper》のほうは、一応対ミラーリデッキのときに使えなくもないのですがそれでもサイドボードで十分ですし、《嘲るエルフ/Taunting Elf》は「森を渡る」意味がないですし、森のないデッキとやるときもエンドカードとしてはあまりにも力不足です。速攻でもついていればいいんですが、さすがに《炎の稲妻/Firebolt》のようなソーサリー呪文でもあっさり封じられてしまうのは、「頼りないのもほどがある」といった感じです。というわけで1マナ圏は《ラノワールのエルフ/Llanowar Elves》、《エルフの抒情詩人/Elvish Lyrist》、《樺の知識のレインジャー/Birchlore Rangers》の3種のエルフが採用されることになります。
@@ -615,7 +615,7 @@ render_recovery:
 
 続いて2マナ圏。《エルフの射手/Elvish Archers》、《エルフの戦士/Elvish Warrior》、《ワイアウッドのエルフ/Wirewood Elf》の3体を採用したいと思います。《ワイアウッドのエルフ/Wirewood Elf》について、「このうえさらにマナ加速かよ」と思う人もいるでしょう。もちろんマナ加速もそうなのですが、これはタフネスが2であるところが重要なのです。なぜならサイクリングバーンに《めった切り/Slice and Dice》があるから。これをサイクリングで使われると、タフネス1が全滅したうえにカードを1枚引かれるという、一体何枚アドバンテージを取られたんだ、という状況になってしまいます。ですからそれをなるべく防ぐということで、このクリーチャーは重要なのです（そういう意味では《エルフの射手/Elvish Archers》のタフネス1ははなはだ心もとないのですが、一応先制攻撃もついており、他のエルフよりはまだましだったので採用しました）。もっとも2マナなのにパワーが1という、ビートダウンにはあるまじきクリーチャーなので、2体ぐらいでいいと思われます。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wellwisher" src="https://i.ormos.uk/63/b1/63b19097e6d6675184715b55678adb87bbde964b835dfc9a33cc566c8cf0645f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wellwisher" src="https://i.ormos.uk/63/b1/63b19097e6d6675184715b55678adb87bbde964b835dfc9a33cc566c8cf0645f.jpg"></figure>
 
 　なお、ここに挙がらなかった2マナエルフで《エルフの先兵/Elvish Vanguard》と、《幸運を祈る者/Wellwisher》というなかなか魅力的な連中がいます。ただ、《エルフの先兵/Elvish Vanguard》は使ってみた感じ、成長するまで待ってくれる相手はいないし、成長させてくれる相手には普通に他のクリーチャーで殴り勝てます。この安定性の全く無いクリーチャーを使う必要は無いでしょう。一方《幸運を祈る者/Wellwisher》のほうですが、実はサイドボードに仕込んでおくとかなり活躍してくれます。青緑のようなシステムクリーチャーを殺せないデッキに対し、派手に殴りあいながらかつ、こちらだけライフを維持してくれるこいつは相当のやり手です。もちろんメインに入れる必要性は全くありませんが、サイドボードまで含めたデッキ全体で考えれば、十二分に活躍してくれます。
 
@@ -625,7 +625,7 @@ render_recovery:
 
 ### ・呪文はどうしよう　
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elephant Guide" src="https://i.ormos.uk/c4/40/c440c1c20a806f73ad79ce2a3f83a1585a495e9b2788b10afa3ec4b3400d6c26.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Elephant Guide" src="https://i.ormos.uk/c4/40/c440c1c20a806f73ad79ce2a3f83a1585a495e9b2788b10afa3ec4b3400d6c26.jpg"></figure>
 
 さあ、クリーチャーの次は呪文です。呪文はもちろんクリーチャーを強化するものが主体になります。特に《巨大化/Giant Growth(6E)》は絶対4枚必要です。緑にとっては1マナで3点火力のようなもの。しかも状況によってはクリーチャーを無慈悲な火力から救ったり、戦闘で一方的に相手のクリーチャーを倒したりもできます。入れない、という選択肢はありえません。  
  さて、他の呪文ですが、サイクリングバーンなど全体除去がふんだんに入っているデッキ対策に《象の導き/Elephant Guide》を4枚採用します。恒常的にパワーとタフネスが跳ね上がることにより、必要以上にクリーチャーを並べなくても十分なダメージを入れられますし、仮に除去されてしまっても3/3の象さんが場に残ります。ぜひ使いましょう。  
@@ -638,12 +638,12 @@ render_recovery:
 
 ### ・サイドボードはなにがいい？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Naturalize" src="https://i.ormos.uk/85/bd/85bd311e3b25a7b2e9e22122732902c6ad4b76a4e975d2d4d62875a4412a084b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Naturalize" src="https://i.ormos.uk/85/bd/85bd311e3b25a7b2e9e22122732902c6ad4b76a4e975d2d4d62875a4412a084b.jpg"></figure>
 
 それでは最後にサイドボードを考えてみましょう。最初から徹頭徹尾言っているように、今メタらなければならないのはサイクリングバーンと青緑です。対サイクリングバーンでもっとも手っ取り早い対策はエンチャントを壊すこと。となればやはり《帰化/Naturalize》でしょう。この緑の《解呪/Disenchant》はいまだに使うときに違和感があって困るんですが、まあ個人的な違和感なんか何の役にも立たないので素直に4枚採用します。  
  あと、《頑強な決意/Steely Resolve》があると《稲妻の裂け目/Lightning Rift》対策になります。もっともこのカードは自分も強化系カードが使いにくくなってしまうので気をつける必要がありますが。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spellbane Centaur" src="https://i.ormos.uk/e7/d1/e7d10f9e99fe37558c53c4e19292cd2bc6f72a563bd08057d371364b5cbc74c9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Spellbane Centaur" src="https://i.ormos.uk/e7/d1/e7d10f9e99fe37558c53c4e19292cd2bc6f72a563bd08057d371364b5cbc74c9.jpg"></figure>
 
 さてもう一方の青緑ですが、先ほどクリーチャーの話で触れた《幸運を祈る者/Wellwisher》がいいです。実戦で投入してみましたが、予想以上の強さと嫌らしさを持っています。もちろんこれだけでは心もとないので《呪文散らしのケンタウルス/Spellbane Centaur》もたしなみとしていれておきましょう。  
  それ以外のデッキに対してですが、同じようなビートダウンデッキには《一瞬の平和/Moment's Peace》、黒系のデッキには《たい肥/Compost》がいいと思われます。なお100年前から緑は黒に弱いので、《沼/Swamp》をおかれたら苦戦を覚悟するか、相手が回ってくれないことを祈りましょう。《たい肥/Compost》のカードアドバンテージがなんとかしてくれるときもあるので悲観しすぎないように。

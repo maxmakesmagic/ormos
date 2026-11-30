@@ -352,7 +352,7 @@ I'll start with a couple cards from *Exodus*, the set right before *Urza's Saga*
 
 Our first card is a nasty enchantment that is currently banned in Extended:
 
-### <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Survival of the Fittest" src="https://i.ormos.uk/21/aa/21aaa9403e982e5386af8f5efb888e40cf7d422c3aefbbc703a0d450eb9b2474.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Survival of the Fittest" src="https://i.ormos.uk/21/aa/21aaa9403e982e5386af8f5efb888e40cf7d422c3aefbbc703a0d450eb9b2474.jpg"></a></figure>
 
 Survival of the Fittest
 
@@ -371,7 +371,7 @@ Consider those two cards the appetizers as we move into the main course—the Ur
 
 As you can see, we're talking about some real powerhouses here. So what happened? As you're about to see, not much. There are embarrassingly few comments on any of these cards. Starting with *Urza's Saga*:
 
-### <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Time Spiral" src="https://i.ormos.uk/65/df/65df8eec05ef4fe8b5cbcf9c3b834e3282c10eb96a46d77ca06fbb04a56af34c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Time Spiral" src="https://i.ormos.uk/65/df/65df8eec05ef4fe8b5cbcf9c3b834e3282c10eb96a46d77ca06fbb04a56af34c.jpg"></a></figure>
 
 Time Spiral
 
@@ -415,7 +415,7 @@ Instead, we're all left to wonder if it was ever playtested in block with Whetst
 
 Moving on to *Urza's Legacy*:
 
-### <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Tinker" src="https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Tinker" src="https://i.ormos.uk/6b/b7/6bb747014232d933faca5c9489c05e75692dd0a25ca3b4a2f344b334364ef613.jpg"></a></figure>
 
 Tinker
 
@@ -450,7 +450,7 @@ WJ 8/6: Monocolor deck card.
 
 Rofellos passed the Fyndhorn Brownie test, so he was allowed to see print.
 
-### <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Yawgmoth's Bargain" src="https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Yawgmoth's Bargain" src="https://i.ormos.uk/7d/ca/7dcacb41e44fb16d3e704fc811f4c6c791f4a47bab3b433ee4d84de5c6bd76ee.jpg"></a></figure>
 
 Yawgmoth's Bargain
 
@@ -472,7 +472,7 @@ One of the most powerful creatures of all time, and the big concern is whether o
 
 But what I really want to know is, who in the world decided the same comment was appropriate for the following card?
 
-### <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phyrexian Negator" src="https://i.ormos.uk/cf/ac/cfacd63a626da4b47b958dc616a15d7ab28175164d3268957cbd0afd137f18fd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Phyrexian Negator" src="https://i.ormos.uk/cf/ac/cfacd63a626da4b47b958dc616a15d7ab28175164d3268957cbd0afd137f18fd.jpg"></a></figure>
 
 Phyrexian Negator
 

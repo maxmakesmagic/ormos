@@ -600,7 +600,7 @@ Control Elements: Big Game Hunter, Garza's Assassin, Moonglove Changeling, Nekra
 
 Aggro Elements: Ghostly Changeling, Nightmare, the fact that almost all of my removal doubles as creatures that can attack
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Scarblade Elite" src="https://i.ormos.uk/ad/12/ad12dc20fa75bf1f5e09f6e22e3218ddc5ba26e86b4988cb40645a6351f0e7fd.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Scarblade Elite" src="https://i.ormos.uk/ad/12/ad12dc20fa75bf1f5e09f6e22e3218ddc5ba26e86b4988cb40645a6351f0e7fd.jpg"></a></figure>
 
 The deck is designed to take advantage of Scarblade Elite—with an Assassin card in the graveyard, the Elite can kill virtually any creature in Standard without shroud or protection from black. There aren't ways for me to just put Assassins into the graveyard (either through dredging or discard), so the deck is reliant on either trading Assassins on the board, sacrificing Garza's Assassin to kill a creature, or throwing a creature into the Phyrexian Vault.
 
@@ -628,7 +628,7 @@ Record: 2-0
 
 **Game 3: Gambatte (Red-Blue Burn)**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Phyrexian Vault" src="https://i.ormos.uk/12/da/12da891bd3803f1e9fa242218a93aade87bd3f1db95d2fbbf77c8615f2d854f3.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phyrexian Vault" src="https://i.ormos.uk/12/da/12da891bd3803f1e9fa242218a93aade87bd3f1db95d2fbbf77c8615f2d854f3.jpg"></a></figure>
 
 He gets triple Mulldrifter and quadruple Keldon Marauders, but I get a bunch of creature kill, play Phyrexian Vault to stymie his burn (it is quite good for stopping Lash Out, I might add!), and then drop Nightmare backed with Tendrils of Corruption to keep him from attacking and to keep out of burn range.
 
@@ -667,7 +667,7 @@ Record: 4-2
 
 **Game 7: DACEROM (Red-Green Pyrohemia)**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Nameless Inversion" src="https://i.ormos.uk/21/86/2186325f1a41153fc8b0ca4c4d0dc3a34dfe2edbcb3a90ea40113a8720c28c95.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nameless Inversion" src="https://i.ormos.uk/21/86/2186325f1a41153fc8b0ca4c4d0dc3a34dfe2edbcb3a90ea40113a8720c28c95.jpg"></a></figure>
 
 He gets down a couple of early guys, which I kill with Nameless Inversion and Scarblade Elite. I then repeat this with his next two creatures, but he gets down Pyrohemia to control the board, and then faces off his smaller guys plus Briarhorns against my Ghostly Changeling and Cairn Wanderer. Eventually, the game ends when he is forced to take all of the creatures (and Pyrohemia) off of the board at the end of my turn. He drops Hostility, I hit it with Tendrils of Corruption, and then drop Nightmare as a 9/9 to win.
 
@@ -696,7 +696,7 @@ The last swap-in I make is a threesome of Graveborn Muse. I keep running out of 
 
 Game 9: Grace Fox (Five-Color Elementals)
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Liliana Vess" src="https://i.ormos.uk/34/19/341916d64f94fd04b67b1480d346b25714bc7e93b3bbf3bb7b5c89de3c89aa18.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Liliana Vess" src="https://i.ormos.uk/34/19/341916d64f94fd04b67b1480d346b25714bc7e93b3bbf3bb7b5c89de3c89aa18.jpg"></a></figure>
 
 Every creature he plays gets hit by Nameless Inversion, Nekrataal, or Scarblade Elite. I get down Liliana Vess, and eventually end up with Smokebraider, Æthersnipe, Mulldrifter, and double Shirewend on my side of the board. He can't win after that, and concedes.
 

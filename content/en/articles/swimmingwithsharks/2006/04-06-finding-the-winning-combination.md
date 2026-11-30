@@ -466,7 +466,7 @@ In a Standard singles format, this would be a pretty easy read: We'd say that He
 
 The problem is that for Team Trios, *this doesn't really say anything*.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lightning Helix" src="https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lightning Helix" src="https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg"></a></figure>
 
 For an individual Constructed PTQ season, watching the Top 8 trends gives you very specific information. For example, the Honolulu PTQs would have told you that lots and lots of players advanced to Top 8 on the strength of Tsuyoshi Fujita's Lightning Helixes... but that they didn't advance to Blue Envelopes, necessarily, with the same penetration. The PTQs for two-set *Kamigawa* Philadelphia last year would have shown lots of Red Deck Wins in the Top 8s early, and even more Goblins (mostly mono-Red Vial Goblins) late. Trends like these, over time, could affect your decisions very specifically as a *single* competitor selecting a *single* deck.
 
@@ -496,7 +496,7 @@ Here's how the [Grand Prix - Madison Top 4](/en/events/2006/gpmadi06/japan-strik
  Zoo  
  Hand in Hand
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ghost Council of Orzhova" src="https://i.ormos.uk/36/f0/36f05680c46723095e5d18038e1dcdecd730723164bbabf534d408e403745b19.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Nearly every team plays this guy.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Ghost Council of Orzhova" src="https://i.ormos.uk/36/f0/36f05680c46723095e5d18038e1dcdecd730723164bbabf534d408e403745b19.jpg"></a></figure><br><i>Nearly every team plays this guy.</i></td>&#10;</tr>&#10;</tbody></table>
 
 What the team configurations tell us above and beyond that top-of-the-page chart is that, of the teams in the Top 4 of the Grand Prix...
 

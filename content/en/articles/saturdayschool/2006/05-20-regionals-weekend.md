@@ -397,7 +397,7 @@ This Saturday is Regionals weekend. While some Regionals fall on other days, the
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Disrupting Shoal" src="https://i.ormos.uk/65/3b/653b8da7603cbe673b39b8842e673fd627fd4918e6a82f9e117e9ac88df4a473.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Disrupting Shoal" src="https://i.ormos.uk/65/3b/653b8da7603cbe673b39b8842e673fd627fd4918e6a82f9e117e9ac88df4a473.jpg"></a></figure>
 
 **Q**: I was wondering how Disrupting Shoal works with the Grand Arbiter Augustin IV. Can I counter spell with converted mana cost 3 by paying ![2 Mana](https://i.ormos.uk/f9/cc/f9cc8a15b009997919d58ad79964384351495d1b6c9231f938316577453038a8.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)? Can I remove a blue card with converted mana cost 2 instead of 3? --David S.
 
@@ -435,7 +435,7 @@ This Saturday is Regionals weekend. While some Regionals fall on other days, the
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kill-Suit Cultist" src="http://www.wizards.com/global/images/magic/general/Kill_Suit_Cultist.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kill-Suit Cultist" src="http://www.wizards.com/global/images/magic/general/Kill_Suit_Cultist.jpg"></a></figure>
 
 **Q**: If my attacking Kill-Suit Cultist deals damage to a blocking creature, will I be able to sacrifice my Kill-Suit Cultist to destroy that creature? --Vaan
 
@@ -477,7 +477,7 @@ This Saturday is Regionals weekend. While some Regionals fall on other days, the
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Experiment Kraj" src="https://i.ormos.uk/fc/dd/fcddbbe266e2d266cace6859a5be3103b57148041b0e74b04309f632f00f3f77.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Experiment Kraj" src="https://i.ormos.uk/fc/dd/fcddbbe266e2d266cace6859a5be3103b57148041b0e74b04309f632f00f3f77.jpg"></a></figure>
 
 **Q**: I control an Arcbound Worker (with a +1/+1 counter) equipped with a Heartseeker. I also control an Experiment Kraj. Does the Kraj gain the ability granted by the Heartseeker? How does the ability work, considering I have to unequip an equipment that isn't equipped to the Kraj itself? --Kris
 
@@ -519,7 +519,7 @@ This Saturday is Regionals weekend. While some Regionals fall on other days, the
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Autochthon Wurm" src="https://i.ormos.uk/88/dc/88dc8a1c3ced4f6c995da35305b2335a7841c9b99781946205989e57436d0402.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Autochthon Wurm" src="https://i.ormos.uk/88/dc/88dc8a1c3ced4f6c995da35305b2335a7841c9b99781946205989e57436d0402.jpg"></a></figure>
 
 **Q**: My opponent is at 8 life, I'm at 1. He attacks me with a 10/10. Can I remove an Autochthon Wurm to play Shining Shoal even though only 10 damage is headed for me? --Gabriel S.
 

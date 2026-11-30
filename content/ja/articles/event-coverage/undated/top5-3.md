@@ -359,7 +359,7 @@ render_recovery:
 《ダールの戦長/Daru Warchief》  
  コストの軽い《エイヴンの兵団長/Aven Brigadier》。さらに他の兵士のコストを下げるとあってまさにTOPの風格を持つ。ほとんどの航空戦力がパワー3になり、先制攻撃を持っているクリーチャーがより強力になり、緑と殴り合っても引けを取らない力強さを誇る。たとえ自分が他に兵士がほとんどいなくてもピックしておきたい1枚。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Daru Warchief" src="https://i.ormos.uk/60/cc/60cc5f57f85448d647f9812bf6a1d13d406ebc335d83a36de9e3ebb80d324133.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>脅威の軍団を作り出す戦長</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Daru Warchief" src="https://i.ormos.uk/60/cc/60cc5f57f85448d647f9812bf6a1d13d406ebc335d83a36de9e3ebb80d324133.jpg"></figure><br><i>脅威の軍団を作り出す戦長</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《ドラゴンをつけ狙う者/Dragonstalker》  
@@ -385,7 +385,7 @@ render_recovery:
 《ペミンのオーラ/Pemmin's Aura》  
  ウルザズサーガのころに青の代名詞となった《変異種/Morphling》。このエンチャントは全てのクリーチャーを《変異種/Morphling》に変えてしまう恐るべきカードだ。しかもオリジナルは3/3という基本サイズしかなかったが、これはエンチャントであるがゆえにより大型のクリーチャーに装着することが可能であり、また、システムクリーチャーにつけることによって何度もタップ型能力を起動させることも可能。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Pemmin's Aura" src="https://i.ormos.uk/d1/78/d17827e8284b634099474ab6a3aadca791a1bdb22852a1de69734ae9ee197969.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>変異種の悪夢再び</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Pemmin's Aura" src="https://i.ormos.uk/d1/78/d17827e8284b634099474ab6a3aadca791a1bdb22852a1de69734ae9ee197969.jpg"></figure><br><i>変異種の悪夢再び</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《アフェットのルーン術士/Aphetto Runecaster》  
@@ -411,7 +411,7 @@ render_recovery:
 《朽ちゆく猛禽/Putrid Raptor》  
  アンコモン版の《ゾンビの殺し屋/Zombie Cutthroat》。さすがにどのデッキにでも入るというわけにはいかないが、序盤の支配力は圧倒的。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Putrid Raptor" src="https://i.ormos.uk/2d/f8/2df87d05913ef826ab37cc2bc234c5ee5f1eadbcfc4f102102ff4b109b11de92.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>強すぎる変異能力</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Putrid Raptor" src="https://i.ormos.uk/2d/f8/2df87d05913ef826ab37cc2bc234c5ee5f1eadbcfc4f102102ff4b109b11de92.jpg"></figure><br><i>強すぎる変異能力</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《アンデッドの戦長/Undead Warchief》  
@@ -441,7 +441,7 @@ render_recovery:
 《スカークの火山使い/Skirk Volcanist》  
  マナコストのかからない変異はトリックとして十分に使いやすい。ただしこのクリーチャーに関しては、起動コストに山２つというのは代償が大きいために序盤使うべきものではない。効果はインスタントの《弧状の稲妻/Arc Lightning》であり、戦闘シーンでの活躍が期待できる。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skirk Volcanist" src="https://i.ormos.uk/28/5f/285f85f0dd8143d5dd26f66016fe6360f59d127a59c8252a2359cefa74ba0061.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《弧状の稲妻/Arc Lightning》か《火炎破/Fireblast》か</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Skirk Volcanist" src="https://i.ormos.uk/28/5f/285f85f0dd8143d5dd26f66016fe6360f59d127a59c8252a2359cefa74ba0061.jpg"></figure><br><i>《弧状の稲妻/Arc Lightning》か《火炎破/Fireblast》か</i></td>&#10;</tr>&#10;</tbody></table>
 
 3位  
 《追加武装/Extra Arms》  
@@ -463,7 +463,7 @@ render_recovery:
 《クローサの戦長/Krosan Warchief》  
  単体でも《有角トロール/Horned Troll》並の能力を有する上に、巨大なビーストを高速展開でき、そいつらにも再生能力をつけてしまう離れ業をやってのける。挑発付のビーストを持っていれば対戦相手にとってはまさに悪夢以外の何ものでもないだろう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Krosan Warchief" src="https://i.ormos.uk/26/f6/26f663bdb47c631ebd5118cbe2e2f17a2f08927f8d869954391d9cdf766697c4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>まさに&quot;ぶっ壊れた&quot;カード！</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Krosan Warchief" src="https://i.ormos.uk/26/f6/26f663bdb47c631ebd5118cbe2e2f17a2f08927f8d869954391d9cdf766697c4.jpg"></figure><br><i>まさに&quot;ぶっ壊れた&quot;カード！</i></td>&#10;</tr>&#10;</tbody></table>
 
 ２位  
 《ワイアウッドのかぎ爪/Claws of Wirewood》  

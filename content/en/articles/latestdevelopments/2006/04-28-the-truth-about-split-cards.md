@@ -1220,7 +1220,7 @@ Building decks in full-block sealed is a crazy challenge, but can be very satisf
 
 ### 7-10 Split
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Odds // Ends" src="https://i.ormos.uk/bd/68/bd6870649010eecc00f4f15ef9cbcce6cd7dd80167619ce5e6e413795830caea.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Odds // Ends" src="https://i.ormos.uk/bd/68/bd6870649010eecc00f4f15ef9cbcce6cd7dd80167619ce5e6e413795830caea.jpg"></a></figure>
 
 The “gold” split cards are one of *Dissension's* highlights, but also one of its main trouble spots for rules issues and bizarre card interactions. I'm sure Carter gets his fill of questions about how the split cards work in various situations, but I wanted to go over their rules implications in some amount of detail now before they become legal in constructed and people start playing decks that don't work quite right.
 
@@ -1253,7 +1253,7 @@ Void essentially asks if each card in my hand has a converted mana cost of five.
 
 When I go to imprint a card on Isochron Scepter, the Scepter asks the card two questions: “Are you an instant?” and “Do you have a converted mana cost of two or less?” Luckily, all twenty existing split cards have the same card type on both halves, so the “instant or no” question is easy to answer.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Bound // Determined" src="https://i.ormos.uk/94/ed/94ede910a982b1e58f04f73087b6952449aec19554de8fc063f9120c0ba98e0f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bound // Determined" src="https://i.ormos.uk/94/ed/94ede910a982b1e58f04f73087b6952449aec19554de8fc063f9120c0ba98e0f.jpg"></a></figure>
 
 As for the converted mana cost question, remember that only one half of the card needs to meet the requirement in order to qualify. Can I imprint Hide // Seek? Yes. It is an instant with a converted mana cost of 2 and 2, so it is legal. How about Bound // Determined? Yes. It is an instant with a converted mana cost of 5 and 2, which means it does indeed have a CMC of 2 or less. Can I imprint Assault // Battery? No. While its converted mana cost fits the bill (1 and 4), it is sadly a sorcery.
 
@@ -1298,7 +1298,7 @@ The important thing to remember when asking these questions is that “yes” ov
 
 **Example D: Shoals**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sickening Shoal" src="https://i.ormos.uk/4e/12/4e1226f74776cab7b34c0eda76313e91aaf7d8aec7fd58d62fe8034e49eddee8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sickening Shoal" src="https://i.ormos.uk/4e/12/4e1226f74776cab7b34c0eda76313e91aaf7d8aec7fd58d62fe8034e49eddee8.jpg"></a></figure>
 
 We'll start with Sickening Shoal. Many people seem to think that, when playing the Shoal for free, it has the text, “As an additional cost to play Sickening Shoal, remove a black card in your hand from the game. Target creature gets -X/-X until end of turn, where X is the converted mana cost of the removed card.”
 
@@ -1347,7 +1347,7 @@ You flip up a Spite // Malice with Erratic Explosion. How much damage is dealt t
 
 The CMC of the card is 4 and 4, so four and four damage is dealt, which totals eight. Ouch again.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Hellhole Rats" src="https://i.ormos.uk/e2/da/e2daffa84e54726c05db7a067775ce5388fb6604bf29184d060b3750d18d85f7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hellhole Rats" src="https://i.ormos.uk/e2/da/e2daffa84e54726c05db7a067775ce5388fb6604bf29184d060b3750d18d85f7.jpg"></a></figure>
 
 **Example H: Hellhole Rats**
 
@@ -1369,7 +1369,7 @@ Here are some rapid-fire examples:
 *   An Addle for red can force you to discard Pure // Simple, but you can't Hydroblast Simple when it is on the stack.
 *   Chill makes Development cost 2 more to play, but doesn't affect Research at all.
 
-### <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pure // Simple" src="https://i.ormos.uk/0b/1b/0b1b676f30a8108b0f4f7c0e821c0641589276730d39fe2ca41766bba72f6d04.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Pure // Simple" src="https://i.ormos.uk/0b/1b/0b1b676f30a8108b0f4f7c0e821c0641589276730d39fe2ca41766bba72f6d04.jpg"></a></figure>
 
 Key Rule #5: The name of a split card is the names of both halves combined.
 

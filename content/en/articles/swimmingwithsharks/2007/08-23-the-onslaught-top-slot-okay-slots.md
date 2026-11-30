@@ -2121,7 +2121,7 @@ White was the unconditional king of *Onslaught* tournament play. I would argue t
 
 **Winner Winner:** Akroma's Vengeance
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Akroma's Vengeance" src="https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Akroma's Vengeance" src="https://i.ormos.uk/e6/0d/e60deaf2dfe67d432369a64a75543c6f6de6337202cb2bf4dc79747dca607da9.jpg"></a></figure>
 
 Most main sets have a Wrath of God wannabe, for example Winds of Rath, Rout, or Kirtar's Wrath. Those cards are generally staple in block play, and often claim market share in Standard. *Onslaught*'s Wrath of God proxy was special in that it was actually a *Nevinyrral's Disk* update... It's just that few noticed because Akroma's Vengeance came to the ball all accessorized with ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) next to its four colorless mana in the top corner instead of a plain brown border.
 
@@ -2159,7 +2159,7 @@ If you compare *Onslaught*'s top blue cards with the top cards from other colors
 
 **Winner Winner:** Chain of Vapor
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Chain of Vapor" src="https://i.ormos.uk/ae/bc/aebc4a96cc2eaef8711ee3addccca7ad839c2e78926e9f01d9c3d76817d8eefd.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chain of Vapor" src="https://i.ormos.uk/ae/bc/aebc4a96cc2eaef8711ee3addccca7ad839c2e78926e9f01d9c3d76817d8eefd.jpg"></a></figure>
 
 Is this really it? I looked over the list of blue *Onslaught* cards and checked it twice, scratched out my initial picks, wrote and re-wrote... and I think this minor singleton / sideboard card is the best that blue had to offer to the set. I guess somebody has to be the worst in every set, and blue usually gets to be the best.
 
@@ -2193,7 +2193,7 @@ Black was the precise Jan Brady of *Onslaught*, right in the middle, but still w
 
 **Winner Winner:** Patriarch's Bidding
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Patriarch's Bidding" src="https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Patriarch's Bidding" src="https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg"></a></figure>
 
 This card is elegant and brutal at the same time... It is sort of like a fatal car crash involving a newly shined classic European sports coupe. Bidding decks have served Beats, Goblins, Zombies, and even Elementals! The most famous sort of Bidding deck is of course a Goblin deck, which generates critical mass with Skirk Prospectors and Goblin Sharpshooters, jacking mana, dealing damage, untapping, eventually playing the Bidding (getting back Goblin Warchief, of course) and doing it again until the opponent is dead. The masters of Goblin Bidding could win seemingly out of nowhere, starting with a single Goblin Matron but ending the game the very same turn.
 
@@ -2223,7 +2223,7 @@ Red was superb in *Onslaught*. Some players will disagree that white was the str
 
 **Winner Winner:** Lightning Rift
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Lightning Rift" src="https://i.ormos.uk/50/02/5002f0b54d0fbee8a11abd9565e91501d5637907decf1b5468c32c3490a6b1b1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lightning Rift" src="https://i.ormos.uk/50/02/5002f0b54d0fbee8a11abd9565e91501d5637907decf1b5468c32c3490a6b1b1.jpg"></a></figure>
 
 I think that second-turn Lightning Rift decided more games in the *Onslaught* Block Constructed PTQ season than any other factor. Though Akroma's Vengeance was an almost incomparable staple, to my recollection, Lightning Rift was the actual best card in the format. Consider "Bad Form":
 
@@ -2243,7 +2243,7 @@ If you ever find yourself in a dark alley with Sneak Attack, you should make it 
 
 **Runner-up:** Goblin Piledriver
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Goblin Piledriver" src="https://i.ormos.uk/ce/c3/cec312c5a1f5a39c178338e3ae6e91805ffba066ddd7705d27a854ed302bb980.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Piledriver" src="https://i.ormos.uk/ce/c3/cec312c5a1f5a39c178338e3ae6e91805ffba066ddd7705d27a854ed302bb980.jpg"></a></figure>
 
 I was torn as to which *Onslaught* Goblin should get the nod. If you take all of the past four years into consideration, multiple Goblins could reasonably be considered more significant than one or both of the previous red cards... But Lightning Rift was the best in Block, and continues to inspire even in Extended, and Rorix is arguably the best six-drop creature ever, a superstar of cheating, and, like Akroma, good enough to see play at retail. We could arguably have considered...
 
@@ -2263,7 +2263,7 @@ I think that green in *Onslaught* is the hardest color to discuss. It wasn't com
 
 **Winner winner:** Ravenous Baloth
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ravenous Baloth" src="https://i.ormos.uk/a4/79/a479edc203a57b78fae0cecefd05e8e52ea75c0a513e92d9e0fd062d7834b363.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ravenous Baloth" src="https://i.ormos.uk/a4/79/a479edc203a57b78fae0cecefd05e8e52ea75c0a513e92d9e0fd062d7834b363.jpg"></a></figure>
 
 Do you realize there was a time when green-white decks were willing to play Nettletooth Djinn on the Pro Tour?
 
@@ -2295,6 +2295,6 @@ All that, and they make sure that you have the right mana to pay for your spells
 
 Whew. I almost thought this theme week was about this card:
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Onslaught" src="https://i.ormos.uk/54/b7/54b74b31cbbe1cc09f174e866e8444889bb9d6ba1ac84a0cecc5c41d259b5f31.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Onslaught" src="https://i.ormos.uk/54/b7/54b74b31cbbe1cc09f174e866e8444889bb9d6ba1ac84a0cecc5c41d259b5f31.jpg"></a></figure>
 
 Why would they do that?

@@ -982,7 +982,7 @@ Ah, here we go! Ahem.
 39.  There's a ton of really cool State Champs decks floating around the net that you're just itching to try out, and there's no more fun way to jump start your new set collection than going on a Release event spree!
 40.  It'll be fun looking at your draft deck three months from now and wondering how in the world you drafted such a bad deck (okay, that's more me than some).
 41.  You could rip open a Birds of Paradise – *black bordered!* – with the great new artwork!
-42.  <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+42.  <figure class="card-frame"><img src="https://i.ormos.uk/5c/90/5c90d93173a2203519d1e580204bee7e1f35c36846100b6947f08f302b2004eb.jpg"></figure>
 
      C'mon, you'll sleep when you're dead.
 43.  You're on a bit of a losing streak with other online games, so switch up and shake off the bad mojo.

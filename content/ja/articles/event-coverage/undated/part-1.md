@@ -708,7 +708,7 @@ render_recovery:
 
 　こうしたところでGPタイ組の吉報が飛び込んできた。日本勢大活躍でめでたいめでたい。しかしなんじゃらほいこのゴブリン・ビディングってデッキは？と思っていたら大塚から連絡が。「このデッキ強いですよ」とのこと。凱旋帰国した藤修と応援に来てくれた平林を巻き込んでの調整大会をした結果。ビディングとウェイクが頭ひとつ抜けてるね～といった風に。さてどっちを使ったものかと悩むことも無くウェイクに。これが今回の裏ワード「キャラを大事に」が迷いを捨て去ってくれたから。そもそもなんでこんなキーワードを用意したかと言えば、日本選手権で使用したステロで相手というより自分のキャラが合わずに引き負けていった感覚を覚えたため。そんな思いをするぐらいならキャラと共に死んでしまえ。という強引な思考のもとに。むしろ合言葉だったかな？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Transcendence" src="https://i.ormos.uk/1a/e0/1ae0e3fb21043d36035f523fa9825b7eb8a2bbbd7efcd0254a0d8e846d2d8c23.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Transcendence" src="https://i.ormos.uk/1a/e0/1ae0e3fb21043d36035f523fa9825b7eb8a2bbbd7efcd0254a0d8e846d2d8c23.jpg"></figure>
 
 調整内容はと言うと始めからの大きな変化はあまりなく、というか変えれるところが少ないんですよねウェイクって。そのため練習最中の感触から《ミラーリ/Mirari》1枚を《ミラーリの目覚め/Mirari's Wake》に変更するだけに留めることにした。サイドボードも《狡猾な願い/Cunning Wish》用の9種類だけ決めて、後は気分次第って感じになってました。出発前に森田雅彦と加藤一貴に貰ったアドバイスを頭の中に入れつつ現地で決めたことは…「《賛美されし天使》抜いちゃえ」　
 

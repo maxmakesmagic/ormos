@@ -562,7 +562,7 @@ This is the fourth installment in my series evaluating the cards of *Onslaught* 
 
 ### Wizards
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lightning Rift" src="https://i.ormos.uk/50/02/5002f0b54d0fbee8a11abd9565e91501d5637907decf1b5468c32c3490a6b1b1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lightning Rift" src="https://i.ormos.uk/50/02/5002f0b54d0fbee8a11abd9565e91501d5637907decf1b5468c32c3490a6b1b1.jpg"></a></figure>
 
 I haven't done a lot of drafting with *Legions* and, as a result, these cards are ranked in order of their straight *Onslaught* value, but so far as I can tell, the only thing that really changes is the value of Lightning Rift, which lowers a bit due to the decreased quantity of cycling cards in the third pack and, even then, it's not by much.
 
@@ -574,7 +574,7 @@ Blue can conceivably be paired with any of the other colors successfully but, no
 
 ### The Cards
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Quicksilver Dragon" src="https://i.ormos.uk/17/18/17185ee2977eff8e7a099f916cdec597563e59eabe0d40d3f0b95e08732e3629.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Quicksilver Dragon" src="https://i.ormos.uk/17/18/17185ee2977eff8e7a099f916cdec597563e59eabe0d40d3f0b95e08732e3629.jpg"></a></figure>
 
 **Quicksilver Dragon**  
  The only problem I can think of with regards to the Dragon is that it should be in this position, as a splashable morph, in all eight tribes. It's huge, incredibly affordable to cast, morph or activate and generally trounces your opponent in mere moments. A machine.
@@ -587,7 +587,7 @@ Future Sight may actually be better than Arcanis, but it doesn't get going quite
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mistform Skyreaver" src="https://i.ormos.uk/c7/c0/c7c0b15a35a3853271032b93e49b16dc930377be49b4ce822f5a982baec7fcde.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mistform Skyreaver" src="https://i.ormos.uk/c7/c0/c7c0b15a35a3853271032b93e49b16dc930377be49b4ce822f5a982baec7fcde.jpg"></a></figure>
 
 **Mistform Skyreaver**  
  When you start getting into the seven casting cost range, the mana starts becoming a real drawback, but you sure get your value with this guy. Take Krosan Tusker, a good card, add one-toughness, flying and an imperviousness to Cruel Revival and you've got what we in the trade refer to as a “bomb”. Some take Sparksmith higher.
@@ -600,7 +600,7 @@ Future Sight may actually be better than Arcanis, but it doesn't get going quite
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Callous Oppressor" src="https://i.ormos.uk/5c/3f/5c3f20d1be7fbe872154f0fb14be040f0577a7527289ed5833d9a242af8e8170.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Callous Oppressor" src="https://i.ormos.uk/5c/3f/5c3f20d1be7fbe872154f0fb14be040f0577a7527289ed5833d9a242af8e8170.jpg"></a></figure>
 
 **Callous Oppressor**  
  I have 19 Callous Oppressors in my ***Magic** Online* account, my most numerous rare, and that is primarily because people don't understand just how good it is. The set's lone Cephalid dominates the board until death, either of it, or your opponent, becoming even more deadly if you have an Imagecrafter to go with it. Really though, who cares which creature you take? Your opponent can never attack unless they're willing to send each of their men down in succession.
@@ -610,7 +610,7 @@ Future Sight may actually be better than Arcanis, but it doesn't get going quite
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Riptide Shapeshifter" src="https://i.ormos.uk/12/4c/124ce4ac0ccd551af7ec7a4d4f836efff824e46d1d3ac40c70e3276586c9bed6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Riptide Shapeshifter" src="https://i.ormos.uk/12/4c/124ce4ac0ccd551af7ec7a4d4f836efff824e46d1d3ac40c70e3276586c9bed6.jpg"></a></figure>
 
 **Riptide Shapeshifter**  
  First things first: you do not need a bomb rare for this card to be insane. Yes, naming legend, dragon, angel or what have you is always nice, but merely having a 3/3 fatty that replaces itself at the end of combat with one of your better men is far from weak and merely picking it increases the chances of your opening a bomb that's useful to you. If you have two, I don't care if the off color creature bomb has fifteen colored mana in it. You take it and you play it. Well, maybe not Kamahl…
@@ -626,7 +626,7 @@ Future Sight may actually be better than Arcanis, but it doesn't get going quite
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Riptide Entrancer" src="https://i.ormos.uk/c8/3c/c83c2f7431c82392a6aeddcfbfe5b2de42a1ee5a1562c00d7f808f438b92d20b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Riptide Entrancer" src="https://i.ormos.uk/c8/3c/c83c2f7431c82392a6aeddcfbfe5b2de42a1ee5a1562c00d7f808f438b92d20b.jpg"></a></figure>
 
 **Riptide Entrancer**  
  Often a mere trade of morphs, when your opponent decides to let the Entrancer through, you're bound to be in very good shape. Of course, that will never happen when face up, meaning it should never come into play that way. There are few better feelings than taking an opposing dragon, specter or angel with this dorky little 1/1.
@@ -639,7 +639,7 @@ Future Sight may actually be better than Arcanis, but it doesn't get going quite
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ixidor, Reality Sculptor" src="https://i.ormos.uk/4b/17/4b171d505903ad9e47f61fff526f14b99917e8b8d339a72b4085676f609d1032.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ixidor, Reality Sculptor" src="https://i.ormos.uk/4b/17/4b171d505903ad9e47f61fff526f14b99917e8b8d339a72b4085676f609d1032.jpg"></a></figure>
 
 **Ixidor, Reality Sculptor**  
  He's a big tough wizard, but a bad Skill target, as morphs no longer die. He's a large man in a small man color, but he costs five the hard way to get on the table. He offers the possibility of brokenness with Krosan Colossus and other large morphs, but at the same time, makes your opponent's Foothill Guide a Trained Armodon. When you're drafting Ixidor, make sure yours is a deck he'll help more than your opponent's. Sorry folks, you have to figure that one out for yourself.
@@ -649,7 +649,7 @@ Future Sight may actually be better than Arcanis, but it doesn't get going quite
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Complicate" src="https://i.ormos.uk/d3/0d/d30da4288ffeb1587386c9989cbe48dc370ff6f654ef1aefc374a8cdc8b85284.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Complicate" src="https://i.ormos.uk/d3/0d/d30da4288ffeb1587386c9989cbe48dc370ff6f654ef1aefc374a8cdc8b85284.jpg"></a></figure>
 
 **Complicate**  
  …by a narrow margin over Complicate, which offers the added bonus of card advantage when cycled. Better than Kai with Lightning Rift in your deck, Complicate's value differs more between playing and drawing first than any other card in the format. Beware the player not playing a morph on turn three with an island in play: Odds are pretty good they're packing one of these.
@@ -662,7 +662,7 @@ Future Sight may actually be better than Arcanis, but it doesn't get going quite
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Riptide Biologist" src="https://i.ormos.uk/f9/f4/f9f43fd0b42b9bf6b066376c00eaa5f4a66c848503154c3f293a8c4409c270e8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Riptide Biologist" src="https://i.ormos.uk/f9/f4/f9f43fd0b42b9bf6b066376c00eaa5f4a66c848503154c3f293a8c4409c270e8.jpg"></a></figure>
 
 **Riptide Biologist**  
  It looks so innocent: a dorky little 1/2 for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) with no tap ability. Once you've played it a few times though, you come to realize the Biologist's protection from beasts can be ridiculously annoying for the player of larger men, as it creates a logjam on the ground while your birds fly through the air, while against all other comers, it's still a 2/2 for ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif) that your opponents fear for possibility. Always a main decker.
@@ -672,7 +672,7 @@ Future Sight may actually be better than Arcanis, but it doesn't get going quite
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sage Aven" src="https://i.ormos.uk/ab/c5/abc57841860e6b2f88bd2adf9d0de4ea63d094327975910dabd126b537c642b1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sage Aven" src="https://i.ormos.uk/ab/c5/abc57841860e6b2f88bd2adf9d0de4ea63d094327975910dabd126b537c642b1.jpg"></a></figure>
 
 **Sage Aven**  
  The poor man's Mistform Wall (in red-blue, the only deck I'd want to play it in), Sage Aven offers synergy with library shuffling creatures like Screaming Seahawk and Avarax, allowing a reshuffle after you've taken the better offerings the top of your library has to offer. This is where maindeck playability starts bordering on questionable.
@@ -688,7 +688,7 @@ Meddle would be a much better card if there were no Mage's Guile in the format, 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Chain of Vapor" src="https://i.ormos.uk/ae/bc/aebc4a96cc2eaef8711ee3addccca7ad839c2e78926e9f01d9c3d76817d8eefd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chain of Vapor" src="https://i.ormos.uk/ae/bc/aebc4a96cc2eaef8711ee3addccca7ad839c2e78926e9f01d9c3d76817d8eefd.jpg"></a></figure>
 
 **Chain of Vapor**  
  Remember how a couple months back, no one I talked to could figure out how good a card this was? Well, it's taken me this long to put it here. Another in the not-as-good-as-Mage's-Guile strain, the Chain does a nice job of protecting your own creatures, but is annoying to cast on opposing permanents and hard to utilize as more than a single bounce until the late game, at which point your opponent has more than enough land to fight back.
@@ -710,7 +710,7 @@ Meddle would be a much better card if there were no Mage's Guile in the format, 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mistform Stalker" src="https://i.ormos.uk/ec/5c/ec5cc61d77ec93355830977627f8c7e277250209a3091560eae1b3ab45165688.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mistform Stalker" src="https://i.ormos.uk/ec/5c/ec5cc61d77ec93355830977627f8c7e277250209a3091560eae1b3ab45165688.jpg"></a></figure>
 
 **Mistform Stalker**  
  We're still in the viable maindeck section here, with the Stalker's main issue being that it is just so slow. Holding it back with open mana on defense allows your opponent to build their forces while you stagnate, never a good thing. It makes the maindeck at times, but I'm never thrilled about it.
@@ -720,7 +720,7 @@ Meddle would be a much better card if there were no Mage's Guile in the format, 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Annex" src="https://i.ormos.uk/fb/e5/fbe524284ea029eaa5a7f31014fcfe19696fdc0c0ff89c967792c523a5b62fc7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Annex" src="https://i.ormos.uk/fb/e5/fbe524284ea029eaa5a7f31014fcfe19696fdc0c0ff89c967792c523a5b62fc7.jpg"></a></figure>
 
 **Annex**  
  Surprise! This card is playable and not just in the defense against Contested Cliffs either. Annex slows opposing development and speeds yours, offering the potential for mana diversification as well, so if you have a bunch of seven casting cost spells or a third color, it's not a bad choice for your deck.
@@ -739,7 +739,7 @@ Meddle would be a much better card if there were no Mage's Guile in the format, 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Information Dealer" src="https://i.ormos.uk/23/6c/236c47d98f1826279c1b2c6eb05a17b31300d020df52fd02e07ba2024abed647.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Information Dealer" src="https://i.ormos.uk/23/6c/236c47d98f1826279c1b2c6eb05a17b31300d020df52fd02e07ba2024abed647.jpg"></a></figure>
 
 **Information Dealer**  
  I've seen some very good players run Information Dealer, but I am not a fan. It's difficult to muster enough wizards to gain real benefit when there are so few quality ones that stick around for very long and the cost of using Illusions to improve the little man's ability is usually better spent elsewhere.
@@ -755,7 +755,7 @@ Meddle would be a much better card if there were no Mage's Guile in the format, 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></figure>
 
 **Artificial Evolution**  
  A solid little trick from the ‘board when your opponent has a number of creature-type dependant spells, but you should find that cards like Meddle and Mage's Guile will take care of the problems Evolution does without the limitations it puts on itself.
@@ -771,7 +771,7 @@ Meddle would be a much better card if there were no Mage's Guile in the format, 
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Standardize" src="https://i.ormos.uk/a8/61/a8611dbcf39d3d7d9dc2659f135d70ebd278bf7445f3d07b794902e85a713849.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Standardize" src="https://i.ormos.uk/a8/61/a8611dbcf39d3d7d9dc2659f135d70ebd278bf7445f3d07b794902e85a713849.jpg"></a></figure>
 
 **Standardize**  
  A fun way to kill the opponent with a Shepherd of Rot or Sparksmith, but you'd better be desperate to use it that way. Could be broken with Psychic Trance… That was a joke. Don't bother trying.

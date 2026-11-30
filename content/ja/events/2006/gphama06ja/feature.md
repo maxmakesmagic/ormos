@@ -203,7 +203,7 @@ render_recovery:
  Player B:オルゾフアグロ  
  Player C:Zoo
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Jushi Apprentice" src="https://i.ormos.uk/9c/62/9c6299a885f9e5eedc45eee906e2e69375b1399245451996135a4f2b2e8bedcd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Jushi Apprentice" src="https://i.ormos.uk/9c/62/9c6299a885f9e5eedc45eee906e2e69375b1399245451996135a4f2b2e8bedcd.jpg"></a></figure>
 
 この場合、Team AはTeam Bにほぼ絶対に勝つ事ができない。それこそ、One Spin並にスタープレイヤーを揃えたチームであっても、容易にストレート負けしてしまう事だって現実として起こりうるのである。もちろん、これはWBXに限った問題ではないし、事実、One Spinは、WBXよりも後述するWrath.conよりの戦術を取っていたのである。だが、会場最多数であり、チーム内デックでの相性が石田 格（東京）の言葉を借りれば「じゃんけん」であるWBXにおいては、対戦相手の席順によっては、同じ戦略同士であるにも拘らず、一方的な虐殺劇がおこりやすい。
 
@@ -217,7 +217,7 @@ render_recovery:
 
 この辺のWBX同士の戦いでのジレンマを重要視した石田のチームであるLimit Breakでオルゾフアグロを使用する小倉 凌（愛知）のデックでは、メインボードから《八ツ尾半/Eight-and-a-Half-Tails》が採用されているくらいなのである。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Husk" src="https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Husk" src="https://i.ormos.uk/0f/9f/0f9f00e0b4daf2bd24fb077ddefc51c6f9e4997bcbc53274cac0af0c602a6381.jpg"></a></figure>
 
 また、オルゾフに関して言えば、同形対決や苦手対決で相性の軸をずらすべく、中島 主税の言う所の「第五のオルゾフ」である《ナントゥーコの鞘虫/Nantuko Husk》と《分霊の確約/Promise of Bunrei》による、昔なつかしの「エンジェルヘイト」戦略を盛り込んだバージョンを使用したプレイヤーも少なくなかった。
 
@@ -244,7 +244,7 @@ render_recovery:
 
 WBXの構造に注目してみると、まず、ビートダウンを担当するグルール系のデックは、当然ながらクリーチャーをメインのダメージソースに据えたデックであるし、また、オルゾフ系のデックも一部の例外を除けば、アグロ要素の強いクリーチャーによるビートダウンデックである事が多い。ボードコントロールとアドバンテージをメインに据えたデックであっても、そのコントロール能力とアドバンテージエンジンをクリーチャーに頼っているものがことのほか多い。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wrath of God" src="https://i.ormos.uk/d0/dd/d0ddf16dda24e98134fc339577bda0e4ee2e9247b58f5a11571b2fc06869efb5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wrath of God" src="https://i.ormos.uk/d0/dd/d0ddf16dda24e98134fc339577bda0e4ee2e9247b58f5a11571b2fc06869efb5.jpg"></a></figure>
 
 クリーチャーを戦略のメインに据えたデックに《神の怒り/Wrath of God》が効果覿面なのは、マジックがこの世に生まれて以来不変の真理の1つである。
 
@@ -260,7 +260,7 @@ WBXの構造に注目してみると、まず、ビートダウンを担当す�
 
 **■Greater Good(Wrath.GG)**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Greater Good" src="https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Greater Good" src="https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg"></a></figure>
 
 昨日紹介した《ロクソドンの教主/Loxodon Hierarch》を投入したヒエラルキーというカテゴリーの中でも、Greater Goodを使用したタイプが今回の大会では一番の勝ち組みだった。ほとんどの場合、サイドも含めて《花の神/Hana Kami》を伴わずに《けちな贈り物/Gifts Ungiven》を投入したタイプであった。
 

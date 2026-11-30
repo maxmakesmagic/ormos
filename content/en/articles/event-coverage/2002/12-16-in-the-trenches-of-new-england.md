@@ -750,7 +750,7 @@ I tried to interview a good cross section of players for this event. Some of the
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sol Ring" src="https://i.ormos.uk/c6/91/c69122da39eba175bd206c1d0ed627b63545af5c33a67069b7248b47ec6f1bdf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sol Ring" src="https://i.ormos.uk/c6/91/c69122da39eba175bd206c1d0ed627b63545af5c33a67069b7248b47ec6f1bdf.jpg"></a></figure>
 
 Paul is a young, talented player who has qualified for the Pro Tour twice (PT-Osaka and PT-Boston), but has yet to make money on the Tour. He’s been playing the game since he was nine years old and has played competitively for four years. Paul can still remember the first booster he opened. “My first pack had a Sol Ring and a Craw Wurm in it. My mind started racing.”
 
@@ -790,7 +790,7 @@ Michael: “Very. You have to playtest this deck a lot. There are a lot of littl
 
 Rob: “Did you learn anything in the course of the tournament you didn’t learn through your testing?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Entomb" src="https://i.ormos.uk/ad/27/ad27eb78e7ee9d9bc2e81cd2981dce5e1dacc1ceddcbd2fff73cab0301b59518.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Entomb" src="https://i.ormos.uk/ad/27/ad27eb78e7ee9d9bc2e81cd2981dce5e1dacc1ceddcbd2fff73cab0301b59518.jpg"></a></figure>
 
 Michael:“You can Entomb for Cabal Therapy, not just creatures.”
 
@@ -820,7 +820,7 @@ The deck is very similar to the Fiends deck from GP-Reims, but Togit has been wo
 
 Rob: “Could you tell my readers how to play this deck?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Parallax Wave" src="https://i.ormos.uk/bf/bd/bfbd368f6179dc56936bc7f39950af313795d9a363e13d25d2e4133aa91aaf83.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Parallax Wave" src="https://i.ormos.uk/bf/bd/bfbd368f6179dc56936bc7f39950af313795d9a363e13d25d2e4133aa91aaf83.jpg"></a></figure>
 
 Paul Jordan: “Play your annoying creatures like Meddling Mage and True Believer early. Beat down and get to a Parallax Wave or Armageddon to lock the game up.”
 
@@ -842,7 +842,7 @@ Paul Jordan: “Thrashing Wumpus is horrible for this deck!”
 
 Rob: “Any changes you would make?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mother of Runes" src="https://i.ormos.uk/eb/0b/eb0b9db782c872a40bdb8deeb8577d4ecb16efbe82a0ae3d7d416cb6854fd2a1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mother of Runes" src="https://i.ormos.uk/eb/0b/eb0b9db782c872a40bdb8deeb8577d4ecb16efbe82a0ae3d7d416cb6854fd2a1.jpg"></a></figure>
 
 Paul Jordan: “Tradewind Rider needs to be Mother of Runes. We had the Mother originally. Osyp said to cut it for the Tradewind and I trusted him. Osyp called me in the car on the way to the PTQ. He said that he had done more testing and I should go back to the Mother of Runes, but I didn’t have any with me.
 
@@ -866,7 +866,7 @@ Melissa:“Just play an Oath. Your opponent never plays guys. You win with your 
 
 Rob:“What makes this version better then Justin Gary’s deck?”
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Powder Keg" src="https://i.ormos.uk/52/78/52788e972e094734ec4fac3fd29713395106d8ddc868f559169c0779c16e78cc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Powder Keg" src="https://i.ormos.uk/52/78/52788e972e094734ec4fac3fd29713395106d8ddc868f559169c0779c16e78cc.jpg"></a></figure>
 
 Melissa:“Powder Keg over Deed. Keg is faster than Deed against beatdown and easier to cast. It makes your mana base better and allows you to play the Conclave.”
 

@@ -1253,7 +1253,7 @@ render_recovery:
 
 そうしてストームを稼いだ上で《狡猾な願い/Cunning Wish》からの《思考停止/Brain Freeze》、もしくは《精神の願望》からダイレクトに《苦悶の触手/Tendrils of Agony》でフィニッシュ。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Frantic Search" src="https://i.ormos.uk/04/ce/04cec7cb0c5ee07e4149ee0a46bd563bcbc9247d432ef984c4957182e140db3a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>デッキにいくらでも欲しい</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Frantic Search" src="https://i.ormos.uk/04/ce/04cec7cb0c5ee07e4149ee0a46bd563bcbc9247d432ef984c4957182e140db3a.jpg"></figure><br><i>デッキにいくらでも欲しい</i></td>&#10;</tr>&#10;</tbody></table>
 
 スタンダードと違い、デッキのほとんどがドロースペルとフリースペルで構成されているため、《精神の願望》が止まってしまうことはあまりありません。
 
@@ -1287,7 +1287,7 @@ render_recovery:
 
 2 日目までを首位で終え 2-3-1 でもベスト 8 に入ることのできる Remie にとって、慣れ親しんだコントロールほど安定した成績を期待できるデッキは無かったことでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Festering Goblin" src="https://i.ormos.uk/5a/8d/5a8dd7f607dd62b158bce9ff554c89eb89c09c4822320d383299bda7b7d3d31f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>コントロールする時間希望</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Festering Goblin" src="https://i.ormos.uk/5a/8d/5a8dd7f607dd62b158bce9ff554c89eb89c09c4822320d383299bda7b7d3d31f.jpg"></figure><br><i>コントロールする時間希望</i></td>&#10;</tr>&#10;</tbody></table>
 
 特に Remie が意識したのはどうやらゴブリンのようで、《ラノワールのエルフ/Llanowar Elves》《貪欲なるベイロス/Ravenous Baloth》《花の壁/Wall of Blossoms》と非常に堅い構成です。
 
@@ -1349,7 +1349,7 @@ render_recovery:
 
 パーミッションはコンボデッキに強いなんて話が嘘のようなデュエルも度々あるほどです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>正直飽きました</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></figure><br><i>正直飽きました</i></td>&#10;</tr>&#10;</tbody></table>
 
 サイカトグ側も《サイカトグ/Psychatog》 4 枚体制にメインに《強迫/Duress》と色々やりくりしてはいますが、正直この状況下で色々工夫するぐらいならとっととサイカトグを諦めた方がいいと思わなくもありません。
 
@@ -1409,7 +1409,7 @@ Jordan Berkowitz と言えば爪楊枝であり、プロツアーヴェネチア
 
 **（ 3 日目 4-2 ）**
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Solitary Confinement" src="https://i.ormos.uk/3c/87/3c87cfa2e8eedf126e994b11f61abfe94bbaff9c19609eaaab8ed0905b72e8f4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>究極のがっちり</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Solitary Confinement" src="https://i.ormos.uk/3c/87/3c87cfa2e8eedf126e994b11f61abfe94bbaff9c19609eaaab8ed0905b72e8f4.jpg"></figure><br><i>究極のがっちり</i></td>&#10;</tr>&#10;</tbody></table>
 
 まさに奇襲とも言える《独房監禁》。
 
@@ -1441,7 +1441,7 @@ Jordan Berkowitz と言えば爪楊枝であり、プロツアーヴェネチア
 
 最終的な変更として《翻弄する魔道士》《変異種/Morphling》のアグレッシブサイドボードが用意され、より Trix 色の強い形になっています。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Meddling Mage" src="https://i.ormos.uk/ff/f4/fff414a078a085728a8bff07905edd034a8d9fb64ac2475ec74442c3aa72c25a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>妨害＆ダメージクロック</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Meddling Mage" src="https://i.ormos.uk/ff/f4/fff414a078a085728a8bff07905edd034a8d9fb64ac2475ec74442c3aa72c25a.jpg"></figure><br><i>妨害＆ダメージクロック</i></td>&#10;</tr>&#10;</tbody></table>
 
 しかしながら、この Trix もどき戦略がうまく働くのかどうかは結局分からずじまいとなってしまいました。
 

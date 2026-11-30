@@ -185,7 +185,7 @@ render_recovery:
 
 少なくともマジック・オンラインのドラフターなら《ワイアウッドの共生虫/Wirewood Symbiote》になるのかな。みんな知っての通り、スカージの緑最強カードといえば《忘れられた古霊/Forgotten Ancient》（ところでみんな、スタンダードで使うには遅すぎだが、リミテッドじゃほとんど死なないというアホらしいほどにぶっ壊れてるカードをデザインしてくれてありがとう。幸か不幸か、オレはまだ対戦相手にコイツをプレイされたことがないんだけど、もしそうなったときには《狙いすましたなだれ/Pinpoint Avalanche》を秒で叩き込むか、2 ターン後には投了ボタンをクリックするかのどちらかだろうね）だけど、あれはコイントスのようなものだし。《待ち伏せ司令官/Ambush Commander》は《根の精霊/Root Elemental》みたいにゲーム終盤においてはやたら強いんだけど、それはともかく《共生虫》のおかげでナンバー 2 になれたというのがもっぱらの評判だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wirewood Symbiote" src="https://i.ormos.uk/61/ef/61efd2af39bb1391fe04b0e94e6a42787f99c458b193e153e0a67d421a7dcf02.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wirewood Symbiote" src="https://i.ormos.uk/61/ef/61efd2af39bb1391fe04b0e94e6a42787f99c458b193e153e0a67d421a7dcf02.jpg"></a></figure>
 
 でしゃばりな緑ドラフターは、オンスロート－オンスロート－レギオンの頃と同じように他のプレイヤーとカードプールを共有しようなんて思っちゃいない。何体かのエルフがデッキにあれば《共生虫》は生きているかぎり盤面を支配するんだ。このカードがキーとなるのは、コストとしてエルフを手札へ戻すことでアドバンテージを産むことができるときだ。ダメージがスタックに積まれてから手札へ戻す、場に出るときの能力を再利用する、ブロッカーをアンタップする、タップ能力付きクリーチャーがいる、などなど。
 
@@ -193,7 +193,7 @@ render_recovery:
 
 ### え、カウンター？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Impulse" src="https://i.ormos.uk/5d/69/5d6968aa043ffac3bf3ade494de6095671183eeee0c9c800ee6c7ce579e1c341.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Impulse" src="https://i.ormos.uk/5d/69/5d6968aa043ffac3bf3ade494de6095671183eeee0c9c800ee6c7ce579e1c341.jpg"></a></figure>
 
 いいかい、先週の All-Time MVPs で《嘘か真か/Fact or Fiction》と《対抗呪文/Counterspell》よりも《衝動/Impulse》を選んだ数少ないプレイヤーの一人がオレなんだ。心からまいっちゃうくらいの少数派だったんだなあ。
 
@@ -205,7 +205,7 @@ render_recovery:
 
 ### いけてるニックネーム
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Charging Slateback" src="https://i.ormos.uk/18/3b/183b17c34f53a2cb19ae96f31b38962daf0170cab98cc6e6779eb6102c223569.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Charging Slateback" src="https://i.ormos.uk/18/3b/183b17c34f53a2cb19ae96f31b38962daf0170cab98cc6e6779eb6102c223569.jpg"></a></figure>
 
 今週、オレが担当したサイドボードの 10 周年向け記事で、カードにつけられたもっともすばらしいニックネームはなんだろうとリストアップしたのだけれど、そのデータを集めているときに CMU の仲間が《突進する石背獣/Charging Slateback》を「ザ・ヘイス」と呼んでいたんだ。
 

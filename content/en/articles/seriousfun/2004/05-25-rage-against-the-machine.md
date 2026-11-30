@@ -1011,7 +1011,7 @@ And of course, there are boutique tricks. If the combo your opponent uses involv
 
 *2) Be selective*. Since you'll only have 4-8 counterspells, you'll likely only see two or three in the course of a given game. You must reserve those for the two or three worst spells you can possibly imagine. Piece #3 of the machine player's combo is probably one such spell.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Desertion" src="https://i.ormos.uk/8b/a3/8ba3490035a9ee9d5b96b2a91a70523bb98d8a7ff996b83ddae27d8685f0ad16.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Desertion" src="https://i.ormos.uk/8b/a3/8ba3490035a9ee9d5b96b2a91a70523bb98d8a7ff996b83ddae27d8685f0ad16.jpg"></a></figure>
 
 *3) Don't get too fancy*. A simple Counterspell will do. A Syncopate is also fine, since that blasts the spell out of the game altogether. It may be tempting to run something like Spelljack; but the chances you'll have the spell available at the right time, with the mana ready, *and* you'll want to keep whatever they're playing…well, you're pushing your luck. That said, I have to encourage the more enterprising souls out there to try Desertion, in no more than one out of every four countermagic slots. Let me know how it goes.
 
@@ -1027,7 +1027,7 @@ Blue also has decent options for bouncing or stealing whatever parts of the comb
  3 Dissipate  
  1 Desertion*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kill Switch" src="https://i.ormos.uk/ef/35/ef35bc9533530311687f634451ef1d216b81a26ea1d805b6d9db41a1bac28443.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kill Switch" src="https://i.ormos.uk/ef/35/ef35bc9533530311687f634451ef1d216b81a26ea1d805b6d9db41a1bac28443.jpg"></a></figure>
 
 **Artifacts**. You may be an artifact-crazy mage with enough sense to despise those of your kind who engage in arbitrarily large combos. They're ruining your good name! What do you do?
 

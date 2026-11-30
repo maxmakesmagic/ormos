@@ -963,7 +963,7 @@ Now, let's get to know my new feature card...
 
 ### Blood Clock: An Overview
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Blood Clock" src="https://i.ormos.uk/df/b0/dfb04d6cd505496fe38fe8ccdd007bc44a9532cfa6188a28afddf05b44990026.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Blood Clock" src="https://i.ormos.uk/df/b0/dfb04d6cd505496fe38fe8ccdd007bc44a9532cfa6188a28afddf05b44990026.jpg"></a></figure>
 
 So, what do we have here? The short answer is Umbilicus, since Blood Clock is a functional repeat of the old mutliplayer favorite. *Kamigawa* Block is a lot different than Urza Block, though, and duels are a lot different than multiplayer. Besides, a lot of newer players have never used (or even heard of) Umbilicus. As a result, it's worth picking the card apart bit by bit.
 
@@ -975,7 +975,7 @@ What makes Blood Clock interesting, of course, is its rules text: “At the begi
 
 *Comes-Into-Play Permanents Matter*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Haru-Onna" src="https://i.ormos.uk/56/a7/56a711ec20698bbc31a3e160098b2975b015f69abf5474b434df07dec8f184a9.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Haru-Onna" src="https://i.ormos.uk/56/a7/56a711ec20698bbc31a3e160098b2975b015f69abf5474b434df07dec8f184a9.jpg"></a></figure>
 
 The common adage about cards with symmetrical effects like Blood Clock is that you should try to make the effect hurt your opponent a lot more than you. In Blood Clock's case, one way to turn the seeming disadvantage into an advantage is by using “comes-into-play” creatures like Haru-Onna or Godo, Bandit Warlord (a corollary here is that Raving Oni-Slave is generally a bad card for a Blood Clock deck to use). Admittedly, the crop of comes-into-play creatures is fairly small in KBC, but they do exist.
 
@@ -987,7 +987,7 @@ Continually returning cards to hand means that *Saviors of Kamigawa's* “wisdom
 
 *Try to Limit Opponent's Resources*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ghostly Prison" src="https://i.ormos.uk/a0/0d/a00d8c48e8d6886aad9612f0da47a28e249664d3938daf7572f885157a4f27e3.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ghostly Prison" src="https://i.ormos.uk/a0/0d/a00d8c48e8d6886aad9612f0da47a28e249664d3938daf7572f885157a4f27e3.jpg"></a></figure>
 
 What you don't want to do with Blood Clock on the table is get into a position where your opponent is happy to bounce a land to her hand every turn without consequence because she has all the resources she needs. One way to avoid this situation is to put extra strain on her resources. Land destruction is particularly mean with Blood Clock. So are cards like Ghostly Prison that force your opponent to play additional mana. The goal of these cards is to make returning a permanent uncomfortable at worst and impossible at best, thus ensuring two additional damage a turn.
 
@@ -999,7 +999,7 @@ A corollary here is that Blood Clock decks probably want more nonland permanents
 
 *Life Pads Are Good*
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Honden of Cleansing Fire" src="https://i.ormos.uk/8f/e3/8fe37653d78c07579c5b1adf43794ea911be358b2712ec72bd1c1e649672db8b.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Honden of Cleansing Fire" src="https://i.ormos.uk/8f/e3/8fe37653d78c07579c5b1adf43794ea911be358b2712ec72bd1c1e649672db8b.jpg"></a></figure>
 
 Another way to make Blood Clock's symmetrical effect feel a lot less symmetrical is to boost your own life to epic proportions. Honden of Cleansing Fire, Descendant of Kiyomaro, and Vital Surge are all cards that make two life a turn much less... painful. On the flipside, cutting into an opponent's life with something like Flames of the Blood Hand makes the life-tempo equation that much harder.
 
@@ -1019,7 +1019,7 @@ With those caveats out of my system, here we go...
 
 ### The Red Clock
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Zo-Zu the Punisher" src="https://i.ormos.uk/4c/61/4c61127ccf8fbe3b37458dd7bb0dda8b9d888ec22cba6bb4e593311c4e80c530.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Zo-Zu the Punisher" src="https://i.ormos.uk/4c/61/4c61127ccf8fbe3b37458dd7bb0dda8b9d888ec22cba6bb4e593311c4e80c530.jpg"></a></figure>
 
 My first idea when thinking about what Red brings to a Blood Clock deck was Zo-Zu the Punisher and land destruction like Stone Rain and Thoughts of Ruin. My mental decklist started to horde way too many rares, though, and felt too much like a tournament deck with Blood Clock thrown in as an afterthought.
 
@@ -1031,7 +1031,7 @@ My third idea revolved around Cunning Bandit and a variety of Spirits. Glitterfa
 
 ### The Green Clock
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Rootrunner" src="https://i.ormos.uk/9d/be/9dbed9716b1a4f9924b4e7faacc264f95f8f9dc2f04967533272a3d4b37bd518.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rootrunner" src="https://i.ormos.uk/9d/be/9dbed9716b1a4f9924b4e7faacc264f95f8f9dc2f04967533272a3d4b37bd518.jpg"></a></figure>
 
 Green was a lot of fun to think about in conjunction with Blood Clock. It has spiritcraft triggers like Briarknit Kami and Bounteous Kirin to abuse, the best comes-into-play non-rare in Haru-Onna, the ability to play more than one land a turn and otherwise get around Blood Clock's tempo disruption, Lifegift, Masumaro, First to Live, Stampeding Serow, and the best two commons in all of *Kamigawa* Block.
 
@@ -1045,7 +1045,7 @@ I settled on a deck that's a little cruel if it works, but may be too inconsiste
 
 ### The White Clock
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Tallowisp" src="https://i.ormos.uk/e3/39/e339c796d8030f3df21fdef5b2a2a0a4e2f7949858100f79b464a9f2193fe092.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tallowisp" src="https://i.ormos.uk/e3/39/e339c796d8030f3df21fdef5b2a2a0a4e2f7949858100f79b464a9f2193fe092.jpg"></a></figure>
 
 White proved to be the toughest of the colors to pair exclusively with Blood Clock. My first thought used cards like Descendant of Kiyomaro, Kiyomaro, First to Stand, Presence of the Wise, and Ivory Crane Netsuke. The deck could gain a lot of life, I figured, but I struggled with how to put that life to good use other than as fuel to the Clock. Boring.
 
@@ -1057,7 +1057,7 @@ Eventually I convinced myself that although auras were typically bad with Blood 
 
 ### The Blue Clock
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ebony Owl Netsuke" src="https://i.ormos.uk/8d/a5/8da5c1386228dcbaffa70ecde0cfbde5fd29b0e1e231bf6393b898e7a1202e83.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ebony Owl Netsuke" src="https://i.ormos.uk/8d/a5/8da5c1386228dcbaffa70ecde0cfbde5fd29b0e1e231bf6393b898e7a1202e83.jpg"></a></figure>
 
 For some reason, I received several e-mails convinced that if Blood Clock was chosen I would resort to another monoblue Ninja deck. I see the synergy between Blood Clock and Ninjas, but there's no way I think that's the only reason to dip into Blue.
 
@@ -1072,7 +1072,7 @@ Blue also turns out be darned spiffy at filling an opponent's hand via cards lik
 
 ### The Black Clock
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Thief of Hope" src="https://i.ormos.uk/50/dd/50dda047fe6bca9b3604006efec1d1c20aef88090c3d8f5e44c1ac9f2b79bf99.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Thief of Hope" src="https://i.ormos.uk/50/dd/50dda047fe6bca9b3604006efec1d1c20aef88090c3d8f5e44c1ac9f2b79bf99.jpg"></a></figure>
 
 On the flipside of Blue, Black is pretty darned good at ensuring that you can keep more cards in hand than your opponent and that you can get rid of the cards your opponent chooses to bounce back to hand. My original idea focused on using Gnat Miser and Locust Miser in a Blood Clock deck. The more I thought about it, though, the more it became a pretty typical Rat deck relying on Nezumi Shortfang. I still like the interaction of the Misers with Blood Clock, but I'm not sure all of the tools I would want are currently there.
 

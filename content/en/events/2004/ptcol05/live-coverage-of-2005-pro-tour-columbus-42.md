@@ -337,7 +337,7 @@ Osyp came over at the start of the feature match yelling, "Masashi's going to wi
 
 Oiso began the match with a mulligan and then an Island after his second hand was acceptable. Siron also laid an Island but had a Careful Study to go along with his. The Careful Study put both Wonder and Deep Analysis into the graveyard for Siron.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Careful Study" src="https://i.ormos.uk/60/81/608126616a8d5705f1c1005d5b5fe95283d63e28379bd7bf75806e0835611080.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Careful Study" src="https://i.ormos.uk/60/81/608126616a8d5705f1c1005d5b5fe95283d63e28379bd7bf75806e0835611080.jpg"></a></figure>
 
 Oiso played a second-turn Nightscape Familiar, Siron bluffed at Daze saying, "Wait, it's on the stack," before letting the Familiar resolve. Siron played out a second-turn Wild Mongrel to get some beat down going.
 
@@ -379,7 +379,7 @@ When a Merchant Scroll fetched the last Accumulated Knowledge Oiso had a chance,
 
 Oiso led with and Island while Siron had a Forest. When Oiso tried a second-turn Chrome Mox, Siron hit it with Oxidize before the Imprint even resolved. This could have but didn't prevent Oiso from getting off an Intuition the very next turn. Siron made an Aquamoeba followed by a second Aquamoeba during this time. Oiso Brainstormed during his main phase.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aquamoeba" src="https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aquamoeba" src="https://i.ormos.uk/83/36/8336d5b10c98a9c7d8de1152b00700bfbc16fcd49fc21cf96b8212d0765eb7c9.jpg"></a></figure>
 
 Siron just sent the two Aquamoeba and passed the turn. He had all the threats out he needed. When Oiso tried an Intuition, Siron responded with an Intuition for Daze. The Daze shut down Oiso's Intuition. 
 

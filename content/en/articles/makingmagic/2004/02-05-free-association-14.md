@@ -3,7 +3,7 @@ id: 3d8br81g
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-14
-title: Free Association
+title: "Free Association: Greased Weasel"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

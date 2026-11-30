@@ -343,7 +343,7 @@ Indented text has been lifted straight from our internal Multiverse database. He
 
 ### Momentary Blink
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Momentary Blink" src="https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Momentary Blink" src="https://i.ormos.uk/6f/1f/6f1f2a530ebf5e8d0c97702d4471d34f50eed93abfdea58720bceef521745e75.jpg"></a></figure>
 
 Momentary Blink began life as a totally different card, as part of a cycle that had a completely different identity. Early in *Time Spiral* design, hybrid was a significant part of the set, and we crafted a cycle of hybrid flashback cards. Here's the original white-blue one:
 
@@ -370,7 +370,7 @@ The original design card wasn't very useful, so we came up with a different whit
 >  bs 10/23: this card concerns me. with sunforger, it could get pretty annoying.  
 >  bs 11/2: killed "counter target spell that targets me or a creature i control," adding a flicker in its place.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Flicker" src="https://i.ormos.uk/ed/4a/ed4a655731d82f9d7523b9dadf2cf869fb0c5259e1839af0417d7bdd8b6a7d6d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Flicker" src="https://i.ormos.uk/ed/4a/ed4a655731d82f9d7523b9dadf2cf869fb0c5259e1839af0417d7bdd8b6a7d6d.jpg"></a></figure>
 
 While Matt Place enjoyed that the new card was a way to effectively stop a hellbent Demonfire, Brian Schneider was incredibly annoyed with how good the card was in Sunforger decks (“r/w sword”). The Blessing was removed from the set partially due to Brian's concerns, but more as part of a movement to make “flickering” a decent-sized theme in white. The current Momentary Blink ability was tossed into the file, except it could target opponents' creatures as well, and it cost ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) and ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif). We flip-flopped between having it be an instant and a sorcery.
 
@@ -389,7 +389,7 @@ Random notes: Of the other four cards in the cycle, Mystical Teachings, Strangli
 
 ### Brine Elemental
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Brine Elemental" src="https://i.ormos.uk/b1/9e/b19e966b4f9d22364f699ce154d2c605213fdc5813f761b05a8465d0b6d77e9f.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Brine Elemental" src="https://i.ormos.uk/b1/9e/b19e966b4f9d22364f699ce154d2c605213fdc5813f761b05a8465d0b6d77e9f.jpg"></a></figure>
 
 Here's a card that appeared in the *Time Spiral* design file – one that played into the very prevalent “time matters theme” that the set's earliest incarnations already contained:
 
@@ -422,7 +422,7 @@ As Brian Schneider mentioned early in the comments, this card's status as a comm
 >  5/4  
 >  When CARDNAME comes into play, each opponent skips his or her next untap step.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img src="https://i.ormos.uk/5d/b9/5db91504fd4ed4f5afd9ae800e29a9dd71d9e7bf3a5931528ff30541d57524aa.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img src="https://i.ormos.uk/5d/b9/5db91504fd4ed4f5afd9ae800e29a9dd71d9e7bf3a5931528ff30541d57524aa.jpg"></a></figure>
 
 I'll confess to being the one responsible for the creature's power and toughness; I have some sort of unnatural love for the Alpha card Water Elemental. As a newer player, I was enamored with the abnormal size of this blue creature, and I have had a soft spot in my heart for it ever since (the goofy art, with its focus on the guy in the boat as opposed to the barely-noticeable elemental in the corner, probably added to the card's appeal for me). In fact, I tried for a long time to convince my cohorts that Water Elemental would have been a great card to timeshift, but no one agreed with me. So I tried working it in on this particular card. And, as you'll see later, I never gave up.
 
@@ -450,7 +450,7 @@ We had always known that Vesuvan Shapeshifter, with its aggressive morph cost, w
 
 ### Empty the Warrens
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Empty the Warrens" src="https://i.ormos.uk/16/f0/16f0d30152bc25e3d589fe4b2598b757b0a1057a57a0f04f59ca2cae234315b2.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Empty the Warrens" src="https://i.ormos.uk/16/f0/16f0d30152bc25e3d589fe4b2598b757b0a1057a57a0f04f59ca2cae234315b2.jpg"></a></figure>
 
 Storm was always part of red's identity in *Time Spiral* – initially as just a vertical three-card cycle. Here was the common from that cycle:
 
@@ -484,7 +484,7 @@ When Matt Place asked early on if the card could be an instant, we knew pretty d
 
 ### Scryb Ranger
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Scryb Ranger" src="https://i.ormos.uk/85/fb/85fb749719eca6b37f7802e716b12517f8d28f0dcf25b439cf6d5fb6343b7177.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Scryb Ranger" src="https://i.ormos.uk/85/fb/85fb749719eca6b37f7802e716b12517f8d28f0dcf25b439cf6d5fb6343b7177.jpg"></a></figure>
 
 This little wunderkind first came to exist in development; we wanted a green flier that could help smooth out mana problems. Here was our first attempt, a common:
 
@@ -533,7 +533,7 @@ The “skies” deck I talked about? It was a blue/white concoction featuring su
 
 ### Vesuva
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Vesuva" src="https://i.ormos.uk/49/58/49584e79ce58360d7f7f66418c518da408c427bb9b64c740cdedcdeda76f5d3c.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vesuva" src="https://i.ormos.uk/49/58/49584e79ce58360d7f7f66418c518da408c427bb9b64c740cdedcdeda76f5d3c.jpg"></a></figure>
 
 Mark Rosewater and I both independently came up with the idea of a “Clone Land,” and it found its way into the original *Time Spiral* design:
 
@@ -564,7 +564,7 @@ A hit! As development began, Brian decided to take off Legendary, as Legendary L
 >  MP 12/21: This could CIP sac me and search for a copy of a land in play. This version is so powerful that they are often too many of this in play to keep straight.  
 >  MJ 12/21: I used to like this a lot, but have changed my mind. In playing the memory issue comes up time and again, particularly with multiples. GREAT card, but not one i would like to see a lot of in constructed.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Maze of Ith" src="https://i.ormos.uk/e8/85/e885bfbce1f5f66ed4458b7ec29fe3840529519d8063d97242e80b29ba96b255.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Maze of Ith" src="https://i.ormos.uk/e8/85/e885bfbce1f5f66ed4458b7ec29fe3840529519d8063d97242e80b29ba96b255.jpg"></a></figure>
 
 Yes, Maze of Ith was a potential timeshifted card for a bit; it didn't last much longer after Matt's comment (and very annoying deck).
 

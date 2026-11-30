@@ -659,7 +659,7 @@ render_recovery:
 
 For spirit week, I'm going to revisit a creature I had the pleasure of previewing back when *Legions* came out: Seedborn Muse. Really, looking at any other card in a column that talks so much about different multiplayer formats would be inexcusable. The thing's high in the Hall, and many readers feel it should be #1. Whatever alternative format you play, Seedborn Muse is an absolute bomb. So today, we pay homage to this terrific card.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Seedborn Muse" src="https://i.ormos.uk/c5/75/c575c6b017a1378663397dcac088d5da66ecd6a64015c634651b262a6eab024b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Seedborn Muse" src="https://i.ormos.uk/c5/75/c575c6b017a1378663397dcac088d5da66ecd6a64015c634651b262a6eab024b.jpg"></a></figure>
 
 In [my preview article](/en/articles/seriousfun/2003/01-14-greens-new-wake-up-call) on Seedborn Muse, I put forth an Amazing Analysis, to wit:
 
@@ -685,7 +685,7 @@ They never really seemed to work out. Now, these things have gotten some good pr
 
 What sort of long game, you may ask? And what do they have to do with Seedborn Muse, since they don't tap for anything (except to attack)?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Opposition" src="https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Opposition" src="https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg"></a></figure>
 
 For me, the answer to both questions starts with Opposition. Opposition is a popular tournament card that has a much harder time in group play. Seedborn Muse, unsurprisingly, makes this enchantment ridiculous in the casual arena as well as the tournament arena. But the question becomes, how do you get enough resources to keep tapping stuff? How can you be certain you'll have enough creatures to untap/tap and suppress multiple opponents' threats?
 

@@ -218,7 +218,7 @@ render_recovery:
 対する浅原は Gary Wise 節香る白青超テンポフライングウィニー。  
  どう考えても《溶岩使いの技》に苦労するのが目に見えているため、勝負は高桑が《溶岩使いの技》を引く前にどれだけ浅原が大勢を決することができるかが焦点になるだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Lavamancer's Skill" src="https://i.ormos.uk/b0/d1/b0d1bbf85aba59c15fe26b914b08732ffa23d122c3b09af86a9451294d52ca98.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lavamancer's Skill" src="https://i.ormos.uk/b0/d1/b0d1bbf85aba59c15fe26b914b08732ffa23d122c3b09af86a9451294d52ca98.jpg"></a></figure>
 
 **Game 1**
 
@@ -268,7 +268,7 @@ render_recovery:
 
 だがそこは慎重に《冠毛の岩角獣》で挑発してみると・・・・やはり《意志を曲げる者》。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Willbender" src="https://i.ormos.uk/cf/b3/cfb349a420cb0222ec400099c58d06f07f3d166acb8bd766cd8b1beba91c8498.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Willbender" src="https://i.ormos.uk/cf/b3/cfb349a420cb0222ec400099c58d06f07f3d166acb8bd766cd8b1beba91c8498.jpg"></a></figure>
 
 もはや眼前はクリアになった。
 
@@ -301,7 +301,7 @@ render_recovery:
 
 運命の《うつろう爆発》は・・・・
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Erratic Explosion" src="https://i.ormos.uk/64/f1/64f19f84c50fe7971954e4174460c7373fcba035c6b736e0e96ab264f5c203f3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Erratic Explosion" src="https://i.ormos.uk/64/f1/64f19f84c50fe7971954e4174460c7373fcba035c6b736e0e96ab264f5c203f3.jpg"></a></figure>
 
 土地・・土地・・土地・・《覆い隠しの達人/Master of the Veil》！
 
@@ -336,7 +336,7 @@ render_recovery:
 
 《羽ばたく戦士》！
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wingbeat Warrior" src="https://i.ormos.uk/d1/a9/d1a933703343affc5e8e14a76e5037045fcd4fd42287533bee52a9c46dc574b0.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wingbeat Warrior" src="https://i.ormos.uk/d1/a9/d1a933703343affc5e8e14a76e5037045fcd4fd42287533bee52a9c46dc574b0.jpg"></a></figure>
 
 《水銀のドラゴン》に与えられた先制攻撃はそのまま高桑を葬り去り、浅原を決勝の舞台へと誘うことになった。
 

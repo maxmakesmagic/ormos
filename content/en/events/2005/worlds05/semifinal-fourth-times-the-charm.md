@@ -285,7 +285,7 @@ Katsuhiro Mori 1, Tomohiro Kaji 0
 
 Mori sideboarded in an interesting manner, taking out his Glare of Subduals completely:
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="greater good" src="https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="greater good" src="https://i.ormos.uk/43/67/4367d9e8e90536ac8693da668d61ac21b2b358613caea5fceae90e2f6df8304a.jpg"></a></figure>
 
 -3 Pithing Needle  
  -3 Glare of Subdual  
@@ -343,7 +343,7 @@ Mori's opening hand: Temple Garden, Llanowar Elves, Plains, Wood Elves, Selesnya
 
 I was then informed that the players were talking about how awesome Llanowar Elves are and how Mori had one and Kaji didn't. Mori shouted again as he summoned his Elves and Kaji got off to a slower start.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="congregation at dawn" src="https://i.ormos.uk/0c/55/0c5562ab68c0cd82d7f2313dc4a78b8853fc17c4307726a58144d22c0bb8d8f1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="congregation at dawn" src="https://i.ormos.uk/0c/55/0c5562ab68c0cd82d7f2313dc4a78b8853fc17c4307726a58144d22c0bb8d8f1.jpg"></a></figure>
 
 Mori built up more and more creatures, taking advantage of his mana superiority as he knew that Kaji didn't have any Wrath of Gods, so he had nothing to fear. Kaji was soon struggling to stay alive. He started with Glare of Subdual, but only had a Wood Elves in play, and Mori's board was something like this: Yosei, Arashi, two Selesnya Guildmages, Wood Elves, two Llanowar Elves, and seven lands.
 

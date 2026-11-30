@@ -1564,7 +1564,7 @@ render_recovery:
 ---
 I’m trying to wrap up this season of articles before I leave for Pro Tour-Chicago, where I will be providing coverage for the Sideboard. I’m really excited about this season, as the format has proven to be vital and ever-changing and not completely defined by the results of Pro Tour-Houston. In my previous article, I included a deck list designed by Mike Flores called “Black Thumb” that I played to a disastrous finish. I really liked the deck and was stubbornly going to tough it out and play it for my final two weeks of the season.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Psychatog" src="https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg"></a></figure>
 
 I actually managed to get Mike out of the house to playtest and we headed to Neutral Ground with a slightly retooled deck list and sought out playtest matches. The deck won the majority of its games against u-g, even in its clumsy initial build, but we weren’t so sure about the surging Psychatog deck that had been posting impressive finishes.
 
@@ -1582,7 +1582,7 @@ The day of the tournament at Neutral Ground coincided with Day One of GP-New Orl
 
 I was not too sure about this matchup before we started. Mike was pretty confident that they had a difficult time winning through our Edicts, Butchers and Deeds, but we really hadn’t tested the matchup thoroughly, as the deck had barely been a factor in the PTQs in my area.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cognivore" src="https://i.ormos.uk/9b/58/9b58318e4dc4014eee90afc8bdc25afd28c6c518eafb15be664c5ab435761a64.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cognivore" src="https://i.ormos.uk/9b/58/9b58318e4dc4014eee90afc8bdc25afd28c6c518eafb15be664c5ab435761a64.jpg"></a></figure>
 
 I lost the first game after a Haunting Echoes made a hard-cast Cognivore into a 2/2. Jesse was holding an Intuition and used it to dig out three Counterspells. Before long, his suddenly 9/9 ‘Vore killed me. I brought in the Chokes for the next two games and they went a little better for me. Jesse helped by activating his Village to attempt to block a 2/2 Dryad and he allowed my Edicts to become land destruction multiple times. Game three went exactly like Mike said it would with everything that Jesse Oathed up dying while my Dryad just kept getting larger.
 
@@ -1590,7 +1590,7 @@ Brian - 2 Jesse - 1
 
 ### Round Two: David Chung playing Rock
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Volrath's Stronghold" src="https://i.ormos.uk/d6/12/d612758b7d18fc76740f9df32348e725547e5c58dbf8c5f42e33cf0b3bd7d0a6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Volrath's Stronghold" src="https://i.ormos.uk/d6/12/d612758b7d18fc76740f9df32348e725547e5c58dbf8c5f42e33cf0b3bd7d0a6.jpg"></a></figure>
 
 David is the current Neutral Ground Grudge Match champion. He is waiting for YMG to crown their winner so he can attempt to win the title for Neutral Ground for the fifth consecutive season. There was a time when I would have been glad to be paired up against Dave, but he has been turning on the jets of late and is playing the best Magic of his life.
 
@@ -1600,7 +1600,7 @@ Brian - 0 Dave - 2
 
 ### Round Three: Dmitry Gutman playing Lackey Sligh
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Tangle Wire" src="https://i.ormos.uk/83/d6/83d653ade8f7fe33b7324eb4b48998a4fc9ac3e582bbc0fe1c11460dd8a44203.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tangle Wire" src="https://i.ormos.uk/83/d6/83d653ade8f7fe33b7324eb4b48998a4fc9ac3e582bbc0fe1c11460dd8a44203.jpg"></a></figure>
 
 Blah! As bad as the Sligh matchup is against u-g… that’s how bad this matchup is for Black Thumb. Game one, I get mauled by a turn one Lackey and I never recover momentum. Game two, a Tangle Wire doesn’t let me play any cards other than instants for a couple of turns and that’s enough to kill me.
 
@@ -1610,7 +1610,7 @@ Wow… I’m out before the fourth round even started, again. On the plus side, 
 
 ### Round Four: Josh Meckes playing Reanimator
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Diabolic Edict" src="https://i.ormos.uk/5a/29/5a29e9c475b8b5d860e92a3749dfeaff0e0b7590e98ac03339029b3ce1d46624.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Diabolic Edict" src="https://i.ormos.uk/5a/29/5a29e9c475b8b5d860e92a3749dfeaff0e0b7590e98ac03339029b3ce1d46624.jpg"></a></figure>
 
 Edicts, Butchers and Deeds proved too much for Josh after getting Duressed and Therapied a handful of times. Game two, Josh managed to reanimate a Symbiotic Wurm which would have been scary if I wasn’t holding three Deeds along with a bunch of Edicts.
 
@@ -1618,7 +1618,7 @@ Brian - 2 Josh - 0
 
 ### Round Five: Jimmy Xu playing Tinker
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Faceless Butcher" src="https://i.ormos.uk/75/a2/75a2ff903a651c4c710c88d49ccf69b2395529e0ba2568ef8be590cc21933f9e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Faceless Butcher" src="https://i.ormos.uk/75/a2/75a2ff903a651c4c710c88d49ccf69b2395529e0ba2568ef8be590cc21933f9e.jpg"></a></figure>
 
 Jimmy and I played round one of my last PTQ and he represented all of my wins on the day. He liked his chances with Tinker, even though he was not having a good day thus far. Game one saw me make a Dryad that eventually grew to 7/7. Jimmy’s draw was not outstanding and whenever he Tinkered for a Masticore or a Colossus, it was met with a Butcher or an Edict. Game two looked to be mine, but Jimmy found an Upheaval and was able to kill me with a Masticore. The third game went more like the first one. I think Jimmy made a mistake Tinkering for creatures when he could have gotten Null Brooch or Helix and then bided his time for the creatures, but I haven’t actually played with the deck this season so I don’t know for sure.
 

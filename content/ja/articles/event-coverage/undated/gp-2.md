@@ -263,7 +263,7 @@ render_recovery:
 チェックでいいパックを引くと、かならず使用パックは弱くなる。逆もまた真なり。これ、藤田流のオカルト。  
  「くそパックこーーーーーーーーい」と祈りながらチェックパックを開けると・・・
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Kamahl, Fist of Krosa" src="https://i.ormos.uk/b3/08/b3083d048207280bafea9fddc882841ba41c921a89a797a8267a32b4730f2bc4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Kamahl, Fist of Krosa" src="https://i.ormos.uk/b3/08/b3083d048207280bafea9fddc882841ba41c921a89a797a8267a32b4730f2bc4.jpg"></figure>
 
 いきなり《クローサの拳カマール/"Kamahl, Fist of Krosa"》《ドラゴンの休息地/Dragon Roost》降臨で目の前真っ暗に、「またやってもた」と思いながらチェックを進めると、ん？ろくなコモンが無いぞこのパック、っていうかレアだけ？このパック？？　正直弱ぇぇぇぇ！！！！レアさえ引いて対策されなければ勝てそうだけど、あんま引きたくないパック。このパックを使う人には悪いけど、法則どうりなら今回はいけそうな予感。
 
@@ -283,7 +283,7 @@ render_recovery:
 
 さて、この狭いカード選択から作ったデッキ同士が戦うとどうなるでしょうか？次に進む前に考えてください。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dragon Roost" src="https://i.ormos.uk/b3/b9/b3b93e8ad604c9b6288323cd787cba15c4ce15dae936a247877b04adc99cb1f7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dragon Roost" src="https://i.ormos.uk/b3/b9/b3b93e8ad604c9b6288323cd787cba15c4ce15dae936a247877b04adc99cb1f7.jpg"></figure>
 
 ずばり、試合がすごく長引きます（土地事故は除く）。弱いカード単体では所詮ライフを削れません。どちらかの決め技が決まるか、対処不能のレアが出るか、どちらかまで微妙な綱引きを繰り返しながらデュェルは続きます。で、長引くということにより、どういうカードにメリットがあり、デメリットがあるか、という事がカード選択に大きく影響を及ぼします。一つ例をあげると長引くとお互いたくさんカードを引けますし、たくさん引くという事はもちろん土地もたくさん並びます。４ 枚入ってる土地が ２ 枚並ぶなんて良くある話。つまり、シールドでは 3 色目の《ドラゴンの休息地/Dragon Roost》はあり、です。
 
@@ -293,7 +293,7 @@ render_recovery:
 
 さて、 3 色目を入れるか入れないかが今回のように「いまいちさん」なパックを引いたときはカギ。九州は今回よりひどかったので 4 色入れたぐらい。で、3 色ぶんぶんに期待作戦にするか、あるいは 2 色にして相手が事故った時は美味しく頂く作戦にするか、少し悩む。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></figure>
 
 おっとっと、そういえば青と白忘れてたり。一応パッと目を通してみる。白は、っと連邦の白い奴（《賛美されし天使/Exalted Angel》）でもおらんかなー？
 
@@ -303,7 +303,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Quicksilver Dragon" src="https://i.ormos.uk/33/a3/33a3718f27f5bc1b31fc7ce070e38ef77900744b6cd9b5255e7f6f8ab820bdb6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Quicksilver Dragon" src="https://i.ormos.uk/33/a3/33a3718f27f5bc1b31fc7ce070e38ef77900744b6cd9b5255e7f6f8ab820bdb6.jpg"></figure>
 
 変異もあるし、さすがにこいつはスプラッシュする価値大。3 色決定。後は基本性能をクリアしいてるカード、アドバンテージを取れるカード、いつ引いても活躍できる能力を持ったカード、と選んで並べてみる。うーん 3 枚ほど足りない。しかたなく全体のバランスを見てみると《火花鍛冶/Sparksmith》が 2 体いるのに他にゴブリンが １ 体しかない、とりあえず《詮索好きなゴブリン/Nosy Goblin》を足すことに。
 
@@ -311,7 +311,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mistform Wall" src="https://i.ormos.uk/b1/09/b10967cb5cf11f4448e43e7686c3704e7ad429d570dc796d0e8790e26037684a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mistform Wall" src="https://i.ormos.uk/b1/09/b10967cb5cf11f4448e43e7686c3704e7ad429d570dc796d0e8790e26037684a.jpg"></figure>
 
 しかも　デッキには《幸運を祈る者/Wellwisher》《溶岩使いの技/Lavamancer's Skill》もあってなかなかのシナジィを醸し出しくれそう。
 
@@ -321,7 +321,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Krosan Colossus" src="https://i.ormos.uk/a7/de/a7ded6e1381017b20edc178e445d11e71ad7b42a54af0940a53da0c9bea564f5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Krosan Colossus" src="https://i.ormos.uk/a7/de/a7ded6e1381017b20edc178e445d11e71ad7b42a54af0940a53da0c9bea564f5.jpg"></figure>
 
 デッキの手応えはまぁまぁといったところ、少し弱めだけど 3 枚レア入ってるし 6-2 できるかな？　その他のレア達
 
@@ -331,7 +331,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Stag Beetle" src="https://i.ormos.uk/3f/01/3f0117560b22ccd1d66182a4cc84c370eb82efef0e04e2056db66af103a789c7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Stag Beetle" src="https://i.ormos.uk/3f/01/3f0117560b22ccd1d66182a4cc84c370eb82efef0e04e2056db66af103a789c7.jpg"></figure>
 
 結果は無事　7-1 初日はなんとか突破しました。勝ち方も思った通り、壁コンボで半分のデュエルを、残りをドラゴンと緑のビーストで取るって感じで、まぁそこそこ満足の行く構築でした。  
  しかし《蒸気の連鎖/Chain of Vapor》を毎回《詮索好きなゴブリン/Nosy Goblin》とサイドチェンジしてたり。まだまだ完璧にはほど遠いようです。
@@ -357,7 +357,7 @@ render_recovery:
 一方、僕の方はというとほとんど白単でピックが進んでおり、ソルジャーメインのデッキはほぼ確定の状態で、補色を何色にするかを検討に入っていた。基本的にオンスロートドラフトにおいては白青は弱点が明確で、《火花鍛冶/Sparksmith》に代表されるシステムクリーチャーにすこぶる弱い。さらに今回、バウンスがコモンには無く、一旦出てしまったシステムクリーチャーはほぼ野放しになってしまう。そう考えて補色は赤か黒で除去の廻ってきた方にしよう、硬い決意で青をやめてドラフトを進めることに。  
  そして下家の尋君の開けたパックに《未来予知/Future Sight》が入ってるのを見て、やっぱりこれは神が僕に青を止めろと言ってるに違いない、と一人で納得してるとなぜか一周して目の前に、
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Future Sight" src="https://i.ormos.uk/d7/cc/d7cc0b28fd836d143dbcc219fac1e8e4593644ec1034c86d7984de4a7acfc033.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Future Sight" src="https://i.ormos.uk/d7/cc/d7cc0b28fd836d143dbcc219fac1e8e4593644ec1034c86d7984de4a7acfc033.jpg"></figure>
 
 いったい何が硬かったのか、自分でもわからないまま青白に確定。結局、この後色が変わることなく「《火花鍛冶/Sparksmith》出るなー」と祈りながらドラフト。祈りが通じたのか《火花鍛冶/Sparksmith》は卓に一枚しか出ず、さらに自分の開けた 2 ，3 パック目のレアが《未来予知/Future Sight》《共同の功績/Shared Triumph》と幸運もあって、青白でもなんとか戦えそうなデッキには仕上がった・・・はず。  
  　練習を通じて青白初体験、果たしてうまくいきますか？
@@ -369,7 +369,7 @@ render_recovery:
 
 早速自分のパックをオープンすると、まず最初に目に入ったのが《陽光の突風/Solar Blast》パーっと並べながら、他にたいしたのが無いのでこれで決まりかな？　と思いながら一番下ののレアを見ると《神話的体形/Mythic Proportions》が。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mythic Proportions" src="https://i.ormos.uk/3e/e4/3ee4c7c15b79f05e9eb631e645ab937f863381856464d312c7096a44712fed32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mythic Proportions" src="https://i.ormos.uk/3e/e4/3ee4c7c15b79f05e9eb631e645ab937f863381856464d312c7096a44712fed32.jpg"></figure>
 
 こいつは困った。赤青決めうちか、それとも緑に行くかしばし悩む。そこでパッと目に入ったのが小宮のＴシャツで、なんと青マナのＴシャツを着てる事に気がついた。そりゃそうだブルーマスター（自称）の名にかけて小宮は青に違いない！
 
@@ -377,7 +377,7 @@ render_recovery:
 
 まず基本的に緑の相棒は赤か黒でないといけない。これは何度もエルフビーストデッキを練習で使ってて思ったことなんだけど、緑はかなり長期戦になることが多い。で、長期戦になるってことは、相手のデッキに入ってるシステムクリーチャーを引かれやすくなるので、それを除去できる赤か黒と組み合わせないとかなり全勝は難しいと思う。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Haunted Cadaver" src="https://i.ormos.uk/5d/9f/5d9fb0fd59b1ec6130e29a4e261cbc5775ba5520f8974faf8f1df82ac4446391.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Haunted Cadaver" src="https://i.ormos.uk/5d/9f/5d9fb0fd59b1ec6130e29a4e261cbc5775ba5520f8974faf8f1df82ac4446391.jpg"></figure>
 
 で、結局二色目に選んだのは黒。たいした理由もなく、ただ除去が取れたのが黒だったというだけ。あといいタイミングで変異クリーチャーの《憑依された死者/Haunted Cadaver》を取れたのも黒に行きやすかった理由の一つ。今回の《憑依された死者/Haunted Cadaver》や《スカークの猛士/Skirk Commando》は緑と組むと変異状態のとき異常に通りやすくなるので効果を発揮しやすく、気持ち点数が上がるクリーチャーの一つなのでエルフファンの人は覚えておいて損無しです。
 
@@ -412,7 +412,7 @@ render_recovery:
 
 その後も赤青の必要パーツを着々と集めるナカシュー。《火花鍛冶/Sparksmith》を無視して《溶岩使いの技/Lavamancer's Skill》などは最たるもので、明らかに練習を一緒にやっていたのをまねてドラフトしている！！
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elvish Pathcutter" src="https://i.ormos.uk/98/13/98136c4a909e8d01f859100d5fbe6f566e79917470b8c4c214b7274224548b7e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Elvish Pathcutter" src="https://i.ormos.uk/98/13/98136c4a909e8d01f859100d5fbe6f566e79917470b8c4c214b7274224548b7e.jpg"></figure>
 
 こ、これは困った、上上で同じコンセプトでデッキを組まれてはさすがに苦しい。この時点で赤青を放棄し緑に戻る。しぶしぶ緑の必要パーツを集め出す事にして、対面の尋君の動向を分析することに。尋君も上の色がいまいちまとまらず色を決めかねてるようで、黒は確信できても二色目はなんか均等に取ってるように見えて、なかなか自信がもてませんでした。
 
@@ -443,7 +443,7 @@ render_recovery:
 
 これじゃいまいち目立たないよ。とかなりくだらない事を考えながらデュエルを。結果は僅差で勝利っていうか三本目アタックしたの二回だしー、っていうか《卑劣なアヌーリッド/Wretched Anurid》のせいで先手ゲーだしー。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wretched Anurid" src="https://i.ormos.uk/55/74/5574d9166a4206a79a0da93149b52a167db430abbd8e9b40cc4ac06dc4990eb9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wretched Anurid" src="https://i.ormos.uk/55/74/5574d9166a4206a79a0da93149b52a167db430abbd8e9b40cc4ac06dc4990eb9.jpg"></figure>
 
 で、二回戦あっさりウィザード＋《溶岩使いの技/Lavamancer's Skill》を二回決められて死亡。俺がそのデッキやりたかったのにー！！
 

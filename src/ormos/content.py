@@ -24,6 +24,7 @@ if TYPE_CHECKING:
 
 _FRONT_MATTER_START = "---\n"
 _FRONT_MATTER_END = "\n---\n"
+_MARKDOWN_BASE_URL = "https://github.com/maxmakesmagic/ormos/blob/main/content"
 _YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 _UNKNOWN_PUBLICATION_DAYS = frozenset({date(1969, 12, 31), date(1970, 1, 1)})
 _RAW_TABLE = re.compile(r"<table\b[^>]*>.*?</table\s*>", re.IGNORECASE | re.DOTALL)
@@ -94,6 +95,7 @@ _BODY_CLEANER = nh3.Cleaner(
     },
     tag_attribute_values={
         "div": {"class": {"image-reveals"}},
+        "figure": {"class": {"card-frame"}},
         "td": {"align": {"left", "center", "right"}},
         "th": {"align": {"left", "center", "right"}},
     },
@@ -322,6 +324,8 @@ class ArticleSource:
             flash_puzzle=any(item.image_digest for item in embeds),
             event_path=event_path,
             event_label=event_label,
+            # The Markdown filename under content/ mirrors the canonical route.
+            markdown_url=f"{_MARKDOWN_BASE_URL}{document.path}.md",
             wayback_url=self.wayback_url if web_url(self.wayback_url) else "",
             description=description,
             image_url=self.image_url if web_url(self.image_url) else "",

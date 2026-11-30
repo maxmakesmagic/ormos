@@ -517,7 +517,7 @@ Leong は新たにプレッシャーをかけるべく、《ゴブリンの軍�
 
 《原野の脈動/Pulse of the Fields》！
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Pulse of the Fields" src="https://i.ormos.uk/30/2f/302fec58f3ab2758518b99de74a5b1758bd5995d2f37a1fde4f04ffb129d2399.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Pulse of the Fields" src="https://i.ormos.uk/30/2f/302fec58f3ab2758518b99de74a5b1758bd5995d2f37a1fde4f04ffb129d2399.jpg"></a></figure>
 
 森のライフってば、みるみるぐんぐん急上昇。更にその横には《等時の王笏/Isochron Scepter》があるわけで。
 
@@ -563,7 +563,7 @@ Leong はフェッチランドをセット。これを起動してライブラ�
 
 気合いを込め、叩き付けるようにドローする森。だが、行ったアクションは、《金属モックス/Chrome Mox》に《対抗呪文/Counterspell》を刻印だ。土地・除去、その何れも引けていないのである。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Magma Jet" src="https://i.ormos.uk/b9/7d/b97dee9eb703fbb7aaab030a3fdc256da28ba1a898eadb510e5f40086532003a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Magma Jet" src="https://i.ormos.uk/b9/7d/b97dee9eb703fbb7aaab030a3fdc256da28ba1a898eadb510e5f40086532003a.jpg"></a></figure>
 
 そこから、《稲妻のらせん/Lightning Helix》や《吸収/Absorb》、《対抗呪文/Counterspell》といったカードで必死の防戦を続ける森だが、いかんせん相手の動きが細かい。１マナのカードに２マナ以上のカードで対処をしているわけで、ついつい隙が出来てしまうのだ。それをまとめて流す《神の怒り/Wrath of God》でも引ければ違うのだが、そうはならず、森の前には、二体の《渋面の溶岩使い/Grim Lavamancer》と《ゴブリンの軍団兵/Goblin Legionnaire》が並んでしまった。
 

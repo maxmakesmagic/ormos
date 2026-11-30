@@ -403,7 +403,7 @@ render_recovery:
 
 **■Pack 1**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Errant Ephemeron" src="https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Errant Ephemeron" src="https://i.ormos.uk/2c/d8/2cd80c001c3b311f67f296664f8c13ff249dd1b752d43ef5767e2430fc7deabf.jpg"></a></figure>
 
 1 《遍歴のカゲロウ獣／Errant Ephemeron》  
  2 《時間の孤立／Temporal Isolation》  
@@ -446,7 +446,7 @@ render_recovery:
 
 **■Pack 2**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Psionic Sliver" src="https://i.ormos.uk/b6/bb/b6bbceba1b2b60c56b309cdd54625148c1cfb09411f53d6e62dd1ba6b03f1e50.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Psionic Sliver" src="https://i.ormos.uk/b6/bb/b6bbceba1b2b60c56b309cdd54625148c1cfb09411f53d6e62dd1ba6b03f1e50.jpg"></a></figure>
 
 1 《トゲ尾の仔ドレイク/Spiketail Drakeling》  
  2 《遍歴のカゲロウ獣/Errant Ephemeron》  
@@ -494,7 +494,7 @@ render_recovery:
 もともと森が狙っていたアーキタイプである青白待機の場合、序盤の軽量の待機で場の優位を確立し、中盤以降の相手のスペルを文字通り  
  「キャンセル」して反撃の芽を摘む《取り消し/Cancel》は必須パーツのひとつといっても良い。カードパワー的にも《取り消し/Cancel》が上だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Spiketail Drakeling" src="https://i.ormos.uk/bb/21/bb215f2cfda04f20286359a2863f1c450f0af7da0dd6142a18627bd8c215632a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spiketail Drakeling" src="https://i.ormos.uk/bb/21/bb215f2cfda04f20286359a2863f1c450f0af7da0dd6142a18627bd8c215632a.jpg"></a></figure>
 
 だが、森のピックは《監視スリヴァー/Watcher Sliver》。少しでもスリヴァーの頭数が必要なのはもとより、この《監視スリヴァー/Watcher Sliver》の+0/+2を与える能力が《心霊スリヴァー/Psionic Sliver》と強力なシナジーを発揮する。
 

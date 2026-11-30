@@ -433,7 +433,7 @@ render_recovery:
 
 As *Future Sight* underwent the changes all sets do in development, trying to adhere to a set of guidelines regarding which *Future Sight* cards were supposed to be "timeshifted" and which were supposed to be "normal" was a challenge for the developers. The timeshifted cards were, as a group, supposed to be indicative of the game's future, mainly by highlighting things we "haven't done yet"—either extrapolations of existing mechanics or bizarre new lines of text.
 
-<table><tbody><tr><td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Guardian of the Guildpact" src="https://i.ormos.uk/7e/af/7eaff8d8ad21077ae2df0b2522a9f265a74b672132ffede34a713c16de179a2d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;<tr><td><i>From the future?</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Guardian of the Guildpact" src="https://i.ormos.uk/7e/af/7eaff8d8ad21077ae2df0b2522a9f265a74b672132ffede34a713c16de179a2d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td><i>From the future?</i></td>&#10;</tr>&#10;</tbody></table>
 
 To me, the problem with that separation is that extrapolations and bizarre lines of text appear in lots of **Magic** sets; they aren't something we're saving for some who-knows-when future date. Just look at *Ravnica* block and you'll see stuff like "protection from multicolored," "nonbasic landwalk," "Players can't search libraries this turn," and "If Leyline of Lifeforce is in your opening hand, you may begin the game with it in play," all stuff that probably would have qualified to be timeshifted had we saved it all for *Future Sight*.
 
@@ -473,7 +473,7 @@ With that stuff out of the way, I want to look at a handful of cards that weren'
 
 **Muraganda Petroglyphs**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Muraganda Petroglyphs" src="https://i.ormos.uk/bf/0c/bf0cdfbf761f32f7e910412d4c961ccbfce4e054296177563defeb1073bcb80e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Muraganda Petroglyphs" src="https://i.ormos.uk/bf/0c/bf0cdfbf761f32f7e910412d4c961ccbfce4e054296177563defeb1073bcb80e.jpg"></a></figure>
 
 We have certainly hinted at creatures having no abilities on cards that remove abilities like Humility and Ovinize, and we've given a subset of creatures +2/+2 before as well on Day of Destiny. The breakthrough on this particular card, then, is the direct benefiting of creatures with no abilities.
 
@@ -483,7 +483,7 @@ The reason I'm happy to say that this card is "from the future" as opposed to be
 
 **Bonded Fetch**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Bonded Fetch" src="https://i.ormos.uk/8e/01/8e01540886b883509e437bcecfc7cf017c3ae580157846aae73ad357642ab2ea.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bonded Fetch" src="https://i.ormos.uk/8e/01/8e01540886b883509e437bcecfc7cf017c3ae580157846aae73ad357642ab2ea.jpg"></a></figure>
 
 While Bonded Fetch's first line of text is technically new, it's composed of old keywords that represent even older abilities, and the second line appears on cards all the time, including Merfolk Looter and Thought Courier.
 
@@ -493,7 +493,7 @@ There were discussions during development, however, that could have really cemen
 
 **Ghostfire**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ghostfire" src="https://i.ormos.uk/68/91/6891f381bdf13c8ad3add12fb305260759191b9010d22d9f7d103091864629f1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ghostfire" src="https://i.ormos.uk/68/91/6891f381bdf13c8ad3add12fb305260759191b9010d22d9f7d103091864629f1.jpg"></a></figure>
 
 We have certainly done characteristic-defining—or, more specifically, color-defining—text on cards before. See Crookshank Kobolds and Ancestral Vision for examples. We've also given color to colorless cards before; just look at Transguild Courier.
 
@@ -503,7 +503,7 @@ There was a bit of resistance to the colorless frame idea from people hoping to 
 
 **Boldwyr Intimidator**
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Boldwyr Intimidator" src="https://i.ormos.uk/c3/2d/c32dd55023d6b6bede4278bcb86d74fbb1071f60548126d396468e383e8d5950.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Boldwyr Intimidator" src="https://i.ormos.uk/c3/2d/c32dd55023d6b6bede4278bcb86d74fbb1071f60548126d396468e383e8d5950.jpg"></a></figure>
 
 The "future" shtick with the Intimidator is that it mentions a creature type that isn't (yet) supported in the game—and a particularly hilarious one at that. The Coward-Warrior interaction is terrifically flavorful, and that's why this card "works."
 
@@ -553,7 +553,7 @@ I felt that one carefully placed "joke" of text that meant nothing at all right 
 > 
 > Splorgs you control have ideal traits. Splorg missions can't be aborted.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Steamflogger Boss" src="https://i.ormos.uk/b2/11/b2111505e3cb889c1218031c6f2e7e19e991b6c68d02da9402e99c906d6f8942.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Steamflogger Boss" src="https://i.ormos.uk/b2/11/b2111505e3cb889c1218031c6f2e7e19e991b6c68d02da9402e99c906d6f8942.jpg"></a></figure>
 
 The team liked the idea and chose the "erects two monuments" one. Over time, even sillier words were chosen to reinforce the absurdity of the text—"assemble" and "Contraption."
 

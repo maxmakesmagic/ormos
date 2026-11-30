@@ -1433,7 +1433,7 @@ render_recovery:
 
 やはりウェイクとゴブリンの両方がスカージ後大幅に強化されたことを考えると、物足りなくなってしまっています。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Naturalize" src="https://i.ormos.uk/85/bd/85bd311e3b25a7b2e9e22122732902c6ad4b76a4e975d2d4d62875a4412a084b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i><a>《ミラーリの目覚め/Mirari's Wake》</a>を見逃すことはできない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Naturalize" src="https://i.ormos.uk/85/bd/85bd311e3b25a7b2e9e22122732902c6ad4b76a4e975d2d4d62875a4412a084b.jpg"></figure><br><i><a>《ミラーリの目覚め/Mirari's Wake》</a>を見逃すことはできない</i></td>&#10;</tr>&#10;</tbody></table>
 
 特に対ウェイク、以前なら《ミラーリの目覚め》はただのマナブーストカードだったはずが、現状では放置しておくと《正義の命令/Decree of Justice》との組み合わせで瞬殺されてしまうため、破壊せざるを得ません。
 
@@ -1455,7 +1455,7 @@ render_recovery:
 
 ミラーマッチなどを考えるとメイン投入はやや躊躇われるところではありますが、ゴブリン召集とは違い豊富な火力を入れることができ、長期的な《包囲攻撃の司令官/Siege-Gang Commander》よりも瞬発的な《焦熱の火猫/Blistering Firecat》を採用している赤単ゴブリンにとっては、たとえ同系のビートダウンに対しても悪くないカードとなるのです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sulfuric Vortex" src="https://i.ormos.uk/aa/fe/aafe62c68e3066b9577e5bae53409b1cf348e8187c42a54ccb2ba8b8696498d6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>サイドボードのカードと誰が決めた？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Sulfuric Vortex" src="https://i.ormos.uk/aa/fe/aafe62c68e3066b9577e5bae53409b1cf348e8187c42a54ccb2ba8b8696498d6.jpg"></figure><br><i>サイドボードのカードと誰が決めた？</i></td>&#10;</tr>&#10;</tbody></table>
 
 ステロイドに対しては効果が薄い、というよりはこちらの敗因にもなるとはいえ、もとより《激発/Violent Eruption》などを擁するステロイドは相性が良くないため考えても仕方ありません。
 
@@ -1497,7 +1497,7 @@ render_recovery:
 
 なかなか面白い試みです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Read the Runes" src="https://i.ormos.uk/24/54/24544f6062ba867accee7b73f1ad9e7f387352a96ef4d16ff15e0274f05d82e0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《総帥の召集/Patriarch's Bidding》と組めば強いのは確かなのだが</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Read the Runes" src="https://i.ormos.uk/24/54/24544f6062ba867accee7b73f1ad9e7f387352a96ef4d16ff15e0274f05d82e0.jpg"></figure><br><i>《総帥の召集/Patriarch's Bidding》と組めば強いのは確かなのだが</i></td>&#10;</tr>&#10;</tbody></table>
 
 一方の Lauriol 。
 
@@ -1545,7 +1545,7 @@ render_recovery:
 
 さらに対ウェイクを考えると手札破壊を必須パーツと言っても過言ではないのですが、《強迫》のスペースに Nassif が選んだのは《脅迫状/Blackmail》。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Blackmail" src="http://www.wizards.com/global/images/magicjp/general/Blackmail.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《強迫》の穴を埋めることができるか</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Blackmail" src="http://www.wizards.com/global/images/magicjp/general/Blackmail.jpg"></figure><br><i>《強迫》の穴を埋めることができるか</i></td>&#10;</tr>&#10;</tbody></table>
 
 手札を一度に見ることができないので《陰謀団式療法》との相性が良いとは言いがたいものの、どんなカードでも落とせるというメリットがあります。
 
@@ -1587,7 +1587,7 @@ render_recovery:
 
 これに定番の《消えないこだま/Haunting Echoes》を加えれば、既存のコントロールより攻撃力の高い、白黒コントロールが完成ということになります。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Interrogator" src="http://www.wizards.com/global/images/magicjp/general/Cabal_Interrogator.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i><a>《強制/Compulsion》</a>に対抗するために</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Cabal Interrogator" src="http://www.wizards.com/global/images/magicjp/general/Cabal_Interrogator.jpg"></figure><br><i><a>《強制/Compulsion》</a>に対抗するために</i></td>&#10;</tr>&#10;</tbody></table>
 
 とはいえ。
 
@@ -1625,7 +1625,7 @@ Sol Malka と言えばエクステンデッドで今も親しまれる Malka-Dea
 
 どうにも《生ける願い》《納墓》を便利にしようとするあまり、デッキのスペースを圧迫し過ぎてしまったような感じです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Entomb" src="https://i.ormos.uk/ad/27/ad27eb78e7ee9d9bc2e81cd2981dce5e1dacc1ceddcbd2fff73cab0301b59518.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>これも《教示者/Tutor》？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Entomb" src="https://i.ormos.uk/ad/27/ad27eb78e7ee9d9bc2e81cd2981dce5e1dacc1ceddcbd2fff73cab0301b59518.jpg"></figure><br><i>これも《教示者/Tutor》？</i></td>&#10;</tr>&#10;</tbody></table>
 
 結局のところこれは Malka-Death ではありません。
 
@@ -1655,7 +1655,7 @@ Sol Malka と言えばエクステンデッドで今も親しまれる Malka-Dea
 
 実際問題この白青コントロールにしても《物語の円/Story Circle》は使っていません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Story Circle" src="https://i.ormos.uk/05/35/0535aec56fab4f964767e9dd63c4b7222890f59198056e88322ac7663aa139b9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>純粋白青にも入らず…</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Story Circle" src="https://i.ormos.uk/05/35/0535aec56fab4f964767e9dd63c4b7222890f59198056e88322ac7663aa139b9.jpg"></figure><br><i>純粋白青にも入らず…</i></td>&#10;</tr>&#10;</tbody></table>
 
 デッキの構成はビートダウンを強く意識したもので、定番の《神の怒り》に《行き詰まり/Standstill》＆バウンス（《送還/Unsummon》《蒸気の連鎖/Chain of Vapor》）。
 
@@ -1697,7 +1697,7 @@ Sol Malka と言えばエクステンデッドで今も親しまれる Malka-Dea
 
 無論それでも諦めなかったプレイヤーがいたわけで、以前よりさらに増量された除去でなんとか踏ん張っている…ように見えます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>消えて嬉しい人も多いはず</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></figure><br><i>消えて嬉しい人も多いはず</i></td>&#10;</tr>&#10;</tbody></table>
 
 何しろ確実なカウンターをほとんど無くしたサイカトグがやれることといったら除去と《激動》くらいしか無く、増やせるものは除去だけ。
 

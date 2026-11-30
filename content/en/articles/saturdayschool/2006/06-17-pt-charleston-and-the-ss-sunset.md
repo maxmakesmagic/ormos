@@ -427,7 +427,7 @@ Pro Tour--Charleston is in full swing. Teams are playing for the elusive PT Cham
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Demonfire" src="https://i.ormos.uk/9c/e2/9ce2906d2a4de39a4593f155f93ee786eaffdc8c0225a96492ef8e387b4b2918.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Demonfire" src="https://i.ormos.uk/9c/e2/9ce2906d2a4de39a4593f155f93ee786eaffdc8c0225a96492ef8e387b4b2918.jpg"></a></figure>
 
 **Q**: I play Demonfire with nothing left in my hand. My friend counters it with Remand. My friend said the Demonfire is countered because it doesn't really go to the graveyard - it just goes back to your hand. --Anthon
 
@@ -453,7 +453,7 @@ Pro Tour--Charleston is in full swing. Teams are playing for the elusive PT Cham
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Flame-Kin War Scout" src="https://i.ormos.uk/12/26/12265868b267bbbe4bc0364b307199e4af607e42137d86930651f98d207cdddd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Flame-Kin War Scout" src="https://i.ormos.uk/12/26/12265868b267bbbe4bc0364b307199e4af607e42137d86930651f98d207cdddd.jpg"></a></figure>
 
 **Q**: Can you explain the timing and outcome when I play Ogre Savant (with ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)) when my opponent has a Flame-Kin War Scout in play? I want to bounce my own Ogre with its ability and have the Flame-Kin's sac activate, thus saving my guy and killing his. Does it have to do with whose turn it is? --Jasper T.
 
@@ -493,7 +493,7 @@ Pro Tour--Charleston is in full swing. Teams are playing for the elusive PT Cham
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Invoke Prejudice" src="https://i.ormos.uk/45/88/458826b05cb8e59d72fa93edbfd59c647621c31755ce2ebd2899ade1ddd25dea.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Invoke Prejudice" src="https://i.ormos.uk/45/88/458826b05cb8e59d72fa93edbfd59c647621c31755ce2ebd2899ade1ddd25dea.jpg"></a></figure>
 
 **Q**: If I have an Invoke Prejudice in play but no creatures, do my opponents still have to pay the extra X? --Kevin
 
@@ -523,7 +523,7 @@ Pro Tour--Charleston is in full swing. Teams are playing for the elusive PT Cham
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wall of Glare" src="https://i.ormos.uk/82/0f/820ff29bec7ce80db07d4e67c9908a9e13ef1bdab8c3924878b3f61c34d6ec2e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wall of Glare" src="https://i.ormos.uk/82/0f/820ff29bec7ce80db07d4e67c9908a9e13ef1bdab8c3924878b3f61c34d6ec2e.jpg"></a></figure>
 
 **Q**: If I have a Wall of Glare with first strike. I block eight 2/2s and play Righteousness. Does Wall of Glare deal its damage to all of the weenies or just one but still block damage from the others? --Erik
 

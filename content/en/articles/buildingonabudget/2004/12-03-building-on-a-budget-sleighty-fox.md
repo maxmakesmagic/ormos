@@ -363,7 +363,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sleight of Mind" src="https://i.ormos.uk/3e/4a/3e4ad8b5efad070160a7906a4d72ee7f299ab0f5b02c512565efe70a48014d8d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sleight of Mind" src="https://i.ormos.uk/3e/4a/3e4ad8b5efad070160a7906a4d72ee7f299ab0f5b02c512565efe70a48014d8d.jpg"></a></figure>
 
 Once upon a time, in a land far, far away, there was a deck. This deck wasn’t like all the other decks. It was special. It did things that all the other decks wanted to do, but were not allowed. This deck broke all the rules. It was a rebel. It had an adoring public. For throwback week, I wanted to bring an old school deck back to life in this new format with *Champions of Kamigawa*. I found my subject when reminiscing about the decks of the past, and stumbling on a deck that just broke all the rules. You could say it re-wrote the book. In fact, it was probably the only Blue/White aggro archetype of its time.
 
@@ -385,7 +385,7 @@ Needless to say, if you want to have a lot of fun watching your opponents suffer
 
 While you could play all of these, I decided to only go with the first two (Mind Bend and Swirl the Mists), since they are the most efficient. However, there is one more special color dabbler that has snuck into the mix:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Eight-and-a-Half-Tails" src="https://i.ormos.uk/56/17/5617f673779aa8ebf40e1b7db745afb4224c2230646e929f756e9b1c26dc328a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Eight-and-a-Half-Tails" src="https://i.ormos.uk/56/17/5617f673779aa8ebf40e1b7db745afb4224c2230646e929f756e9b1c26dc328a.jpg"></a></figure>
 
 This guy is better than Purelace on a stick! Um, scratch that, I was trying to say he was good, but comparing him to Purelace might not be the best approach. So let's just leave it at "there are plenty of cool things that can be done with the Fox." 
 

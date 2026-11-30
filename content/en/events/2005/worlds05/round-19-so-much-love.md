@@ -345,7 +345,7 @@ On the other side of the table, Postema prepared to fight off Hammer's Boros hoa
 
 As the draft progressed, Oomens picked up two Incite Hysteria, a Rain of Embers, a Leave no Trace, and a Cleansing Beam in the hope of neutralizing Nitter's potentially large army of Saprolings and their super-bomb enchantment. In retaliation, Nitter grabbed two Bathe in Light and two Caregivers in the hope of stopping Oomens' Radiance spells. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Glare of Subdual" src="https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Glare of Subdual" src="https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg"></a></figure>
 
 To round out the draft, Hammer picked up a Char through Oomens, who picked a Viashino Fangtail over the four-damage burn spell. Nygaard added a Hex to his pool, and Nitter was rewarded in the last pack with another Glare of Subdual.
 
@@ -357,7 +357,7 @@ Being the intrepid reporter I so obviously am, I took it upon myself to ask each
 
 The Netherlands were much more confident of their impending victory, even though all Oomens could do during deck construction was grin and shake his head at Nitter's luck. Van Noordenburg seemed happy with his trio of Sewerdregs against a deck that played both Swamp-based guilds, and Postema decided to leave the Tunnel Vision half of his Tunnel Vision, Junktroller combo in the sideboard.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sewerdreg" src="https://i.ormos.uk/16/63/1663da100a1efa5507005b4d703c5530c8fe4148dd14ce7dc04d83e4bef135a9.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sewerdreg" src="https://i.ormos.uk/16/63/1663da100a1efa5507005b4d703c5530c8fe4148dd14ce7dc04d83e4bef135a9.jpg"></a></figure>
 
 "On modo for sure, but not here. No way would I play it at Worlds," Bas rationalized.
 
@@ -371,7 +371,7 @@ Both players shared a laugh and a high-five as they presented their decks to eac
 
 Nitter mulliganed a one-lander in Game 1, and it wasn't long before Oomens overran him with a Sell-Sword Brute, a Veteran Armorer and a Viashino Slasher, while his Loxodon Gatekeeper kept Nitter from getting any semblance of a defense up and running. 
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Loxodon Gatekeeper" src="https://i.ormos.uk/3a/66/3a665ecda4943d443d5ce765931a63dd6a656eece6f2a10bf320896f98262b5a.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Loxodon Gatekeeper" src="https://i.ormos.uk/3a/66/3a665ecda4943d443d5ce765931a63dd6a656eece6f2a10bf320896f98262b5a.jpg"></a></figure>
 
 "I feel bad reaching for my sideboard," Oomens quipped. "No Glare, that has to be the most unlucky ever."
 

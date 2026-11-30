@@ -111,7 +111,7 @@ render_recovery:
 
 With the advent of the [Oracle card reference](https://web.archive.org/web/20020809000000/http://www.wizards.com/dci/main.asp?x=oracle), the wording of many old cards has been updated to reflect more "modern" terms and mechanics. Here are three such cards from *Arabian Nights*.
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Rukh Egg" src="https://i.ormos.uk/a2/3a/a23a3a6488a31c3e4ecee9eb3522003e73c1c19eb1120201219095ccb30b68d3.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Rukh Egg" src="https://i.ormos.uk/a2/3a/a23a3a6488a31c3e4ecee9eb3522003e73c1c19eb1120201219095ccb30b68d3.jpg"></a></figure>
 
 Rukh Egg
 
@@ -121,7 +121,7 @@ Rukh Egg
 
 Aside from the "reminder text" (yes, it existed, albeit in a different form, even back then) about what a token is, the wording is functionally quite different. The phrase "from play" is missing, and it was originally thought to work like the card Compost does today, which triggers if a black card goes to play from anywhere--hand, in play, or library. Under the original wording, you could build a deck of 40 Rukh Eggs, and win by simply discarding one per turn once you had eight cards in hand. It wasn't until the release of *Duelist* #4 in 1995 that an official statement was made from the DCI clarifying that the Egg had to go to the graveyard *from play* in order to generate the token.
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Cyclone" src="https://i.ormos.uk/3d/22/3d229b174f92e4afebd43059c7042dc8be9d91bb1764eb27002651021aee58b8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Cyclone" src="https://i.ormos.uk/3d/22/3d229b174f92e4afebd43059c7042dc8be9d91bb1764eb27002651021aee58b8.jpg"></a></figure>
 
 Cyclone
 
@@ -132,7 +132,7 @@ Cyclone
 
 Cumulative upkeep proper did not debut until *Ice Age*, six set after the release of *Arabian Nights*. But because the sets were designed at the same time, it's not surprising to see this borrowed mechanic show up in a rougher form. Cyclone has cumulative upkeep exactly, except without the benefit of a keyword. The Oracle puts that keyword in, and the card becomes easier to understand.
 
-### <table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Oubliette" src="https://i.ormos.uk/f0/be/f0be362d5a614fe76a84084a04d01fd5ea5b8ebb1524511fbb2db7af7a8563c3.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+### <figure class="card-frame"><a><img alt="Oubliette" src="https://i.ormos.uk/f0/be/f0be362d5a614fe76a84084a04d01fd5ea5b8ebb1524511fbb2db7af7a8563c3.jpg"></a></figure>
 
 Oubliette
 

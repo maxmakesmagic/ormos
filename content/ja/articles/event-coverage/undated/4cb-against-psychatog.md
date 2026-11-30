@@ -314,7 +314,7 @@ render_recovery:
 
 今回取り上げさせていただくのはいわゆる4cB、昔風に言うと4色黒単というヤツですね。これは三津家和彦が世界選手権でこのデッキをプレイしてそこそこ（4-1-1）の成績を残していたり、シドニー・オープンでは森勝洋がこのデッキをプレイしてベスト 8 に勝ち進んでいたり…と微妙に活躍しただけのデッキなんですが、ことのほか評価していただけたようで今回記事を書かせていただくことになりました。というわけで、どうやってマニアックなデッキが出来上がってしまったのかをご紹介させていただきます。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Void" src="https://i.ormos.uk/87/7d/877d89de2e6425c084584209d65fd2b48c9be7f3ad444f115d78c39302c6f564.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Void" src="https://i.ormos.uk/87/7d/877d89de2e6425c084584209d65fd2b48c9be7f3ad444f115d78c39302c6f564.jpg"></figure>
 
 皆さん、ちょっとだけ時計の針を戻していただけると有難いです。  
  インベイジョン＋オデッセイというブロックのスタンダードは建前上では現役ですし、お付き合いください。
@@ -346,7 +346,7 @@ render_recovery:
 
 ### ■フィニッシャーレス
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Burning Wish" src="https://i.ormos.uk/52/f6/52f6a5a08c3b14dfc69281d2feb5e1892eb4b18fd32610f717889230a04227ad.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Burning Wish" src="https://i.ormos.uk/52/f6/52f6a5a08c3b14dfc69281d2feb5e1892eb4b18fd32610f717889230a04227ad.jpg"></figure>
 
 そういった問題点から、まず、《汚れた契約/Tainted Pact (OD)》を入れることにしました、このデッキ構成ならば最低でも５～６枚は掘れるでしょうし、色マナの安定供給にもつながります。OBC の黒コントロールもこのカードによってデッキを安定させることが基本として定着したことによって、はじめてきちんと動くデッキになったわけですし。
 
@@ -374,7 +374,7 @@ render_recovery:
 
 \>
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Haunting Echoes" src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Haunting Echoes" src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"></figure>
 
 ここでは解剖台の上にさらされた状態のデッキレシピがあるからこそ《消えないこだま/Haunting Echoes》が実はキーカードであることがわかるわけですが、おそらくはほとんどのプレイヤーがこのデッキの正体にさえ気がつかないことでしょう。第 1 ターンに《シヴのオアシス/Shivan Oasis》、第 2 ターンには《塩の湿地/Salt Marsh》…とランドをセットされた場合、それこそちょっとしたパニックに陥ってしまう相手もいるのではないでしょうか。
 

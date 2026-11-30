@@ -1210,7 +1210,7 @@ render_recovery:
 
 環境に必ず多数存在するサイクリングに対するアンチテーゼとして、このサイクリングビーストは生まれたのでした。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Patriarch's Bidding" src="https://i.ormos.uk/65/f1/65f16db2de9a45892677ede76eda2487d9bbf0a2bcb675248be1ad1506cd45a8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>召集せよ！</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Patriarch's Bidding" src="https://i.ormos.uk/65/f1/65f16db2de9a45892677ede76eda2487d9bbf0a2bcb675248be1ad1506cd45a8.jpg"></figure><br><i>召集せよ！</i></td>&#10;</tr>&#10;</tbody></table>
 
 それにしてもこの Humpherys のサイクリングビーストには多くのギミックが取り入れられています。
 
@@ -1253,7 +1253,7 @@ render_recovery:
 レギオンから投入された《ゴブリンのうすのろ》はその最たるもので、以外にクリーチャーの少ないこの環境下では暴力的なサイズで止めることがほとんどできません。  
  また《つつき這い虫/Clickslither》《脅迫するオーガ/Menacing Ogre》《刃の翼ロリックス/Rorix Bladewing》など、もはやスライという言葉には当てはまらないようなハードパンチャーたちも速攻で対戦相手のライフを刈り取ってしまいます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Goon" src="https://i.ormos.uk/21/1e/211e200f860515aa30cdbc82c01383f9eaf9ae0bbe4fbf5f6b4f98d40fdf5180.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>うすのろって誰のことだい？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Goblin Goon" src="https://i.ormos.uk/21/1e/211e200f860515aa30cdbc82c01383f9eaf9ae0bbe4fbf5f6b4f98d40fdf5180.jpg"></figure><br><i>うすのろって誰のことだい？</i></td>&#10;</tr>&#10;</tbody></table>
 
 あまり見慣れないクリーチャーもいくらか入っているので説明しておきましょう。
 
@@ -1302,7 +1302,7 @@ render_recovery:
 
 まさにその名の通り「爆発的」にマナを伸ばすこのカードから手のつけられないレジェンドを展開する、まさにそれだけがこのデッキの趣旨であり、そのシンプルなパワーが対戦相手を蹂躙するのです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Explosive Vegetation" src="https://i.ormos.uk/c0/e5/c0e5600b48018de4c563d58d022b7ef033287e373ec722de3db6b3eeb35496e5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>君の時間だ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Explosive Vegetation" src="https://i.ormos.uk/c0/e5/c0e5600b48018de4c563d58d022b7ef033287e373ec722de3db6b3eeb35496e5.jpg"></figure><br><i>君の時間だ</i></td>&#10;</tr>&#10;</tbody></table>
 
 まず第一にマナが肝要です・・・・《ワイアウッドのエルフ/Wirewood Elf》《爆発的植生》がマナをブーストし、必要とあらば《クローサの大牙獣》のサポートを。
 
@@ -1370,7 +1370,7 @@ render_recovery:
 
 2 色ゆえにサイクリングランドは 8 枚だけで、これは後半サイクリングが止まってしまう可能性と背中合わせですが、逆に言えば《アクローマの祝福/Akroma's Blessing》のような軽いサイクリングも使いやすく土地もスムーズに並んでいくということでもあります（ 3 色以上の場合《大闘技場/Grand Coliseum》やサイクリングランドが多いためタップインが連続しやすい）。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Akroma's Blessing" src="https://i.ormos.uk/d7/b4/d7b499b08f52b34fb501f9e8454506b788148583816f84050cd370daae60d686.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>欲張らないことも大事</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Akroma's Blessing" src="https://i.ormos.uk/d7/b4/d7b499b08f52b34fb501f9e8454506b788148583816f84050cd370daae60d686.jpg"></figure><br><i>欲張らないことも大事</i></td>&#10;</tr>&#10;</tbody></table>
 
 あまりにシンプルな構成のため、語る点はほとんどありませんが一応サイドボードだけ。
 
@@ -1393,7 +1393,7 @@ render_recovery:
 
 2 ターン目《ワイアウッドのエルフ》、 3 ターン目《梢を這うもの/Canopy Crawler》 6/6 ！
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Canopy Crawler" src="https://i.ormos.uk/7a/48/7a48b97ae0227fc7722e89577685936d132bcf64714d682b39e6dcdfb0abe3e8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>伏兵</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Canopy Crawler" src="https://i.ormos.uk/7a/48/7a48b97ae0227fc7722e89577685936d132bcf64714d682b39e6dcdfb0abe3e8.jpg"></figure><br><i>伏兵</i></td>&#10;</tr>&#10;</tbody></table>
 
 何回この光景を目にしたことでしょうか。
 
@@ -1421,7 +1421,7 @@ render_recovery:
 
 ましてや《邪悪な岩屋》で何度でも戻ってくるとなると、もはや《墓生まれの詩神を止めることはほとんど無理ということになります。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Necro is GOD</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></figure><br><i>Necro is GOD</i></td>&#10;</tr>&#10;</tbody></table>
 
 デッキの構成は受けの広い点が特徴で、《燻し/Smother》《死の脈動/Death Pulse》《残酷な蘇生》《アクローマの復讐》という除去のオンパレード。  
  殺せないクリーチャーはいないと言っても良いほどであり、《爆発的植生》デッキがいかにファッティを連打しようとも受け流すことができます。
@@ -1439,7 +1439,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cruel Revival" src="https://i.ormos.uk/e5/35/e53581b6c63b1c1769a56fab71747b50d3ab588e930a0d1c764d2fe083466dcb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>レジェンドを一捻り</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Cruel Revival" src="https://i.ormos.uk/e5/35/e53581b6c63b1c1769a56fab71747b50d3ab588e930a0d1c764d2fe083466dcb.jpg"></figure><br><i>レジェンドを一捻り</i></td>&#10;</tr>&#10;</tbody></table>
 
 上で紹介している白黒コントロール、それに《爆発的植生》の要素も兼ね備えているのがこの白黒緑《爆発的植生》コントロールです。
 
@@ -1462,7 +1462,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Celestial Gatekeeper" src="https://i.ormos.uk/04/40/044087eac227b8976f4642f357b354f1baba7521844acb6dac8c3288d9732d59.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>出されてびっくり、死んでびっくり</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Celestial Gatekeeper" src="https://i.ormos.uk/04/40/044087eac227b8976f4642f357b354f1baba7521844acb6dac8c3288d9732d59.jpg"></figure><br><i>出されてびっくり、死んでびっくり</i></td>&#10;</tr>&#10;</tbody></table>
 
 白黒コントロールに似ていますが、これはクレリックがテーマになっています。
 
@@ -1483,7 +1483,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Complicate" src="https://i.ormos.uk/c1/54/c154751d21ce712fbe34b70efebcadafb7100b35893e1c07d54912bd7f429d96.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>カウンターはマジゴッドだったんですが・・・・</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Complicate" src="https://i.ormos.uk/c1/54/c154751d21ce712fbe34b70efebcadafb7100b35893e1c07d54912bd7f429d96.jpg"></figure><br><i>カウンターはマジゴッドだったんですが・・・・</i></td>&#10;</tr>&#10;</tbody></table>
 
 初日は何とか 4-2-1 でぎりぎり抜けたものの、二日目は 2-4 ドロップという体たらく。
 

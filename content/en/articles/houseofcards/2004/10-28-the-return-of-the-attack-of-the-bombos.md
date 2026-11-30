@@ -1023,7 +1023,7 @@ As a supervillain, I am often pestered by Captain Obvious. But even worse than h
 
 ### The Top 10 Bombos That I Felt Like Including in a Top 10 Bombos List
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Cranial Extraction" src="https://i.ormos.uk/77/b9/77b92f405184fa803f595ea1e329f9e7fa7f15e556eee2383a01543700f32775.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Cranial Extraction" src="https://i.ormos.uk/77/b9/77b92f405184fa803f595ea1e329f9e7fa7f15e556eee2383a01543700f32775.jpg"></a></figure>
 
 **10\. Captain Oblivious tries to improve my deck from [last week](/en/articles/houseofcards/2004/10-21-anti-gravity)!**
 
@@ -1041,7 +1041,7 @@ As a supervillain, I am often pestered by Captain Obvious. But even worse than h
 
 Um… nope. No, I don’t.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/9b/99/9b99c25156da6bd14e8d4fd86270299c4ba50d02c5acc508bcad3df5b500b3c8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/9b/99/9b99c25156da6bd14e8d4fd86270299c4ba50d02c5acc508bcad3df5b500b3c8.jpg"></figure>
 
 **8.5. Captain Oblivious has a farm!**
 
@@ -1053,7 +1053,7 @@ Really cool. I mean **Wrong!** To be fair, this time Captain Oblivious asked whe
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="An-Zerrin Ruins" src="https://i.ormos.uk/e9/f3/e9f39e2d6d3972dadc133e54809a01920d7de4d8e7083d1d152258c55493c13b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="An-Zerrin Ruins" src="https://i.ormos.uk/e9/f3/e9f39e2d6d3972dadc133e54809a01920d7de4d8e7083d1d152258c55493c13b.jpg"></a></figure>
 
 **8\. Captain Oblivious delves into his *Homelands* collection!**
 
@@ -1067,7 +1067,7 @@ Really cool. I mean **Wrong!** To be fair, this time Captain Oblivious asked whe
 
 **Wrong!** Kiki-Jiki can’t copy Kokusho or the Brothers Yamazaki. It can’t copy any legendary creatures, because… it can’t copy legendary creatures. Huh. That was kinda cyclical. 
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phage the Untouchable" src="https://i.ormos.uk/9d/19/9d1917d4526f578866ddc3dee1ea7f96f2fc733519afda54e59876a43ec8097f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Always a bombo favorite!</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Phage the Untouchable" src="https://i.ormos.uk/9d/19/9d1917d4526f578866ddc3dee1ea7f96f2fc733519afda54e59876a43ec8097f.jpg"></a></figure><br><i>Always a bombo favorite!</i></td>&#10;</tr>&#10;</tbody></table>
 
 **6\. Captain Oblivious goes on a date with Phage!**
 
@@ -1118,7 +1118,7 @@ I decide it’s a disastrous bombo! This is one of those cases where the fact th
 
 **3\. Captain Oblivious tries to teach me a thing or two!**
 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Fist of Suns" src="https://i.ormos.uk/4a/38/4a38fc3b0b870a5aeb9560ee38dcd562ef553955d4e2ce99fe256568fa3b18de.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Fist of Suns" src="https://i.ormos.uk/4a/38/4a38fc3b0b870a5aeb9560ee38dcd562ef553955d4e2ce99fe256568fa3b18de.jpg"></a></figure>
 > 
 > I love Fist of Suns too. But, unless I made some mistake, [you and Devin missed](/en/articles/houseofcards/2004/06-17-the-lowdown) its most obvious use.
 > 
@@ -1156,7 +1156,7 @@ Tricky Captain Oblivious! The instinct is to answer “2” or “3,” but the 
 
 **1\. Captain Oblivious gets the confusing terminology confused!**
 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Tooth and Nail" src="https://i.ormos.uk/b5/bf/b5bf8340599ab58c1bdf77583e9382b77980e34bb631a849dce808546dd1d8f0.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Tooth and Nail" src="https://i.ormos.uk/b5/bf/b5bf8340599ab58c1bdf77583e9382b77980e34bb631a849dce808546dd1d8f0.jpg"></a></figure>
 > 
 > I found a nice little combo that... is quite evil!! Use Tooth and Nail of course, but go for Myojin of Infinite Rage and Myojin of Cleansing Fire. Why? Well, they both come in with a divinity counter on them. Use the white one to destroy all other creatures. The red Myojin lives because it’s indestructible. Then use it to destroy all lands. So now, all creatures and lands are dead, and you have a 7/4 and a 4/6 to beat down with. That’s a 2-turn clock and your opponent has no mana and no creatures (I’m guessing they have no indestructible creatures). How fun, a Wrath of God and Armageddon all at once!! Enjoy.
 

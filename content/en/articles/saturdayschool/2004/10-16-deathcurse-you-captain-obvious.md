@@ -745,7 +745,7 @@ Creatures whose blockers were killed by the Gama are still blocked for the rest 
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Bushi Tenderfoot" src="https://i.ormos.uk/0a/26/0a261e6d1ad944156ad05e4bd2c5b83fb942c937c641ca7168eb03eb897faf8c.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Bushi Tenderfoot" src="https://i.ormos.uk/0a/26/0a261e6d1ad944156ad05e4bd2c5b83fb942c937c641ca7168eb03eb897faf8c.jpg"></a></figure>
 
 **Q**: Two generic 3/3 creatures block a Bushi Tenderfoot equipped with a No-Dachi. During the first strike damage step the Tenderfoot kills one of the 3/3's. Will it then flip and deal five damage during the regular damage dealing step to the other creature as Kenzo the Hardhearted? --Chris G.
 
@@ -806,7 +806,7 @@ Creatures whose blockers were killed by the Gama are still blocked for the rest 
 
 ### Nefarious Plans From Yesteryear
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Star Compass" src="https://i.ormos.uk/6d/19/6d19a78340391d19c1e952d82097718094fee873172c5ace5be9860b07e24340.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Star Compass" src="https://i.ormos.uk/6d/19/6d19a78340391d19c1e952d82097718094fee873172c5ace5be9860b07e24340.jpg"></a></figure>
 
 **Q**: Can my Star Compass generate any color mana when I have under my control a basic land enchanted with Fertile Ground? --Michael J.
 

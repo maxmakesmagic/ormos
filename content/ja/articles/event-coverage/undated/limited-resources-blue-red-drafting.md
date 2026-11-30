@@ -746,7 +746,7 @@ render_recovery:
 
 ### ●構成要素
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lavamancer's Skill" src="https://i.ormos.uk/9d/31/9d310ef47da789e8e226a533cd357b2f659cd6193dd4ec35ac5ccc5aea696366.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lavamancer's Skill" src="https://i.ormos.uk/9d/31/9d310ef47da789e8e226a533cd357b2f659cd6193dd4ec35ac5ccc5aea696366.jpg"></figure>
 
 青赤を構成する個々のパーツに対する解説から。
 
@@ -779,7 +779,7 @@ render_recovery:
 
 **・壁（ブロッカー/テンポ）**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wall of Deceit" src="https://i.ormos.uk/c7/e8/c7e8ce09c6ea289383e4e1604c3384b9fee9ece864a66d5901ab4e7497f7f8de.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wall of Deceit" src="https://i.ormos.uk/c7/e8/c7e8ce09c6ea289383e4e1604c3384b9fee9ece864a66d5901ab4e7497f7f8de.jpg"></figure>
 
 コスト比にくらべてタフネスが高いため、突破が困難な壁たち。
 
@@ -807,7 +807,7 @@ render_recovery:
 火力以外のスペルと言えば、代表的な《締めつける綱/Choking Tethers》。  
  正面から殴り合うと不利になりやすい青赤にとって、貴重な 1 ターンを稼ぎ出してくれます。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mistform Mask" src="https://i.ormos.uk/66/ad/66ad9a214aa1dee8cdf6b76fb17d91334841b9fb242cd424fd87b76ae85bab9c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mistform Mask" src="https://i.ormos.uk/66/ad/66ad9a214aa1dee8cdf6b76fb17d91334841b9fb242cd424fd87b76ae85bab9c.jpg"></figure>
 
 マナを食うために気軽には使いづらいのですが、《霧衣の仮面/Mistform Mask》も地上ファッティを止めるには有効な手段であり、序盤を凌ぐ、またはシステム対策としてならば《権利争い/Custody Battle》も意外に効果的です（特に後手で有効）。
 
@@ -848,7 +848,7 @@ render_recovery:
 
 《水銀のドラゴン/Quicksilver Dragon》《未来予知/Future Sight》《全能なる者アルカニス/Arcanis the Omnipotent》など一部のレアを除けば、わざわざ青からドラフトを始めるに値するカードはほとんど存在しません。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Quicksilver Dragon" src="https://i.ormos.uk/33/a3/33a3718f27f5bc1b31fc7ce070e38ef77900744b6cd9b5255e7f6f8ab820bdb6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Quicksilver Dragon" src="https://i.ormos.uk/33/a3/33a3718f27f5bc1b31fc7ce070e38ef77900744b6cd9b5255e7f6f8ab820bdb6.jpg"></figure>
 
 これは青赤に限った話ではないのですが、除去色をまず確定させてからドラフトを始めるのが無難な選択肢だと言えます。  
  つまりまず火力からドラフトし始め、その後の分岐点で青を選択していくといった感じでしょうか。
@@ -896,7 +896,7 @@ render_recovery:
 クリーチャーで言えば《ゴブリンのそり乗り》《スカークの教練教官》《詐欺の壁》など。  
  コモンでこの部分にカテゴライズされている《ゴブリンのそり乗り》を意識してドラフトすることが大事です。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Sledder" src="https://i.ormos.uk/79/7e/797e14006008d42155e798126cdd146eeca7206196080dd05b8446c9cfd7bb69.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Goblin Sledder" src="https://i.ormos.uk/79/7e/797e14006008d42155e798126cdd146eeca7206196080dd05b8446c9cfd7bb69.jpg"></figure>
 
 《ショック》が先手後手を入れ替える貴重な除去であることは当たり前ですが、《プラズマの連鎖/Chain of Plasma》も先手の変異を除去しやすい大切な火力。
 
@@ -926,7 +926,7 @@ render_recovery:
 
 そこまで重くなくても、ただの変異とも相打ってしまう《秘密調査員/Covert Operative》などは後手で運用すべきではありません。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Covert Operative" src="https://i.ormos.uk/49/57/4957256a1565ba6d8e08c442d8bdc6f25474ef66cc7efe4aeaef7e0492a91762.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Covert Operative" src="https://i.ormos.uk/49/57/4957256a1565ba6d8e08c442d8bdc6f25474ef66cc7efe4aeaef7e0492a91762.jpg"></figure>
 
 また《ゴブリンの監督官/Goblin Taskmaster》《火吹き使い/Spitfire Handler》など、ブロッカーとして活用するためにマナを拘束されるクリーチャーは後手では大きく価値を減じてしまいます。
 
@@ -936,7 +936,7 @@ render_recovery:
 
 ### ●サンプルデッキ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Arcanis the Omnipotent" src="https://i.ormos.uk/1a/10/1a10db57c554e12ca59bc136e900d8aecf1ad2f9d7dc58b480bacd48b480b600.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Arcanis the Omnipotent" src="https://i.ormos.uk/1a/10/1a10db57c554e12ca59bc136e900d8aecf1ad2f9d7dc58b480bacd48b480b600.jpg"></figure>
 
 最後に青赤のドラフトデッキをいくつか紹介しておきます。
 

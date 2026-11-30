@@ -259,7 +259,7 @@ Julien had no other plays save developing his mana base and passed the turn brac
 
 Oli did not have any additional pressure to exert. Julien looked at his hand - keep in mind here that he has no red mana - and did some math. "You're at 20?" asked Julien. "Yup, you are dead."
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Loxodon Hierarch" src="https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Loxodon Hierarch" src="https://i.ormos.uk/79/aa/79aa59d65a7496bff6e53b8a084f9c8c3547a646ff868333e4d302f5a684c70e.jpg"></a></figure>
 
 Shockingly enough he was right. Loxodon Hierarch brought Julien up to 20 and he played Simic Sky Swallower. 
 
@@ -347,7 +347,7 @@ Julien actually looked a bit disappointed to see Godless Shrine and sniffed at h
 
 All that was left was the 75-card mirror between Rogier and Antoine that was just getting underway in Game 3. Antoine was beating down with a Moldervine Cloaked Frogling by turn three. He only had two lands though and was working his Bird overtime - playing Simic Guildmage. Rogier was hiding behind Vinelasher Kudzu and Gristleback - with Cytoshape mana showing. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Moldervine Cloak" src="https://i.ormos.uk/6d/bc/6dbc0d5156b508fbdaa492e9e2a1a2a3431afa19a9a63178c8fc49039ffb120d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Moldervine Cloak" src="https://i.ormos.uk/6d/bc/6dbc0d5156b508fbdaa492e9e2a1a2a3431afa19a9a63178c8fc49039ffb120d.jpg"></a></figure>
 
 Antoine cracked with his Frogling and Guildmage. Both teams huddled to discuss what cards the other player could be facing. Eventually Rogier nudged his 3/3 Kudzu in the path of the Guildmage. Gather Courage happened on each side and Antoine lost the battle. Still languishing on three mana, he played Dryad Sophisticate.
 

@@ -549,7 +549,7 @@ Now, on to the article . . .
 
 *Onslaught* brings us another interesting gem of a card in Custody Battle. This card follows the recent theme of giving red a very cheap effect that an opponent can negate by sacrificing a resource. The beauty of Custody Battle, though, is it doesn't go away. Sure, your opponent can sacrifice a land to keep a creature, but can he or she afford to do that turn after turn?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Custody Battle" src="https://i.ormos.uk/53/3e/533e1264d369eeff5dbdd2607f2218f7006f0c438d5998d48be6a5e553e26eb9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Custody Battle" src="https://i.ormos.uk/53/3e/533e1264d369eeff5dbdd2607f2218f7006f0c438d5998d48be6a5e553e26eb9.jpg"></a></figure>
 
 ### BETWEEN A ROCK AND A HARD PLACE
 
@@ -585,7 +585,7 @@ I'll end this column with the one card that seems to be a perfect complement to 
 
 The only rares are the Squatters and the Crowns, neither of which are very expensive or hard to find. Obviously, Shivan Reefs or Tropical Islands would help smooth your mana if you had any to add to the deck. Have fun!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></figure>
 
 ### FROM THE MAILBAG (er, Inbox rather)
 

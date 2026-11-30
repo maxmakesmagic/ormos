@@ -707,7 +707,7 @@ And so can my readers.
 
 ### Probing Question
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Psychogenic Probe" src="https://i.ormos.uk/88/6d/886da8944a83984b64595df46df944005cf66f8e8fed3a602fddea9a9a4ba0f9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Psychogenic Probe" src="https://i.ormos.uk/88/6d/886da8944a83984b64595df46df944005cf66f8e8fed3a602fddea9a9a4ba0f9.jpg"></a></figure>
 
 Before getting down to business, I want to post a response to a question about the screenshots I put up [last week](https://web.archive.org/web/20050614000000/http://www.wizards.com/default.asp?x=default.asp?x=mtgcom/daily/mg179).
 
@@ -802,7 +802,7 @@ Robby Bullis was so enchanted with One with Nothing that he sent me the followin
 > **Luke**: I don't know, Boss.  
 > **Boss Paul**: You better get in there and get it out, boy.
 > 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Plunge into Darkness" src="https://i.ormos.uk/41/bc/41bcc932ef103fe67f41e209a844f81de5a0f1ee621ce02579eb078c8141bf3b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Plunge into Darkness" src="https://i.ormos.uk/41/bc/41bcc932ef103fe67f41e209a844f81de5a0f1ee621ce02579eb078c8141bf3b.jpg"></a></figure>
 > 
 > **Plunge into Darkness**  
 > **Carr**: Them clothes got laundry numbers on them. You remember your number and always wear the ones that has your number. Any man forgets his number spends a night in the box. These here spoons you keep with you. Any man loses his spoon spends a night in the box. There's no playing grab-ass or fighting in the building. You got a grudge against another man, you fight him Saturday afternoon. Any man playing grab-ass or fighting in the building spends a night in the box. First bell's at five minutes of eight when you will get in your bunk. Last bell is at eight. Any man not in his bunk at eight spends the night in the box. There is no smoking in the prone position in bed. To smoke you must have both legs over the side of your bunk. Any man caught smoking in the prone position in bed... spends a night in the box. You get two sheets. Every Saturday, you put the clean sheet on the top... the top sheet on the bottom... and the bottom sheet you turn in to the laundry boy. Any man turns in the wrong sheet spends a night in the box. No one'll sit in the bunks with dirty pants on. Any man with dirty pants on sitting on the bunks spends a night in the box. Any man don't bring back his empty pop bottle spends a night in the box. Any man loud talking spends a night in the box. You got questions, you come to me. I'm Carr, the floor walker. I'm responsible for order in here. Any man don't keep order spends a night in...  
@@ -835,7 +835,7 @@ That seems like enough arcane stuff for one day, no? Well, no. Pharmalade sent m
 
 > **Narrator**: Kataki's journey begins with a waiting room in the shipping department of Wizards of the Coast.
 > 
-> <table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kataki, War's Wage" src="https://i.ormos.uk/67/b3/67b3560d6b9b72746ff4fca4c5a33d38145107715e2e32ea10c24c49f1ac4af4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Our protagonist.</i></td>&#10;</tr>&#10;</tbody></table>
+> <table><tbody><tr><td><figure class="card-frame"><a><img alt="Kataki, War's Wage" src="https://i.ormos.uk/67/b3/67b3560d6b9b72746ff4fca4c5a33d38145107715e2e32ea10c24c49f1ac4af4.jpg"></a></figure><br><i>Our protagonist.</i></td>&#10;</tr>&#10;</tbody></table>
 > 
 > **Kataki**: Hiiya! I'm gonna hose all them Affinity players back down to nowheresville. They're gonna be sorry they messed with me. Me and my boy Sam is gonna whup some cake with these guys in Standard. Ravager will be soooo po'd, he'll sh...
 > 
@@ -875,7 +875,7 @@ That seems like enough arcane stuff for one day, no? Well, no. Pharmalade sent m
 > 
 > **Kat**: \*siigh\*
 > 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Samurai of the Pale Curtain" src="https://i.ormos.uk/34/0e/340ebf5d0e46a500cc9a184f2de5b530730d31e396f7c88f9a013659909b6605.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Samurai of the Pale Curtain" src="https://i.ormos.uk/34/0e/340ebf5d0e46a500cc9a184f2de5b530730d31e396f7c88f9a013659909b6605.jpg"></a></figure>
 > 
 > **Narrator**: Around the bend comes Samurai of the Pale Curtain.
 > 
@@ -905,7 +905,7 @@ That seems like enough arcane stuff for one day, no? Well, no. Pharmalade sent m
 > 
 > **Narrator**: Around another conveniently placed corner comes a green woman without much in the name of clothing.
 > 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Tanglewalker" src="https://i.ormos.uk/87/e4/87e40c843116ab3e94baf620610a6cc0cac07923877c9478d9d553899462d580.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Tanglewalker" src="https://i.ormos.uk/87/e4/87e40c843116ab3e94baf620610a6cc0cac07923877c9478d9d553899462d580.jpg"></a></figure>
 > 
 > **Tanglewalker**: At least you have SOME use. I'm USELESS! I never did see any play even when there were lands to walk over.
 > 
@@ -931,7 +931,7 @@ That seems like enough arcane stuff for one day, no? Well, no. Pharmalade sent m
 > 
 > **Kat**: Mike? Is that you? Fancy meeting you here!
 > 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mycosynth Lattice" src="https://i.ormos.uk/a7/77/a777be3d9ac02cfb2dac26d02d4f08dec2f6e9825456b8569e1e7b5efbfe5aaf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Mycosynth Lattice" src="https://i.ormos.uk/a7/77/a777be3d9ac02cfb2dac26d02d4f08dec2f6e9825456b8569e1e7b5efbfe5aaf.jpg"></a></figure>
 > 
 > **Mike**: Just visiting an old friend. Ol' Marchie never saw the bannings coming.
 > 
@@ -951,7 +951,7 @@ That seems like enough arcane stuff for one day, no? Well, no. Pharmalade sent m
 > 
 > **Kat**: Do you think... do you think if we teamed up...?
 > 
-> <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Second Sunrise" src="https://i.ormos.uk/6a/de/6adec7d4a516b2da5891b03aef2482ca070fa8061d6d7f6642530335ae3e8302.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+> <figure class="card-frame"><a><img alt="Second Sunrise" src="https://i.ormos.uk/6a/de/6adec7d4a516b2da5891b03aef2482ca070fa8061d6d7f6642530335ae3e8302.jpg"></a></figure>
 > 
 > **Mike**: Well, sure. We definitely have something game winning going on. And maybe Second Sunrise over there could give us a hand too. A few rounds with us in play and nobody has anything left on the field. And with some Sunshine? Well, they just won't have a prayer, now, will they?
 > 

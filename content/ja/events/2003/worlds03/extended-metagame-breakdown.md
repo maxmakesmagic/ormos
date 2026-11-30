@@ -471,7 +471,7 @@ render_recovery:
 
 **Goblins – 78**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Warchief" src="https://i.ormos.uk/da/d7/dad764afc7c66bd6bf36df29ebed2ee7d2157273031c92ce486685971e7960cb.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Warchief" src="https://i.ormos.uk/da/d7/dad764afc7c66bd6bf36df29ebed2ee7d2157273031c92ce486685971e7960cb.jpg"></a></figure>
 
 　エクステンデッドでゴブリンデッキを使うなんてばかげてる。そう思っていた貴方、スカージ参入後のヴァージョンをちゃんとチェックしなきゃダメですよ。いまや《ゴブリンの戦長/Goblin Warchief》がすべてを加速しますし、《ゴブリンの従僕/Goblin Lackey》から出てきた《包囲攻撃の司令官/Siege-Gang Commander》というのも2ターン目の展開としては強烈です。実際のところ、構築された内容は実に様々で、いわゆる「Red Deck Wins」もありましたし、日本のチームFireballがデザインした「[Gob-Vantage](/ja/events/2003/worlds03/extended-get-the-gob-vantage)」のようなセンセーショナルなデザインもあったわけです。
 
@@ -485,7 +485,7 @@ YMGの銘がはいった「Benzo」（黒単色）とKai Buddeをはじめとし
 
 **Mind's Desire – 26**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mind's Desire" src="https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mind's Desire" src="https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg"></a></figure>
 
 　さてさて、大本命のはずが第三勢力。このデッキのキーポイントは《フェアリーの大群/Cloud of Faeries》や《大あわての捜索/Frantic Search》、《断絶/Snap》のようないわゆる「フリースペル」です。《サファイアの大メダル/Sapphire Medallion》や、場合によっては《陽景学院の使い魔/Sunscape Familiar》とのシナジーで「フリースペル」は少しずつマナを浮かせていくことができるからです。《商人の巻物/Merchant Scroll》の助けを借りて《直観/Intuition》と《蓄積した知識/Accumulated Knowledge》がライブラリー掘り進み、たいていの場合が簡単に《精神の願望/Mind's Desire》までアクセスすることができるでしょう。勝ち手段はメインデッキの《苦悶の触手/Tendrils of Agony》から《狡猾な願い/Cunning Wish》経由の《思考停止/Brain Freeze》まで様々です。ディフェンディングチャンピオンだったCarlos Romaoもこの難解なパズルデッキをプレイしていました。
 
@@ -499,7 +499,7 @@ YMGの銘がはいった「Benzo」（黒単色）とKai Buddeをはじめとし
 
 **Angry Hermit – 18**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Hermit Druid" src="https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hermit Druid" src="https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg"></a></figure>
 
 プロツアー・ヒューストンで活躍したオランダの名作デッキは*Scourge*というエキスパンションからこれまでにないようなカードの助けをかりられるようになりました。そう、《ドラゴンの息/Dragon Breath》です。おかげで、《山/Mountain》と《憤怒/Anger》をヘイストのために強引にデッキに入れる必要もなくなりました。ものによっては《ドラゴンの暴君/Dragon Tyrant》や《ドラゴンの影/Dragon Shadow》までを搭載しているプレイヤーもいたようです。また、このデッキは《隠遁ドルイド/Hermit Druid》が除去されてしまったあとも...マナベースがあやういものの擬似リアニメイトデッキとして機能したりもできますしね。
 
@@ -517,7 +517,7 @@ YMGの銘がはいった「Benzo」（黒単色）とKai Buddeをはじめとし
 
 **Aluren – 4**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aluren" src="https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aluren" src="https://i.ormos.uk/be/17/be177d04151a2f4c419b4750f507eb5fabb131ea90aab7f2b1a5212761e29c82.jpg"></a></figure>
 
 ヒューストン以来やや廃れ気味とはいえ、《魔の魅惑/Aluren》で選手権に挑戦しようというプレイヤーもいくらか存在しました。《魔の魅惑/Aluren》下では《洞窟のハーピー/Cavern Harpy》が自身をバウンスして再登場するのを繰り返すだけでストームできる回数を増やせるわけですから、《苦悶の触手/Tendrils of Agony》というのも新しい勝ち手段として採用できるようになりましたしね。
 

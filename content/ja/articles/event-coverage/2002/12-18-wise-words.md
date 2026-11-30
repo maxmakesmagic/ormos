@@ -164,7 +164,7 @@ Shoebox Heroesは無くなってしまった。アイスエイジのスタータ
 
 **革新したもの：プロ**
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Demonic Consultation" src="https://i.ormos.uk/95/6e/956ec21791ceb7d34ece848d4f27a3aab9478c4790e1c636c1817c460c9d8357.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Justiceは１９９６年の世界選手権で大胆にも《Demonic Consultation》を２回使って、そのせいでゲームを落としたことで良く知られている</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Demonic Consultation" src="https://i.ormos.uk/95/6e/956ec21791ceb7d34ece848d4f27a3aab9478c4790e1c636c1817c460c9d8357.jpg"></a></figure><br><i>Justiceは１９９６年の世界選手権で大胆にも《Demonic Consultation》を２回使って、そのせいでゲームを落としたことで良く知られている</i></td>&#10;</tr>&#10;</tbody></table>
 
 簡単に言えば、Mark Justiceは90年代半ばにおけるKai Buddeだ。Markはそのキャリアを終えたあとは自分の不完全さを認めたのだが、プロツアーが始まったばかりの頃は、言ってみればそこにいた他の誰よりもゲームについて深く理解していたが故に、世界で最強のプレイヤーだと広く考えられていた。
 
@@ -174,7 +174,7 @@ Justiceは、真の王者として彼を記録に刻むような世界的なト�
 
 **革新したもの：カードアドバンテージ**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Balance" src="https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Balance" src="https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg"></a></figure>
 
 Weissmanはカードアドバンテージの父だ。彼がこのコンセプト自体を生み出した訳ではないが、彼はそれをはじめの頃から理解しており、《Mind Twist》、《Chaos Orb》、《Balance》そして《Library of Alexandria》などのカードをいつでも好んで使っていた。これらのカードの強力さはすべて今となっては新たな発見となるようなものでもないが、プロツアーが始まる前は、《Juzam Djinn》は１ターンにつき１ダメージは痛すぎるということでまだ弱いと考えられていたのだ。彼を有名にした白青赤のコントロールデッキであるThe Deckを作ったのも実は彼ではない。これを作ったのは彼の長い友人であるJohn Immordinoであるのだが、Brianはニュースグループに投稿する事によってそのコンセプトを万人に広め、このゲームに対する視点を永久に変化させてしまい、そしてこのプロセスは伝説となった。Weissmanは今でも、カリフォルニアのプロツアーにたまに現れたりする。
 

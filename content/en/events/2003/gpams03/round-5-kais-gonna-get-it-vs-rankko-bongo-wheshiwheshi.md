@@ -239,7 +239,7 @@ Carlos Romao is the current World Champion and has become a regular feature on t
 
 ### Game 1
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Thoughtbound Primoc" src="https://i.ormos.uk/60/44/604416834647327d6db4322eaa4c49ead1fa4653096777289c30323cc4e603d2.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Thoughtbound Primoc" src="https://i.ormos.uk/60/44/604416834647327d6db4322eaa4c49ead1fa4653096777289c30323cc4e603d2.jpg"></a></figure>
 
 Jorstedt's red-blue deck started with a quick aerial assault. A Thoughtbound Primoc was followed by a Sage Aven, which in turn put a Sparksmith on top of his library. Romao's red-white soldier deck provided the answer as a timely cycling of a Gempalm Avenger meant his 2/2 Farseer and Deftblade Elite took care of both the 'smith and Sage Aven. Jorstedt's sole Thoughtbound Primoc needed to stay at home and defend the fort as Romao's soldiers started massing.
 
@@ -263,7 +263,7 @@ In seat C the match was over as Kamahl appeared on Barbero's side of the table t
 
 Rankko Bongo Wheshiwheshi 1-0 Kai's Gonna Get It!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Glintwing Invoker" src="https://i.ormos.uk/8a/ca/8aca4a91d1daf5ce3ac4ab059125d166f9b0fa16cb44b298f338f43252bbb1b1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Glintwing Invoker" src="https://i.ormos.uk/8a/ca/8aca4a91d1daf5ce3ac4ab059125d166f9b0fa16cb44b298f338f43252bbb1b1.jpg"></a></figure>
 
 In seat B Jorstedt finally found a way to get through as he summoned a Glintwing Invoker. It came in the next turn both pumped and without tapping (The Imagecrafter was doing sterling work with Romao's Mobilization). The Brazilian had no fliers but he had a Renewed Faith to cycle and stay alive. He swung with his army of Soldiers and brought out a Dragonstalker to chump the Invoker. Another attack with the soldiers and it was close.
 

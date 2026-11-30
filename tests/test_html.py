@@ -3,8 +3,24 @@
 from pathlib import Path
 from textwrap import dedent
 
-from ormos.content import ArticleSource, Document
+from ormos.content import ArticleSource, Document, render_body
 from ormos.html import PUBLIC_ARCHIVE_ORIGIN, render_page
+
+
+def test_card_frame_keeps_the_original_link_and_caption() -> None:
+    """Keep the card frame class through HTML sanitization."""
+    html = render_body(
+        '<figure class="card-frame" onclick="discard()">'
+        '<a href="https://cards.example/lotus">'
+        '<img src="https://i.ormos.uk/lotus.jpg" alt="Black Lotus"></a>'
+        "<figcaption><em>Black Lotus</em></figcaption></figure>"
+    )
+
+    assert '<figure class="card-frame">' in html
+    assert '<a href="https://cards.example/lotus"><img ' in html
+    assert 'alt="Black Lotus"></a>' in html
+    assert "<figcaption><em>Black Lotus</em></figcaption>" in html
+    assert "onclick" not in html
 
 
 def test_page_template_renders_shared_metadata() -> None:
@@ -93,11 +109,16 @@ def test_article_template_renders_metadata_and_clean_body(tmp_path: Path) -> Non
     assert "<p>Card name</p></details>" in page
     assert "onclick" not in page
     assert "data-unused" not in page
-    assert '<footer class="article-footer" data-pagefind-ignore>' in page
-    assert '<a href="/id/example">Permanent link</a>' in page
+    footer = page.partition('<footer class="article-footer" data-pagefind-ignore>')[2]
+    footer = footer.partition("</footer>")[0]
+    assert '<a href="/id/example">Permanent link</a>' in footer
+    assert (
+        '<a href="https://github.com/maxmakesmagic/ormos/blob/main/'
+        'content/fr/articles/feature/2024/example.md">View Markdown</a>' in footer
+    )
     assert (
         '<a href="https://example.org/capture?x=1&amp;y=2" rel="nofollow">Archived capture</a>'
-        in page
+        in footer
     )
 
 

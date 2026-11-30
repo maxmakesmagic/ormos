@@ -1302,7 +1302,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td><br><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sulfuric Vortex" src="https://i.ormos.uk/aa/fe/aafe62c68e3066b9577e5bae53409b1cf348e8187c42a54ccb2ba8b8696498d6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><br><i>やはり《絶望の荒野》はこの色で</i><br></td>&#10;</tr></tbody></table>
+<table><tbody><tr><td><br><figure class="card-frame"><img alt="Sulfuric Vortex" src="https://i.ormos.uk/aa/fe/aafe62c68e3066b9577e5bae53409b1cf348e8187c42a54ccb2ba8b8696498d6.jpg"></figure><br><br><i>やはり《絶望の荒野》はこの色で</i><br></td>&#10;</tr></tbody></table>
 
 ではこれだけ多かったステロイドはなぜ勝ち残れなかったのでしょうか。
 
@@ -1335,7 +1335,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td><br><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mesmeric Fiend" src="https://i.ormos.uk/32/8f/328f379193f1dda8bf0462c2382f7e221785e2d6c4e158c356478fdefe1b63da.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><br><i>ダメ押し。</i><br></td>&#10;</tr></tbody></table>
+<table><tbody><tr><td><br><figure class="card-frame"><img alt="Mesmeric Fiend" src="https://i.ormos.uk/32/8f/328f379193f1dda8bf0462c2382f7e221785e2d6c4e158c356478fdefe1b63da.jpg"></figure><br><br><i>ダメ押し。</i><br></td>&#10;</tr></tbody></table>
 
 特にスカージ後《精神の願望》を主軸に据えたコンボデッキが出てくるに至っては、カウンターより手札破壊の方が有効な選択肢だったりします。
 
@@ -1378,7 +1378,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td><br><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Twisted Abomination" src="https://i.ormos.uk/f4/f1/f4f175710b5260ff03325baa668f213d5e60665f189f9d619c0e3a391e7b968b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><br><i>土地サイクリングは有用？</i><br></td>&#10;</tr></tbody></table>
+<table><tbody><tr><td><br><figure class="card-frame"><img alt="Twisted Abomination" src="https://i.ormos.uk/f4/f1/f4f175710b5260ff03325baa668f213d5e60665f189f9d619c0e3a391e7b968b.jpg"></figure><br><br><i>土地サイクリングは有用？</i><br></td>&#10;</tr></tbody></table>
 
 基本的に土地を並べ続ける黒コントロールにおいて、いつでも《沼》に変わる《よじれた嫌悪者》が邪魔になることはないでしょうし、コストパフォーマンスはそこまで良くないものの能力自体はプチ《悪辣な精霊シルヴォス/Silvos， Rogue Elemental》。
 
@@ -1413,7 +1413,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td><br><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Stabilizer" src="https://i.ormos.uk/ba/e7/bae7cf409a4eb94825d254703e7e54a24d9f0d2169c2df1c37b76c8822d9d2e3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><br><i>あまりの仕打ち</i><br></td>&#10;</tr></tbody></table>
+<table><tbody><tr><td><br><figure class="card-frame"><img alt="Stabilizer" src="https://i.ormos.uk/ba/e7/bae7cf409a4eb94825d254703e7e54a24d9f0d2169c2df1c37b76c8822d9d2e3.jpg"></figure><br><br><i>あまりの仕打ち</i><br></td>&#10;</tr></tbody></table>
 
 この《波停機》がどれだけサイクリングにとって致命的か-まあこんなことはスカージが出るときにいくらでも議論されたことであり、考えてもどうにもなりません。
 
@@ -1452,7 +1452,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td><br><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Overmaster" src="https://i.ormos.uk/c2/75/c2753a293963ba7c49e497089c20a432dc3ef3c0fb9073bbc7121bd091f545f3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><br><i>渋いサポート役</i><br></td>&#10;</tr></tbody></table>
+<table><tbody><tr><td><br><figure class="card-frame"><img alt="Overmaster" src="https://i.ormos.uk/c2/75/c2753a293963ba7c49e497089c20a432dc3ef3c0fb9073bbc7121bd091f545f3.jpg"></figure><br><br><i>渋いサポート役</i><br></td>&#10;</tr></tbody></table>
 
 デッキ自体は特別なチューンがされているわけではないのですが、サイドボードの《圧服/Overmaster》はポイント。
 
@@ -1477,7 +1477,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td><br><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Arrogant Wurm" src="https://i.ormos.uk/b1/d6/b1d696c2029190aa78c5c7bade0fcb733465c6565f1dab0d36825daf7df989f9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><br><i>この爆発力も魅力なのだが</i><br></td>&#10;</tr></tbody></table>
+<table><tbody><tr><td><br><figure class="card-frame"><img alt="Arrogant Wurm" src="https://i.ormos.uk/b1/d6/b1d696c2029190aa78c5c7bade0fcb733465c6565f1dab0d36825daf7df989f9.jpg"></figure><br><br><i>この爆発力も魅力なのだが</i><br></td>&#10;</tr></tbody></table>
 
 これが Sigurd Eskeland のデッキになるとさらに極端で、《尊大なワーム》は影も形もなく、そのスロットには《幻影のケンタウロス》が収まっているというほど。
 
@@ -1524,7 +1524,7 @@ render_recovery:
   
   
 
-<table><tbody><tr><td><br><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Decree of Justice" src="https://i.ormos.uk/37/c5/37c54fbe91a8ad6c4b3f7f098028b0b14251fc912f1e1a9bc6893c2485892e5b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><br><i>1 ドローを忘れそうなぐらい強い！</i><br></td>&#10;</tr></tbody></table>
+<table><tbody><tr><td><br><figure class="card-frame"><img alt="Decree of Justice" src="https://i.ormos.uk/37/c5/37c54fbe91a8ad6c4b3f7f098028b0b14251fc912f1e1a9bc6893c2485892e5b.jpg"></figure><br><br><i>1 ドローを忘れそうなぐらい強い！</i><br></td>&#10;</tr></tbody></table>
 
 サイクリングなのでカウンターされず。
 

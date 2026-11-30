@@ -515,13 +515,13 @@ render_recovery:
 
 ### ■　新環境のメタゲーム
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cunning Wish" src="https://i.ormos.uk/48/b5/48b56c817b1ee44ef58505bb42597a3c33d43f193ea686beb02d16467ce54f32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cunning Wish" src="https://i.ormos.uk/48/b5/48b56c817b1ee44ef58505bb42597a3c33d43f193ea686beb02d16467ce54f32.jpg"></figure>
 
 俺達がまず始めに考えたことは《Force of Will》の消滅により、１，２ターン目に爆発的な「何か」をするデッキが急浮上するだろうということ。具体的なデッキは《再活性/Reanimate》デッキと《修繕/Tinker》デッキ。２ターン目に《新緑の魔力/Verdant Force》が出たり、《ファイレクシアの処理装置/Phyrexian Processor》で10/10トークンが出たりとやりたい放題だ。こんな異次元な速さを持つデッキの台頭によって、それまでの「まあまあ速かった」デッキ、すなわちスライやストンピーは死滅するだろう。あと、新環境でほとんどカードが入れ替わらなかったマルカ＝デス（The Rock）も強力だ。もともと上記のデッキに耐性があるし、ウイニーには抜群の支配力を持っている。そういうわけで、メタゲームの第一段階はリアニメイト、ティンカー、マルカ＝デスの３強という構図が浮かび上がった。
 
 そこで、上の３デッキに勝つにはどうすればいいかというと、意外なことにカウンターと《狡猾な願い/Cunning Wish》さえ積んでいれば、デッキは何でもいいことが解った。Wishから《送還/Unsummon》だの、《転覆/Capsize》だの、《冬眠/Hibernation》だのを持ってくれば、上記のデッキはあっという間に振り出しに戻る。後は適当にアドバンテージを維持しながらカウンターを決めていけば勝てるってこと。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></figure>
 
 そんなわけで俺達は青くてカウンターなデッキを片っ端から試してみた。青黒緑コントロール、カウンターレベル、カウンターオース…等々。そして、そもそもの大前提だった「ウイニーに勝てる」という理由からカウンターオースが最有力だと考えた。他のデッキは《不毛の大地/Wasteland》に弱かったり、ウイニークリーチャーに対処できなかったりと色々問題があったのだが、《ドルイドの誓い/Oath of Druids》ならウイニーからデカブツまで、ありとあらゆるクリチャーに対処できる。そして、《ガイアの祝福/Gaea’s Blessing》が無くなったせいで無限とはいかなくなったものの、クリーチャーはある程度補充することができる。今までに培ったすべての優位がこのデッキには含まれていた。PTヒューストンの３週間前、俺達はこのデッキが最強であろうと確信した。
 
@@ -545,7 +545,7 @@ render_recovery:
 
 ### ■　うつろうドラコ？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Draco" src="https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Draco" src="https://i.ormos.uk/73/61/7361173fb2e8a6dad9468e3e5650d5021e3deb8221f6e112d7d6b351cb965ad7.jpg"></figure>
 
 そんなこんなでカウンターオースの調整にも飽きてきたころ、NACこと中村聡氏からメールが届いた。今回は彼らと旅を共にするということもあり、デッキ調整について全面的に協力することを約束していた。そして、如何にもNACといった感じの奇々怪々なデッキの中に「うつろうドラコ」という名のデッキがあった。デッキ名を見ただけで嫌な予感がしたのだが、これは《うつろう爆発/Erratic Explosion》で《ドラコ/Draco》をめくり、16点ダメージを叩き出すデッキである、とのことだ。うーん、ここに来てファンデッキなんか作ってんじゃねーよ、こっちは真面目にやってるのにさあ…ブツブツ。しかし、メールの冒頭にこんな言葉が書いてあった。
 

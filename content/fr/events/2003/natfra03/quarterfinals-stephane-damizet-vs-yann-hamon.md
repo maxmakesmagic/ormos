@@ -308,7 +308,7 @@ render_recovery:
 ---
 Yann Hamon, rescapé du draft après un bon 0/3 hier rencontre Stéphane Damizet, qui termine premier des rondes à 30 points.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Persecute" src="https://i.ormos.uk/f6/cc/f6cc10e9a82f8b2f3435983c817e9e13687963d9e931d19e333c41fc79903285.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Persecute" src="https://i.ormos.uk/f6/cc/f6cc10e9a82f8b2f3435983c817e9e13687963d9e931d19e333c41fc79903285.jpg"></a></figure>
 
 Yann joue Mono-Noir contrôle archi-classique. En face, Zombie (Rotlung/Shade/Smother/Withered Wretch...). Le match-up semble être à l'avantage de MBC. Le piègepont de base relayé par les deux du side et la peste artificielle semblent casser le match, même si le noir aggro peut compter sur une agression solide en début de partie pour finir au Cabal Archon ou au Shepperd of Rot.
 

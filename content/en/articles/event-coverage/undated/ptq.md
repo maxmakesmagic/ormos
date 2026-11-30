@@ -1143,7 +1143,7 @@ The Rock　15名(タッチ赤/8名)
 
 一番人気は安定性・汎用性の高いThe Rock。実に参加者の1/4近くがこれを選択している。青緑マッドネスが勢力を拡大している現在、純正緑黒よりも赤をタッチして《終止/Terminate》を採用したバージョンの方が小回りが利く分速攻に強く、ミラーマッチにおいても相手の《魂売り/Spiritmonger》を除去できるなどその利点は大きい。今回も上位にタッチ赤バージョンが多く見受けられた。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Burning Wish" src="https://i.ormos.uk/52/f6/52f6a5a08c3b14dfc69281d2feb5e1892eb4b18fd32610f717889230a04227ad.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>新たな進化への可能性</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Burning Wish" src="https://i.ormos.uk/52/f6/52f6a5a08c3b14dfc69281d2feb5e1892eb4b18fd32610f717889230a04227ad.jpg"></figure><br><i>新たな進化への可能性</i></td>&#10;</tr>&#10;</tbody></table>
 
 赤を加えることを最大限に活かしたのがトップ8にも残っている信下淳のThe Rockだ。このデッキでは通常使われる《生ける願い/Living Wish》に加えて《燃え立つ願い/Burning Wish》を採用、サイドボードから各種ユーティリティカードを持って来れるようになっている。もともとThe Rockは11月以前の環境からの変化が少ないデッキだったが、ここにきてさらなる進化を遂げようとしているようだ。
 

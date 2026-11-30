@@ -621,7 +621,7 @@ When turning to blue, as folks who remember the "Palm Tree Tag" article know, we
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Metathran Elite" src="https://i.ormos.uk/b1/bf/b1bf59945f11d2b26858f8df7f7b2848aa7aad397adfb3ca21ff57610680adbe.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Metathran Elite" src="https://i.ormos.uk/b1/bf/b1bf59945f11d2b26858f8df7f7b2848aa7aad397adfb3ca21ff57610680adbe.jpg"></a></figure>
 
 I like the irony of having no shadow creatures in a deck named "Shadow Ops," especially when there are perfectly good blue Soldiers with shadow available! But if you don't have some of the rares, Thalakos Scout would be a good substitute. Try to get extra functionality out of the discard by putting Anger or Wonder in there, too. 
 
@@ -637,7 +637,7 @@ Putting restrictions on ourselves like this comes at a price. The deck is underp
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Veteran Explorer" src="https://i.ormos.uk/a1/c7/a1c7911cc8f86d25d15095a9223c52cc463a9a99ed9a5aa804c7e427dea12a89.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Veteran Explorer" src="https://i.ormos.uk/a1/c7/a1c7911cc8f86d25d15095a9223c52cc463a9a99ed9a5aa804c7e427dea12a89.jpg"></a></figure>
 
 Okay, okay, the Terravore is not a Soldier. So sue me. But with the Explorer getting lands in play, and the Firebombers and Fault Riders getting them to the graveyard, you should consider it anyway. Think of it as a trusty steed for the Ranger, or whatever. 
 

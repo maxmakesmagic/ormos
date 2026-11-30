@@ -327,7 +327,7 @@ There were two Crystal Shards, two Viridian Shaman-although there was no deck wi
 
 ### Nicolai Herzog
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Molder Slug" src="https://i.ormos.uk/d9/dd/d9dd6df4fea3a8be77d185500632ad955f8d270c6def0d090f0b79cc06f72e11.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Molder Slug" src="https://i.ormos.uk/d9/dd/d9dd6df4fea3a8be77d185500632ad955f8d270c6def0d090f0b79cc06f72e11.jpg"></a></figure>
 
 Nicolai was pleased with his draft and was cautiously optimistic. "I think it is pretty good and that I will win-at least in the quarter-finals. It is funny I was thinking that I would open Molder Slug and when I actually did it felt very surreal."
 
@@ -349,7 +349,7 @@ Anton was not pleased to be drafting blue and had hoped to go black but a tentat
 
 ### Olivier Ruel
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Arrest" src="https://i.ormos.uk/ff/7b/ff7b7f55bfd0e0169a67b4261e682871ddaf9c5024911abb19eed09849ec8237.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Arrest" src="https://i.ormos.uk/ff/7b/ff7b7f55bfd0e0169a67b4261e682871ddaf9c5024911abb19eed09849ec8237.jpg"></a></figure>
 
 Olivier was prepared to beat Mike Turian. "His deck seems better than mine-his removal is double Bolt, Shrapnel Blast, two Arrest and a Spikeshot. But I am playing a bunch of three toughness guys so he will need to go two for one with his Bolts. I have Razor Barrier in my deck just for his Arrests."
 
@@ -363,7 +363,7 @@ Kamiel was dissatisfied with his color choice for the draft and claimed to be un
 
 ### Farid Meraghni
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Solemn Simulacrum" src="https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Solemn Simulacrum" src="https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg"></a></figure>
 
 Farid did not have much to offer regarding his deck. When asked about the quality of his deck he merely replied, "It is okay."
 
@@ -385,7 +385,7 @@ Aeo ended up leaving one of his first picks-a Consume Spirit-in the board becaus
 
 ### Mike Turian
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Plated Slagwurm" src="https://i.ormos.uk/8a/28/8a280ff7c44171ddb5ffabd2c52d88ba2ac3f77f8ed05a58a2cf0b03151812f3.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Plated Slagwurm" src="https://i.ormos.uk/8a/28/8a280ff7c44171ddb5ffabd2c52d88ba2ac3f77f8ed05a58a2cf0b03151812f3.jpg"></a></figure>
 
 Mike did not want to keep hearing talk about his eminent retirement from Magic. That retirement will be enforced by DCI rule when he moves in with fiancée Rachel later this year. Rachel is becoming a programmer for Magic Online and as her immediate family he will not be able to compete in sanctioned events any longer. "I have a couple of more events left before then."
 

@@ -466,7 +466,7 @@ render_recovery:
 
 《ラノワールのエルフ/Llanowar Elves》、《野生の雑種犬/Wild Mongrel》、《獣群の呼び声/Call of the Herd》、《火炎舌のカヴー/Flametongue Kavu》はステロイドの基本パーツ。とりあえずこの１６枚を入れてから、残りの部分を考えることになっていました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></figure>
 
 しかし、この基本パーツに大きな変化が訪れましたね。  
  《火炎舌のカヴー》の引退。
@@ -478,7 +478,7 @@ render_recovery:
  巨大クリーチャーというだけでなく、 2 マナ域を埋める貴重なカードだっただけに、代わりを探すのには苦労しそうです。  
 《エルフの戦士/Elvish Warrior》？さすがにちょっと・・・。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Urza's Rage" src="https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Urza's Rage" src="https://i.ormos.uk/a6/01/a601e7a97324d83a9ec465b24b3bfd294f147b14347d68691eb80d21ade0046b.jpg"></figure>
 
 火力では、なんと言っても《ウルザの激怒/Urza’s Rage》の脱落が痛いです。しかし、これは《癇しゃく/Fiery Temper 》などの、 3 マナ 3 点火力でカバーできるかもしれません。
 
@@ -497,7 +497,7 @@ render_recovery:
 トーメントで登場した、《日を浴びるルートワラ/Basking Rootwalla》《癇しゃく》《激発/Violent Eruption》のようなマッドネスカードは、非情に強力な割にコストが安く、デッキの力を大幅に高めてくれるものばかりです。ただし、それらのカードは「ディスカードする」ことが前提でした。  
  青緑には《マーフォークの物あさり/Merfolk Looter》という、最高のディスカードエンジンがありますが、残念ながら赤緑という色は、カードを「選んで」捨てるということが得意ではありません。赤いカードはいつもランダムディスカードを強いられますし、緑には《野生の雑種犬》しか条件を満たすカードがなかったのです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Patchwork Gnomes" src="https://i.ormos.uk/5d/ea/5dea0d93685639a709d547ac7cfff6ebf07499df50c7d2b3a469bc92058b3cc3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Patchwork Gnomes" src="https://i.ormos.uk/5d/ea/5dea0d93685639a709d547ac7cfff6ebf07499df50c7d2b3a469bc92058b3cc3.jpg"></figure>
 
 そこで使われるようになったのが《パッチワーク・ノーム/Patchwork Gnomes》。これで、「手札から好きなカードを捨てるためのカード」が、デッキに 8 枚投入されることとなり、マッドネスカードを使用しやすくなりました。
 
@@ -532,7 +532,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glory" src="https://i.ormos.uk/23/d4/23d4a40abbbcb3b0df807126e4acab8c7773826340b24ce0b10fc5f055bea897.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Glory" src="https://i.ormos.uk/23/d4/23d4a40abbbcb3b0df807126e4acab8c7773826340b24ce0b10fc5f055bea897.jpg"></figure>
 
 前述のパッチステロに似ていますが、より強固なクリーチャーが採用されているバージョンです。特にタフネスがぐっと上昇しました。  
  相手の側に巨大なクリーチャーが現れても、《栄光/Glory》の力で突破できる点が最大の長所でしょう。

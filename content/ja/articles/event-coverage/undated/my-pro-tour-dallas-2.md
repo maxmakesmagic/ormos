@@ -157,14 +157,14 @@ render_recovery:
 
 　…と、ここまではいいんですが問題は行き着いた結論です。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Balance" src="https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Balance" src="https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg"></figure>
 
 　調整を開始してしばらくたった後に、私達は中村氏が主催するトーナメントに腕試しも兼ねて出場する事にしました。当時はミラージュが発売された直後でまだまだ未知の環境だったので、メタゲームをするにはもってこいのトーナメントのはずでした。  
  　この時私達はミラージュで新たに加わった「～の教示者」という類のカードが非常に強力だと思っていました。このカードによって《天秤/Balance》や《Land Tax/土地税》、《Zuran Orb》といった強力なカード達を好きなタイミングで手に入れる事ができるからです。
 
 　しかし私達のご丁寧な理論も、実際試合にもまれてみて瞬く間に机上の空論になってしまいました。何故なら環境にはそれ以前に《Necropotence / ネクロポーテンス》が存在したからです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Necropotence" src="https://i.ormos.uk/dc/39/dc394342f634f29ef6ee4e92f6afb6df4b43af6e67f10aedef28c6d51f7eaa77.jpg"></figure>
 
 　《Hymn to Tourach 》が制限カードとなり様々なウィニーデッキが跳梁跋扈し、ろくにミラージュで強化されなかったにもかかわらず、《暗黒の儀式/Dark Ritual》から1ターン目に《Necropotence / ネクロポーテンス》をキャストするデッキは存在し続けていてなおかつ非常に強力だったのです。  
  　…我々が作ったコントロールデッキには。
@@ -176,7 +176,7 @@ render_recovery:
 
 ### □いざ本戦
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zur's Weirding" src="https://i.ormos.uk/ed/c1/edc107a78dc1f0c053aa71d8606795b953b559a187bd60494431758c89a54381.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Zur's Weirding" src="https://i.ormos.uk/ed/c1/edc107a78dc1f0c053aa71d8606795b953b559a187bd60494431758c89a54381.jpg"></figure>
 
 　結局プロツアー本戦に出場する3人はネクロを使う事に決め、ジュニアの宇井と私は自分の好きなデッキ（宇井は《ネビニラルの円盤/Nevinyrral's Disk》《ハルマゲドン/Armageddon》入り白ウィニー、私はライフ回復《ズアーの運命支配/Zur's Weirding》（…今考えるとどっちもかなりいかれたデッキですね）でプロツアーに臨む事となりました。
 

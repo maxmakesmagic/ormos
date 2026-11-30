@@ -468,7 +468,7 @@ render_recovery:
 
 正直、最初はまったく期待していなかったのですが、実際は相当ためになりました。もちろん、時間の無駄といえるようなデッキが多かったのですが、中には良く練りこまれた赤白サイクリングや、《ルーンの解読/Read the Runes》を軸にしたビースト召集デッキ（カウンター搭載型で、PTのものよりも青より）があり、他にもゾンビウィニーや、青黒の《有毒グール/Noxious Ghoul》入りのゾンビ召集デッキなど、PTで見かけることになる多くのデッキタイプがありました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></figure>
 
 　そして、これらのデッキとデュエルをしたのですが、まず3色コントロールはいまいちでした。もちろんデッキの練りこみの甘さが原因ではありますが、動きがとにかく安定せず、サイクリングには余裕で勝てるものの、赤単の《アヴァラックス/Avarax》にぼこぼこにされ、青入りビーストのカウンターに身動きがとれず、あげくの果てには青単（後に白入ってましたが）ライブラリアウトデッキなどという冗談デッキにまで負けるに至り、このデッキは一時凍結されることになりました。次に赤単ですが、これは動きが安定しており、勝率もかなり良かったのですが、黒単に《邪悪な岩屋/Unholy Grotto》で《腐れ肺の再生術師/Rotlung Reanimator》や《ただれたゴブリン/Festering Goblin》を使いまわされたり、緑に《大群を産むナントゥーコ/Broodhatch Nantuko》を出されたりと、デッキパワーではなく、メタの部分で危うさを感じさせました。時間がない以上、メタのど真ん中にあるようなデッキは練度で他のプレイヤーに負けるために赤単は使いづらく、3色コントロールで勝負するしかないか？　という状況の中、浅原さんに近況を聞くと、現在調整しているのは《墓生まれの詩神/Graveborn Muse》を使った黒白コントロールとのこと。で、その情報を基に、入りそうなパーツを選んで調整してみると、これが強い！　3色コントロールの良いところを引き継ぎつつ、マナカーブもある程度安定しており、動きに無理がありませんでした。もうこれでいくっきゃないっしょ！ということで、あとはひたすらこのデッキの調整に時間を費やしたのでした。（とはいえ、大した時間はなかったのですが）
 
@@ -559,7 +559,7 @@ Worldの2日目に当たって、さっくり殺されているのでリベン�
 
 10回戦 Caumes, Benjamin：UBゾンビ召集デッキ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Noxious Ghoul" src="https://i.ormos.uk/9b/c4/9bc4f6e4c793691ed6ee71413bb9370c4564c27452d73643873a5c0923700ce4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Noxious Ghoul" src="https://i.ormos.uk/9b/c4/9bc4f6e4c793691ed6ee71413bb9370c4564c27452d73643873a5c0923700ce4.jpg"></figure>
 
 《ルーンの解読/Read the Runes》から《総帥の召集/Patriarch’s Bidding》を打つデッキだが、生物がゾンビ。《有毒グール/Noxious Ghoul》で相手のクリーチャーを殺せるため召集を打ちやすい。また、赤単に対して非常に強い。
 

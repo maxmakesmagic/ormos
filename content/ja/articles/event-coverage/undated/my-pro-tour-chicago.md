@@ -143,7 +143,7 @@ render_recovery:
 
 　ちなみにこの海外発のウルテクの内容はと言いますと
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Reckless Ogre" src="https://i.ormos.uk/d0/6a/d06a929ff8f425d443d407429f6778243516cd71c6d1fa2ee9aeb19aa8279014.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Reckless Ogre" src="https://i.ormos.uk/d0/6a/d06a929ff8f425d443d407429f6778243516cd71c6d1fa2ee9aeb19aa8279014.jpg"></figure>
 
 ●《天使の祝福/Angelic Blessing》＋《無謀なオーガ/Reckless Ogre》  
  　いつもは地味な《無謀なオーガ／Reckless Ogre》が９/２飛行に！！
@@ -174,7 +174,7 @@ render_recovery:
 
 　今回のプロツアーのレギュレーションはテンペストブロックのブースタードラフトと言う事もあってシャドウ有り、バイバック有りというダメージクロックだろうがカードアドバンテージだろうが何処からでも降ってくるようなご時世。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rolling Thunder" src="https://i.ormos.uk/ce/6f/ce6fc62475d45608067a324444ba78713b4fff24d87d2c5548c446db3804bdff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Rolling Thunder" src="https://i.ormos.uk/ce/6f/ce6fc62475d45608067a324444ba78713b4fff24d87d2c5548c446db3804bdff.jpg"></figure>
 
 　そんなこの殺伐としたフィールドを支配するためには「速攻」が最も簡単な手段でした。  
  　基本的に《とどろく雷鳴/Rolling Thunder》や《あおり立て/Fanning the Flames》と言ったＸ火力に始まり《電撃破/Lightning Blast》に《投げ飛ばし/Fling》《音波の炸裂/Sonic Burst》と弱った本体を焼き殺すのは非常に用意な環境だけにクリーチャーの展開スピードで負ければ瞬く間にライフが無くなって火力の餌食になる事が多かったのです。
@@ -188,7 +188,7 @@ render_recovery:
 
 　それは第三回戦、1－1で迎えた三戦目の事。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dominating Licid" src="https://i.ormos.uk/79/a4/79a41c041ab56c0910a8cd934c8fb8cd8cd88dc5789e4888e0bc5008a34fd226.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dominating Licid" src="https://i.ormos.uk/79/a4/79a41c041ab56c0910a8cd934c8fb8cd8cd88dc5789e4888e0bc5008a34fd226.jpg"></figure>
 
 　私の対戦相手は《威圧するリシド/Dominating Licid》で私の《要塞の暗殺者/Stronghold Assassin》を奪ってどうにか場を膠着させていました。
 
@@ -202,7 +202,7 @@ render_recovery:
 
 　その次の試合を勝ってなんとか2-2で踏ん張りを見せたのですが第二ドラフトの後にまたまた納得できない事件が起きてしまいました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Broken Fall" src="https://i.ormos.uk/96/44/964415f85b974f0fc7a27f9aa0c3d28efb51ea449bc2dee7495647de6d003faf.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Broken Fall" src="https://i.ormos.uk/96/44/964415f85b974f0fc7a27f9aa0c3d28efb51ea449bc2dee7495647de6d003faf.jpg"></figure>
 
 　それは第六回戦の事です。  
  　やはり1-1になった三戦目、試合は赤緑対青緑という緑同士の完全な消耗戦となっていました。基本的に試合は相手が攻めに回っている状態でしたが私は《落下中断/Broken Fall》のおかげでかなりクリーチャー戦闘を有利に進めていて、それなりにライフこそ減ってはいましたが青緑に直接本体を攻撃するカードがあるわけも無くじっくり相手の息切れを待っている状態でした。

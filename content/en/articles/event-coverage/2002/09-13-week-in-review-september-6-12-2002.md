@@ -212,7 +212,7 @@ Please do not email the answers to me. Correct answer will be posted next week.
 
 ### Correction
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Soraya the Falconer" src="https://i.ormos.uk/3c/b4/3cb424265a325cfceb68bb0336ed5cb702cbdc30aef3ea16bff20d7213934083.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>She likes birds.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Soraya the Falconer" src="https://i.ormos.uk/3c/b4/3cb424265a325cfceb68bb0336ed5cb702cbdc30aef3ea16bff20d7213934083.jpg"></a></figure><br><i>She likes birds.</i></td>&#10;</tr>&#10;</tbody></table>
 
 Last week's trivia question was about Soraya the Falconer whose ability was made obsolete by the Oracle changes that turned all falcons into birds. Oops! I completely missed the fact that Soraya itself has been changed (and in fact made better) via Oracle as its ability now affects birds. There were plenty of bird fans out there to email me and point this out. I apologize for the mistake.
 
@@ -230,7 +230,7 @@ The same trick works with Faceless Butcher. You can cast Butcher, target a creat
 
 (Courtesy of Chris Conroy)
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Stitch Together" src="https://i.ormos.uk/6e/f7/6ef75d0d232de2ec23764eba87fbd5a06ee07d097ad32718cb6a0f4a5a6c3149.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stitch Together" src="https://i.ormos.uk/6e/f7/6ef75d0d232de2ec23764eba87fbd5a06ee07d097ad32718cb6a0f4a5a6c3149.jpg"></a></figure>
 
 "Chris Conroy was in a tough spot in a draft. His opponent's red-white deck was faster and more aggressive, and he did not have the greatest threats in his deck. However, his opponent also had no way to deal with a large early creature. Conroy had a plan - he cast Aquamoeba early in the game and pitched his entire hand to it, keeping only a Stitch Together. With Threshold, he then cast Stitch Together to animate... Hypnox! Although he was severely down on the card count after pitching away his hand, a monster that big was able to win the game all by itself."
 
@@ -242,7 +242,7 @@ The same trick works with Faceless Butcher. You can cast Butcher, target a creat
 
 ### Bad Play of the Week
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Topple" src="https://i.ormos.uk/71/3d/713d9c5326d73b50abccbe87dfea59eef980437efd5b8925b980436d77656463.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>A very complex card.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Topple" src="https://i.ormos.uk/71/3d/713d9c5326d73b50abccbe87dfea59eef980437efd5b8925b980436d77656463.jpg"></a></figure><br><i>A very complex card.</i></td>&#10;</tr>&#10;</tbody></table>
 
 (Courtesy of Benny Wong)
 

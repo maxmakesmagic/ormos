@@ -265,7 +265,7 @@ And to add a little flavor, I've decided to make use of a Letterman favorite, th
 
 **Number 10… Zur's Weirding**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/37/3c/373c63c4a44deef43e2855e983067518f64b84aa008a5b5da894bd096d7b3db0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/37/3c/373c63c4a44deef43e2855e983067518f64b84aa008a5b5da894bd096d7b3db0.jpg"></figure>
 
 I've been a fan of this card for a long time. One of my favorite parts about the card is that it's a very sneaky Johnny card. It has a sense of power without a lot of direction. What I mean by that is that most strong Johnny cards push you down an obvious path. Not Zur's Weirding.
 
@@ -315,7 +315,7 @@ And maybe, one day, someone will actually concede.
 
 **Number 9… Pyroclasm**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/a6/54/a654a0f30617de730d91d4001f8121cea43a36b2aee6abe27d2489dc78ce5bf7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/a6/54/a654a0f30617de730d91d4001f8121cea43a36b2aee6abe27d2489dc78ce5bf7.jpg"></figure>
 
 Every once in a while when I'm designing, I stumble onto an idea so simple and functional that I assume it's already been done. And most of the time it has been. But every once in a while, it hasn't. And man, is that a happy day. There are over seven thousand unique **Magic** cards. The idea that somehow this clever little vein of design space hasn't been tapped is a euphoric one.
 
@@ -325,7 +325,7 @@ Red needed Pyroclasm. And in *Ice Age*, it got it.
 
 **Number 8… Jester's Cap**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/9b/b3/9bb35fa97e2a018fad795cd0377683e85d56a2c3e11cb5792aa23abd2a8e2b2c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/9b/b3/9bb35fa97e2a018fad795cd0377683e85d56a2c3e11cb5792aa23abd2a8e2b2c.jpg"></figure>
 
 There is a famous quote by pro player Dave Price. Asked why he liked to play aggressive, quick kill decks, he replied, “There are often wrong answers. There are never wrong threats.”
 
@@ -341,7 +341,7 @@ And so I tip my hat to the Cap.
 
 **Number 7… Pox**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/57/12/5712270d621fd7c2efdec64eb47d0e18ede7b8426461a80fb3f35ba4f199f57a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/57/12/5712270d621fd7c2efdec64eb47d0e18ede7b8426461a80fb3f35ba4f199f57a.jpg"></figure>
 
 One of the signs that a card was well designed is to follow the cult following around it. And for some reason, I think the cult favorite from *Ice Age* is Pox. I've spent a lot of time studying the card to figure out what makes it tick and here's the best I've come up with so far.
 
@@ -353,7 +353,7 @@ I think Pox embodies a lot of the “gotcha” moment. Your gain comes at their 
 
 **Number 6… Orcish Lumberjack**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/57/9b/579b01e1772187466f14c2cc28fcd9f2fcf9bbc0d1dddbca216fef5ce5ad3656.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/57/9b/579b01e1772187466f14c2cc28fcd9f2fcf9bbc0d1dddbca216fef5ce5ad3656.jpg"></figure>
 
 This card performs the hat trick of card design – it's flavorful, it's useful and it's fun. To be printed a card has to has to shine in at least one of those three qualities. To be a star, it has to shine in at least two. Three is a moment of the stars aligning for a designer. We just thank the designing gods that they occasionally happen.
 
@@ -363,7 +363,7 @@ The only reason it's at six on my list is that it didn't have the influence on l
 
 **Number 5… Brainstorm**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/6c/87/6c87f46d4b915641bb01f605614d717180f9dcaf85baf076cdf596b42ab67d23.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/6c/87/6c87f46d4b915641bb01f605614d717180f9dcaf85baf076cdf596b42ab67d23.jpg"></figure>
 
 It's interesting that the more experience I get as a designer, the more I appreciate the simple cards. Brainstorm is one such card. Brainstorm is never the star of the deck, yet it helps push the percentage a few points in its controller's favor. It's a subtle card that rewards a skilled player (see, we really do like that). Cards like Brainstorm are very hard to design so when I see one that works, I'm always impressed.
 
@@ -379,7 +379,7 @@ And all that for one mana.
 
 **Number 4… Jokulhaups**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/a1/5a/a15a4785bc519eca7a0770799b5bfd88aa974c3ffa791235b6529b538371e796.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/a1/5a/a15a4785bc519eca7a0770799b5bfd88aa974c3ffa791235b6529b538371e796.jpg"></figure>
 
 This spell does an excellent job of summing up red. In the end, red is willing to blow up the world, but even then it just can't quite get rid of everything. I talked in my red column (“[Seeing Red](/en/articles/makingmagic/2004/07-19-seeing-red)”) about how red is very short-sighted. It constantly gives up long-term advantage for short-term gain. This means that quite often a red mage finds himself in the mid-game without any resources left. What's a red mage to do?
 
@@ -391,7 +391,7 @@ This one card added an entire new depth to red. Again with flavor, efficiency, a
 
 **Number 3… Demonic Consultation**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/5f/c8/5fc883e3729d337d9739d36f1f30ef615cfc98ae091ad0d526306f309bbd42da.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/5f/c8/5fc883e3729d337d9739d36f1f30ef615cfc98ae091ad0d526306f309bbd42da.jpg"></figure>
 
 At the 1995 US National Championship, a man named Derek Rank played this card in his deck and made Top 8. At the time, most players thought he was insane. And I include myself in that camp. The card seemed so high risk that the majority of tournament players shunned it. I think back then the card was put into the same camp as a coin flipping card. What we failed to understand is that coin flipping cards would be played if they allowed you to win and came up heads ninety seven percent of the time.
 
@@ -407,7 +407,7 @@ By the way, this doesn't fall into the Brainstorm category of one drops.
 
 **Number 2… The “Pain” Lands (Adarkar Wastes, Brushland, Karplussan Forest, Sulfurous Springs, Underground River)** 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img src="https://i.ormos.uk/33/d5/33d599509507e8b9626a0615d0724f293f88c84d9811837d75b336690742bd9c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img src="https://i.ormos.uk/33/d5/33d599509507e8b9626a0615d0724f293f88c84d9811837d75b336690742bd9c.jpg"></figure>
 
 R&D makes a lot of non-basic lands. Especially dual-colored lands. And nothing (with the sole exception of Richard Garfield's original dual lands) has ever been as well designed as the *Ice Age* pain lands. *Invasion's* tap lands (Coastal Tower, Elfhame Palace, Salt Marsh, Shivan Oasis, Urborg Volcano) come close in elegance, but hit slightly lower on the power level.
 

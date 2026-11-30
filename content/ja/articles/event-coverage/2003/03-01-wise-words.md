@@ -396,7 +396,7 @@ Ben がオレのデッキをシャッフルするためにつかんだとき、�
  オデッセイブロック・チームロチェスター  
  ラウンド8**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Firecat Blitz" src="https://i.ormos.uk/74/9e/749e6edd985189ab8856635a5b0b14032db37c9d6a84cd259a1f94e4234b52ef.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Firecat Blitz" src="https://i.ormos.uk/74/9e/749e6edd985189ab8856635a5b0b14032db37c9d6a84cd259a1f94e4234b52ef.jpg"></a></figure>
 
 オーケー、次はプロツアー・ボストンで Courtney's Boys が暫定 1 位だったときの話だ。チームメイトの Maher と Reeves はそれぞれ初日を 6-0 だった。Stalking Tiger, Hidden Gibbons の Josh Ravitz と対戦していたとき、このままではヤバそうだと感じていた。オレは赤緑を、相手は赤黒緑をプレイしており、オレは 7 マナをタップしてマナプールに入れながらこう言った。「《火猫の襲撃/Firecat Blitz》を 4 で」。……オレがこの事実を理解できるであろう理由はまったく見当たらない。Josh がオレのライフ 13 点をちょうど削りきってこのゲームを終わらせたとき、彼の残りライフは 1 点だった。あの 1 点は余分に猫トークンを出していれば削れていたし、なによりオレが致死圏に入ったのは、あのとき受けたマナバーンがあったからだ。良かったことといえば、Neil が数分後に勝ったことかな。
 
@@ -408,7 +408,7 @@ Ben がオレのデッキをシャッフルするためにつかんだとき、�
 
 勝った方がトップ 8 というマッチで、わりとルーキーな Pedro Velhinho と対戦していたオレは、自信に満ち溢れていた。直前に、テーブル 1 でのミラーマッチで判断ミスを犯して負けてしまったところだったが、オレのデッキ・黒コンは、ミラーマッチには少し分が良いし、他のデッキに対しても悪くない。なにより、オレはいわゆる老練なプレイヤーだが、かたや Pedro は一度も PTQ を抜けたことがない。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Shade" src="https://i.ormos.uk/ba/71/ba71d140bd2ff1b8e63e2ce5c40f104688efae4179b778581514ea04548c9951.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>場にあれば、すばらしいマナ用シンクだ。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Nantuko Shade" src="https://i.ormos.uk/ba/71/ba71d140bd2ff1b8e63e2ce5c40f104688efae4179b778581514ea04548c9951.jpg"></a></figure><br><i>場にあれば、すばらしいマナ用シンクだ。</i></td>&#10;</tr>&#10;</tbody></table>
 
 1 ゲーム目はとてもあっさりと、《ナントゥーコの影/Nantuko Shade》が彼をダウンさせた。2 ゲーム目は、もう少し別の展開があった。どちらもたくさんの土地をプレイしていて（もちろん《陰謀団の貴重品室/Cabal Coffers》もだ）、オレはすべての《精神へドロ》を使い切っていた。こうなると、どちらもサイドボードで組み立てたアイデアが、勝負の行方を握ることになる。さて、オレはすでに手札破壊と土地破壊で彼の場を切り崩しており、このマッチの主導権を握っていた。最終的に、3 体の《催眠の悪鬼/Mesmeric Fiend》と、死ぬほどでかくなれる 2 体の《ナントゥーコの影》を手にしたオレは、クリーチャーを展開し始めることにした。彼の持っている 5 枚のカードがオレの 5 体のクリーチャーを対処しきれなければ……、今がチャンスだと思った。
 
@@ -426,7 +426,7 @@ Ben がオレのデッキをシャッフルするためにつかんだとき、�
 
 オレがビーストを選んだのは数分前のこと。なにしろ、練習なしでサイカトグはプレイしたくなかったし、この日のメタゲームの真っ只中にあったしな。Brian が、Brian Kibler と Eric Froehlich と一緒にトーナメント会場のテーブルで赤緑をプレイテストしていたのは、オレの考えを具体化するのに役立った。言うまでもなく、最初の対戦相手が決まったときには、とても喜んだよ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Worship" src="https://i.ormos.uk/e5/58/e55800fee16e5f3aee88065358acd6b5cdaa0d85380fe6be6cbe3d62bbb10e32.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Worship" src="https://i.ormos.uk/e5/58/e55800fee16e5f3aee88065358acd6b5cdaa0d85380fe6be6cbe3d62bbb10e32.jpg"></a></figure>
 
 オレたちは最初のゲームを始め、まるでジョークのように、オレのデカブツ――ライフを増やすビーストたちが手に負えないことを、Davis に証明してみせた。さて、サイドボードだが、どうしたらよいのかまったく知識がないので（なにしろ、これがデッキを動かす最初のゲームだし）、デッキのスピードを少しだけ上げるために《生ける願い/Living Wish》を取り除いて、彼の《罠の橋/Ensnaring Bridge》 3 枚に対抗するために、3 枚の《帰化/Naturalize》をサイドインした。このゲームでも、オレの部下たちは、彼の顔をたたき、ライフを増やし、最後には 1 枚目の《罠の橋》をプレイすることを彼に強制させた。悲しいことに、その時点では直接の解答を持っていなかったので、テーブルをコントロールすることにした。《崇拝/Worship》下にある彼のクリーチャーを《争乱の崖地/Contested Cliffs》で除去しつつも、《貪欲なるベイロス/Ravenous Baloth》を含む 8 体のビーストが、彼のバーン戦略に歯止めをかけていた。ターンは過ぎ、Brian が 2 枚目、3 枚目の《罠の橋》を展開しているというのに、オレはドロー・ゴーを繰り返し、いまだに《帰化》が手に入らない。「《罠の橋》は何枚？」というオレの問いに、3 枚という答えが素直に返ってきた。オレには解決策が 3 つあるというのに、まだ見つからない。
 
@@ -438,7 +438,7 @@ Ben がオレのデッキをシャッフルするためにつかんだとき、�
  ウルザブロック・ロチェスタードラフト  
  ラウンド12**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Time Walk" src="https://i.ormos.uk/0b/53/0b53bd077673dc60c268bddc8514049bf4f8d3b483da29f24896e172690a9fa8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Time Walk" src="https://i.ormos.uk/0b/53/0b53bd077673dc60c268bddc8514049bf4f8d3b483da29f24896e172690a9fa8.jpg"></a></figure>
 
 Igor Frayman は、まだ誰も聞いたことがない、プロツアー本に載るベストプレイヤーの一人だ。Brian Hacker、John Yoo、Truc Bui なんかと一緒に一時代を築いた男だった。近頃はとんと参加していないけれど、いつか戻ってくるだろう。記録では、トップ 8 入りこそなかったものの、いつもトップ 32、トップ 16 に食い込んでいた。2-1 できたプレイヤーがトップ 8 入りするというドラフトの最初のラウンドで、オレたちは対戦することになった。
 
@@ -460,7 +460,7 @@ Igor が他のクリーチャーをプレイして、攻撃し、ふたたびオ
 
 イングランドで過ごした時間から回復しているころ、マスターズ・バルセロナでドメインをプレイした。初戦で赤緑デッキの中村聡を倒してトップ 16 へ進出して当たったのが、それまでいつも親しくしていた Jay Elarar。これが、オレがこのあと経験することになる、もっとも醜いマッチの一つである Ryan Fuller と Chris Benafel とのマッチへの、忘れがたい先がけとなったんだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Questing Phelddagrif" src="https://i.ormos.uk/e0/ca/e0ca6b20d6b1be4ba8936adbdce81d1d1bfaa24ff8e35c58dfc9e332e1c2d224.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Questing Phelddagrif" src="https://i.ormos.uk/e0/ca/e0ca6b20d6b1be4ba8936adbdce81d1d1bfaa24ff8e35c58dfc9e332e1c2d224.jpg"></a></figure>
 
 1 ゲーム目、2 ゲーム目は互いに一つづつ取った。オレが落としたゲームは土地事故によるものだったが、マッチアップ自体はドメインにとって良いものだと考えていた。3 ゲーム目、Jay は壁を立てて、話を始めた。話し、話し、実にいろんなことを話していた。彼の口から飛び出す単語は、オレが今までに聞いたことがある中でも一番ひどい代物で、家族との不健全な関係やら、オレがあえて編集者から得ようとはしなかった領域にまで話は及んだ。
 
@@ -476,7 +476,7 @@ Igor が他のクリーチャーをプレイして、攻撃し、ふたたびオ
 
 最初の 2 回のプロツアー、ダラスとロサンゼルスでは、手ひどくやられて終わったところだった。PTQ のフォーマットがスタンダードであったことも手伝って、昔のお気に入り――スカルに戻ることにした。若いプレイヤーには馴染みがない名前だろうが、いわゆる《ネクロポーテンス/Necropotence》デッキのことだ。このデッキは、当時の環境では弱かったのだが、無視することができないパワーを持っていた。オレはスイスラウンドを駆け抜け、Elijah Pollock との対戦準備に余念がなかった。当時のオレたちは、より確実なプリズン戦略を 2 人で確立していったのだ。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Swamp" src="https://i.ormos.uk/9f/ff/9fff46ae318e33a346999d1b6d518d22a0cce3836be09ecd88468b68e81c4ad7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ときどき必要なものは、あと 1 枚の《沼》……が場に。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Swamp" src="https://i.ormos.uk/9f/ff/9fff46ae318e33a346999d1b6d518d22a0cce3836be09ecd88468b68e81c4ad7.jpg"></a></figure><br><i>ときどき必要なものは、あと 1 枚の《沼》……が場に。</i></td>&#10;</tr>&#10;</tbody></table>
 
 1 ゲーム目はオレがあっさりと勝った。2 ゲーム目は、ややマナが少なかったものの、なかなか好感触を得ていた。Elijar は一つもカウンターをプレイせず、オレのライフは 5 に落ち込んでいたが、《生命吸収/Drain Life》は手札にあり、場には 6 枚の《沼》が並んでいた。あと 1 枚《沼》を引くことができれば、オレの勝ちだ。準決勝へ進み、うまくすればパリへ行ける！　Elijah はタップアウトしていたために、オレの興奮は最高潮だった。沼来い、沼来い、沼来い、沼来い、沼来い、沼来い、沼来い、沼来い、沼来い、沼来い、沼来い！　ドロー……。
 
@@ -492,13 +492,13 @@ Igor が他のクリーチャーをプレイして、攻撃し、ふたたびオ
 
 さて、たいていの人はこの話を知っているだろう。ロチェスターテーブルで、オレは 1 番席に座っていて、右隣の 8 番席には Mike Turian がいた。オレがドラフトしたのは、《獅子面のタイタン、ジャレス/Jareth, Leonine Titan》、2 体の《火花鍛冶/Sparksmith》、《めった切り/Slice and Dice》、《テフラダーム/Tephraderm》なんかが入ったゴッドな白赤。トップ 8 入りするためには 3-0 する必要だったが、Chris Manning と Turian を倒して、2 連勝で王手をかけることができた。向こう側から勝ち上がってきたのは、白をドラフトしていた Team TOGIT の Patrick Sullivan だった。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Jareth, Leonine Titan" src="https://i.ormos.uk/ed/0b/ed0b4b660f01256a45ef9691428060f52c03b028504b3eb71738cc578798fb26.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Jareth, Leonine Titan" src="https://i.ormos.uk/ed/0b/ed0b4b660f01256a45ef9691428060f52c03b028504b3eb71738cc578798fb26.jpg"></a></figure>
 
 1 ゲーム目がすべてだった。序盤は Pat が速攻をしかけ、やがてオレが《テフラダーム》と《ジャレス》で場を安定させて、しまいにはコイツらが殴り始めた。Pat の残りライフが 6 でオレが 10 のとき、彼の手札は 1 枚で、場には 10 点分のパワーを持つクリーチャーたちがいた。チャンプブロックを強制させるためにたくさんのクリーチャーで殴るべきであったにもかかわらず、オレは《ジャレス》だけで攻撃を仕掛けた。オレの経歴の中でも一番恥ずかしい雪崩に変わり、そいつでミスの雪玉を作ってしまったわけだ。Patrick のライフは 2 になった。
 
 Sullivan がアンタップし、2 枚目のカードを手に入れ、《戦慄の葬送歌/Dirge of Dread》をプレイした。このままでは死が確定しているオレに残されているのは 3 マナ。《隔離されたステップ/Secluded Steppe》をサイクリングして望みをつなぐ。もう一度《ジャレス》が攻撃する時間を、オレにくれ！　《ショック/Shock》だった。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Shock" src="https://i.ormos.uk/fd/69/fd69e41d80015298f750167d61824c74a6d36fb11e577a419b95d42710fbb250.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shock" src="https://i.ormos.uk/fd/69/fd69e41d80015298f750167d61824c74a6d36fb11e577a419b95d42710fbb250.jpg"></a></figure>
 
 「オレはとてもラッキーな男だ」そう言って《ショック》をプレイした。そこにいたクリーチャーの一つにだ。相手の残りライフは完全に忘れていたのだ。最後に Pat 自身を対象にしていれば、オレは彼を倒してこのゲームを取ることができたのに。彼が持っていた最後の 1 枚は、さっき手に入れた《奮起/Inspirit》だった。Pat が思わずやってしまった追加ドローで 2 ゲーム目はオレの勝ちになったが、3 ゲーム目は負けた。16 位で終わった。
 

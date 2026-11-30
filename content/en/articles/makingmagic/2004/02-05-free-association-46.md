@@ -3,7 +3,7 @@ id: mjy8pkqc
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-46
-title: Free Association
+title: "Free Association: Roseanne"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

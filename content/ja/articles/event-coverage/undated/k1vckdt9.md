@@ -696,7 +696,7 @@ render_recovery:
 
 ### スタートアップ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Hunting Grounds" src="https://i.ormos.uk/bf/31/bf31a02a21e9036f3527d6d340b078c7f4c86791c1cb686b9171293ced812aba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Hunting Grounds" src="https://i.ormos.uk/bf/31/bf31a02a21e9036f3527d6d340b078c7f4c86791c1cb686b9171293ced812aba.jpg"></figure>
 
 人がものを考えるためには何らかの「キッカケ」が必要ですよね。マジックの場合だったら一枚の強いカードが使ってみたかったからとか、友人を驚かすためとかね。今回は「世界選手権で勝ちたい」（前回10位入賞）…というわかりやすいモチベーションがあったわけで、やる気だけはありました。
 
@@ -744,7 +744,7 @@ render_recovery:
 
 ### 赤入りサイカトグ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Burning Wish" src="https://i.ormos.uk/52/f6/52f6a5a08c3b14dfc69281d2feb5e1892eb4b18fd32610f717889230a04227ad.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Burning Wish" src="https://i.ormos.uk/52/f6/52f6a5a08c3b14dfc69281d2feb5e1892eb4b18fd32610f717889230a04227ad.jpg"></figure>
 
 ところで、《燃え立つ願い/Burning Wish》入りサイカトグの原点は「Albertus Law」がグランプリ台北で使用したデッキです。これを八王子（おそらく浅原晃君）が、より純正に近い形に作り直した、というのが今回のデッキ。
 
@@ -798,7 +798,7 @@ render_recovery:
 
 **《火炎舌のカヴー/Flametongue Kavu》**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></figure>
 
 もはやこのカードを知らない人はいないでしょうね。この生意気なトカゲが赤の代名詞となる時代だったわけですし。
 
@@ -869,7 +869,7 @@ render_recovery:
 
 **《火+氷/Fire/Ice》**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fire/Ice" src="https://i.ormos.uk/c8/35/c8358916da6910ceb221a05e3dc01a7436eb5b9b88ac40022aade6f1f9b106f4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Fire/Ice" src="https://i.ormos.uk/c8/35/c8358916da6910ceb221a05e3dc01a7436eb5b9b88ac40022aade6f1f9b106f4.jpg"></figure>
 
 このために赤を足したといっても過言ではない一枚で、「佐野文彦」が愛して止まない万能カード。
 

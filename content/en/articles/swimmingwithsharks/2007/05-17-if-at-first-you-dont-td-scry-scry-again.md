@@ -1109,7 +1109,7 @@ This week on Swimming With Sharks we will be exploring scry, which is one of my 
 
 Now of course theme weeks in general are meant to be in some wise *topical,* so we'll get to the scry stars and stiffs of *Future Sight*, but first, I thought I'd turn back the page and rank the mechanic's first wave:
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Eyes of the Watcher" src="https://i.ormos.uk/39/35/3935593d4e02823d97871968ebe6615dc38b5eb8e46e4e0c01748127ad4355dc.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Eyes of the Watcher" src="https://i.ormos.uk/39/35/3935593d4e02823d97871968ebe6615dc38b5eb8e46e4e0c01748127ad4355dc.jpg"></a></figure>
 
 **9\. Eyes of the Watcher**
 
@@ -1125,7 +1125,7 @@ I don't think that many pump spells get a second look on two mana, let alone thr
 
 Here is a card that might have actually been on the right mana... but the white instant was maybe in the wrong color, maybe at the wrong point in history, and probably didn't do enough. Remember that any sort of creature enhancement at this stage in history had to compete with Skullclamps and variously flavored Swords, and Stand Firm couldn't really best *Mirrodin* or *Kamigawa* Block equipment for the attentions of a white creature deck.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Fill with Fright" src="https://i.ormos.uk/7f/79/7f793f2f6a7956f6d713ef02bdc42b6e9c10b7e803b92e9dd25140a053d17225.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Fill with Fright" src="https://i.ormos.uk/7f/79/7f793f2f6a7956f6d713ef02bdc42b6e9c10b7e803b92e9dd25140a053d17225.jpg"></a></figure>
 
 **6\. Fill with Fright**
 
@@ -1163,7 +1163,7 @@ Basically any card that says some variant of "counter target..." is Constructed 
 
 In Ant's deck, Condescend was good for several reasons above and beyond its utility in the abstract (and this was a card played in many decks). First of all, scry has a specific role, which is to find the 'Tron. Secondly, once you have the 'Tron, it is an awfully vicious reactive card. Subtly, Condescend required only ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), not ![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif), which mattered in a deck with twelve colorless lands and a basic Swamp.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Magma Jet" src="https://i.ormos.uk/b9/7d/b97dee9eb703fbb7aaab030a3fdc256da28ba1a898eadb510e5f40086532003a.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Magma Jet" src="https://i.ormos.uk/b9/7d/b97dee9eb703fbb7aaab030a3fdc256da28ba1a898eadb510e5f40086532003a.jpg"></a></figure>
 
 **1\. Magma Jet**
 
@@ -1199,7 +1199,7 @@ There are a couple of problems for this card in Constructed. The first one is th
 
 That said, I suppose there could be some advantage to playing this in a deck with only cards that cost less than three mana so that the Putrid Cyclops would not accidentally kill itself... but then again, Putrid Cyclops itself costs three, so there is always the slender chance of... Okay, okay. That will probably never happen. Playing this guy on turn three actually seems like a fair way to hit your fourth land drop. That said, I still don't see Putrid Cyclops in Block, let alone any other Constructed formats.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Mystic Speculation" src="https://i.ormos.uk/1d/fa/1dfae46597a5ec13bc743329f4a1b3f3347117ac7a2d07c25168ede9f4803d95.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mystic Speculation" src="https://i.ormos.uk/1d/fa/1dfae46597a5ec13bc743329f4a1b3f3347117ac7a2d07c25168ede9f4803d95.jpg"></a></figure>
 
 **6\. Mystic Speculation**
 
@@ -1225,7 +1225,7 @@ Maybe.
 
 This seems like a perfectly reasonable sideboard card to me. It's probably worse than Temporal Isolation and Condemn as a maindeck card, but seems like pretty reasonable weenie defense even in decks with ~29 lands.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Riddle of Lightning" src="https://i.ormos.uk/6d/5e/6d5ed20000945ddd76832616aaf66d6e5536ba75e7cd3b1b43c2ed72ddcf6fe6.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Riddle of Lightning" src="https://i.ormos.uk/6d/5e/6d5ed20000945ddd76832616aaf66d6e5536ba75e7cd3b1b43c2ed72ddcf6fe6.jpg"></a></figure>
 
 **2\. Riddle of Lightning**
 

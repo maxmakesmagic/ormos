@@ -554,7 +554,7 @@ render_recovery:
 《冷静なチャンピオン/Stoic Champion》  
 《白騎士/White Knight》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="White Knight" src="https://i.ormos.uk/a6/e9/a6e9534639338b2e201bd04a703f237a43415a0b470c5fe7aa3e08b4eece1dd6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="White Knight" src="https://i.ormos.uk/a6/e9/a6e9534639338b2e201bd04a703f237a43415a0b470c5fe7aa3e08b4eece1dd6.jpg"></figure>
 
   
  白といえば白ウィニー。最近は廃れて久しい白ウィニーですがいよいよ復活も近そうです。これらのカードは白ウィニーの可能性を感じさせてくれます。昔からやってる方はご存知かもしれませんが白ウィニーが自分の原点なので、ぜひとも白ウィニーがトーナメントで使える日が来て欲しいものです。  
@@ -568,7 +568,7 @@ render_recovery:
 
 《風生まれの詩神/Windborn Muse》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Windborn Muse" src="https://i.ormos.uk/25/f2/25f25a8ee66151b80170d5143753492ad82eaf828f9d3b46a0c6007e56711b48.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Windborn Muse" src="https://i.ormos.uk/25/f2/25f25a8ee66151b80170d5143753492ad82eaf828f9d3b46a0c6007e56711b48.jpg"></figure>
 
   
  こいつはやりおる予感がする。といっても活躍しそうなデッキは唯一つ、《対立/Opposition》《静態の宝珠/Static Orb》デッキで、どちらのカードとも相性は抜群に良く（《対立/Opposition》を張っていればアップキープにランドを寝かすと攻撃されない）悪くは無いでしょう。入れるならパニッシャーと呼ばれるデッキか、普通の青緑対立に白をタッチしてのサイドボードだと思いますがどうでしょう。
@@ -594,7 +594,7 @@ render_recovery:
 
 《墓生まれの詩神/Graveborn Muse》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Graveborn Muse" src="https://i.ormos.uk/c8/8d/c88d22e92d7ee131200d3b8183d59b4e8db73b0c315792539fa145c198020856.jpg"></figure>
 
   
  こいつはどっからどう見ても強そうです。4マナ3/3でサイズ的に許せる範囲ですし、確かにクリーチャーになって除去されやすくはなりましたが、逆に言うと要らなくなったときに自分から除去できるので《ファイレクシアの闘技場/Phyrexian Arena》と違って気楽に出せるようになった分損得なしではないでしょうか？　出された側も3/3が攻撃してくるので放っておくわけにもいかず、結局の所除去するかブロックで殺すしかありません。
@@ -606,7 +606,7 @@ render_recovery:
 《闇の嘆願者/Dark Supplicant》  
 《萎縮した卑劣漢/Withered Wretch》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Scion of Darkness" src="https://i.ormos.uk/f1/ea/f1ea8f2e877a437d41e3110935c1194bc64a43dbe065955dfbe84be651c3bb5a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Scion of Darkness" src="https://i.ormos.uk/f1/ea/f1ea8f2e877a437d41e3110935c1194bc64a43dbe065955dfbe84be651c3bb5a.jpg"></figure>
 
   
  クレリックと言えば白でしたが、今回のセットでは間違いなく黒いクレリックの方が多くを得ました。  
@@ -618,7 +618,7 @@ render_recovery:
 
 《萎縮した卑劣漢/Withered Wretch》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Withered Wretch" src="https://i.ormos.uk/83/bf/83bf6a738bb3c9560695792210b8993f0176f1ca1a2adeaf91384ca146d4792f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Withered Wretch" src="https://i.ormos.uk/83/bf/83bf6a738bb3c9560695792210b8993f0176f1ca1a2adeaf91384ca146d4792f.jpg"></figure>
 
   
  果たしてこいつは単体で使えるのでしょうか？特殊能力は相手によってはかなりのものなので、決して悪くはないと思いますが一つだけ覚えておいてください。戦闘に役立つ能力（先制攻撃など）を持ってない2マナ2/2は構築のクリーチャー戦に置いては何の役にも立ちません。決してこのカードを最悪2マナ2/2だからという理由では入れないように、あくまで墓地対策に2/2が付いてきたぐらいに考えておくといいと思います。
@@ -634,7 +634,7 @@ render_recovery:
 
 《触れられざる者フェイジ/Phage the Untouchable》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Jeska, Warrior Adept" src="https://i.ormos.uk/02/fd/02fde54278c0e1a18e31dfbd25bc169792951a885e1a03901feef6a44f68b88e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Jeska, Warrior Adept" src="https://i.ormos.uk/02/fd/02fde54278c0e1a18e31dfbd25bc169792951a885e1a03901feef6a44f68b88e.jpg"></figure>
 
 《プレーに堪えられない者フェイジ/Phage the Unplayable》とか言われてますがいいんです。かっこいいんです。今年の日本選手権は《触れられざる者フェイジ/Phage the Untouchable》デッキで…
 
@@ -648,7 +648,7 @@ render_recovery:
 
 《ゴブリンの闘士/Goblin Grappler》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="goblin grappler" src="https://i.ormos.uk/62/c3/62c3d82002d135a3e25dd5f074db86f1ca85098f07d83ac7e34f20c93347fb8e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="goblin grappler" src="https://i.ormos.uk/62/c3/62c3d82002d135a3e25dd5f074db86f1ca85098f07d83ac7e34f20c93347fb8e.jpg"></figure>
 
   
  挑発能力はリミテッドではかなりウザイんですが構築ではどうでしょう？1ターン目にこいつを出せると対戦相手にかなりの制限をかけられます。《極楽鳥/Birds of Paradise》はもちろんのこと、《マーフォークの物あさり/Merfolk Looter》も確実に撃墜できます。  
@@ -676,7 +676,7 @@ render_recovery:
 
 《溶岩生まれの詩神/Lavaborn Muse》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lavaborn Muse" src="https://i.ormos.uk/89/c9/89c9aa831adc387a5534c187d868d3f360e05fd3d101ab4f64b21a1f58586cef.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Lavaborn Muse" src="https://i.ormos.uk/89/c9/89c9aa831adc387a5534c187d868d3f360e05fd3d101ab4f64b21a1f58586cef.jpg"></figure>
 
   
  あまり注目されてない赤詩神ですが潜在能力は高いと思われます。《墓生まれの詩神/Graveborn Muse》のところでも書きましたが、まず最低ラインの4マナ3/3をクリアしてますし、相手の手札が2以下で攻撃が通ると6ダメージというパワーもなかなか優秀で、これを使った新しい手札破壊コントロールデッキができる可能性は十分にあると思います。
@@ -704,7 +704,7 @@ render_recovery:
 
 《鉤爪の統率者/Caller of the Claw》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Caller of the Claw" src="https://i.ormos.uk/29/ab/29ab7bf2ee0614779c4725ffc605b2dfb88bf2e4252f3208fbe1bd143cee31b0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Caller of the Claw" src="https://i.ormos.uk/29/ab/29ab7bf2ee0614779c4725ffc605b2dfb88bf2e4252f3208fbe1bd143cee31b0.jpg"></figure>
 
   
  エルフの所でも書きましたが、こいつはあらゆるクリーチャーデッキのサイドに入れられる可能性があるカードです。緑という色で全体除去に対する構えが持てるのは本当に素晴らしい事で、今後いろいろなデッキのサイドボードに使われるのではないでしょか？　メタゲーム次第ではメインにいてもおかしくない存在だと思います。
@@ -724,12 +724,12 @@ render_recovery:
 
 《霧衣の究極体/Mistform Ultimus》  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mistform Ultimus" src="https://i.ormos.uk/a8/b7/a8b74d3850d4b06b32fa6fefc3d5f24f99c1b57a7b62a4e166a0e55c8968be5a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mistform Ultimus" src="https://i.ormos.uk/a8/b7/a8b74d3850d4b06b32fa6fefc3d5f24f99c1b57a7b62a4e166a0e55c8968be5a.jpg"></figure>
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Pandemonium" src="https://i.ormos.uk/1e/06/1e06fefd4e2c04de278dd4d3e727801dceee109a5218573feafbbad7d2e9241f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Pandemonium" src="https://i.ormos.uk/1e/06/1e06fefd4e2c04de278dd4d3e727801dceee109a5218573feafbbad7d2e9241f.jpg"></figure>
 
   
   

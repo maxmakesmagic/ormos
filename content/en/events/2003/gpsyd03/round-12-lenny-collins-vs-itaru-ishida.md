@@ -401,7 +401,7 @@ With both players sitting on 30 points, it was likely that this match was going 
 
 ### Game 1
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nuisance Engine" src="https://i.ormos.uk/8b/ea/8beaa4e2e4b826882d9d35628741aad4416c0f8ff8664bb18c3ccf6b6a4bed19.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nuisance Engine" src="https://i.ormos.uk/8b/ea/8beaa4e2e4b826882d9d35628741aad4416c0f8ff8664bb18c3ccf6b6a4bed19.jpg"></a></figure>
 
 Ishida plays and begins with a Scythe of the Wretched followed by a Krark-Clan Grunt - Collins responding with an Elf Replica. Ishida wasted no time swinging with the Goblin for 4 a turn in first 2 turns.
 
@@ -413,7 +413,7 @@ Collins 0 - Ishida 1
 
 ### Game 2
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Slith Firewalker" src="https://i.ormos.uk/3d/f0/3df041cc277b08c47554d0ad2d563974d128b4efcf3223fa20e70f65fb05306d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Slith Firewalker" src="https://i.ormos.uk/3d/f0/3df041cc277b08c47554d0ad2d563974d128b4efcf3223fa20e70f65fb05306d.jpg"></a></figure>
 
 Lenny plays and opens with a Slith Firewalker, for a 2 early hits, putting Ishida on 17. Ishida's situation looks grim with no 3rd turn drop, taking another 3 from the dervish-like slith, and also allowing Collins to play a rearguard Tel-Jilad Exile. It's not often they go for 4 in a row unchecked, by Ishida's Nim Shrieker has to be replace with a second due to Collins' Electrostatic Bolt.
 
@@ -425,7 +425,7 @@ Collins 1 - Ishida 1
 
 With lightning fast games like this it was no wonder Ishida elected to play, allowing Collins to mulligan to 6 cards. Ishida, opening with a turn #3 Nuisance and a turn #4 Shrieker was always going to put Collins on the back foot, especially coming off a mulligan. But Lenny wouldn't be denied tempo with a Goblin Striker and a Vulshok Berserker, which gave him the early lead in life scores.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Deconstruct" src="https://i.ormos.uk/a2/5e/a25e9f543740c239fb8120b949c4736ff1c44d5262900ce96f24d20d3828416d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Deconstruct" src="https://i.ormos.uk/a2/5e/a25e9f543740c239fb8120b949c4736ff1c44d5262900ce96f24d20d3828416d.jpg"></a></figure>
 
 No attack came from Ishida as he was willing to trade his Nim Shrieker with the Berserker. A Predator's Strike prevented that however, dropping Ishida to a precarious 8.
 

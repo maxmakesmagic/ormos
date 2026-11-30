@@ -485,7 +485,7 @@ render_recovery:
 
 《ゴブリンの戦長/Goblin Warchief》から《ゴブリンの群衆追い/Goblin Piledriver》が楽しくて楽しくてジャンキーになってしまったほどです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Warchief" src="https://i.ormos.uk/ec/37/ec37b536eb3b186d773875cd3bfc7bd57b6e07b5b5f65a4dcae1cb3f4120772e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>速攻は気持ちいい…</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Goblin Warchief" src="https://i.ormos.uk/ec/37/ec37b536eb3b186d773875cd3bfc7bd57b6e07b5b5f65a4dcae1cb3f4120772e.jpg"></figure><br><i>速攻は気持ちいい…</i></td>&#10;</tr>&#10;</tbody></table>
 
 それからというもの日々ゴブリンの調整をしていましたが、トライアルの結果を見ていると赤白が台頭してきて、ゴブリンの肩身が狭くなってきました。それでもゴブリンが楽しすぎて、PTQ埼玉もゴブリンで出ることに決定です。  
  タッチ黒のゴブリンもよかったのですが、安定して回らなかったので純正赤単で望みました。
@@ -528,7 +528,7 @@ render_recovery:
 《永遠のドラゴン/Eternal Dragon》  
  これがあるから白コンを選びたくなります。事故らないしエンドカードになるし…。捨てられたり戻されたりやられたい放題。そのくせ働きもののニクイ奴。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Eternal Dragon" src="https://i.ormos.uk/5a/12/5a123533e7f4fe376414a02141fb201b4f22205d4f7733dce724222cc1cba08a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>そこかしこで酷使されている可哀想なドラゴンさん</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Eternal Dragon" src="https://i.ormos.uk/5a/12/5a123533e7f4fe376414a02141fb201b4f22205d4f7733dce724222cc1cba08a.jpg"></figure><br><i>そこかしこで酷使されている可哀想なドラゴンさん</i></td>&#10;</tr>&#10;</tbody></table>
 
 《銀騎士/Silver Knight》  
  ゴブリン相手にがっちりブロッカー。しかしタッチ黒が流行ってきたのでそこまで信用は置けないが、それでも強い。ただ今なら減らすもアリですね。
@@ -704,7 +704,7 @@ In
 
 ちなみにトップ８プロフィールに書かれている、平地、《永遠のドラゴン/Eternal Dragon》、《賛美されし天使/Exalted Angel》だったらスタートするというのはこの対戦の場合ですね。正直するかは微妙ですが。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>勝負の行方はコイツにかかっている</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></figure><br><i>勝負の行方はコイツにかかっている</i></td>&#10;</tr>&#10;</tbody></table>
 
 １本目  
  　残念ながら《賛美されし天使/Exalted Angel》はないが《星の嵐/Starstorm》２枚や《アクローマの復讐/Akroma’s Vengeance》、《永遠のドラゴン/Eternal Dragon》がある好ハンドの為、キープ。  
@@ -772,7 +772,7 @@ In
 今度はこっちが《永遠のドラゴン/Eternal Dragon》を引き、《窯口のドラゴン/Kilnmouth Dragon》増幅３で《滅殺の命令/Decree of Annihilation》サイクリングしようかと思っていたらエンドに《正義の命令/Decree of Justice》X=５、メインに《怒りの天使アクローマ/Akroma, Angel of Wrath》で殴られる。  
  相手の手札は４、こちらは２、場的にも負けているし損はしないので《滅殺の命令/Decree of Annihilation》を素で打つ。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Decree of Annihilation" src="https://i.ormos.uk/a0/88/a08810a10970b403a492d80a860d0de378f04af7bb8280bb139cf2aff9792fa9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>リセットボタンをポチっとな</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Decree of Annihilation" src="https://i.ormos.uk/a0/88/a08810a10970b403a492d80a860d0de378f04af7bb8280bb139cf2aff9792fa9.jpg"></figure><br><i>リセットボタンをポチっとな</i></td>&#10;</tr>&#10;</tbody></table>
 
 こっちが先に土地を引き当て、《永遠のドラゴン/Eternal Dragon》も引く。が、ライブラリーに平地がもう無く、6マナで止まる。この間に相手も立ち直り、にらみ合いが始まる。
 
@@ -827,7 +827,7 @@ In
 
 スタックでトークン7体出しますがよろしいですか？
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Decree of Justice" src="https://i.ormos.uk/37/c5/37c54fbe91a8ad6c4b3f7f098028b0b14251fc912f1e1a9bc6893c2485892e5b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>トークン出しすぎ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Decree of Justice" src="https://i.ormos.uk/37/c5/37c54fbe91a8ad6c4b3f7f098028b0b14251fc912f1e1a9bc6893c2485892e5b.jpg"></figure><br><i>トークン出しすぎ</i></td>&#10;</tr>&#10;</tbody></table>
 
 「よろしくないです」
 

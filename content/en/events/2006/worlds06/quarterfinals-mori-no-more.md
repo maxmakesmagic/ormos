@@ -343,7 +343,7 @@ Lovett 1 - 0 Mori
 
 ### Game 2
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Knight of the Holy Nimbus" src="https://i.ormos.uk/18/2f/182f6efa940282804dce61e7e9736ee88fd55e33cd681ad1e2a32583e4ce032d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Knight of the Holy Nimbus" src="https://i.ormos.uk/18/2f/182f6efa940282804dce61e7e9736ee88fd55e33cd681ad1e2a32583e4ce032d.jpg"></a></figure>
 
 After playing his first land, Mori for the first time in the match performed his now-trademark 'face slap' to wake himself up. His mana was looking a lot more solid this game, in the form of Hallowed Fountains, and he managed to stem the early tide from Lovett (which came from two copies of Knight of the Holy Nimbus) with a turn-four Wrath of God. 
 
@@ -375,7 +375,7 @@ On the play, Lovett had Savannah Lions for turn two - and indeed a second for tu
 
 Relentless attacks from Lovett had taken Mori down to 9 before he made any play. With an Urza's Mine, Urza's Power Plant and Island, Nick could feel fairly safe from a Wrath of God. Mori played an Adarkar Wastes and a Dimir Signet and passed.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Lightning Helix" src="https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Lightning Helix" src="https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg"></a></figure>
 
 An end-of-turn Lightning Helix was countered by Mori, who went down to 3 following attacks. Nick then passed. Upon his draw, Katsuhiro looked visibly shaken for the first time in the match. He played a Faith's Fetters on Savannah Lions, effectively buying a turn, and had a Spell Snare for Lovett's Lightning Helix.
 

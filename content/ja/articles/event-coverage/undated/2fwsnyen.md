@@ -565,7 +565,7 @@ render_recovery:
 
 クリーチャーベースの戦いにおいて、ビーストは純粋なパワーという点で最強の部族だ。ビーストは終盤にゲームを支配する能力があり、さらには序盤も変異としてキャストできる。最も変異システムの恩恵を享受している部族と言えよう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Slipstream Eel" src="https://i.ormos.uk/7f/81/7f81b4da1892cadaeb592e527c85750a1f9fa0f3f4585240dfb735db2abe078b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Slipstream Eel" src="https://i.ormos.uk/7f/81/7f81b4da1892cadaeb592e527c85750a1f9fa0f3f4585240dfb735db2abe078b.jpg"></figure>
 
 別に驚くような事柄でもないが、ビーストは最も広範囲の色に分布している部族だ。白にだけ存在しない。というわけで今回の考察においてまず白を対象外としたが、結論として青のビースト（《流水の長魚/Slipstream Eel》と《グラクシプロン/Graxiplon》）も除外した。コイツらはあまりに弱い。もしこの2つの評価が気になるなら、Wise Wordsでの色別ランキング記事を参考にしてくれ。思うにビーストデッキのドラフトは緑に始まり、もう一色は黒か赤になるだろう。
 
@@ -575,7 +575,7 @@ render_recovery:
  部族とかに関係なくどんなデッキに入っていてもバカバカしいくらい強いが、とりわけビーストデッキではベストの働きをしそうだ。相手の小さなクリーチャーが噛みついてきた際に打てばキミのビーストだけが生き残るってわけだ。まあいつもこんなにうまい具合にいかなくてもいいんだが。  
  R&Dがこんな発言をしたとは断言はできずあくまで想像なんだが、ランディは「このカードこそレア中のレア！」と声高に言ってるんじゃないかな。かつてこのカードで負けを喫したことがある人なら、そのセリフも納得だろ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Contested Cliffs" src="https://i.ormos.uk/d7/cd/d7cd249c0504bf1d08d29bef7018754b076c61740c4fbde1f263d91d05fc77ed.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Contested Cliffs" src="https://i.ormos.uk/d7/cd/d7cd249c0504bf1d08d29bef7018754b076c61740c4fbde1f263d91d05fc77ed.jpg"></figure>
 
 《争乱の崖地/Contested Cliffs》  
  これ以上どうやったらこのカードを強くできるっていうんだ？レギオンが入って緑の良質なカードは増加してるし、クリーチャー依存のこの環境において赤緑は最高の組み合わせだってみんな言ってるぜ。レギオンのプレリリースのとき、オレは《争乱の崖地/Contested Cliffs》と《クローサの大牙獣/Krosan Tusker》、《種子生まれの詩神/Seedborn Muse》を一緒に出してやった。ついでに言っとくと、そりゃもう楽しかったぜ。
@@ -586,7 +586,7 @@ render_recovery:
 《貪欲なるベイロス/Ravenous Baloth》  
  デカくて早くてイイ奴だ。このベイロスは特殊能力が無くたって絶対的に強い。《樹皮革のやっかいもの/Barkhide Mauler》と同じ4/4で1マナ軽いんだぜ。序盤コイツを止めるには変異が2体必要になる。さらにとんでもない能力がついた。こんなバカなカードをもっていたら、事実上負ける事が不可能になっちまう。そうこうしているうちに、君のデッカイやつらが相手のチビクリーチャー達を踏みつぶすさ。いつも大活躍だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Death Match" src="https://i.ormos.uk/83/b0/83b09b58a11cc84e5cbadd4a2e9fb8b317266c40384601706acf7d67da28e709.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Death Match" src="https://i.ormos.uk/83/b0/83b09b58a11cc84e5cbadd4a2e9fb8b317266c40384601706acf7d67da28e709.jpg"></figure>
 
 《デス・マッチ/Death Match》  
  黒緑デッキと、緑デッキにタッチで入れるのがいい。他ではショボいが《アフェット式底ざらい/Aphetto Dredging》、緑の「共生」クリーチャー、タフネス４以上のクリーチャーがあると自動的に勝てるぞ。オレなら1パック目の初手で喜んで取る。もちろん緑にいくぜ、このカードの効果を期待して。
@@ -598,7 +598,7 @@ render_recovery:
 《ヒストロドン/Hystrodon》  
  《ヒストロドン/Hystrodon》がこんなに低評価なのかと驚かれるかもしれないが、5ターン目以降は単なる良質クリーチャーであってゴッドじゃない。《ヒストロドン/Hystrodon》は4ターン目に変異でブロックされた際、表がえすクリーチャーとしてこの環境でベストな奴だといえる。でも毎回コイツの攻撃を通すためには何か策が無いと難しいだろうな。たいてい相手は2対の変異でブロックしてくるだろう。犠牲は1体で済む。まあそれでも充分強いんだが。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Venomspout Brackus" src="https://i.ormos.uk/cc/4f/cc4f58a0a2f1abc128f11da4d6da4b092ade6fd89e97adbdadf34b1ab41b73b8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Venomspout Brackus" src="https://i.ormos.uk/cc/4f/cc4f58a0a2f1abc128f11da4d6da4b092ade6fd89e97adbdadf34b1ab41b73b8.jpg"></figure>
 
 《毒噴きブラッカス/Venomspout Brackus》  
  この辺からカードの実力が拮抗してくる。ブラッカスより《うなるアンドラック/Snarling Undorak》の方が強いという人もいるだろう。同様に《うろつくセンザンコウ/Prowling Pangolin》の方が強いと言われてもおかしくない。（センザンコウは色が違うが、パックのパターンでの論議はまだまだ続くだろう）しかし、オレは単純な理由でブラッカスが一押しだ。5マナを立てて変異のままアタックに行ったとしよう、対戦相手は《毒吐きゴルナ/Spitting Gourna》を警戒し変異2体でブロックしてきそうじゃないか。その予想は外れ、変異は2体とも墓地行きさ。
@@ -612,7 +612,7 @@ render_recovery:
 《プラズマの連鎖/Chain of Plasma》  
  この環境の2マナスペルは稀であり価値がある。さらにクリーチャー除去である点も同様だ。このカードは後手の場合にいい働きをする。3ターン目にアンタップする前に相手の変異を殺すのだ。ゲーム展開の主導権が君に移った挙句、0.5枚分のカードアドバンテージが得られる。あとはこのカードがデッキに入っているなら、無駄に土地をセットせずハンドに持っておくようにしてくれ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spitting Gourna" src="https://i.ormos.uk/02/e1/02e1e315b0ff7b0246b8478a8b693883ca18f6f9eda02f65f2434e11c579d842.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Spitting Gourna" src="https://i.ormos.uk/02/e1/02e1e315b0ff7b0246b8478a8b693883ca18f6f9eda02f65f2434e11c579d842.jpg"></figure>
 
 《毒吐きゴルナ/Spitting Gourna》  
  ゴルナがこんなに低評価なのは大きさがイマイチというその1点に尽きるが、それでも安定した強さがある。2種類のカードは完全に沈黙する。ゴルナの飛行をブロックできる能力は非常に重要だ。サイクリングもいいが、3マナでキャストできるということも同様にいいことだ。パワーがないという点もそれらの利点を考慮すればそうたいした事ではないだろう。ゴルナがこんなに低い順位に甘んじているのは、総じて緑のクリーチャーの質が高いということだ。
@@ -626,7 +626,7 @@ render_recovery:
 《思考繋ぎのプライモック/Thoughtbound Primoc》  
  オレのリストの中では高い位置にいるが今やウィザードはいたるところで見かける。だが対戦相手がウィザードを引かなかったり、場からすぐ消えるようなら、このカードはコストに対して極めて高い能力を発揮する。少なくても2週間以内に2～3回盗まれるんじゃなきゃ、この順位を維持するだろうな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Snapping Thragg" src="https://i.ormos.uk/d9/42/d9420c753cce27a759897a5d63c1c790ecfddc729d0a5b3af5514d6d99408406.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Snapping Thragg" src="https://i.ormos.uk/d9/42/d9420c753cce27a759897a5d63c1c790ecfddc729d0a5b3af5514d6d99408406.jpg"></figure>
 
 《噛みつくスラッグ/Snapping Thragg》  
  今週スコット･ジョーンズは彼のウェブサイト上で、オレがスラッグを低評価していると言った。だがオレは、スコットがたまたまコイツの活躍を経験したために、実際より高い評価を下しているに違いないと思っている。スラッグの能力はいい。しかし変異コストを払おうとしてその天文学的に重たいマナに驚くことはほとんど無い。どういうことかというと、コイツは大抵変異ではなく5マナ3/3として場に出るのだ。変異としての驚異が無い以上、対戦相手はもちろん要ブロッククリーチャーとして対処してくる。スコットには悪いが、コイツについちゃオレが正しいという確信があるんだ。
@@ -640,7 +640,7 @@ render_recovery:
 《クローサの大牙獣/Krosan Tusker》  
  いいか、大牙獣は3マナのダメな《霊感/Inspiration》であり、7マナのダメなクリーチャー呪文なんだぜ。いいカードだって思ってる人もいるだろうが、やっぱり効率が悪い。ランドを持ってきてうれしい気がするかもしれないが、実際このフォーマットで、3マナ立てて何もしない奴なんているかよ？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Towering Baloth" src="https://i.ormos.uk/ab/fa/abfa5291c41afefac83c595433b855bf2c538998933c06522186ec018e7a71e1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Towering Baloth" src="https://i.ormos.uk/ab/fa/abfa5291c41afefac83c595433b855bf2c538998933c06522186ec018e7a71e1.jpg"></figure>
 
 《そびえ立つベイロス/Towering Baloth》  
  このベイロスと《クローサの巨像/Krosan Colossus》の性能を比べるのはおもしろい。用途はほぼ一緒だが、変異でいる期間だけが違うのだ。というわけで《そびえ立つベイロス/Towering Baloth》の評価が勝ったわけだが、それはロリアンに一方的に勝てるからだ。巨像だと間に合わなさそうだろ。頼りになる良いモンスターだ。特にブロックされなかった時がいい。相手は《焼けつく肉体/Searing Flesh》を撃たれたのと一緒だ。
@@ -651,7 +651,7 @@ render_recovery:
 《のたうつ汚泥獣/Thrashing Mudspawn》  
  《乱打する岩角獣/Battering Craghorn》と《のたうつ汚泥獣/Thrashing Mudspawn》は驚くべき共通点がある。色は違うが同じ変異コストで4ターン目に生き残り、カードアドバンテージをもたらしてくれるのだ。岩角獣は問題なく相手の変異を葬ってくれるが、のたうつ汚泥獣には欠点がある。また、岩角獣は普通にキャストするとき4マナで済むが、この1マナ差も非常に意味がある。緑のデッキは5マナ域が大渋滞だからな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Treespring Lorian" src="https://i.ormos.uk/a8/d3/a8d3659dd2ac68715abd97fa5d25f970619f141c28d70bbbc607c57c23053825.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Treespring Lorian" src="https://i.ormos.uk/a8/d3/a8d3659dd2ac68715abd97fa5d25f970619f141c28d70bbbc607c57c23053825.jpg"></figure>
 
   
  《そびえ立つベイロス/Towering Baloth》には負けるが、充分な大きさを誇る。序盤は変異との相打ちになり、中盤以降は、表返したり普通にキャストするのにもってこいのファッティだ。付け足して誉めるような事柄はないが、デカくて良い。
@@ -677,7 +677,7 @@ render_recovery:
 《アヌーリッドの濁り水潜り/Anurid Murkdiver》  
  アントン・ヨンソンはかつてこのように考察した。すなわち、この環境はダメな黒デッキが良い黒デッキを打ち負かす、と。その理由は、良いデッキは《残酷な蘇生/Cruel Revival》のような強いカードを持ち、ダメなデッキはしかたなく非効率的な濁り水潜りをメインから入れざるを得ないから、である。《残酷な蘇生/Cruel Revival》はすばらしいカードだが唯一、同型には効力を発揮しない。オレはよくコイツを使う。良いデッキでも悪いデッキでも。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Thunder of Hooves" src="https://i.ormos.uk/00/fb/00fb784a64303e0ace679dbcab07c297845d7a626dfe5c53964faf396f6d0746.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Thunder of Hooves" src="https://i.ormos.uk/00/fb/00fb784a64303e0ace679dbcab07c297845d7a626dfe5c53964faf396f6d0746.jpg"></figure>
 
 《とどろく蹄音/Thunder of Hooves》  
  ちょっと評価を下げすぎているかな。今や全体除去は本当に貴重なのだから。多様なカードがある中でコイツを使うのは大変かもしれないが、だいたい4～5点のダメージが期待できる。それよりデカいビーストが場にいればいいんだが、魔法使いによってビーストに替えられちまうような奴もでてくるかもしれない。強い呪文ではないことはわかってる。だが次のターンに君が7マナかそれ以上のビーストを呼べるかもしれないんだし、試してみてくれよ。
@@ -694,7 +694,7 @@ render_recovery:
 《総帥の召集/Patriarch's Bidding》  
  オレはムラのあるカードより、堅実なカードの方が好きだ。コイツは適切なドローがあったときに初めて効果的なカードになる。中盤に引いたとしよう。このカードの恩恵を受けるのは君だけでなければならない。いいか、このカードを使った時点で、1枚カードを失っている。それを忘れるな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spined Basher" src="https://i.ormos.uk/c3/ca/c3ca33f457a73b8efd204a4df572d2d488a480b18d56e85732aa781dab165e3f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Spined Basher" src="https://i.ormos.uk/c3/ca/c3ca33f457a73b8efd204a4df572d2d488a480b18d56e85732aa781dab165e3f.jpg"></figure>
 
 《針刺の殴り獣/Spined Basher》  
  ゾンビでありビーストであること、それがコイツの価値だ。まあパワー3というのは役に立つ場合もあるけどな。特に相手が2ターン目に《エルフの戦士/Elvish Warrior》や《卑劣なアヌーリッド/Wretched Anurid》を召喚してきた時に、コイツで迎え撃つ必要がある。あとは《骨を組む者/Boneknitter》が手の内にあるなら、《針刺の殴り獣/Spined Basher》をピックするのもいいな。
@@ -714,7 +714,7 @@ render_recovery:
 《奇妙な収穫/Weird Harvest》  
  スポーツの場合、スター選手が1人いるとチーム全体もよくなるって言われてるだろ。ちょっとバカバカしいが、《奇妙な収穫/Weird Harvest》は相手にもゴッドカードを探させてしまう。そんなわけで明らかに自分のほうが強いカードを持っているとわかっている時にだけ使いたい。具体的に言おう。《刃の翼ロリックス/Rorix Bladewing》、《生命を破滅させるもの/Bane of the Living》、《戦慄をなす者ヴィザラ/Visara the Dreadful》がいる時、このカードはそれらをデッキに2枚仕込むのと同じ働きを持つ。それ以外の時は使うなよ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Shaleskin Bruiser" src="https://i.ormos.uk/28/28/28285391c64a65bcb9d83ae204cbc19fd861ff17bf1d59947b51fea65429d46d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Shaleskin Bruiser" src="https://i.ormos.uk/28/28/28285391c64a65bcb9d83ae204cbc19fd861ff17bf1d59947b51fea65429d46d.jpg"></figure>
 
 《泥岩皮の暴れ者/Shaleskin Bruiser》  
 《クローサの大牙獣/Krosan Tusker》がダメな7マナクリーチャーだとしたら、コイツは一体何者なんだ？変異でもサイクリングでもない。おお、トランプルを持っていたな。ムカつくことに2体以上のビーストと攻撃に行かない限り、ほとんど意味はないんだよ。7ターン目、すでに2体のビーストが場にいる状態で、さらにコイツを召喚する必要はあるか？

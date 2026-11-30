@@ -276,7 +276,7 @@ render_recovery:
 
 * * *
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mind's Desire" src="https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mind's Desire" src="https://i.ormos.uk/33/bb/33bbf9062f4c49c68142511e8640f3dd620db69169184dadf2ef5af9c7c68705.jpg"></a></figure>
 
 This week's Building On A Budget deck is based off of a decklist that reader Bill Ricardi sent in. He managed to create a budget version of the ever-so-popular Twiddle/Desire deck for the ***Magic** Online* Open format. "Isn't that deck full of rares?" you might ask. The version you know might be full of rares, but there are ways to do similar things while using mostly commons and uncommons.
 
@@ -323,7 +323,7 @@ It's difficult to mulligan with this deck. Not to say that it can't recover from
 
 ### Adding Money To The Deck
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Chrome Mox" src="https://i.ormos.uk/ab/4a/ab4a197ed308d29f50db146674f50988343df6c4dbe61281a6bf2b8c53dc50ac.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chrome Mox" src="https://i.ormos.uk/ab/4a/ab4a197ed308d29f50db146674f50988343df6c4dbe61281a6bf2b8c53dc50ac.jpg"></a></figure>
 
 Chrome Mox and City of Brass are the two main money additions to this deck. The Mox will help you go off a turn earlier while adding to the storm count, which means better Mind's Desires and a more stable combo deck overall. City of Brass helps smooth the mana. In a deck where you want to win on turn 5, you can't wait for the right color of mana to come along.
 

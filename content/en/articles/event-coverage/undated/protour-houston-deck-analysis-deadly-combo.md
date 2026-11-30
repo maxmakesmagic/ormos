@@ -1806,7 +1806,7 @@ render_recovery:
 これらは Angry Ghoul （ Angry Hermit 2 ）と Aluren という 2 つの瞬殺デッキの例になります。  
  どちらも最速なら 2 ターンキル（理論的には Aluren は後手 1 ターンも可能）というもので、このスピードを考えるとウルザブロックの禁止されてしまったコンボデッキたち-アカデミー（《トレイリアのアカデミー/Tolarian Academy》《精神力/Mind Over Matter》《時のらせん/Time Spiral》）やメグリムジャー（《偏頭痛/Megrim》《記憶の壷/Memory Jar》）を思い出しませんか？
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mind Over Matter" src="https://i.ormos.uk/e4/c8/e4c80fc8ba8e240d0cc3908295049e37859a76c41287659d65f7b3a58b215520.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>コンボの存在は許されるのか？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Mind Over Matter" src="https://i.ormos.uk/e4/c8/e4c80fc8ba8e240d0cc3908295049e37859a76c41287659d65f7b3a58b215520.jpg"></figure><br><i>コンボの存在は許されるのか？</i></td>&#10;</tr>&#10;</tbody></table>
 
 もちろんアカデミーなどのデッキのように安定して瞬殺を行えるほどの凶悪さは持ち合わせていませんが、それでも旧スタンダードのピットサイクル（《ヨーグモスの取り引き/Yawgmoth's Bargain》デッキ）のように、 4 ターン程度の猶予さえあればただちにデュエルを終わらせることのできる力は持っています。
 
@@ -1818,7 +1818,7 @@ render_recovery:
 それは非常に明快で、レギュレーションの変化から《Force of Will》が退場したというのが最大の理由でしょう。  
  《Force of Will》という 0 マナカウンターがエクステンデッドのデッキの選択肢の幅を狭めていたのは間違いなく、それゆえに Trix - Super Grow - Oath と青いデッキが環境を支配し続けていたわけです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Force of Will" src="http://www.wizards.com/global/images/magicjp/general/Force_of_Will.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>コンボへの防波堤だったのかもしれない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Force of Will" src="http://www.wizards.com/global/images/magicjp/general/Force_of_Will.jpg"></figure><br><i>コンボへの防波堤だったのかもしれない</i></td>&#10;</tr>&#10;</tbody></table>
 
 またそれに加えて《剣を鋤に/Swords to Ploshares》の存在も《Force of Will》に近い理由から環境を低速化させていました。  
  いかなる手段で大型クリーチャーをプレイしようと、たった![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)だけでゲームから取り除かれてしまっていたわけです。
@@ -1843,7 +1843,7 @@ render_recovery:
 
 去年のニューオーリンズのバージョンのように、《ゾンビの横行/Zombie Infestation》《ゴブリンの太守スクイー/Squee, Goblin Nabob》エンジンを搭載したものです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Zombie Infestation" src="https://i.ormos.uk/d1/2f/d12fe5bb03fdeaaed19b5424a0fa1e5d45f45a7cf8cebb6e426205cd9143bc0c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>どうやら負け組だったらしい</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Zombie Infestation" src="https://i.ormos.uk/d1/2f/d12fe5bb03fdeaaed19b5424a0fa1e5d45f45a7cf8cebb6e426205cd9143bc0c.jpg"></figure><br><i>どうやら負け組だったらしい</i></td>&#10;</tr>&#10;</tbody></table>
 
 内容的にはほとんど変わりがありませんが、さすがにリアニメイトしてくる大型生物の選択肢は少しは増えたようで、
 
@@ -1874,7 +1874,7 @@ render_recovery:
  さらには《天才のひらめき》のバックアップから、汎用性の塊である《修繕/Tinker》・・・・  
  と、一見何でも揃っているように見えますが、この Tinker も相当の苦戦を強いられたようでした。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ここまでたどり着けないのが今のエクステンデッド</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></figure><br><i>ここまでたどり着けないのが今のエクステンデッド</i></td>&#10;</tr>&#10;</tbody></table>
 
 それはとにかく初期手札が手札破壊に弱いこと。
 
@@ -1897,7 +1897,7 @@ render_recovery:
 昨シーズンも《Krovikan Horror》《ゴブリンの太守スクイー》《Ashen Ghoul》という危険分子を大量降下させた《隠遁ドルイド》が帰ってきました。  
  Wild Zombie のエンジンは瞬殺デッキとなって生き残っていたのです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Hermit Druid" src="https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>起動してしまえば王手も同然</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Hermit Druid" src="https://i.ormos.uk/74/84/74843cc40b2b926fe85676d9b542aae18e6b0165b5a4cb5039a61ab60f81709e.jpg"></figure><br><i>起動してしまえば王手も同然</i></td>&#10;</tr>&#10;</tbody></table>
 
 それにしても破天荒なコンボデッキです。  
  サイドボードを多様にするために古今東西の特殊地形が採用されており、 OBC でも賛否両論だった《色あせた城塞/Tarnished Citadel》、さらに《見捨てられた都市》まで入っているのには驚かざるを得ません。  
@@ -1926,7 +1926,7 @@ render_recovery:
 
 Aluren は意外に幅のある構築ができるために、色々なバージョンがあります。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cavern Harpy" src="https://i.ormos.uk/9f/39/9f396799a3337b6d5c813a49ab292282a26072b0929f0b91fc1d7d85d0c6ce5d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>こいつの羽音は死のサイクルの始まり</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Cavern Harpy" src="https://i.ormos.uk/9f/39/9f396799a3337b6d5c813a49ab292282a26072b0929f0b91fc1d7d85d0c6ce5d.jpg"></figure><br><i>こいつの羽音は死のサイクルの始まり</i></td>&#10;</tr>&#10;</tbody></table>
 
 基本の青黒緑にしても、《渦巻く知識/Brainstorm》《直観/Intuition》《吸血の教示者/Vampiric Tutor》《汚れた契約/Tainted Pact》《生ける願い/Living Wish》と選択肢が豊富ですし、フィニッシャーも《リシャーダの巾着切り/Rishadan Cutpurse》《蛆たかり/Maggot Carrier》、《フェアリーの大群》を循環させての《天才のひらめき》と自由自在。  
  マナ関連も《ヒッコリーの植林地/Hickory Woodlot》《へイヴンウッドの古戦場/Havenwood Battleground》《古えの墳墓/Ancient Tomb》《裏切り者の都/City of Traitors》《極楽鳥/Birds of Paradise》と、安定性から爆発力まで揃っています。
@@ -1954,7 +1954,7 @@ Angry Ghoul や Aluren にしても、多色でオプションを増やした場
 通常の Benzo が《吸血の教示者》《納墓/Entomb》しかないのに比べて、《渦巻く知識》《入念な研究/Careful Study》によって回転率が上がっています。  
  また現在のエクステンデッドでは応用性の高い《金粉のドレイク》、 Aluren にクリティカルな《セファリッドの女帝ラワン/Llawan, Cephalid Empress》、サイドボードからは《影魔道士の浸透者/Shadowmage Infiltrator》によるコントロール、と青を加えることによって柔軟な対応力も得たのです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Duress" src="https://i.ormos.uk/3a/12/3a12c80ee6f3d6a8124dbef0789a1e918377f5dc221c39224bdddc479ab8ec2a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>基本の 4 枚だけでは間に合わない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Duress" src="https://i.ormos.uk/3a/12/3a12c80ee6f3d6a8124dbef0789a1e918377f5dc221c39224bdddc479ab8ec2a.jpg"></figure><br><i>基本の 4 枚だけでは間に合わない</i></td>&#10;</tr>&#10;</tbody></table>
 
 とはいってもこの青黒リアニメイトは明確な勝ち組だったとはいえないでしょう。
 
@@ -1995,7 +1995,7 @@ Angry Ghoul や Aluren にしても、多色でオプションを増やした場
 
 基本的には《はじける子嚢/Saproling Burst》や《共生のワーム》を食わせることで膨れ上がった《ファイレクシアの食屍鬼》で決めるのですが、ブロッカーを突破する手段が投入されていないため（《対立/Opposition》などが最適）《伏魔殿/Pandemonium》によるダイレクトダメージも採用されています。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nantuko Husk" src="https://i.ormos.uk/b2/96/b29615d5a725027110118f1de386ff185576a57712c2ea1b69dc3b5eefb1b432.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>同じカードを 4 枚以上入れられるのは頼もしい</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Nantuko Husk" src="https://i.ormos.uk/b2/96/b29615d5a725027110118f1de386ff185576a57712c2ea1b69dc3b5eefb1b432.jpg"></figure><br><i>同じカードを 4 枚以上入れられるのは頼もしい</i></td>&#10;</tr>&#10;</tbody></table>
 
 このコンボデッキも最短なら 3 ターンキル-第 1 ターンのマナクリーチャー、続いて《ファイレクシアの食屍鬼》、《アカデミーの学長》からの《再誕のパターン》をマナクリーチャーにつけて《共生のワーム》につなぐ-が可能になっておりなかなかに侮れません。
 
@@ -2013,7 +2013,7 @@ Angry Ghoul や Aluren にしても、多色でオプションを増やした場
 
 果たしてこれをプレイしたプレイヤーが Angry Ghoul のこともしっていたかどうかは定かではありませんが、これは Angry Ghoul の《縫合グール》が《土を食うもの/Terravore》に変更された "Angry Terravore"です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Terravore" src="https://i.ormos.uk/d9/84/d984fbaead921b65d981ffa11c953075f737b7568397e44611970cc2564633e5.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ヒューストンはルアゴイフ祭り？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Terravore" src="https://i.ormos.uk/d9/84/d984fbaead921b65d981ffa11c953075f737b7568397e44611970cc2564633e5.jpg"></figure><br><i>ヒューストンはルアゴイフ祭り？</i></td>&#10;</tr>&#10;</tbody></table>
 
 一見 Angry Ghoul の劣化版のようにも見えます。  
  しかし大型クリーチャーをリアニメイトするという側面を失った代わりに、リアニメイトスペルに《発掘/Unearth》を加えることができたり、またその大型クリーチャーのスロットを他のスペルに置き換えることができるというわけです。
@@ -2036,7 +2036,7 @@ Angry Ghoul や Aluren にしても、多色でオプションを増やした場
 
 ですがその中でも 31 位と気を吐いたのがこのエンチャントレス-しかも《オーラトグ/Auratog》！
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Auratog" src="http://www.wizards.com/global/images/magicjp/general/Auratog.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>これに殺られるとは夢にも思うまい</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Auratog" src="http://www.wizards.com/global/images/magicjp/general/Auratog.jpg"></figure><br><i>これに殺られるとは夢にも思うまい</i></td>&#10;</tr>&#10;</tbody></table>
 
 他のエンチャントレスデッキが《パリンクロン/Palinchron》の循環から《天才のひらめき》につなぐ、といった瞬殺系を選択していたのとは対照的に、かわいい《オーラトグ》が《怨恨/Rancor》《祖先の仮面/Ancestral Mask》で肥大化するというコンセプトがエンチャントレス最上位を獲得することになりました。
 

@@ -1358,7 +1358,7 @@ Over *10,000* of you took the time to complete the pointing survey several weeks
 
 Let's take a look at the results, starting with the batch of blue commons.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Stasis Cell" src="https://i.ormos.uk/b8/35/b835a0cd4746f9b82610243b9f4a0733db902cdf85d4ff8ed547170d4f39d296.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stasis Cell" src="https://i.ormos.uk/b8/35/b835a0cd4746f9b82610243b9f4a0733db902cdf85d4ff8ed547170d4f39d296.jpg"></a></figure>
 
 **Stasis Cell**  
  Your average rating: **1.65**  
@@ -1385,7 +1385,7 @@ Terraformer seems like a reasonable card. He does lots of things—fix your mana
  R&D's average rating: **0.98**  
  Our number is invalid because the Minion cost ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) at the time we did this pointing. I thought the card had very interesting applications in limited and argued for it to go down to five mana late in development, where it most likely points at around 2. But you guys knew that already!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Vedalken Dismisser" src="https://i.ormos.uk/71/47/71479663662e63e44a4b01aa97428236bd11647460604a1f602f72a5754af07b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Vedalken Dismisser" src="https://i.ormos.uk/71/47/71479663662e63e44a4b01aa97428236bd11647460604a1f602f72a5754af07b.jpg"></a></figure>
 
 **Vedalken Dismisser**  
  Your average rating: **1.55**  
@@ -1409,7 +1409,7 @@ Not bad on the blue commons, fellows. You tended to rate the cheaper cards highe
  R&D's average rating: **2.02**  
  Here's a six-mana spell you do seem to like. I think your pointing is a hair high, and ours has proven to be a hair low—the card is probably really a 2.25 (which wasn't an option on the poll, I understand). I think R&D rated it low because we were used to playing it at four mana, so the six-mana version just seemed less reasonable than it really is. That said, I have cut this card from green-white decks multiple times.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Psychic Drain" src="https://i.ormos.uk/d9/f8/d9f8db8d0924d25be077052ec708f192c5bb83be3571cb6c80cca38cea0996d5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Psychic Drain" src="https://i.ormos.uk/d9/f8/d9f8db8d0924d25be077052ec708f192c5bb83be3571cb6c80cca38cea0996d5.jpg"></a></figure>
 
 **Psychic Drain**  
  Your average rating: **2.29**  
@@ -1428,7 +1428,7 @@ Not bad on the blue commons, fellows. You tended to rate the cheaper cards highe
 
 Considering how off R&D was on Psychic Drain, I'd say you as a whole did better with gold uncommon than R&D did. Note how powerful these cards are in general—the per-card average is over a full point higher between these six and the six blue commons. Isn't gold awesome? Now the black rares…
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Blood Funnel" src="https://i.ormos.uk/14/d1/14d10f15d11494b9904a9a48973bfa0747e065551eeeee011eac577f9185fadb.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Blood Funnel" src="https://i.ormos.uk/14/d1/14d10f15d11494b9904a9a48973bfa0747e065551eeeee011eac577f9185fadb.jpg"></a></figure>
 
 **Blood Funnel**  
  Your average rating: **0.73**  
@@ -1450,7 +1450,7 @@ Considering how off R&D was on Psychic Drain, I'd say you as a whole did better 
  R&D's average rating: **2.75**  
  Ah, the first of the rares that is actually playable most of the time. Helldozer is a great fatty with a significant ability. Only his triple-black mana cost prevents him from being a 3.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Hex" src="https://i.ormos.uk/78/52/78525ac5ec3596c2ab98805601419de9ab609fdaeaa1f7622e511efa11181e14.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Hex" src="https://i.ormos.uk/78/52/78525ac5ec3596c2ab98805601419de9ab609fdaeaa1f7622e511efa11181e14.jpg"></a></figure>
 
 **Hex**  
  Your average rating: **2.78**  

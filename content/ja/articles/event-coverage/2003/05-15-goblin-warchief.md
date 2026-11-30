@@ -208,7 +208,7 @@ render_recovery:
 ---
 *Translated by Rei Hashimoto*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Suq'Ata Lancer" src="https://i.ormos.uk/e5/60/e560bd9a6d612f0ea61875d6c461759126708f0016c2480007007d75f73df3ad.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Suq'Ata Lancer" src="https://i.ormos.uk/e5/60/e560bd9a6d612f0ea61875d6c461759126708f0016c2480007007d75f73df3ad.jpg"></a></figure>
 
 速く、単純かつ優秀：《スークアタの槍騎兵/Suq'Ata Lancer》は赤の3マナ2/2速攻として初めて登場し、永きに渡りその最高の例としてあげられてきた。トッププレイヤー達はヴィジョンズのドラフトでは当初からこいつを素早くピックしたし、側面攻撃のあまりの有能さと攻撃力から、こいつが構築デックの大黒柱になったのもまさに“速攻"だった。元来、赤黒や赤単のビートダウンデックのパーツとして考えられがちだが、《スークアタの槍騎兵/Suq'Ata Lancer》はPTパリにおけるDarwin Kastleの赤青デックや、Paul McCabeがプレイヤーオブザイヤーを確固たる物にした1997年の世界選手権ベスト8のデックにも姿を見ることができる。テンペストが発売になり、3マナどころか1マナのパワー2クリーチャーが登場してもなお、《スークアタの槍騎兵/Suq'Ata Lancer》は赤単デックで使用され続けた、例えばAndrew Pacificoの1998年のアメリカ選手権でのデックだ。そしてついにはエクステンドという環境にさえこいつは現れた、1990年後半に主流であった白赤ベースのPTジャンクだ。
 
@@ -220,7 +220,7 @@ render_recovery:
 
 そして最新ヴァージョンの登場だ。私はこのクリーチャーこそが、《スークアタの槍騎兵/Suq'Ata Lancer》の遺産を正当に引き継ぐものだと信じている。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Warchief" src="https://i.ormos.uk/da/d7/dad764afc7c66bd6bf36df29ebed2ee7d2157273031c92ce486685971e7960cb.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Warchief" src="https://i.ormos.uk/da/d7/dad764afc7c66bd6bf36df29ebed2ee7d2157273031c92ce486685971e7960cb.jpg"></a></figure>
 
 ヘイ、Dan Paskins、その開いた口を閉じたまえよ。
 
@@ -228,7 +228,7 @@ render_recovery:
 
 そしてもし4枚目の土地を置く事ができたならば？もし何かの理由で、あなたのゴブリンデックが展開できたのが戦長が初めてであったとしても、あなたはそこから《ゴブリンのうすのろ/Goblin Goon》と《火花鍛冶/Sparksmith》を召還し、3/3ブロッカーを打ち殺し、6点ないし8点で殴り掛かる事ができるのだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Goblin Goon" src="https://i.ormos.uk/ae/98/ae9822fc2b0ff0df48db841a8eff0e90d34730b966ea7c4f6ad395d5d00254f7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Goblin Goon" src="https://i.ormos.uk/ae/98/ae9822fc2b0ff0df48db841a8eff0e90d34730b966ea7c4f6ad395d5d00254f7.jpg"></a></figure>
 
 最新のオンスロートブロック構築では、赤単は1ターン目に《スカークの探鉱者/Skirk Prospector》を呼び、３ターン目に“クリーチャ−エンチャントメント"としてサクリファイスして１ターンでも早い《つつき這い虫/Clickslither》を召還するのがセオリーであった。同様に《スカークの探鉱者/Skirk Prospector》は２ターン目に《ゴブリンの戦長/Goblin Warchief》を召還するのにも使われるであろう。この1枚の投資は、《ゴブリンの戦長/Goblin Warchief》を速攻付き《灰色熊/Grizzly Bears》へと変えるだけで無く、《ルビーの大メダル/Ruby Medallion》と《熱情/Fervor》という凄まじい速さを持って《ゴブリンのうすのろ/Goblin Goon》や数多くのパワー2ゴブリンを送り出す事を可能にするのだ。
 

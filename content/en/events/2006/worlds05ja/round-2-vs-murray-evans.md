@@ -621,7 +621,7 @@ Evans先行。互いにキープ
 
 先手津村は中々の好ハンドをキープし、《ラノワールのエルフ/Llanowar Elves》、《セレズニアのギルド魔道士/Selesnya Guildmage》と展開していく。返すEvansも《桜族の長老/Sakura-Tribe Elder》、《ウッド・エルフ/Wood Elves》でマナベースを整えていく。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Umezawa's Jitte" src="https://i.ormos.uk/44/13/44138b8142ff996d849e4dc9350413d06c933bd3ee6774b5db3a672afb3843c9.jpg"></a></figure>
 
 ゲームが動いたのはEvans４ターン目。Evansが《真髄の針/Pithing Needle》をキャストし、津村はスタックで《セレズニアのギルド魔道士/Selesnya Guildmage》から苗木トークンを生産。《真髄の針/Pithing Needle》の指定は勿論《セレズニアのギルド魔道士/Selesnya Guildmage》。そこまでは普通の流れだが、Evansは《真髄の針/Pithing Needle》が割られる事を考慮し、２枚目の《真髄の針/Pithing Needle》をキャストして２重で《セレズニアのギルド魔道士/Selesnya Guildmage》の起動を防いだ。
 
@@ -637,7 +637,7 @@ Evansは《ウッド・エルフ/Wood Elves》を召喚するのみでターン�
 
 Evansは２体目の《潮の星、京河/Keiga, the Tide Star》を出した。津村は《北の樹の木霊/KodaKodama of the North Tree》１体で攻撃を加え、Evansはそれをブロックせず、ライフは９。津村は更に《空を引き裂くもの、閼螺示/Arashi, the Sky Asunder》をキャストした。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Glare of Subdual" src="https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Glare of Subdual" src="https://i.ormos.uk/32/79/327919f4584769f145f7a11aa38649e32250b3946fc1d6b27b4ace992b7d40be.jpg"></a></figure>
 
 Evansの《潮の星、京河/Keiga, the Tide Star》は《制圧の輝き/Glare of Subdual》に寝かされ、メロクを追加してターンを津村に渡した。
 

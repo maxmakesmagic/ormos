@@ -668,7 +668,7 @@ render_recovery:
 いやいや。  
  それも確かに復活してますが、私にとってはやはりこれ。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Tradewind Rider" src="https://i.ormos.uk/a1/72/a1720d2b1c5cbdf4ec3bff823dbdbcce67572c6f5a06868dcbadec5b701a4f5d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>奴が帰ってきた！？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Tradewind Rider" src="https://i.ormos.uk/a1/72/a1720d2b1c5cbdf4ec3bff823dbdbcce67572c6f5a06868dcbadec5b701a4f5d.jpg"></figure><br><i>奴が帰ってきた！？</i></td>&#10;</tr>&#10;</tbody></table>
 
 思い出深き《貿易風ライダー/Tradewind Rider》のリメイク版である《九つの強風の守り手/Keeper of the Nine Gales》です。
 
@@ -692,7 +692,7 @@ render_recovery:
 細かい説明はさすがに今さらどうでもいいので省きますが、このデッキが《適者生存》の力を借りたプリズンデッキだ、という点だけは言っておきましょう。  
  もちろん他の TS 型デッキが駆使するように《貿易風ライダー》＆《クウィリーオン・レインジャー/Quirion Ranger》でロックをかけることも可能ですし、《冬の宝珠/Winter Orb》＆《対立/Opposition》の古典的なプリズンカードがそれをさらに強化します。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Opposition" src="https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>手軽なロックアップカード</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Opposition" src="https://i.ormos.uk/07/85/078585a1ce704f94ec712e472edd0af83d109f79582b29689a7cb073177801a3.jpg"></figure><br><i>手軽なロックアップカード</i></td>&#10;</tr>&#10;</tbody></table>
 
 ちなみに最速で 3 ターンロックが可能です。
 
@@ -725,7 +725,7 @@ render_recovery:
 能力云々に関してあれこれ語るのはやめておきましょう。  
  そういうのは既にレビュー記事で書かれているわけですし。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Keeper of the Nine Gales" src="https://i.ormos.uk/d7/1c/d71c11980ec22c7e430da034bb8ce47e4dd5a25ae3ac77055e26652a18007686.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>強い・・・・のかな？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Keeper of the Nine Gales" src="https://i.ormos.uk/d7/1c/d71c11980ec22c7e430da034bb8ce47e4dd5a25ae3ac77055e26652a18007686.jpg"></figure><br><i>強い・・・・のかな？</i></td>&#10;</tr>&#10;</tbody></table>
 
 では実際問題こいつは使えるのか？というところが重要なのですが、一言で言うと、
 
@@ -758,7 +758,7 @@ render_recovery:
 《物静かな思索/Quiet Speculation》からのアドバンテージが注目されて OBC で一大勢力に駆け上がったパニッシャー。  
  そのスタンダードバージョンを Tomi Walamies が[インビテーショナル](https://web.archive.org/web/20040307105808/http://www.wizards.com/default.asp?x=x=sideboard/jpstrategy/20021120a)でプレイしましたが、 OBC には無かった《対立》によるロックが印象的でした。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Battle Screech" src="https://i.ormos.uk/72/97/7297489ad70e9663fc560c27112ac65bbdc534d6a097bffb89c1a8d1a4c10be7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《九つの強風の守り手》の兵隊</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Battle Screech" src="https://i.ormos.uk/72/97/7297489ad70e9663fc560c27112ac65bbdc534d6a097bffb89c1a8d1a4c10be7.jpg"></figure><br><i>《九つの強風の守り手》の兵隊</i></td>&#10;</tr>&#10;</tbody></table>
 
 まさにこれです。  
  これが《九つの強風の守り手》には一番ふさわしいデッキなはず・・・・そう思ってさっそくデッキを組んでみました。
@@ -778,7 +778,7 @@ render_recovery:
  何しろ重いスペルが《賛美されし天使》《金切るときの声》《綿密な分析/Deep Analysis》《対立》と目白押しで、しかも 1 マナクリーチャーがたったの 7 体。  
  とてもウィニー的な動きは出来ません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>確かに強い、故に重い</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Exalted Angel" src="https://i.ormos.uk/00/6b/006b6e4bafcf799c6e059897e8e9c48b86506a71380aea800db1b10b0854841c.jpg"></figure><br><i>確かに強い、故に重い</i></td>&#10;</tr>&#10;</tbody></table>
 
 少なくとも《物静かな思索》から《金切るときの声》をフラッシュバックすることはほとんど難しく、元のデッキの持ち味をほとんど無くしてしまっていたのです。
 
@@ -788,7 +788,7 @@ render_recovery:
 またレギオンから新しく採用した《白騎士》は緑系ビートダウンに対してはぱっとしない存在ながらも、対サイカトグには本当に強いクリーチャーです。  
 《サイカトグ/Psychatog》では止まらず《燻し》もされず。 これは白ウィニーにとって大きな収穫だったと言えるでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="White Knight" src="https://i.ormos.uk/a6/e9/a6e9534639338b2e201bd04a703f237a43415a0b470c5fe7aa3e08b4eece1dd6.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>意外にやりよる</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="White Knight" src="https://i.ormos.uk/a6/e9/a6e9534639338b2e201bd04a703f237a43415a0b470c5fe7aa3e08b4eece1dd6.jpg"></figure><br><i>意外にやりよる</i></td>&#10;</tr>&#10;</tbody></table>
 
 さてとりあえずデッキの強みと欠点がはっきりしました。
 
@@ -822,7 +822,7 @@ render_recovery:
 
 グランプリ広島であった話です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Survival of the Fittest" src="https://i.ormos.uk/21/aa/21aaa9403e982e5386af8f5efb888e40cf7d422c3aefbbc703a0d450eb9b2474.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>やっぱ無理ですか・・・・</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Survival of the Fittest" src="https://i.ormos.uk/21/aa/21aaa9403e982e5386af8f5efb888e40cf7d422c3aefbbc703a0d450eb9b2474.jpg"></figure><br><i>やっぱ無理ですか・・・・</i></td>&#10;</tr>&#10;</tbody></table>
 
 「環境に《破滅的な行為/Pernicious Deed》があるんだから《適者生存》復活しても良くない？《ゴブリンの太守スクイー/Squee, Goblin Nabob》とか禁止にしてさ」  
  「いいわけないだろ」  

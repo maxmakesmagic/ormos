@@ -1039,7 +1039,7 @@ Two - I would have a reliable ride to Philadelphia.
 
 Adam Rubens ended up joining our party and the three of us left from my house early Saturday morning. We finished up Eric's deck as we drove - a u-g hybrid that relied on Living Wish to pre-sideboard against what seemed to be a broader field of decks than originally suspected. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Ground Seal" src="https://i.ormos.uk/0f/e6/0fe6ea1f3d836209e682216f937fdd439721a55f9a48476e7ff2f6bd9998fbfe.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ground Seal" src="https://i.ormos.uk/0f/e6/0fe6ea1f3d836209e682216f937fdd439721a55f9a48476e7ff2f6bd9998fbfe.jpg"></a></figure>
 
 I had spent a considerable amount of time during the days building up to the tournament tweaking my numbers and trying to prepare a sideboard that could cope with up-and-comers Punisher u-w and Solitary Confinement. The card I arrived at was Ground Seal. It is actually good against many decks but especially harsh on Spurnmage Advocates and Genesis. Members of the freshly dubbed *Young and the Restless* - Chunk, Jeremy Nash, David Chung, Matt Boccio and Sam Greenblatt - favored Psionic Gift as anti-u-w technology but I liked the fact that I could use one card against two decks. In fact, it could conceivably be sided in against black decks for Coffin Purge and in the mirror to shut down Krosan Reclamation.
 
@@ -1065,7 +1065,7 @@ So much for the hopes of playing an easy opponent round one to warm up. Andrew i
 
 **Game One**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Catalyst Stone" src="https://i.ormos.uk/7e/3d/7e3dd24befb1c610e0db1760321e3e2736e2021a4767de34621a5446addd39f3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Catalyst Stone" src="https://i.ormos.uk/7e/3d/7e3dd24befb1c610e0db1760321e3e2736e2021a4767de34621a5446addd39f3.jpg"></a></figure>
 
 Andrew won the coin flip and elected to go first. Just in case I couldn't figure out what he was playing when he cast Careful Study, the two Roars he discarded would have helped. I also Studied and put a Rootwalla into play and a measly total of one Roar into my yard. I was tempted to shuffle up for the next game when Andrew cast a turn two Catalyst Stone. Fortunately for me, I did not because Andy never drew a source of green for the entire game. How lucky.
 
@@ -1079,7 +1079,7 @@ Brian -2 Andrew - 0
 
 Round one is always an interesting time to walk around and look at what other people are playing. Many of the more interesting deck choices have yet to be eliminated by the less interesting but more powerful decks and every now and then something surprising can happen. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Devastating Dreams" src="https://i.ormos.uk/89/6e/896e40220d4c736b8fff690bde80e19d6f649e13d59f1431ac443525270b09f1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Devastating Dreams" src="https://i.ormos.uk/89/6e/896e40220d4c736b8fff690bde80e19d6f649e13d59f1431ac443525270b09f1.jpg"></a></figure>
 
 Local player and sometimes Pro Richie Frangiosa was playing a rogue deck that tried to harness the potential of Devastating Dreams. His opponent was playing Battle of Wits. I'm sure neither of them was expecting the matchup but Rich was able to win when he Burning Wished for a Simplify to destroy a Battle of Wits. In addition to those rarely played cards, I believe a Morality Shift was cast as well.
 
@@ -1093,7 +1093,7 @@ Justin is friends with Justin Polin and Patrick Johnson. Patrick is a former Neu
 
 **Game One**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aether Burst" src="https://i.ormos.uk/1b/3d/1b3d8a6e71d068e97a60806ff8482a09fcaf85b02b638245066132bc9bffb2fd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aether Burst" src="https://i.ormos.uk/1b/3d/1b3d8a6e71d068e97a60806ff8482a09fcaf85b02b638245066132bc9bffb2fd.jpg"></a></figure>
 
 Justin Aether Burst my Wild Mongrel after I discarded in an attempt to block a Shadowmage Infiltrator. He cast a Braids but I answered with Grizzly Fate with threshold. He sacrificed her on his next upkeep and my four tokens traded with a very large Nantuko Shade. Despite Justin drawing five extra cards thanks to Johnny Magic, I drew the next three Aether Bursts and emerged with a win.
 
@@ -1115,7 +1115,7 @@ Brian - 2 Justin - 1
 
 **Game One**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Spurnmage Advocate" src="https://i.ormos.uk/84/b8/84b8da3b3f582a46e2695f7caa66071e8f3aac3f3e67217fa62d411af91cee16.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spurnmage Advocate" src="https://i.ormos.uk/84/b8/84b8da3b3f582a46e2695f7caa66071e8f3aac3f3e67217fa62d411af91cee16.jpg"></a></figure>
 
 James was playing a deck that I thought I was prepared for - the Walamies u-w deck from Worlds. I had to mulligan and James - who was playing first - leapt all over me. By the end of the second turn, he had three 1/1 creatures - two Spurnmage Advocates and a Suntail Hawk. Divine Sacrament brought me to 13 on turn three and a Battle Screech on turn four was enough to send me clawing for my sideboard.
 
@@ -1127,7 +1127,7 @@ I brought in two Quiet Speculations, Alter Reality, Howling Gale and Moment's Pe
 
 Brian - 0 James - 2
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Solitary Confinement" src="https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Not a great mirror match...</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Solitary Confinement" src="https://i.ormos.uk/ff/0b/ff0b7b9c1a6f193d26962aac57ca177e8ecd6d20bb016165cad80a0424823991.jpg"></a></figure><br><i>Not a great mirror match...</i></td>&#10;</tr>&#10;</tbody></table>
 
 I wandered over to watch Tim's match afterward and his was playing against Mario Melillo, who finally convinced me not to play Solitary Confinement when he handed me my third straight loss last week. What is he playing? Solitary Confinement. Tim could only shake his head as they shuffled up for the third game. They both got the lock out in game 1 and moved on to game two after demonstrating their deadlock to a judge. Mario was able to kill Tim's Confinement in game two and Tim needed to win the third one just to secure a draw. In came the Wild Mongrels, Arrogant Wurms, Roar of the Wurms, and Aquamoebas... 
 
@@ -1135,7 +1135,7 @@ If only there was room in the sideboard for additional green mana sources.
 
 Once Mario demonstrated that he would not forget to pay upkeep on Solitary Confinement, Tim dropped and shoved the deck back toward me with his trademark head shake and a sigh.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Elephant Guide" src="https://i.ormos.uk/2e/ad/2eadfa6704c66ddb26c3fee120be42a0f8b3266bf69afd16bd4dde0427b8b2ac.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Elephant Guide" src="https://i.ormos.uk/2e/ad/2eadfa6704c66ddb26c3fee120be42a0f8b3266bf69afd16bd4dde0427b8b2ac.jpg"></a></figure>
 
 Eric also lost this round but Adam, Jeremy and Chunk were all undefeated at this point. Jeremy started to draw some attention for his u-g madness deck that used Hapless Researcher and Elephant Guide. I don't remember if it was this round or the next but Jeremy attacked with an Elephant Guided Researcher into a Wild Mongrel. The Mongrel player discarded two cards in order to trade with Jeremy. Jeremy put damage on the stack, sacrificed Hapless Researcher to draw/discard, made a 3/3 token from the Guide and madnessed an Arrogant Wurm into play.
 
@@ -1159,7 +1159,7 @@ Cards in hand? Four.
 
 Carry the three... 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Breakthrough" src="https://i.ormos.uk/d0/a2/d0a29a55eb10d39d319bc81a8f929085a9ede82c30887b052ca18c1a17cce6e7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Breakthrough" src="https://i.ormos.uk/d0/a2/d0a29a55eb10d39d319bc81a8f929085a9ede82c30887b052ca18c1a17cce6e7.jpg"></a></figure>
 
 I discarded my hand - except for the Breakthrough - to the Mongrel, giving it +3/+3. I cast Breakthrough for 4 keeping all of the cards and then promptly discarding them to Wild Mongrel bringing the total up to +7/+7. Add one freshly Thresholded Werebear and it came to 13 exactly.
 
@@ -1179,7 +1179,7 @@ Brian - 2 - Ian - 0
 
 **Game One**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></a></figure>
 
 I got an early pair of Wild Mongrels out and took Joe down to 12 when it looked like he might stabilize. It is tough taking notes over eight rounds of competition. Most of the time you think you will remember each play as it happens and can get lazy and forget to write down important details. I'm pretty sure that this was the match where my game one Upheaval came into play but I can't be certain. My apologies, I will try to keep better track in subsequent columns. Either way, I ended up winning and I reached for the same five cards I had been bringing in against all of my black opponents.
 
@@ -1203,7 +1203,7 @@ I have recently elevated Jon to 'Most Hated Enemy' status. While I like Jon fine
 
 **Game One**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Faceless Butcher" src="https://i.ormos.uk/75/a2/75a2ff903a651c4c710c88d49ccf69b2395529e0ba2568ef8be590cc21933f9e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Faceless Butcher" src="https://i.ormos.uk/75/a2/75a2ff903a651c4c710c88d49ccf69b2395529e0ba2568ef8be590cc21933f9e.jpg"></a></figure>
 
 My friend Jon Becker has suggested that he could do well in a tournament with a deck that consisted of four copies each of Mesmeric Fiend, Rancid Earth, and Braids and 48 swamps. If you add in Faceless Butcher and Shadowmage Infiltrator you get an idea of what game one looked like for me with Jon playing first.
 
@@ -1225,7 +1225,7 @@ Jeremy was now 6-0-0 and could double ID into the Top 8, but Adam has dropped a 
 
 **Game One**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Werebear" src="https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Werebear" src="https://i.ormos.uk/b1/dc/b1dc36b7cf63d98fe8217b38c232f30256529f9acb92bdff2ef36e7510a4a7b3.jpg"></a></figure>
 
 It seems like every deck I have faced has either been u-b or monoblack. This is another game where details from this match and previous matches have blurred together. I do know that Bill mulliganed playing first and was able to poke away at me with a Faceless Butcher for a couple of turns. A six mana Upheaval left me with a 4/4 Werebear on the board after his Butcher returned to his hand.
 
@@ -1248,7 +1248,7 @@ Karl also won his round and he, Adam, and Jeremy all were looking forward to dra
 
 ### Round Eight: Richard Hubbard playing a deck with swamps.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Phantom Centaur" src="https://i.ormos.uk/b6/39/b63907223958da33a6e43b5afedd1da90f3ba89a47169e611d79112d05b05046.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Phantom Centaur" src="https://i.ormos.uk/b6/39/b63907223958da33a6e43b5afedd1da90f3ba89a47169e611d79112d05b05046.jpg"></a></figure>
 
 I just don't remember any details from this match. Game one looks to have been close with the life totals being Brian = 3 and Richard = 4 when I killed him. I know that he seemed to think my draw in game two was insane. I did have a turn three Phantom Centaur but it was not nearly the best draw my deck had on the day. In the end...
 
@@ -1296,7 +1296,7 @@ Douglas - 1 Jeremy - 0
 
 Jeremy mulliganed to open the second game. His hand had only one island although he did have a Hapless Researcher. His second hand also had only one land but he was able to open with forest and Rootwalla. Douglas kept his opening hand and led with a swamp.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mesmeric Fiend" src="https://i.ormos.uk/e1/0b/e10b72120dae8694be6eab5e61a7252aedaeae943d30162965bf477408f40829.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mesmeric Fiend" src="https://i.ormos.uk/e1/0b/e10b72120dae8694be6eab5e61a7252aedaeae943d30162965bf477408f40829.jpg"></a></figure>
 
 Jeremy peeled an island and attacked but did not pump the Rootwalla, preferring to leave Envelop mana open. Douglas foiled that plan with a Mesmeric Fiend that sat on the Envelop.
 
@@ -1324,7 +1324,7 @@ Douglas - 2 Jeremy - 0
 
 Both players kept their opening hands and Dennis played first, following two turns of lands with a Wild Mongrel. Matt answered with two swamps and an Edict. Dennis discarded a Roar of the Wurm to his Mongrel before it went away.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rancid Earth" src="https://i.ormos.uk/a4/cf/a4cf95fc4036f0d1478d5c86cb93a9df4100a1c9f47a6da486731b9810de1c6b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rancid Earth" src="https://i.ormos.uk/a4/cf/a4cf95fc4036f0d1478d5c86cb93a9df4100a1c9f47a6da486731b9810de1c6b.jpg"></a></figure>
 
 Dennis missed his third land drop. His only source of white at this point was a Sungrass Prairie so he had to burn for 1 to cast a Spurnmage Advocate. Matt gleefully Rancid Earthed the non-filter land in the bottom half of the turn.
 
@@ -1340,7 +1340,7 @@ Dennis played a plains and a Patrol Hound on the next turn and Matt came back wi
 
 The top of the turn yielded nothing for Dennis but Matt added a Shadowmage Infiltrator to his side of the table.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sungrass Prairie" src="https://i.ormos.uk/60/3d/603d33d16eaa77639d638051fb587f1d2b4d317e5b66861931493f267acf36ef.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sungrass Prairie" src="https://i.ormos.uk/60/3d/603d33d16eaa77639d638051fb587f1d2b4d317e5b66861931493f267acf36ef.jpg"></a></figure>
 
 Dennis played a forest but instead of flashing back a Roar he cast Living Wish to find another land - Sungrass Prairie. Matt attacked for a point and a card taking Dennis to 18. Dennis considered his Advocate but was not happy with giving Matt back a Rancid Earth which was impossible to avoid with two of them and a Chainer's Edict as the only items on the buffet table. Matt kept playing land.
 
@@ -1352,7 +1352,7 @@ Dennis Living Wished for a Glory, played a plains and passed the turn. Matt atta
 
 Dennis cast Krosan Reclamation targeting the Ichorid, but Matt took that opportunity to cast Skeletal Scrying for four, going to 15 with no cards in his graveyard. Matt now had a clear path to attack with Finkel since there was only one card in his 'yard and went back to picking away at Dennis's life total and drawing cards.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Anurid Brushhopper" src="https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Anurid Brushhopper" src="https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg"></a></figure>
 
 Dennis scolded an Anurid Brushhopper for not showing up earlier as it was cast. At the beginning of Matt's turn, he seemed to be in control of the game with 10 mana on the board and 8 cards in hand. After he attacked Dennis to 15 and drew another card, he went to work. He played his 11th land and cast Braids, Nantuko Shade, Chainer's Edict - taking out the Patrol Hound - and Rancid Earth on a forest. Dennis could only Reclaim the Edict during the end step.
 
@@ -1392,7 +1392,7 @@ Matt played his fourth land and a Braids. Doug used the swamp he sac'ed to pump 
 
 Matt played his first blue source of the game - a Catacombs - and Butchered the Shade. Doug surprised nobody when he cast Mutilate, leaving him with his Shade.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skeletal Scrying" src="https://i.ormos.uk/16/5f/165f58ce476e52f81a96a5cc8a9e48a38cc5b1db270bd9a61bcecafaa0332301.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skeletal Scrying" src="https://i.ormos.uk/16/5f/165f58ce476e52f81a96a5cc8a9e48a38cc5b1db270bd9a61bcecafaa0332301.jpg"></a></figure>
 
 Matt played a swamp and cast Skeletal Scrying for two cards on his own turn going to 9. He played his own Shade. Doug kept his Shade back and cast Mind Sludge with Coffers, emptying Matt's hand.
 
@@ -1408,7 +1408,7 @@ Matt - 0 Doug - 1
 
 Matt kept his hand, but it was Doug's turn to mulligan. Matt played a second turn Mesmeric Fiend that revealed Doug chose to keep three swamps (one of which was already in play), two Mind Sludge, a Nantuko Shade, and an Edict. Matt took the Edict. Doug played a Shade.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Envelop" src="https://i.ormos.uk/df/f0/dff07eeb7337bb3257e4dab8a89b8660068867645898a54f105bb3087fc9f183.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Envelop" src="https://i.ormos.uk/df/f0/dff07eeb7337bb3257e4dab8a89b8660068867645898a54f105bb3087fc9f183.jpg"></a></figure>
 
 Matt played a Tarnished Citadel and attacked his Fiend into the tapped out Shade. Doug took the trade and got his Edict back. Doug then attempted to Rancid Earth Matt's swamp but a Darkwater Catacombs allowed him to burn for 1 after he Enveloped it.
 
@@ -1428,7 +1428,7 @@ Doug thought a long time about whether or not to mulligan his opening hand of si
 
 The third turn was a swamp for Doug and a Tainted Isle and Shadowmage for Matt.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mutilate" src="https://i.ormos.uk/0a/5c/0a5cc4e9f71125d215553e9391a5f93cd42742abac37539378ae53bd6b017736.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mutilate" src="https://i.ormos.uk/0a/5c/0a5cc4e9f71125d215553e9391a5f93cd42742abac37539378ae53bd6b017736.jpg"></a></figure>
 
 Doug's fourth turn looked like things might swing back his way as he cast a Diabolic Tutor and snagged a Mutilate. Matt attacked him down to 17 and drew a card from the Finkel. Unfortunately, it was Mesmeric Fiend and the Mutilate went under the Minion. Matt also saw two swamps and the useless Skeletal Scrying. He then played a Nantuko Shade and said go. The game - and match - was looking very good for Matt at this point.
 
@@ -1440,7 +1440,7 @@ Doug played land number seven and cast Rancid Earth on Matt's Tainted Isle. Matt
 
 Doug played his eighth swamp (!) and cast Mutilate only to have it Enveloped. A Mesmeric Fiend revealed an Æther Burst and FIVE lands in Matt's hand. Doug took the Burst but gave it right back when his Fiend chumped the Shade.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Innocent Blood" src="https://i.ormos.uk/a5/32/a53291520cb17a08eb5984d8133ff6688161b4f12219660238e5b3438db863b7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Innocent Blood" src="https://i.ormos.uk/a5/32/a53291520cb17a08eb5984d8133ff6688161b4f12219660238e5b3438db863b7.jpg"></a></figure>
 
 Doug cast Innocent Blood and Matt used the Burst to save his Shade. Matt drew an Edict this turn and replayed his Shade.
 
@@ -1450,7 +1450,7 @@ Both players merely played lands for the next three turns - one of which was a C
 
 I think this was the first turn that Doug failed to play land and he had 12 in play when he cast Braids. Matt had plenty of his own land to sac and drew his third Edict, played land and killed the Cabal Minion.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Haunting Echoes" src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Haunting Echoes" src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"></a></figure>
 
 Doug cast Haunting Echoes removing most of Matt's deck. He took Edicts, Rancid Earths, Shadowmage Infiltrators, Nantuko Shades, Aether Bursts, Skeletal Scryings, and Envelops but left the Darkwater Catacombs. Matt pulled a Braids off of the top of his deck and played her with another land.
 

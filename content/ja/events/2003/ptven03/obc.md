@@ -281,7 +281,7 @@ render_recovery:
 
 フィニッシャーとしては、今まで《賛美されし天使》だけであったのが、レギオンの参入で《怒りの天使アクローマ/Akroma, Angel of Wrath》を追加。これが簡単に出てしまうほど、この環境は重く、遅い。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/79/c9/79c929d47152852dc871a1a20343b95232462a0d812cb760b96b926acbdf091b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Akroma, Angel of Wrath" src="https://i.ormos.uk/79/c9/79c929d47152852dc871a1a20343b95232462a0d812cb760b96b926acbdf091b.jpg"></a></figure>
 
 次に有力なのは赤単。《ゴブリンのそり乗り/Goblin Sledder》《火花鍛冶/Sparksmith》《ゴブリンの群衆追い/Goblin Piledriver》など、スタンダードで暴れまわっているゴブリンを筆頭に、《ショック/Shock》《プラズマの連鎖/Chain of Plasma》といった火力も充実。いかなるデッキも、速度で圧倒してしまえるのが魅力である。
 
@@ -291,7 +291,7 @@ render_recovery:
 
 もう一つの注目は、日本勢の多くが採用した《アヴァラックス/Avarax》。今回のプロツアーでは 16 人もの日本人が 2 日目に残ったわけだが、このカードのおかげであると言うプレイヤーも少なくない。尽きることの無い弾丸として、《アクローマの復讐》に対する最高の回答として、今日対戦相手に最も多くダメージを与えたカードかもしれない。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Avarax" src="https://i.ormos.uk/5e/ce/5ecef9b2615cd9673efd39a8164baf127e957c44522f56e5dd79c48dfa4a8073.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Avarax" src="https://i.ormos.uk/5e/ce/5ecef9b2615cd9673efd39a8164baf127e957c44522f56e5dd79c48dfa4a8073.jpg"></a></figure>
 
 そしてもうひとつのサイクリングメタデッキ。  
  といっても、こちらもサイクリングを主体としたデッキなので、「Astro-Glideデッキメタ」と言った方が正しいかもしれない。サイクリングつきのビーストを延々と墓地に送り込み、《総帥の召集/Patriarch's Bidding》で引っ張り上げるデッキである。
@@ -303,13 +303,13 @@ render_recovery:
 
 他にも様々なタイプのデッキが存在する。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Patriarch's Bidding" src="https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Patriarch's Bidding" src="https://i.ormos.uk/32/96/32961bfee248409cdd1134e7bd0de02bcd2203fdf49f9b9ab599c38166150077.jpg"></a></figure>
 
 黒単のゾンビデッキはそこそこの数が 2 日目に残った。《腐れ肺の再生術師/Rotlung Reanimator》を《邪悪な岩屋/Unholy Grotto》で回しているだけで、赤単には勝ててしまうし、《魂無き者/Soulless One》は馬鹿にならないサイズだ。
 
 プロツアーといえばやはり Kai Budde 。彼のデッキはかなり特殊な構成のようで、《生命の律動/Biorhythm》をメインに投入した 4 色デッキである。《クローサの大牙獣/Krosan Tusker》、《爆発的植生/Explosive Vegetation》でマナをサポートし、《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》で普通に勝ったりもする。土地事故などの不運にも見舞われたが、きっちり 2 日目に残っている辺り、さすがと言えよう。ここから全勝してトップ 8 に入っても、もはや何の不思議も無いプレイヤーだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Biorhythm" src="https://i.ormos.uk/ef/69/ef69a02a941aa686fba74c0a80f5576180eeaf821a579f2bdf1b3ff3924f9df4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Biorhythm" src="https://i.ormos.uk/ef/69/ef69a02a941aa686fba74c0a80f5576180eeaf821a579f2bdf1b3ff3924f9df4.jpg"></a></figure>
 
 明日の 7 ラウンドを終えて立っているのは、果たしてどのプレイヤーか。  
  個人的には、森田雅彦が日曜日に 2 つの決勝を戦っているところを見たい。

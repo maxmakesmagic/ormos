@@ -152,7 +152,7 @@ render_recovery:
 
 ### シーンその1
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Paupers' Cage" src="https://i.ormos.uk/4c/9a/4c9a8458d6e6c67b183c24225ccab0b2725998de482368eb0ebabb6194e692e5.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Paupers' Cage" src="https://i.ormos.uk/4c/9a/4c9a8458d6e6c67b183c24225ccab0b2725998de482368eb0ebabb6194e692e5.jpg"></a></figure>
 
 アップキープに《持たざる者の檻/Paupers' Cage》のダメージを与え忘れるのを繰り返した（注：もちろん自分が《持たざる者の檻/Paupers' Cage》を張ってる側ですよ～）ため負け。
 
@@ -199,7 +199,7 @@ render_recovery:
 
 ### テンペストブロック限定構築
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Survival of the Fittest" src="https://i.ormos.uk/21/aa/21aaa9403e982e5386af8f5efb888e40cf7d422c3aefbbc703a0d450eb9b2474.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Survival of the Fittest" src="https://i.ormos.uk/21/aa/21aaa9403e982e5386af8f5efb888e40cf7d422c3aefbbc703a0d450eb9b2474.jpg"></a></figure>
 
 　今回最も鬼門といわれるレギュレーション。短い調整期間は殆どこれに費やされたと言っても過言では有りませんでした。その結果、まあ《適者生存／Survival of the Fittest》からの《繰り返す悪夢／Recurring Nightmare》or《生ける屍／Living Death》という王道デッキかスーサイドブラックの二つが候補として残っていました。
 
@@ -242,7 +242,7 @@ render_recovery:
 
 　そんなささやかな幸せを私達が噛み締めている中、期待の中村氏は想像を絶する地獄を味わっていました。その名も「連敗地獄」。この恐怖の地獄に中村氏が嵌ってしまった原因はやはり海外との技術力の差です。
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Portcullis" src="https://i.ormos.uk/56/66/5666c57f7f1d856fea7aad8c07926ad568d2411bedff728c876afb7b13a3ce38.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Portcullis" src="https://i.ormos.uk/56/66/5666c57f7f1d856fea7aad8c07926ad568d2411bedff728c876afb7b13a3ce38.jpg"></a></figure>
 
 　リンビングデスは当初の予想通り環境で最もマークされているデッキでした。当然中村氏も対リビングデス用にチューンしたリビングデスを使っていたわけなのですが、当時のトッププロ達は軽くその上を行っていたのです、その象徴とも言えるカードが《落とし格子/Portcullis》でした。
 
@@ -257,7 +257,7 @@ render_recovery:
 　本戦は散々だった私達ですがその分チーム戦ではかなり奮戦をしました。  
  　第五版のスターター3個ブースター6個というすさまじくいい加減な環境で行われた国別対抗戦ですが、私達日本代表はこれを赤単、緑単、青単、白黒という環境のいい加減さをはるかに凌駕する適当さで分割して試合に臨みました。
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ivory Guardians" src="https://i.ormos.uk/df/fa/dffab73bea24d3cc6ba401010ced78b98059026c4d409d562a326853d2f97dc8.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ivory Guardians" src="https://i.ormos.uk/df/fa/dffab73bea24d3cc6ba401010ced78b98059026c4d409d562a326853d2f97dc8.jpg"></a></figure>
 
 　ちなみにこの時私が使用したのは白黒で一番強いクリーチャーが《象牙の守護者/Ivory Guardians》で次にはもう《スケイズ・ゾンビ/Scathe Zombies》と《真珠色の一角獣/Pearled Unicorn》の名前があがると言う驚異的な糞デッキでしたがそれにもめげず勝ち進みついにはアメリカ代表と引き分け、最後全員が勝利すればトップ4に入る！　…と言うところまで行きましたがそこはそれ、所詮はシールドなわけですよ。
 

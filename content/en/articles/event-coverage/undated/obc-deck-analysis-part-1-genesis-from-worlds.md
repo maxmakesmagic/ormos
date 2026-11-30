@@ -684,7 +684,7 @@ render_recovery:
 
 実際、この時点で「黒コントロール」のレシピはドローエンジンに《占骨術/Skeletal Scrying》、サイドボードの《陰謀団の先手ブレイズ/Braids, Cabal Minion》とほぼ完成しており（ジャッジメントで追加されたものが少なかったのも確かだが）、青緑は《行き詰まり/Standstill》《激動/Upheaval》が無ければ勝つことは難しかっただろう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt=" Nantuko Shade " src="http://www.wizards.com/global/images/magicjp/general/_Nantuko_Shade_.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>トーメントがもたらした黒い恐怖</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt=" Nantuko Shade " src="http://www.wizards.com/global/images/magicjp/general/_Nantuko_Shade_.jpg"></figure><br><i>トーメントがもたらした黒い恐怖</i></td>&#10;</tr>&#10;</tbody></table>
 
 青緑と黒単に次ぐ勢力だったサイカトグ、緑単色ビートダウンはほとんどこれらのデッキには及ばなかったと言って過言ではない。しかし、この 2 つはまだましな方で、黒コントロールの亜種となるブレイズを除けば、その他のデッキは存在しないも同然だった。
 
@@ -716,7 +716,7 @@ Zvi 曰く、「このカードは壊れている」。
 
 だが、青緑に追加された《不可思議/Wonder》が《よろめく大群》の価値を大幅に下げることになってしまったのだ。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Faceless Butcher" src="https://i.ormos.uk/f6/8d/f68d666c75ade5145560bd5794e9148571ca92947251cda3ccb339f2d926b04a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>6/6 トークンに対する直接的な答え</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Faceless Butcher" src="https://i.ormos.uk/f6/8d/f68d666c75ade5145560bd5794e9148571ca92947251cda3ccb339f2d926b04a.jpg"></figure><br><i>6/6 トークンに対する直接的な答え</i></td>&#10;</tr>&#10;</tbody></table>
 
 《無垢の血/Innocent Blood》とのシナジーがあるとはいえ、やはり《よろめく大群》はブロッカーとしての強さにこそ意味があったわけで、そういう意味では《顔なしの解体者》に入れ替わっていったのは必然とも言える。
 
@@ -742,7 +742,7 @@ Zvi 曰く、「このカードは壊れている」。
 
 《ゾンビの横行/Zombie Infestation》をエンジンにした除去単デッキであるが、誰も《熟達の戦士ジェスカ/Jeska, Warrior Adept》が入ったデッキが優勝するとは思わなかっただろう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Lightning Surge" src="http://www.wizards.com/global/images/magicjp/general/Lightning_Surge.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>間に合えば非常に強力な表裏バーン</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Lightning Surge" src="http://www.wizards.com/global/images/magicjp/general/Lightning_Surge.jpg"></figure><br><i>間に合えば非常に強力な表裏バーン</i></td>&#10;</tr>&#10;</tbody></table>
 
 これも当時の黒コンがメタられていた証拠のようなもので、メインから入っている《ゾンビの横行》とバーンスペルは、スタンダードのようにドレインスペルを持たない黒コントロールにとって頭痛の種だ。
 
@@ -798,7 +798,7 @@ Zvi 曰く、「このカードは壊れている」。
 
 ### ・YMG Threshold
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Standstill" src="http://www.wizards.com/global/images/magicjp/general/Standstill.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>先行できれば《<a>Ancestral Recall</a>》</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Standstill" src="http://www.wizards.com/global/images/magicjp/general/Standstill.jpg"></figure><br><i>先行できれば《<a>Ancestral Recall</a>》</i></td>&#10;</tr>&#10;</tbody></table>
 
 一つは Your Move Games が持ち込んできた青緑スレッショルド。
 
@@ -818,7 +818,7 @@ Zvi 曰く、「このカードは壊れている」。
 
 Quiet Roars というありふれたエンジンをさらに拡張したもので、《入念な研究/Careful Study》《留意》《物静かな思索》によってスレッショルドを達成し、《灰毛の定め/Grizzly Fate》から熊トークンを量産するいわば Quiet Bears というべきもの。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Grizzly Fate" src="http://www.wizards.com/global/images/magicjp/general/Grizzly_Fate.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>くまくまくまくま・・・・</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Grizzly Fate" src="http://www.wizards.com/global/images/magicjp/general/Grizzly_Fate.jpg"></figure><br><i>くまくまくまくま・・・・</i></td>&#10;</tr>&#10;</tbody></table>
 
 白青の《金切るときの声/Battle Screech》に手がつけられないのは有名だが、表裏で 8 体生成される熊たちを支えきることのできるデッキはほとんど存在しない。
 
@@ -836,7 +836,7 @@ Quiet Roars というありふれたエンジンをさらに拡張したもの�
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>2002 Worlds (OBC): Quiet Bears</b><br>Kai Budde</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>60 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>13 &#10;	<a>Island</a><br>10 &#10;	<a>Forest</a><br><hr>23 land<br><br>3 &#10;	<a>Wonder</a><br>3 &#10;	<a>Basking Rootwalla</a><br>4 &#10;	<a>Wild Mongrel</a><br><hr>10 creatures</td>&#10;<td>3 &#10;	<a>Envelop</a><br>4 &#10;	<a>Mental Note</a><br>4 &#10;	<a>Careful Study</a><br>4 &#10;	<a>Quiet Speculation</a><br>1 &#10;	<a>Deep Analysis</a><br>1 &#10;	<a>Moment's Peace</a><br>4 &#10;	<a>Roar of the Wurm</a><br>3 &#10;	<a>Grizzly Fate</a><br>3 &#10;	<a>Catalyst Stone</a><br><hr>27 other spells</td>&#10;<td>2 &#10;	<a>Ray of Revelation</a><br>1 &#10;	<a>Envelop</a><br>3 &#10;	<a>Aether Burst</a><br>1 &#10;	<a>Alter Reality</a><br>1 &#10;	<a>Deep Analysis</a><br>3 &#10;	<a>Upheaval</a><br>2 &#10;	<a>Moment's Peace</a><br>1 &#10;	<a>Grizzly Fate</a><br>1 &#10;	<a>Catalyst Stone</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Circular Logic" src="https://i.ormos.uk/da/df/dadf4cc2d0560f71e0e4e35e179325a662a0d07e8fd32e1ce61887bc3619150a.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>攻勢を維持するのに最適なテンポ・カウンター</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Circular Logic" src="https://i.ormos.uk/da/df/dadf4cc2d0560f71e0e4e35e179325a662a0d07e8fd32e1ce61887bc3619150a.jpg"></figure><br><i>攻勢を維持するのに最適なテンポ・カウンター</i></td>&#10;</tr>&#10;</tbody></table>
 
 残るは既存の「Quiet Roars」と呼ばれるタイプと「マッドネス」だが、 Quiet Roars は大別すれば残りのカテゴリーに分類できる場合が多いので割愛する。
 
@@ -853,7 +853,7 @@ Quiet Roars というありふれたエンジンをさらに拡張したもの�
 
 ### ・Mono Black Control
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mirari" src="https://i.ormos.uk/cf/79/cf79e7e4417cc57d85d25c7116199d4309c158f47982cfaec5d854b4990db190.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>あなたの願望叶えます</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Mirari" src="https://i.ormos.uk/cf/79/cf79e7e4417cc57d85d25c7116199d4309c158f47982cfaec5d854b4990db190.jpg"></figure><br><i>あなたの願望叶えます</i></td>&#10;</tr>&#10;</tbody></table>
 
 そして、青緑の隆盛とは対照的に、今回の黒コントロールはほとんどのデッキに押し切られる形になってしまった。
 
@@ -888,7 +888,7 @@ Quiet Roars というありふれたエンジンをさらに拡張したもの�
 
 そしてこのデッキにとって最も強力な相棒が《行き詰まり》だ。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>とにかく土地が並びさえすれば</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Upheaval" src="https://i.ormos.uk/05/14/0514938b416bd98a5cb7450a0bf5d98d1ce3ba6529ebd74435424c90e4cc1d72.jpg"></figure><br><i>とにかく土地が並びさえすれば</i></td>&#10;</tr>&#10;</tbody></table>
 
 多くの青緑がテンポ重視のために《激動》をメインでは使っていないため、ニュートラルな状態での《行き詰まり》を放置しておくことはまずできない。もちろん、《ゾンビの横行》との相性は最高だ。
 
@@ -906,7 +906,7 @@ Quiet Roars というありふれたエンジンをさらに拡張したもの�
 
 プロツアー大阪では黒コントロールミラーマッチの必須サイドボードだったが、それを主体としたデッキ自体はあまり多くは無かった。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Braids, Cabal Minion" src="https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><i>マナが増えない恐怖</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Braids, Cabal Minion" src="https://i.ormos.uk/04/d7/04d72164c3fe7ac43dc3b5a578612b446f34892be4c724744ab9a27d16fb796d.jpg"></figure><i>マナが増えない恐怖</i></td>&#10;</tr>&#10;</tbody></table>
 
 だが、ここに来て《霊気の噴出》《顔なしの解体者》などを投入して青緑に対する耐性を上げた構成の青黒ブレイズが台頭してきたのだ。
 
@@ -928,7 +928,7 @@ Quiet Roars というありふれたエンジンをさらに拡張したもの�
 
 《不可思議》での戦線突破と違い、一度有利な陣営を整えてしまえば突撃するだけで決着が着く《栄光》はアグレッシブなデッキには最適だと言えるだろう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Glory" src="https://i.ormos.uk/23/d4/23d4a40abbbcb3b0df807126e4acab8c7773826340b24ce0b10fc5f055bea897.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>一度傾いた天秤は止められない</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Glory" src="https://i.ormos.uk/23/d4/23d4a40abbbcb3b0df807126e4acab8c7773826340b24ce0b10fc5f055bea897.jpg"></figure><br><i>一度傾いた天秤は止められない</i></td>&#10;</tr>&#10;</tbody></table>
 
 特に青緑に対してはメインから投入されることの多い《クローサ流再利用》、もしくは《拒絶魔道士の代言者/Spurnmage Advocate》あたりが足元を支える手助けとなる。
 
@@ -956,7 +956,7 @@ Quiet Roars というありふれたエンジンをさらに拡張したもの�
 
 多くが《ワームの咆哮》のために費やされてきた《物静かな思索》を、《金切るときの声》に転用するという大胆な戦略をとったのだ。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Quiet Speculation" src="http://www.wizards.com/global/images/magicjp/general/Quiet_Speculation.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ハンドアドバンテージ、クリーチャー、全てはここから</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Quiet Speculation" src="http://www.wizards.com/global/images/magicjp/general/Quiet_Speculation.jpg"></figure><br><i>ハンドアドバンテージ、クリーチャー、全てはここから</i></td>&#10;</tr>&#10;</tbody></table>
 
 もちろん、アドバンテージの補完に《綿密な分析/Deep Analysis》、　1 ターン差を埋める《虹色の断片/Prismatic Strands》など、青緑に勝るとも劣らないシナジーを採用したのだ。
 

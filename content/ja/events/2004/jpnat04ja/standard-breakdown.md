@@ -381,7 +381,7 @@ render_recovery:
 
 **Deck分布**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Skullclamp" src="https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skullclamp" src="https://i.ormos.uk/39/93/3993058c19152fc36e529341182682747074529914a5948a0a2997ef7104a70f.jpg"></a></figure>
 
   
 
@@ -446,7 +446,7 @@ Tooth and Nail 1
 
 例えば、再びGPブリュッセルの話になりますが、その中でKaiが使った《知識の渇望/Thirst for Knowledge》入り親和。これは、「オレは《頭蓋骨絞め》を引くぜ！」という意識を非常に強く持ったレシピだったのですが、志岐のレシピからは「オレは同系の《大霊堂の信奉者/Disciple of the Vault》を除去するぜ！」という意識が読み取れる《黄鉄の呪文爆弾/Pyrite Spellbomb》が投入されているなど、各自のアレンジとメタの考察が楽しめるのも親和の特長であり、それがハマるメタゲームがあるからこそ勝ち上がる事が出来るわけです。  
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wrath of God" src="https://i.ormos.uk/d0/dd/d0ddf16dda24e98134fc339577bda0e4ee2e9247b58f5a11571b2fc06869efb5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wrath of God" src="https://i.ormos.uk/d0/dd/d0ddf16dda24e98134fc339577bda0e4ee2e9247b58f5a11571b2fc06869efb5.jpg"></a></figure>
 
 「殴らずとも、最も早く相手の20ライフを搾り取れるシステム」
 

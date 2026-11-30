@@ -463,14 +463,14 @@ render_recovery:
 
 ### エルフ
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Timberwatch Elf" src="https://i.ormos.uk/eb/6e/eb6ed0842f66d0a551f7d3e0491c03f0ac7e625f28e7a597d42fb7e88ee8ceae.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Timberwatch Elf" src="https://i.ormos.uk/eb/6e/eb6ed0842f66d0a551f7d3e0491c03f0ac7e625f28e7a597d42fb7e88ee8ceae.jpg"></figure>
 
 オンスロートブロックのリミテッド環境にレギオンが加わったことで、エルフほど改善された部族はいなかった。《森林守りのエルフ/Timberwatch Elf》といくつかの 2 マナ 2/2 エルフたちの追加によって、以前はこの小さな連中が持っていなかったパワーとスピードが加わり、部族における他のあらゆるカードを向上させた。  
  このデミヒューマンが持つ一つの問題は、ゲーム後半のパンチ力に欠けていることだが、緑のもう一方の主役であるビーストがその役に適任だ。《ワイアウッドの野人/Wirewood Savage》を持っているならば、なおさらだな。べつに緑単をやれという話じゃない。緑をやるなら、赤や黒がすばらしい相棒になる。皮肉なことに、どちらにも適度にビーストもいるしな。考えようによっては、エルフは連中の調教師に見えるかもしれない。
 
 ### カード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/ed/51/ed51a8af43120284e9cea44b96e76a701b6319ed85fd0fb9a0cbd9d9e15b3ad2.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Silvos, Rogue Elemental" src="https://i.ormos.uk/ed/51/ed51a8af43120284e9cea44b96e76a701b6319ed85fd0fb9a0cbd9d9e15b3ad2.jpg"></figure>
 
 《悪辣な精霊シルヴォス/Silvos, Rogue Elemental》  
  《シルヴォス》はいつでもオカシイわけだが、緑がいつでもキミがやりたかった色というわけでもあるまい。誰もオンスロートで緑をピックせずに、レギオンで緑がたくさん出たなら、そりゃこのデカいピットファイターの価値が暴騰するのは当たり前だが、そこまでは必要ない。純粋なパワーベースの話において、このセットにわずかに存在するカードのうちの一つが《シルヴォス》で、一番点数が高い。つまり初手取りってことだ。
@@ -481,7 +481,7 @@ render_recovery:
 《絹鎖の蜘蛛/Silklash Spider》  
  この蜘蛛が持つ効果は、絶えず破壊的というわけではないけれど、注ぎ込めるマナの量によっては《カマール》の持つパワーに匹敵する。いくつかのデッキは、起動能力によってあっさりひっくり返されて死に至るし、それ以外のデッキでもタフネス 7 によって支えられた防御線を突破する方法はなかなか存在しない。たった 5 マナでこれだけの取り引きができるのだから、すばらしいカードだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Mythic Proportions" src="https://i.ormos.uk/3e/e4/3ee4c7c15b79f05e9eb631e645ab937f863381856464d312c7096a44712fed32.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Mythic Proportions" src="https://i.ormos.uk/3e/e4/3ee4c7c15b79f05e9eb631e645ab937f863381856464d312c7096a44712fed32.jpg"></figure>
 
 《神話的体形/Mythic Proportions》  
  エンチャント破壊能力を持つとてもプレイしやすい変異が 2 体（《ナントゥーコ自警団/Nantuko Vigilante》《ダールの奉納者/Daru Sanctifier》）レギオンによってもたされたことで、《神話的体形》のリスト上の位置は落ちた。《シルヴォス》と同じくらいか、場合によっては強くしたりすることもできるが、コイツは《シルヴォス》ではなく、どちらの変異で取り引きするのも簡単だ。ココでの算数は非常にシンプルで、パワーとタフネスが 8 点増えたクリーチャーは強いってことだ。強すぎる。あっさり倒しちまえ。
@@ -501,7 +501,7 @@ render_recovery:
 《原初の支援/Primal Boost》  
  非クリーチャー呪文はとても需要があり、そういう点からコイツは良い一品だ。インスタントでダメージ量を 4 点増加できること、サイクリング機能や集団ブロックから一体のデカいクリーチャーを助けることでカードアドバンテージを得られることなど、《原初の支援》が役に立つだけではなく、柔軟性もあるんだってことが理解してもらえるだろう。こいつはとても強いカードなんだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Elven Riders" src="https://i.ormos.uk/18/8a/188afcc187ec0599a454a1e3d95342629bd42e01b425fb71465b35b61afe216d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Elven Riders" src="https://i.ormos.uk/18/8a/188afcc187ec0599a454a1e3d95342629bd42e01b425fb71465b35b61afe216d.jpg"></figure>
 
 《エルフの騎手/Elven Riders》  
  他の回避カードのない部族において、《エルフの騎手》は邪魔な防衛網を突破する方法として本当に際立っている。《ワイアウッドの伝令/Wirewood Herald》にとってはすばらしい対象であるし、まともなブロッカーが壁だけのときには、なかばヤケクソ気味に《エルフの騎手》も交えて攻撃するのも考慮する価値がある。コイツを壁でブロックすることができるのは、わりと忘れられていたりするもんだ。
@@ -515,7 +515,7 @@ render_recovery:
 《共生するエルフ/Symbiotic Elf》  
  このエルフは、《ナントゥーコの鞘虫/Nantuko Husk》に信じられないほどのメリットを提供し、変異クリーチャーと相打ちして死んでいくときには衝突によって 2 体の昆虫を目覚めせる。その昆虫もあっさり他の 2/2 と交換することができ、カードアドバンテージが生まれる。これがどんなに良いことか、もちろん知っているよな？
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wellwisher" src="https://i.ormos.uk/63/b1/63b19097e6d6675184715b55678adb87bbde964b835dfc9a33cc566c8cf0645f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wellwisher" src="https://i.ormos.uk/63/b1/63b19097e6d6675184715b55678adb87bbde964b835dfc9a33cc566c8cf0645f.jpg"></figure>
 
 《幸運を祈る者/Wellwisher》  
  《幸運を祈る者》自身にくわえて、プレイしやすいエルフたちが《祈る者》と束になったときには、まず死ぬことはない。普通は場に相互に影響するクリーチャーがいなくてがっかりすることもあるが、この少女は、わずか 2 マナですばらしい効果とゲームに勝つ機会を与えてくれる。エルフをピックしていないドラフトの 2 パック目で彼女を見かけたときに、彼女を使いたいなあとキミが判断したならば、そのドラフトの価値を少し下げたがっているということだ。
@@ -526,7 +526,7 @@ render_recovery:
 《うねるバジリスク/Serpentine Basilisk》  
  デッキの統一感を考えたときに、このセットにはバジリスクってクリーチャータイプはコイツだけなのが一番イライラすることだな。バジリスクは、変異合戦で生き残ったり妨害トリックを無効化することでカードアドバンテージを得ることができ、裏向きにしておけば防御時に巨大な攻撃クリーチャーと交換することもできる。バジリスクがなかったらたいして強くもないデッキを 1、2 回ドラフトしたことがあるけれど、そのときのデッキは絶対おかしかったね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wirewood Herald" src="https://i.ormos.uk/d5/27/d527c19f6299aecd637fe42e363a179a62a09034c2c7cb49dbae3284164bc3da.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wirewood Herald" src="https://i.ormos.uk/d5/27/d527c19f6299aecd637fe42e363a179a62a09034c2c7cb49dbae3284164bc3da.jpg"></figure>
 
 《ワイアウッドの伝令/Wirewood Herald》  
  価値が跳ね上がったもう一つのエルフで、オレはレギオン前から《伝令》がかなりお気に入りだったが、当時のデッキでコイツが 2 体目の《森林守りのエルフ》として機能しているようには思えなかった。現在は、1/1 の死が引き起こす可能性を恐れさせ、アンタップし続けている限り攻撃しないようにさせるべきだ。愚かにも攻撃するなよ。対戦相手がデカいクリーチャーでブロックしてくれると仮定したとしても、普通は相手のライフが 1点 減るだけに過ぎない。
@@ -537,7 +537,7 @@ render_recovery:
 《誘うワーム/Tempting Wurm》  
  かつて、このカードが《樹皮革のやっかいもの/Barkhide Mauler》よりも良いカードだとあるサイドボードのライターが言ったとき、オレは「ただ間違ってるだけじゃなくて、リストでそばにすらないよ」と彼にきっぱりと告げたもんだ。単純な事実は、相手の手札が一枚であれば《ワーム》がもたらす危険も一枚だってこと。同じように枚数が多い状態も定義できるので、デッキを作るときにそれを考慮すればよいことだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Wirewood Pride" src="https://i.ormos.uk/67/cf/67cf3dde6363e243b14d4f35a9d9177f3d85ce784bc13e68ec07c2d92930ae50.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Wirewood Pride" src="https://i.ormos.uk/67/cf/67cf3dde6363e243b14d4f35a9d9177f3d85ce784bc13e68ec07c2d92930ae50.jpg"></figure>
 
 《ワイアウッドの誇り/Wirewood Pride》  
  まずは総合評価をしよう。パックを下に置き、エルフを数えて《ワイアウッドの誇り》が目的を達するかどうか決めるんだ。エルフが十分あれば、1 体以上のクリーチャーとの交換や、バーン系呪文から救うためのカードとして、10 番目にピックする価値は確かにある。キミにエルフの数が足りないということは、他の誰かが持っているわけで、最悪でも緑のミラーマッチにおいて良いサイドボードカードとなる。
@@ -548,7 +548,7 @@ render_recovery:
 《激励の加護/Invigorating Boon》  
  他に何もないならば、ウザい青赤《稲妻の裂け目/Lightning Rift》デッキに対する良いサイドボードカードとなりえるが、《激励の加護》の強さを証明するためには、自身のデッキにもサイクリングが 7 枚以上は必要だ。むしろ、一回の起動でカードを使った分の埋め合わせができるほどのカードアドバンテージがここには秘められているのだが、現実には難しいところだな。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Birchlore Rangers" src="https://i.ormos.uk/18/fc/18fc31b6109d45aaf6ed2019e1825b5fceddaf1ab96d6742ea0941b65161efce.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Birchlore Rangers" src="https://i.ormos.uk/18/fc/18fc31b6109d45aaf6ed2019e1825b5fceddaf1ab96d6742ea0941b65161efce.jpg"></figure>
 
 《樺の知識のレインジャー/Birchlore Rangers》  
  ときどき、《レインジャー》が《幸運を祈る者》をブーストさせたり、最後の一撃を打ち込むために必要な追加のマナを生み出したりと、他の単なる変異とは違うところを教えてくれている。オレが、すばらしく見えないこともないと認める第一号になるよ。ほら、ときどきはヘタレなカードですばらしい結果が出るコトだってあるじゃないか。
@@ -559,7 +559,7 @@ render_recovery:
 《強酸の連鎖/Chain of Acid》  
  オンスロート 3 パックの時代が終わるまで、オレはメインデッキに《強酸の連鎖》を入れることにはなにも問題がないと思っていた。新時代がやってきて、アーティファクトもエンチャントも特殊地形も入っていない 3 パック目がやってきたことは、《連鎖》の価値が落ちたことを意味している。良いサイドボードカードであるが、これを選ぶよりはむしろ《帰化/Naturalize》のほうが良いだろうさ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Heedless One" src="https://i.ormos.uk/b6/05/b605fb39646cd65f59dcc28afef904c56118692281ba4773d4f3e068d335cc90.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Heedless One" src="https://i.ormos.uk/b6/05/b605fb39646cd65f59dcc28afef904c56118692281ba4773d4f3e068d335cc90.jpg"></figure>
 
 《頓着無き者/Heedless One》  
  明らかに、スタックにあるエルフの数によって価値が上がるが、《頓着無き者》は他のクリーチャーが生き残ることをあてにしすぎている。特に、対戦相手がキミのほかのエルフを殺す方法を持っているときには、チャンプブロックによるトレードには要注意だ。
@@ -570,7 +570,7 @@ render_recovery:
 《エルフの案内/Elvish Guidance》  
  緑のミラーマッチにとっては十分な力を持ったサイドボードカードで、現在十分なエルフがいて、特に《発動者/Invoker》を持っているならばメインデッキに《エルフの案内》を入れる選択も考慮できるな。今週オレの対戦相手は《案内》のおかげで《煙吐く発動者/Smokespew Invoker》を 1 ターンに 2 回起動したよ。もちろんオレの負けさ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Taunting Elf" src="https://i.ormos.uk/32/56/325688adedc1ae09c435278da02cb1059b0a0ddfc950d2b87719b7c6206d1dc9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Taunting Elf" src="https://i.ormos.uk/32/56/325688adedc1ae09c435278da02cb1059b0a0ddfc950d2b87719b7c6206d1dc9.jpg"></figure>
 
 《嘲るエルフ/Taunting Elf》  
  《森林守りのエルフ》を 1、2 体手に入れる用心のために、手を伸ばしておくには良いカードだ。《嘲るエルフ》は、過去にオレがデッキに入れることはめったになかったカードで、とてもヤバい同等の効果は《無頓着の波/Wave of Indifference》が提供してくれた。というわけで、オレは可能な限りこのカードを使わないことにしている。
@@ -581,7 +581,7 @@ render_recovery:
 《森林の声/Voice of the Woods》  
  ゴメンよ坊や、《森林の声》は多くの楽しみがあるんだが、デッキに入れるには条件が多すぎるんだ。エルフが 11 ～ 12 体に達しているなら、使ってみるのも悪くないんだけどね。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Bloodline Shaman" src="https://i.ormos.uk/1a/48/1a483022fb1d2dd978a2a65587d2eaffbd713af74ce3ad1805b4d1c8a9d9bfcc.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Bloodline Shaman" src="https://i.ormos.uk/1a/48/1a483022fb1d2dd978a2a65587d2eaffbd713af74ce3ad1805b4d1c8a9d9bfcc.jpg"></figure>
 
 《血統のシャーマン/Bloodline Shaman》  
  オレはこのカードがものすごくキライだ。デッキに 8 体入っているクリーチャータイプを宣言したら、5 ターンに一度は追加のカードを引けるって寸法だろ？　この方法で 2 枚ドローすることが必要だったんだろうが、何もしなければキャストできたカードが落ちていくという点でアドバンテージを失っているんだ。もちろん、どうしても《溶岩使いの技》のためにウィザードが必要だというのなら、破れかぶれになって使うがいいさ。
@@ -595,7 +595,7 @@ render_recovery:
 《生命の律動/Biorhythm》  
  リミテッドでは、場にはそんなに多くのクリーチャーがいるわけではないので、8 マナは効果のわりに合わないし、重すぎだ。仮にキミがクリーチャーをコントロールしていて、相手にはいなかったとしても、このカードはさすがにどうかと思う。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Words of Wilding" src="https://i.ormos.uk/74/09/7409c0074a53e5da67f56716b08f7baa7e0253e0f27ce6c153942eba911117d4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Words of Wilding" src="https://i.ormos.uk/74/09/7409c0074a53e5da67f56716b08f7baa7e0253e0f27ce6c153942eba911117d4.jpg"></figure>
 
 《野生の言葉/Words of Wilding》  
  2 ターン目の 2/2 はすばらしい。10 ターン目ではありがたくもない。

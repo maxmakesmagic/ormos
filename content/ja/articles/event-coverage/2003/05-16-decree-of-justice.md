@@ -144,7 +144,7 @@ render_recovery:
 
 この両者がお互いを認めあえる点は非常に少ない。**Magic Online**で非常に人気のあるカードとして、《獣群の呼び声/Call of the Herd》と《黎明をもたらす者レイヤ/Reya Dawnbringer》がある。呼び声は優秀なパワーカードであるが、面白みには欠ける。一方でレイヤは重たく扱い辛いが、ひとたび場にでた時には…そりゃあもう…イケてるさ！　問題なのは両カードには何年もの隔たりがあるという事だ。トーナメントプレイヤーはレイヤを試してみようとも思わないし、カジュアルプレイヤーは彼の象デックの中には何か別の象を入れるだろう。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Decree of Justice" src="https://i.ormos.uk/8c/fd/8cfdf31376b360d3157fe70279aca89e0f1eeab82703d4ec5e7069bd91b5070a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Decree of Justice" src="https://i.ormos.uk/8c/fd/8cfdf31376b360d3157fe70279aca89e0f1eeab82703d4ec5e7069bd91b5070a.jpg"></a></figure>
 
 どんな時もR&Dはこの両者が共に楽しめる、強さと面白さの類稀なる融合を追い求めてきた。《嘘か真か/Fact or Fiction》はそういったカードの一つで、気違いのようなカードアドバンテージと、カードを分ける楽しみが両立していた。そしてスカージでは、SpikeとTimmyその両者が、60枚から260枚まで楽しく自由にデックを構築できる新しい試みが登場した。御来場の紳士淑女諸君、紹介しよう、《正義の命令/Decree of Justice》だ！
 
@@ -152,7 +152,7 @@ render_recovery:
 
 カジュアルプレイヤーに天使より好きなものはと聞けば、答えは明白、そしておそらく唯一、天使の群れしか無いだろう。6マナの《正義の命令/Decree of Justice》は、バウンスで死ぬ以外はセラ女史に等しい力を持つトークンを1つ産んでくれる。だがもしこれでこのカードが終わりだったならば、トーナメントプレイヤーはこのカードに見向きもしないだろう。もちろんリミテッドではこのカードは優れているが、セラ女史自身でさえスタンダードには使われなかったのだ、その廉価版など今日使われるはずが無い。５ターン目に登場する本家と違い、《正義の命令/Decree of Justice》は後であれば後である程その力を増す：8マナで2体、10マナで3体、そして500万では2,499,999体の天使を呼び出してくれるのだ。だが実際には、構築デックにおいて少なくともトーナメントシーンにおいては、《正義の命令/Decree of Justice》が天使を呼んでいる所を目にする事はほとんど無いであろう。その代わり、このカードはサイクリングされるのだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></figure>
 
 《ミラーリの目覚め/Mirari's Wake》デックでの使用を考えて欲しい。もちろんゲーム序盤では、鍵となる《神の怒り/Wrath of God》や目覚めを求めて、1〜2匹のニワトリが出るに過ぎないかも知れない。しかしひとたび目覚めが張られれば、狂気の時間の始まりだ。大量のマナを手にすれば、インスタントスピードで大量のトークンをカウンターされずに出す事ができる。3枚の目覚めを張ってエンドに40体もの1/1兵士を出し、+3/+3の修正と共に攻撃して、対戦相手に握手を求めてやろうじゃないか。
 

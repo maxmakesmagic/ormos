@@ -947,7 +947,7 @@ render_recovery:
 
 ### ◆　第一位　青緑マッドネス
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Arrogant Wurm" src="https://i.ormos.uk/b1/d6/b1d696c2029190aa78c5c7bade0fcb733465c6565f1dab0d36825daf7df989f9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>環境が彼を進化させた</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Arrogant Wurm" src="https://i.ormos.uk/b1/d6/b1d696c2029190aa78c5c7bade0fcb733465c6565f1dab0d36825daf7df989f9.jpg"></figure><br><i>環境が彼を進化させた</i></td>&#10;</tr>&#10;</tbody></table>
 
 　昨年のミラクルグロウのように突然発生して、瞬く間に人気デッキとなった青緑マッドネスが予想最大勢力と見ました。なにしろ苦手なデッキが少なく、むしろ最大の敵は自分の引きだったりしますから。さらにスタンダードにも同じデッキがあるので使いやすさも満点です。カードの価値的にも比較的安価なのも影響したり。下世話な話ですね。  
  　なにより強いのは《尊大なワーム/Arrogant Wurm》の存在でしょう。環境的により強さが目立つようになりました。《燻し/Smother》も効かない。《破滅的な行為/Pernicious Deed》も5マナ掛かりますし、《火薬樽/Powder Keg》なんて気の遠い話です。《不可思議/Wonder》なんかも常識を覆しちゃってます。
@@ -960,7 +960,7 @@ render_recovery:
 
 ### ◆　第二位　サイカトグ
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>魔物と呼ぶに相応しい</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></figure><br><i>魔物と呼ぶに相応しい</i></td>&#10;</tr>&#10;</tbody></table>
 
 　「最強生物サイカトグ」オデッセイが世に出てから今に至るまで、ありとあらゆる形で進化し続けるこのデッキは、現在のエクステンデッドに置いても留まるところを知りません。新エクステンデッドが始まったプロツアー：ヒューストンから最近のグランプリ：ニューオリンズに至るまで、常に安定した成績を残しています。ただ一重に《サイカトグ/Psychatog》サイカトグと言っても、対コントロールタイプと、対クリーチャータイプとでは全く別物のデッキと言っても過言ではないため対戦したときにしっかり相手のタイプを見定めないと想像以上に苦労するでしょう。さらにこいつは飛んできたり、シャドーがついちゃたり、死んでも殴ってくるぐらいですから、滅茶苦茶にやっかいな相手です。メタゲームにあった調整に成功すれば、グランプリ：広島の頂点に立っているのもまたこのデッキなのかもしれません。
 
@@ -984,7 +984,7 @@ render_recovery:
 
 ### ◆　次点　スライ
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Jackal Pup" src="https://i.ormos.uk/9a/df/9adfe400efb8f21f5026ef0d6c2c78eb671c741c102e7099ffc848cfb688389b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>速攻が好きでもいいじゃないか</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Jackal Pup" src="https://i.ormos.uk/9a/df/9adfe400efb8f21f5026ef0d6c2c78eb671c741c102e7099ffc848cfb688389b.jpg"></figure><br><i>速攻が好きでもいいじゃないか</i></td>&#10;</tr>&#10;</tbody></table>
 
 　グランプリ：Reimsで大流行したのが有名なデッキ。実の所、開幕当初から現在に至るまで常に一定数存在するところを見ると、このデッキに執着している人種が存在するのだろうということが解る。さらにスライは度々トーナメントの上位に進出していて、デッキのポテンシャルが高いことをうかがわせる。例えば《ジャッカルの仔/Jackal Pup》などのハメパターンから脱出するのは非常に困難でしょう。それがそもそもスライの売りであり人気の秘密であったりします。当然グランプリ：広島にもそれなりの数が存在することになるでしょう。
 

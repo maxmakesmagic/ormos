@@ -479,7 +479,7 @@ Terry held up a Canadian coin and offered to flip, "Call it…Moose or Queen!"
 
 David led off with a land and a Chrome Mox. Terry had only an Ancient Tomb and that was promptly Wastelanded on David's second turn. Terry had no second land and played a Chrome Mox imprinting Trade Secrets.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Grim Monolith" src="https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Grim Monolith" src="https://i.ormos.uk/ac/24/ac24bfaa1dd8165a7917f7b12186f566c484fbad54bf1142456be3f60e728d28.jpg"></a></figure>
 
 David put out a clock in the form of a Jackal Pup and used the Shattering Pulse in his hand to smoke the Grim Monolith that Terry played on the next turn. David played a morph. Terry played a Sapprazan Skerry but it was fated to be Pillaged.
 
@@ -493,7 +493,7 @@ Remember Terry's *Legions* of supporters? After seeing Terry pull off the combo 
 
 Terry did not keep his hand, which contained a pair of Tendrils. He kept his next one but he David came out armed for bear this game. He opened with Port and Chrome Mox and had a second turn Stone Rain for Terry's Sapprazan Skerry. Terry had another. David played a Grim Lavamancer and tapped the Skerry on his upkeep. Terry had no second land.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Chrome Mox" src="https://i.ormos.uk/ab/4a/ab4a197ed308d29f50db146674f50988343df6c4dbe61281a6bf2b8c53dc50ac.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chrome Mox" src="https://i.ormos.uk/ab/4a/ab4a197ed308d29f50db146674f50988343df6c4dbe61281a6bf2b8c53dc50ac.jpg"></a></figure>
 
 David made a Slith Firewalker and sent it into the red zone with the Lavamancer. He then Wastelanded the Skerry. Terry discarded on his next turn and took three on David's next attack step.
 

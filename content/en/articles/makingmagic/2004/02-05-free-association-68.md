@@ -3,7 +3,7 @@ id: y2j0a7c7
 kind: article
 lang: en
 path: /en/articles/makingmagic/2004/02-05-free-association-68
-title: Free Association
+title: "Free Association: The Free Association Test"
 published: '2004-02-05'
 column_slug: makingmagic
 column: Making Magic

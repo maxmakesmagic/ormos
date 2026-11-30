@@ -1732,7 +1732,7 @@ render_recovery:
 
 Two weeks ago, I asked you to vote for the most powerful card in *Planar Chaos*. Many of you did - though interestingly enough, overall voting was down a little from *Time Spiral*. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Teferi, Mage of Zhalfir" src="https://i.ormos.uk/52/db/52dbc0083681609b1055797d2385b668984fc0fd060497641699a23feda88295.jpg"></a></figure>
 
 But is that *really* surprising? There were fewer cards to choose from, so it's not as exciting. As opposed to *Time Spiral*, which had 301-someodd (non-"timeshifted") cards, *Planar Chaos* only had about 120 once you strip the timeshifted cards from the equation. And unlike *Time Spiral*, where the votes were concentrated very disproportionately among a handful of clear winners (Stuffy Doll, Deep-Sea Kraken, Teferi), the choice of cards for *Planar Chaos* was all over the map - there really wasn't a clear winner vote-wise in the "power" category. 
 
@@ -1759,7 +1759,7 @@ That's a lot of votes. So just like I did the last time, let's look at what is -
 
 **Extirpate? (6 votes)**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Extirpate" src="https://i.ormos.uk/e0/13/e0133b55a5d3d2db46c123cafaea3713fbf70707ee0bd8a28bcc465d02a7d946.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Extirpate" src="https://i.ormos.uk/e0/13/e0133b55a5d3d2db46c123cafaea3713fbf70707ee0bd8a28bcc465d02a7d946.jpg"></a></figure>
 
 Here's a little irony for you: I started writing this article to distract myself from what I am about to go through in two hours. See, at 10:40 a.m., as I write this, I have an appointment to have a rotten tooth yanked from my jaw. I've never had this done before. I'm terrified of not only the discomfort of a doctor getting in there with a set of pliers and wresting it loose, but the problems of having a raw nerve in the socket healing afterwards. 
 
@@ -1801,7 +1801,7 @@ In one scenario, several cards have to appear at the right time for you to cripp
 
 Which is more effective? And which is more likely?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Draining Whelk" src="https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Draining Whelk" src="https://i.ormos.uk/47/e0/47e0a76857a3588590bfc438c2d963e555296c679172095e3d739a5dbf71377f.jpg"></a></figure>
 
 Let's be honest here: The love of **Magic** runs on great dreams. You play because you're going to get that God Hand where everything comes together perfectly, and your wacky combo goes off, and then everything in the universe is just in its right place. For example, in the last Sealed Deck game of *Time Spiral* I played (one where we both had cast multiple Sulfurous Blasts to clear the board), my opponent cast Disintegrate for fourteen and I went, "Draining Whelk?"
 
@@ -1825,7 +1825,7 @@ A card that sometimes sits in your hand while you lose the game? It can be *a* p
 
 **Body Double? (4 votes)**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Body Double" src="https://i.ormos.uk/93/4b/934b113a4181a4a72e6ef356da1bacf91e5b0bce772a42bde634c675fea48b00.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Body Double" src="https://i.ormos.uk/93/4b/934b113a4181a4a72e6ef356da1bacf91e5b0bce772a42bde634c675fea48b00.jpg"></a></figure>
 
 Hmm. I believe some hack has [written about this before](/en/articles/seriousfun/2007/01-09-body-slammed). But is it as good as it looks?
 
@@ -1854,7 +1854,7 @@ Besides, there are better options. The winner even combos quite nicely with Body
 
 **Chronozoa? (3 Votes)**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Chronozoa" src="https://i.ormos.uk/03/89/03897fbac77cbbc440e5ae733e703af97d2ee33c99e3aaae39b555d4342606dd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Chronozoa" src="https://i.ormos.uk/03/89/03897fbac77cbbc440e5ae733e703af97d2ee33c99e3aaae39b555d4342606dd.jpg"></a></figure>
 
 Chronozoa is a strong card if people leave it alone. And it's *certainly* fun. But is it strong enough to be The Most Powerful Multiplayer Card? 
 
@@ -1909,7 +1909,7 @@ Ooo. Now *that's* a nice card, obliterating whole strategies in a moment flat. I
 
 Not any more! He's either gonna have to slow his *Onslaught* down by either losing guys or paying mana to keep them in play. And as a 2/6, it's pretty effective for its four-mana price, too. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Magus of the Tabernacle" src="https://i.ormos.uk/2d/6a/2d6a73ea5797f08ed7585b66a06927def2717a6e031a5272f6a6cb0d5c69a14d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Magus of the Tabernacle" src="https://i.ormos.uk/2d/6a/2d6a73ea5797f08ed7585b66a06927def2717a6e031a5272f6a6cb0d5c69a14d.jpg"></a></figure>
 
 Any card that can short-circuit whole decks for four mana *has* to be taken seriously… Especially when it can block, too. It's a dang fine choice for the strongest. 
 
@@ -1927,7 +1927,7 @@ But is it good enough to win? Not *quite*. There are three that are stronger, an
 
 **Akroma, Angel of Fury? (2 votes)**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Akroma, Angel of Fury" src="https://i.ormos.uk/2c/0c/2c0c65ef440b3e8513cd016fb990b626b8b8760bda965e1af9ada2d768752fec.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Akroma, Angel of Fury" src="https://i.ormos.uk/2c/0c/2c0c65ef440b3e8513cd016fb990b626b8b8760bda965e1af9ada2d768752fec.jpg"></a></figure>
 
 My favorite email in this whole contest was someone touting the power of "Aroma, Angel of Fury." I mean, she's awfully pretty, so it only makes sense that she smells nice, too. 
 
@@ -1939,7 +1939,7 @@ Sorry, Akroma. You're just not good enough.
 
 **Dust Elemental? (2 votes)** 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dust Elemental" src="https://i.ormos.uk/02/00/0200a538ac29d75005b4190e243777d4f87846d87928d5088e7b63ccd753d9b3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dust Elemental" src="https://i.ormos.uk/02/00/0200a538ac29d75005b4190e243777d4f87846d87928d5088e7b63ccd753d9b3.jpg"></a></figure>
 
 A darned fine choice. It's close to the top, since it saves your guys from removal.
 
@@ -1973,7 +1973,7 @@ There were several cards that, to me, looked very strong - and I'm surprised tha
 
 **Dichotomancy?**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dichotomancy" src="https://i.ormos.uk/a6/87/a68754b85e6ffc510b4577505923ef258577ed135f3ae6295068bc1b58570aa5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dichotomancy" src="https://i.ormos.uk/a6/87/a68754b85e6ffc510b4577505923ef258577ed135f3ae6295068bc1b58570aa5.jpg"></a></figure>
 
 This is the prototypical multiplayer card - gigantically expensive, but huge in effect. Nobody ever played Blatant Thievery in Constructed and won a Pro Tour with it…. But in multiplayer games, where things tend to run for at least ten or twelve turns, it's a standard threat just because it's so powerful. (Also see: Insurrection.) 
 
@@ -2019,7 +2019,7 @@ I don't know that it is the most powerful, but I thought more people would *look
 
 **Crovax, Ascendant Hero?** 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crovax, Ascendant Hero" src="https://i.ormos.uk/12/62/12624fa776974a1f1364c7efa3af46ba1a32b33b10ba8991922749a168a074a4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crovax, Ascendant Hero" src="https://i.ormos.uk/12/62/12624fa776974a1f1364c7efa3af46ba1a32b33b10ba8991922749a168a074a4.jpg"></a></figure>
 
 Ooo. For six mana, you could do a lot worse. I used to play with the old Crovax, and he was a house, destroying Saprolings by the bucketful and making everyone else's armies a little less threatening. 
 
@@ -2033,7 +2033,7 @@ But *nobody chose him*. (Okay, I lied; one person chose him on the final day, li
 
 **Wild Pair**
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wild Pair" src="https://i.ormos.uk/9b/6c/9b6c75f076546a49b8765e34a3e09b29e10cd81213352deddea5698da3949ff9.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wild Pair" src="https://i.ormos.uk/9b/6c/9b6c75f076546a49b8765e34a3e09b29e10cd81213352deddea5698da3949ff9.jpg"></a></figure>
 
 "What?" you cry. "Ferrett, *this* is the most powerful card in multiplayer? It's six mana, and it's an enchantment! How can you say that it works?"
 

@@ -204,7 +204,7 @@ Virtually all of these formats will require some advance notice in your group. G
 
 ### 1\. My Name is…
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Yawgmoth's Will" src="https://i.ormos.uk/96/cd/96cd3b02dc70b36df37841b6bffec0ae3c7ba134fee7f35b9b74dc91265ef0e0.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Yawgmoth's Will" src="https://i.ormos.uk/96/cd/96cd3b02dc70b36df37841b6bffec0ae3c7ba134fee7f35b9b74dc91265ef0e0.jpg"></a></figure>
 
 One of the most commonly used "name" formats uses exactly that – your name. Each player arrives with a deck that (except for basic lands) uses only cards whose names start with a letter to be found in the owner's own name.
 
@@ -260,7 +260,7 @@ If you like, you can have each player pick a separate theme (maybe within a larg
 
 This one's for the harder core among you.
 
-<table><tbody><tr><td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Chains of Mephistopheles" src="https://i.ormos.uk/ae/c9/aec99c303f0592faf4c0774f3609d39d6a8069e30bf2ce04384a766af3100009.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table><br><i>No, not that kind of chain.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Chains of Mephistopheles" src="https://i.ormos.uk/ae/c9/aec99c303f0592faf4c0774f3609d39d6a8069e30bf2ce04384a766af3100009.jpg"></a></figure><br><i>No, not that kind of chain.</i></td>&#10;</tr>&#10;</tbody></table>
 
 Many readers may be familiar with the mental exercise that involves "linking" card names from one to the next. For example, there are three cards named in the chain *Wall of Stone Rain of Tears*: Wall of Stone, Stone Rain, and Rain of Tears.
 

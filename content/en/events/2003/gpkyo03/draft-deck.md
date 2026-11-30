@@ -983,7 +983,7 @@ render_recovery:
 
 15 《呪われたケンタウルス/Accursed Centaur》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Snarling Undorak" src="https://i.ormos.uk/0b/a4/0ba49f029f6af5db1eb01924692ee132dd7c5f8fc9216cff8cacab897bb6cac1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Snarling Undorak" src="https://i.ormos.uk/0b/a4/0ba49f029f6af5db1eb01924692ee132dd7c5f8fc9216cff8cacab897bb6cac1.jpg"></a></figure>
 
 初手はまず悩みようもまず無い、レア級コモン《火花鍛冶》からの好スタート。  
  その後《毒噴きブラッカス》《うなるアンドラック》と典型的赤緑路線のドラフトを進めるも、 1 枚《狙いすましたなだれ》を流したきり赤い火力が流れてこない。  
@@ -1035,7 +1035,7 @@ render_recovery:
 
 15 《エルフの開拓者/Elvish Pioneer》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sparksmith" src="https://i.ormos.uk/ec/bf/ecbf5e0bc8cda58e9d61ed90d6a188e6ca01790136e2bd3111024b63471629ae.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sparksmith" src="https://i.ormos.uk/ec/bf/ecbf5e0bc8cda58e9d61ed90d6a188e6ca01790136e2bd3111024b63471629ae.jpg"></a></figure>
 
 運良く 2 体目の《火花鍛冶》は手に入れるも、やはり火力は流れてこない。  
  ただ緑は卓に少ないらしく、《ワイアウッドの野人》がかなり遅めで手に入った。
@@ -1088,7 +1088,7 @@ render_recovery:
 
 15 《したたる死者/Dripping Dead》
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Canopy Crawler" src="https://i.ormos.uk/12/66/126687d1d239b2a07d3a2510ca027ef81082fbf1ba1dfefe05dd552161b56f45.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Canopy Crawler" src="https://i.ormos.uk/12/66/126687d1d239b2a07d3a2510ca027ef81082fbf1ba1dfefe05dd552161b56f45.jpg"></a></figure>
 
 何と 4 手目の《梢を這うもの》。  
  そのため大礒は《岩石樹の発動者》を何回も見ることになるが、まだあまり回収できてなかったビーストを捕獲することになる。

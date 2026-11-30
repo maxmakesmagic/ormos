@@ -2185,7 +2185,7 @@ The great thing about Elves—wait, *one of* the great things about Elves—is t
 
 ### Our 1/1 Bodies, Our Elves
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Viridian Shaman" src="https://i.ormos.uk/39/4f/394fa6b9a9fc658c2354b1f8392b4bd9b828c3a2f41b021568efbbc0eeb063f1.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Viridian Shaman" src="https://i.ormos.uk/39/4f/394fa6b9a9fc658c2354b1f8392b4bd9b828c3a2f41b021568efbbc0eeb063f1.jpg"></a></figure>
 
 As I mention above, I have a special fondness for Elves in large part because their mana-making abilities enable me to play a wider range of cards. The other reason I love Elves so much is their utility. Need to destroy an artifact? Call upon Viridian Shaman, Glissa Sunseeker, or Elvish Scrapper. Need to wax an enchantment? Summon Viridian Zealot, Elf Replica, or Elvish Lyrist. Just want to go for beats? Cycle Gempalm Strider, flip over Tribal Forcemage, or simply play Elvish Champion. Lifegain? Wellwisher or Essence Warden. You can even round up these characters with Wirewood Herald or Skyshroud Poacher.
 
@@ -2214,7 +2214,7 @@ Besides just ramping up to fatties, there are a bunch of fun combos here. You ca
  "No, the flavour is that it's a magical bear from the land of Dominia."  
  "Oh."  
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Riftsweeper" src="https://i.ormos.uk/e0/bf/e0bf66b5973f30d13ebf9d26ac0d4458fe79059ec5e2c0658f523ec949a75fe0.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Riftsweeper" src="https://i.ormos.uk/e0/bf/e0bf66b5973f30d13ebf9d26ac0d4458fe79059ec5e2c0658f523ec949a75fe0.jpg"></a></figure>
 
 "It's vanilla because it has no abilities. The Humble Budoka, however, is French vanilla because it has shroud."  
  "It has shroud? That's not even English. What are you, Tarzan?"  

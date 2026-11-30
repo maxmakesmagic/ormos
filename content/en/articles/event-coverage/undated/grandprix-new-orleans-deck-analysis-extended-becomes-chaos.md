@@ -2093,7 +2093,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 また国内ではタッチ赤、特に《燃え立つ願い/Burning Wish》などを追加したバージョンが人気を博していますが、向こうでは純系 2 色がほとんどのようです。  
  この辺りも《不毛の大地/Wasteland》などを警戒してのことなのでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spiritmonger" src="https://i.ormos.uk/2c/57/2c570707e14d0370f0198bcf0c7d5c9948c5beac1257996491f31d4170360f48.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>こいつが Malka-Death から外されるとは</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Spiritmonger" src="https://i.ormos.uk/2c/57/2c570707e14d0370f0198bcf0c7d5c9948c5beac1257996491f31d4170360f48.jpg"></figure><br><i>こいつが Malka-Death から外されるとは</i></td>&#10;</tr>&#10;</tbody></table>
 
 確かにこれらの変更で小回りが効かずに轢き殺されることは防げるようになりました。  
  しかし青緑マッドネスの登場で対クリーチャーが過多になってしまった Malka-Death にとって致命的な問題。
@@ -2118,7 +2118,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 
 デッキ自体ははいままで使っていたものとほとんど変わりありませんが、青緑の急増のために《波止場の用心棒/Waterfront Bouncer》＆《金粉のドレイク/Gilded Drake》-金粉ダンスが仕込まれています。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Waterfront Bouncer" src="https://i.ormos.uk/23/f7/23f785157192881aec5a40e44a2d608a5d7456f06dcbedce7eaaa6f1813ccc3f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>第 4 の共鳴者</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Waterfront Bouncer" src="https://i.ormos.uk/23/f7/23f785157192881aec5a40e44a2d608a5d7456f06dcbedce7eaaa6f1813ccc3f.jpg"></figure><br><i>第 4 の共鳴者</i></td>&#10;</tr>&#10;</tbody></table>
 
 《ワームの咆哮/Roar of the Wurm》を封じ、 Malka-Death の主力クリーチャーを場に留めさせず、《サイカトグ/Psychatog》はいったりきたり、はたまた《ドルイドの誓い/Oath of Druids》からの巨大クリーチャーは出戻り。  
  現在のクリーチャーが主力となっているエクステンデッドにおいて、マッドネスによりアドバンテージをあまり気にせずに起動できる《波止場の用心棒》はまさに珠玉の存在と言えるでしょう。
@@ -2141,7 +2141,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 アポカリプスのとっても便利な対抗色ダメランが追加された頃からスタンダードでもよく使われた手法でした。  
  もちろんこれには万能ユーティリティ《火+氷/Fire/Ice》、嫌でもアドバンテージが取れてしまう《火炎舌のカヴー/Flametongue Kavu》の存在があってのことですが。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>奴は獲物を待っている</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Flametongue Kavu" src="https://i.ormos.uk/18/5e/185e7e318427f84c96bea9f51b1f21e9072b32c5ab59b80ef3c558e66c2e38e9.jpg"></figure><br><i>奴は獲物を待っている</i></td>&#10;</tr>&#10;</tbody></table>
 
 確かにフェッチランドが追加されたことによって、デュアルランドの退場があっても多色化は容易ではあります。  
  しかしながら、それでも青緑の最上位は純粋 2 色だったということが 3 色目を増やす難しさ-バランスを損ねずにカードを投入すること-を示唆していることは心に留めておくべきでしょう。
@@ -2163,7 +2163,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 《魔力の乱れ/Force Spike》が標準装備なのは当たり前で、次に来るのが《マナ漏出/Mana Leak》。  
  つまり確定カウンターの数を減らしてでも序盤に対応することを優先しているわけです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Smother" src="https://i.ormos.uk/a7/9a/a79acefbf5f5e805f48fea9abf579f013fc8182782aa5ea01ed3134952abfd67.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>黒き<a>《剣を鋤に/Swords to Ploshares》</a></i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Smother" src="https://i.ormos.uk/a7/9a/a79acefbf5f5e805f48fea9abf579f013fc8182782aa5ea01ed3134952abfd67.jpg"></figure><br><i>黒き<a>《剣を鋤に/Swords to Ploshares》</a></i></td>&#10;</tr>&#10;</tbody></table>
 
 そして《燻し》の存在がサイカトグをクリーチャーの嵐から生き延びさせました。  
  ほとんど《終止/Terminate》といっても過言ではないこのスペル、パーミッションの性質上重いスペルはシャットアウトできるためほとんど欠点はフォローしきることができます。
@@ -2182,7 +2182,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 細かいクリーチャーに対処する必要性を考えれば、サイカトグにこそ色を散らすべきかもとは思います。  
  この Pustilnik のサイカトグに至っては《紅蓮地獄/Pyroclasm》までメイン投入と実にやる気十分。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fire/Ice" src="https://i.ormos.uk/c8/35/c8358916da6910ceb221a05e3dc01a7436eb5b9b88ac40022aade6f1f9b106f4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>器用なことは実に良い</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Fire/Ice" src="https://i.ormos.uk/c8/35/c8358916da6910ceb221a05e3dc01a7436eb5b9b88ac40022aade6f1f9b106f4.jpg"></figure><br><i>器用なことは実に良い</i></td>&#10;</tr>&#10;</tbody></table>
 
 それにしてもタッチ赤なのはともかく、
 
@@ -2211,7 +2211,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 
 デッキのキーカードである《ガイアの祝福/Gaea's Blessing》エンジンが無くなったため、新たに採用されたのが《戦場のたかり屋/Battlefield Scrounger》。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Battlefield Scrounger" src="https://i.ormos.uk/75/bd/75bd8d4654ada6933f7248713e94718553e47c466825efe0e0ef95506969a3d0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>生ける《ガイアの祝福/Gaea's Blessing》</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Battlefield Scrounger" src="https://i.ormos.uk/75/bd/75bd8d4654ada6933f7248713e94718553e47c466825efe0e0ef95506969a3d0.jpg"></figure><br><i>生ける《ガイアの祝福/Gaea's Blessing》</i></td>&#10;</tr>&#10;</tbody></table>
 
 リミテッドではろくな活躍ができなかったこのカードが、新たにターボランドの心臓に収まりました。
 
@@ -2242,7 +2242,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 
 基本的には Malka-Death の持つコントロール能力に《ドルイドの誓い》という対クリーチャー必殺カードを携えているため、メタをクリーチャーデッキに絞るのであれば圧倒的な力を発揮してくれるでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Living Death" src="https://i.ormos.uk/df/5d/df5dbdf598214957763b4ff657ccfdc42a3aa4b131d4ea6ceeb13d31c4808462.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>今さらながらに《貪欲なるベイロス/Ravenous Baloth》との相性は抜群</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Living Death" src="https://i.ormos.uk/df/5d/df5dbdf598214957763b4ff657ccfdc42a3aa4b131d4ea6ceeb13d31c4808462.jpg"></figure><br><i>今さらながらに《貪欲なるベイロス/Ravenous Baloth》との相性は抜群</i></td>&#10;</tr>&#10;</tbody></table>
 
 それにしても Brian Kibler 、実に思い切ったデッキを持ち込んできたものです。 どんなに工夫を凝らしてみても、コントロールデッキからカウンターを取り除くのには勇気がいるものですから。
 
@@ -2267,7 +2267,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 変更されたのは《ゴブリンの士官候補生/Goblin Cadets》が減らされて、新たに《火炎舌のカヴー》が加わったこと。  
  このことがいかにクリーチャー主体の環境になったかを物語っています。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Cadets" src="https://i.ormos.uk/f4/30/f430fa8510e0b9dba5599b52b54862d9114d13a5d82d232f27f04045fdfc7c67.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ちょっと出番が減ったかな</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Goblin Cadets" src="https://i.ormos.uk/f4/30/f430fa8510e0b9dba5599b52b54862d9114d13a5d82d232f27f04045fdfc7c67.jpg"></figure><br><i>ちょっと出番が減ったかな</i></td>&#10;</tr>&#10;</tbody></table>
 
 ただサイドボードに Aluren 対策とおぼしき《呪文ショック/Spellshock》や、対クリーチャー汎用アーティファクトである《火薬樽/Powder Keg》が用意されている点は注目する必要があるでしょう。  
  経緯は不明ですが、彼はコンボデッキの復活を予想していたようです。
@@ -2295,7 +2295,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
  これはティンカーが力を発揮するよりもさらに早いビートダウンに対して効果的な減速手段です。  
  昔の《補充/Replenish》デッキ（スタンダード）でお馴染みな手法ですね。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Seal of Removal" src="https://i.ormos.uk/ef/7b/ef7b76d3b327b73f9bbbbf7ca494361dfe549241463b070a83c53d6666238498.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>時間を稼げばこっちのもの</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Seal of Removal" src="https://i.ormos.uk/ef/7b/ef7b76d3b327b73f9bbbbf7ca494361dfe549241463b070a83c53d6666238498.jpg"></figure><br><i>時間を稼げばこっちのもの</i></td>&#10;</tr>&#10;</tbody></table>
 
 また《セファリッドの女帝ラワン/Llawan, Cephalid Empress》はサイカトグにとって致命的かつ《燻し》されない存在で、青緑マッドネスに対してもサイドインするのかは定かではありませんが、《仕組まれた疫病/Engineered Plague》より広範囲に相手のカードを紙屑にしてしまいます。
 
@@ -2329,7 +2329,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 
 純粋に単色で組めることこそ、デッキのエンジンたる《ラノワールの使者ロフェロス/Rofellos, Llanowar Emissary》を最大限に生かせるのですから。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Rofellos, Llanowar Emissary" src="https://i.ormos.uk/8d/66/8d66ebf5edaf07917ff951b629b778a83e5e5878bbde8da419492a312a886d90.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>マナ出し過ぎ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Rofellos, Llanowar Emissary" src="https://i.ormos.uk/8d/66/8d66ebf5edaf07917ff951b629b778a83e5e5878bbde8da419492a312a886d90.jpg"></figure><br><i>マナ出し過ぎ</i></td>&#10;</tr>&#10;</tbody></table>
 
 基本的な展開は、《極楽鳥/Birds of Paradise》《ラノワールのエルフ/Llanowar Elves》に始まるマナブーストから《ラノワールの使者ロフェロス》《ガイアの揺籃の地/Gaea's Cradle》で一気にマナを増幅し、有り余るマナを《スカイシュラウドの密猟者/Skyshroud Poacher》《錯乱した隠遁者/Deranged Hermit》《マスティコア/Masticore》に注ぎ込みます。
 
@@ -2358,7 +2358,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 マナブースト＆壁で戦線を支えて《貿易風ライダー》か《対立/Opposition》によるボードコントロール。  
  クリーチャー主体の環境と考えれば確かに悪くなさそうなデッキではあります。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Tradewind Rider" src="https://i.ormos.uk/a1/72/a1720d2b1c5cbdf4ec3bff823dbdbcce67572c6f5a06868dcbadec5b701a4f5d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ポテンシャル自体は高いのだが</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Tradewind Rider" src="https://i.ormos.uk/a1/72/a1720d2b1c5cbdf4ec3bff823dbdbcce67572c6f5a06868dcbadec5b701a4f5d.jpg"></figure><br><i>ポテンシャル自体は高いのだが</i></td>&#10;</tr>&#10;</tbody></table>
 
 ただこのバージョンにはいくつか問題があり、
 
@@ -2378,7 +2378,7 @@ Malka-Death の中で最上位の成績を出した Fabiano （プロツアー�
 カウンターや手札破壊を思いきって切った結果、《貿易風ライダー》《波止場の用心棒》で《金粉のドレイク》というバウンスデッキへと変化することになりました。  
  クリーチャーデッキの中でも最も勢力を伸ばしたのが青緑マッドネスということを考えるに、これが正しい選択だったのでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gilded Drake" src="https://i.ormos.uk/47/25/4725f0a533e8bbdf861a4598461b6a0c04888064abbd4db29841964a6b8b26e9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>踊り出すとゲーム終了</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Gilded Drake" src="https://i.ormos.uk/47/25/4725f0a533e8bbdf861a4598461b6a0c04888064abbd4db29841964a6b8b26e9.jpg"></figure><br><i>踊り出すとゲーム終了</i></td>&#10;</tr>&#10;</tbody></table>
 
 また《野生の雑種犬/Wild Mongrel》という早いクロックの存在や、《生ける願い》から《起源/Genesis》を介しての《スパイクの飼育係/Spike Feeder》循環など様々なデッキに耐性ができています。
 

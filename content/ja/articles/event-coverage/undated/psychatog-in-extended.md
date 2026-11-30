@@ -532,17 +532,17 @@ render_recovery:
 
 ### 「何故サイカトグだったのか？」
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></figure>
 
 　まず何故フィニッシャーがサイカトグである必要があったのか？。  
  　この点に関しては結構疑問に思う人も多いと思うのですが、最も大きな原因は《Illusions of Grandeur》と《剣を鍬に/Swords to Plowshares》が環境から消えた事にあります。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Illusions of Grandeur" src="https://i.ormos.uk/a2/12/a212585827a4d56da26fdff17e803728625cb2d468dd2a842a52e6d2c68f94ff.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Illusions of Grandeur" src="https://i.ormos.uk/a2/12/a212585827a4d56da26fdff17e803728625cb2d468dd2a842a52e6d2c68f94ff.jpg"></figure>
 
 　まず《Illusions of Grandeur》が消えた事によってトリックスは死滅しましたが《直観/Intuition》+《蓄積した知識/Accumulated Knowledge》の強力なコンビネーションはいまだに健在でした、しかしカードは引けても肝心の決め手が無くなってしまったため何かしら代用品を立てなければデッキとして成立しません。  
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Swords to Plowshares" src="https://i.ormos.uk/bf/f5/bff5b9498f2ffd1e9b67966ab5589da63ccca2b379ed4d22356a40bdb1ec2a14.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Swords to Plowshares" src="https://i.ormos.uk/bf/f5/bff5b9498f2ffd1e9b67966ab5589da63ccca2b379ed4d22356a40bdb1ec2a14.jpg"></figure>
 
 　ここで決定打として白羽の矢が立つのが旧環境で猛威を振るった《変異種/Morphling》です。しかしこの究極のクリーチャーも《剣を鍬に/Swords to Plowshares》の不在によってその存在価値自体が大きく減少してしまっていました。何故かといえば多くのデッキがメタゲームの結果《剣を鍬に/Swords to Plowshares》の代わりとして《悪魔の布告/Diabolic Edict》を採用してしまったのです。こうなってしまえば《変異種/Morphling》だけで対戦相手のライフを削り切るのはあまり利口な戦略になるはずもありません。
 
@@ -575,7 +575,7 @@ render_recovery:
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Brainstorm" src="https://i.ormos.uk/65/ec/65ec8fe2397e538a97cf353e4bf161be10dcc134a2146c44642bf86d40e18798.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Brainstorm" src="https://i.ormos.uk/65/ec/65ec8fe2397e538a97cf353e4bf161be10dcc134a2146c44642bf86d40e18798.jpg"></figure>
 
 PTヒューストンに存在したサイカトグで最も成功したのがこの欧州型です、デッキの構成的にもやや前半戦にシフトされているもののカウンター系スペルとクリーチャー対策スペルがメインボードとサイドボードにしっかりと配置されていて非常に対応力の高い造りになっています。  
  　デッキの特徴としては《渦巻く知識/Brainstorm》の存在があります、新しいフェッチランドの登場により昔以上に使い勝手の良いカードになったため前半から後半まで今まで以上にデッキの回転をサポートしてくれます、このため絶えず手札が良好な状態でゲームを進める事が出来るわけです。
@@ -601,7 +601,7 @@ PTヒューストンに存在したサイカトグで最も成功したのがこ
  　まずドローサポートが多いという事で各種手札破壊とミラーマッチにはそれなりに優位に立つ事が出来ます。  
  　それ以外にも《狡猾な願い/Cunning Wish》からの《死体のダンス/Corpse Dance》はデッキ名が「サイカシュート」に変わるほどの決定力になっていました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Corpse Dance" src="https://i.ormos.uk/13/c8/13c8d8a999ccaf62b0c6ff3444b381188ccade2649d377c1af27f991ce9b8c26.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Corpse Dance" src="https://i.ormos.uk/13/c8/13c8d8a999ccaf62b0c6ff3444b381188ccade2649d377c1af27f991ce9b8c26.jpg"></figure>
 
 　そんなわけでこの 18 位という順位も「一発芸+手札破壊に対する耐性+当たり運」の三つがうまく噛み合って取れたようなものです、ブラジル勢の成績もいまいちだったわけでこのタイプのPsychatogは成功したデッキとは言えないような気もします。
 

@@ -35,5 +35,8 @@
 </div>{% endif %}
 </header>
 <div class="article-body"{% if document.associated_pages %} data-associated-pages="{{ document.associated_pages | tojson | forceescape }}"{% endif %}>{{ body }}</div>{{ flash_after_body }}
-<footer class="article-footer" data-pagefind-ignore>{{ link("/id/" ~ document.id, "Permanent link") }}{% if wayback_url %} · {{ link(wayback_url, "Archived capture", {"rel": "nofollow"}) }}{% endif %}</footer>
+<footer class="article-footer" data-pagefind-ignore>
+{{- link("/id/" ~ document.id, "Permanent link") }} · {{ link(markdown_url, "View Markdown") }}
+{%- if wayback_url %} · {{ link(wayback_url, "Archived capture", {"rel": "nofollow"}) }}{% endif -%}
+</footer>
 </article>{% endblock %}

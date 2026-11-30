@@ -405,7 +405,7 @@ render_recovery:
   - Bearscape
   occurrences: 1
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mirari's Wake" src="https://i.ormos.uk/cd/2b/cd2b62e428fd33f69481f640d7c9b9d3b3ca2e9b0127dd35238a4ca0e38f60c5.jpg"></a></figure>
 
 Pat Chapin is not shy about using hyperbole, so his statement of "This format will be unplayable once everyone realizes how good Mirari's Wake is" should probably be taken with a grain of salt. But Chapin is certainly confident about his chances and his deck, even though he lost his first match with it.
 
@@ -421,7 +421,7 @@ The deck certainly looks hard to play, and with only three Circular Logics for d
 
 Some members of Team CMU, including Eugene Harvey and Nate Heiss, are running a different Wake deck, designed and tuned by their teammates Paul Sottosanti, Nick Eisel, and Mike Patnik. Their version is the more "traditional" three-color style, and wins mainly via Crush of Wurms. Living Wish gives access to a variety of other beaters, such as Phantom Nishoba; Aboshan, Cephalid Emperor; and Genesis.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crush of Wurms" src="https://i.ormos.uk/14/a9/14a9d7289b929601ae2d83ba33023ad7c04cb4233c73e8f2eb9fb0c4b5795561.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crush of Wurms" src="https://i.ormos.uk/14/a9/14a9d7289b929601ae2d83ba33023ad7c04cb4233c73e8f2eb9fb0c4b5795561.jpg"></a></figure>
 
 "The deck can win even if you get Mind Sludged and Haunting Echoes'd," said Harvey, "because you have so many ways to win. You have Crush, every Living Wish, and even Kirtar's Wrath. The tokens are huge because of the Wake."
 

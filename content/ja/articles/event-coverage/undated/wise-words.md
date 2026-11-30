@@ -577,7 +577,7 @@ render_recovery:
 
 　クリーチャー自体はたいしたことないが、黒はクリーチャー除去に秀でている。リミテッド・フォーマットにレギオンが導入された今、元々強力だったこの能力は、ますます有用になった。黒のクリーチャー除去能力は、赤のそれほどはありがたがられなかった。なぜならレギオンが登場するまで、オンスロートでは黒より赤の方が強力だったからだ。これら2つの色が均等に分かれるならば、黒より赤の方が強い、とみんな感じていたはずだ。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Skinthinner" src="https://i.ormos.uk/dc/e8/dce8ab38005f204aa50da608b8dac5bbc9c6bd958543c96128b30d84001f4bd7.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>ゾンビを蘇らせて勝利せよ。</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Skinthinner" src="https://i.ormos.uk/dc/e8/dce8ab38005f204aa50da608b8dac5bbc9c6bd958543c96128b30d84001f4bd7.jpg"></figure><br><i>ゾンビを蘇らせて勝利せよ。</i></td>&#10;</tr>&#10;</tbody></table>
 
 　現在、状況はやや変化している。まだ研究中ではあるが、レギオンが入ると、黒は赤より強くなる。黒をドラフトする人が、相対的に少なくなるからだ。オンスロートの赤のファースト・ピックは以前健在であり、ほとんどの人は白青緑の世界でドラフトするだろう。もし3人しか黒をドラフトしないならば、4人が黒をドラフトする場合に比べ、手に入るクリーチャー除去と回避能力は、3分の1だけ多くなる。《皮を剥ぐ者/Skinthinner》《アフェットの駆除屋/Aphetto Exterminator》《死体の収穫者/Corpse Harvester》といったカードが活用できるなら、かなり強力だろう。
 
@@ -585,7 +585,7 @@ render_recovery:
 
 ### カード
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Visara the Dreadful" src="https://i.ormos.uk/d2/f1/d2f181453f843c9a0e955bf68c5f06dc1f45ec29308cd5eb5743eeecb52d5924.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Visara the Dreadful" src="https://i.ormos.uk/d2/f1/d2f181453f843c9a0e955bf68c5f06dc1f45ec29308cd5eb5743eeecb52d5924.jpg"></figure>
 
 《戦慄をなす者ヴィザラ/Visara the Dreadful》  
  　《戦慄をなす者ヴィザラ/Visara the Dreadful》を取るより《火花鍛冶/Sparksmith》を取った方が良いと主張する人が何人かいる。エルヴィスはまだ生きていると主張する人もいる。どちらかというと、後者の方が正しいと思う。
@@ -602,7 +602,7 @@ render_recovery:
 《残酷な蘇生/Cruel Revival》  
  　このフォーマットにおいて、2番目に重要なコモン・カード。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Death Pulse" src="https://i.ormos.uk/ae/f4/aef406d4081c88a4393c753fba17874a7bfd5844779e42adfdc35796533fcd21.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Death Pulse" src="https://i.ormos.uk/ae/f4/aef406d4081c88a4393c753fba17874a7bfd5844779e42adfdc35796533fcd21.jpg"></figure>
 
 《死の脈動/Death Pulse》  
  　《刃の翼ロリックス/Rorix Bladewing》や《戦慄をなす者ヴィザラ/Visara the Dreadful》を破壊することができるなら、《残酷な蘇生/Cruel Revival》より上位にくる。
@@ -613,7 +613,7 @@ render_recovery:
 《燻し/Smother》  
  　でかいクリーチャーがたくさんあるなら、あるいはたくさん取る予定なら、《うろつくセンザンコウ/Prowling Pangolin》より《燻し/Smother》を取った方が良いだろう。速い+有能=強い。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Nantuko Husk" src="https://i.ormos.uk/b2/96/b29615d5a725027110118f1de386ff185576a57712c2ea1b69dc3b5eefb1b432.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Nantuko Husk" src="https://i.ormos.uk/b2/96/b29615d5a725027110118f1de386ff185576a57712c2ea1b69dc3b5eefb1b432.jpg"></figure>
 
 《ナントゥーコの鞘虫/Nantuko Husk》  
  　《燻し/Smother》より下位に《ナントゥーコの鞘虫/Nantuko Husk》を位置付けるのは、不満である。このカードはそれほど良いカードではあるのだが、やはりクリーチャーなのが問題だ。クリーチャー除去が十分確保できたならともかく、そうでなければ除去を取った方が良い。
@@ -630,7 +630,7 @@ render_recovery:
 《臓物にかぶりつく者/Entrails Feaster》  
  　クリーチャーの数が多いということは、死体の数が多いことを意味する。つまり、このクリーチャーに燃料を供給するのは、よりたやすいということだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gluttonous Zombie" src="https://i.ormos.uk/9d/c1/9dc13261db95965f7ba116eed3a7f1d2885eb674fd92ccc1544ba906086e6eb8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Gluttonous Zombie" src="https://i.ormos.uk/9d/c1/9dc13261db95965f7ba116eed3a7f1d2885eb674fd92ccc1544ba906086e6eb8.jpg"></figure>
 
 《暴食するゾンビ/Gluttonous Zombie》  
  　たとえ2マナ余分にかかるとしても、+1/+1は偉大だ。《切り刻まれた軍勢/Severed Legion》の地位は、私の中でどんどん下がっているが、このゾンビはすばらしい。この環境のクリーチャー除去手段を鑑みれば、なおさらだ。
@@ -644,7 +644,7 @@ render_recovery:
 《金切り声のノスリ/Screeching Buzzard》  
  　カードアドバンテージと回避能力を合わせ持つ、良いカード。4マナの2/2飛行クリーチャーなら、私だってちゃんと評価できるよ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Dirge of Dread" src="https://i.ormos.uk/d7/9f/d79fde95bf5b00e480db4b2b56575e57f2e5bd37b094da3d53c275e0ad7fc4bf.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Dirge of Dread" src="https://i.ormos.uk/d7/9f/d79fde95bf5b00e480db4b2b56575e57f2e5bd37b094da3d53c275e0ad7fc4bf.jpg"></figure>
 
 《戦慄の葬送歌/Dirge of Dread》  
  　まだ《切り刻まれた軍勢/Severed Legion》が出てきていないのに気がついた? あの《灰色オーガ/Gray Ogre》に毛が生えただけのクリーチャーは、《戦慄の葬送歌/Dirge of Dread》より下に下がってしまった。もっとずっと下だよ。
@@ -655,7 +655,7 @@ render_recovery:
 《闇の覆い/Cover of Darkness》  
  　《戦慄の葬送歌/Dirge of Dread》ほど良くはない。サイクリングがないから。そして、対戦相手のクリーチャーにも畏怖を与えるから。それでも、複数のクリーチャーに回避能力を与えるカードは貴重だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Doomed Necromancer" src="https://i.ormos.uk/83/96/8396228f5dd946f96c53a52566e9cf3f7ead1277ca692c1e839cd04b4db695b4.jpg"></figure>
 
 《宿命のネクロマンサー/Doomed Necromancer》  
  　最悪でも、クリーチャー除去を相殺できる。運がよければ、対戦相手が攻撃してきた時に《クローサの大牙獣/Krosan Tusker》をサイクリングし、この小さなクリーチャーを起動して相手の顔をぶん殴ることができる。
@@ -666,7 +666,7 @@ render_recovery:
 《定員過剰の墓地/Oversold Cemetery》  
  　ゲームが長引けば、このカードで勝つことができるかもしれない。序盤はあまり役に立たないだけに、終盤役に立つのは良いことだ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Archon" src="https://i.ormos.uk/77/e4/77e42bd8c3cc03c9f535b449aa6b5fbad10751bd38563ed4eaa1a3c9d03f6aaa.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Cabal Archon" src="https://i.ormos.uk/77/e4/77e42bd8c3cc03c9f535b449aa6b5fbad10751bd38563ed4eaa1a3c9d03f6aaa.jpg"></figure>
 
 《陰謀団の執政官/Cabal Archon》  
  　堅実なカードではあるが、派手さはない。《腐れ肺の再生術師/Rotlung Reanimator》や《映像の造形者/Imagecrafter》と一緒に使うと強力だ。
@@ -680,7 +680,7 @@ render_recovery:
 《腐敗を導く者/Shepherd of Rot》  
  　この環境において、ゲームのテンポを早める極めて希少なカード。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Crown of Suspicion" src="https://i.ormos.uk/db/c9/dbc93450f7987d5dae6bc45dee9edd8a9b9a990b5c9466cdbfffee640858d690.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Crown of Suspicion" src="https://i.ormos.uk/db/c9/dbc93450f7987d5dae6bc45dee9edd8a9b9a990b5c9466cdbfffee640858d690.jpg"></figure>
 
 《疑惑の冠/Crown of Suspicion》  
  　このカードにこの位置は少し低すぎるかもしれない。《霧衣のウミツバメ/Mistform Seaswift》みたいな「一撃必殺」クリーチャーが新しく登場しているのだから。それでもやっぱり、あくまで「タフネス2」が基準だからね。
@@ -700,7 +700,7 @@ render_recovery:
 《憑依された死者/Haunted Cadaver》  
  　私の先手番で、対戦相手が第4ターンにこのクリーチャーを起動するのを、今でもよく目にする。もちろん私が勝つよ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fallen Cleric" src="https://i.ormos.uk/81/10/8110cec62d916dd78169e0313e6894482c1aea372c2fe798d20193e7f150968c.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Fallen Cleric" src="https://i.ormos.uk/81/10/8110cec62d916dd78169e0313e6894482c1aea372c2fe798d20193e7f150968c.jpg"></figure>
 
 《堕ちたる僧侶/Fallen Cleric》  
  　私は《憑依された死者/Haunted Cadaver》より《堕ちたる僧侶/Fallen Cleric》の方がちょびっと好きだが、やっぱり出るのが遅すぎるよね。だからこんなにランクが低い。ともあれ《樹を跳ねるロリアン/Treespring Lorian》や《樹皮革のやっかいもの/Barkhide Mauler》と相討ちできる黒クリーチャーは、そんなにいない。
@@ -720,7 +720,7 @@ render_recovery:
 《アフェットの禿鷹/Aphetto Vulture》  
  　《皮を剥ぐ者/Skinthinner》の登場により、昔よりは多少マシになったかもしれないが、それでもまだまだ不十分だ。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spined Basher" src="https://i.ormos.uk/c3/ca/c3ca33f457a73b8efd204a4df572d2d488a480b18d56e85732aa781dab165e3f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Spined Basher" src="https://i.ormos.uk/c3/ca/c3ca33f457a73b8efd204a4df572d2d488a480b18d56e85732aa781dab165e3f.jpg"></figure>
 
 《針刺の殴り獣/Spined Basher》  
  　ゾンビ・ビーストなので、《ワイアウッドの野人/Wirewood Savage》や《残酷な蘇生/Cruel Revival》と相性がいい。
@@ -737,7 +737,7 @@ render_recovery:
 《漆黒の刃の死神/Ebonblade Reaper》  
  　変異能力がプレイされることはまずないだろうし、もしプレイされたら、それ以降このカードは使い物にならなくなる。それでも、オフカラー変異よりはマシだけど。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Misery Charm" src="https://i.ormos.uk/44/18/4418f474a68287d797bedab9e26986d89a114819bd61c7058081260241259f13.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Misery Charm" src="https://i.ormos.uk/44/18/4418f474a68287d797bedab9e26986d89a114819bd61c7058081260241259f13.jpg"></figure>
 
 《苦難の魔除け/Misery Charm》  
  　このフォーマットでは、最上のサイドボード・カードの1枚。黒デッキなら、クレリックの1枚や2枚は入っているはず。もし《輝きを放つ者/Glarecaster》を破壊することができるなら……。
@@ -757,7 +757,7 @@ render_recovery:
 《風土病/Endemic Plague》  
  　こいつが役に立つ可能性はほとんどないが、もし万が一役に立ったら、それは決定的となる。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="False Cure" src="https://i.ormos.uk/ca/95/ca9564e15fc07494a59c17bbd07ce5f4030cc4f5536ce210788de4c67ee345e8.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="False Cure" src="https://i.ormos.uk/ca/95/ca9564e15fc07494a59c17bbd07ce5f4030cc4f5536ce210788de4c67ee345e8.jpg"></figure>
 
 《偽りの治療/False Cure》  
  　対戦相手が《病みあがりの介護/Convalescent Care》を持っていて、それをどうすることもできないなら、このカードが最後の希望になりうる。

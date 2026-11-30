@@ -788,7 +788,7 @@ In short, while other features may delve pretty deeply into the strategy behind 
 
 Okay, let's kick this off, shall we?
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Aether Vial" src="https://i.ormos.uk/eb/54/eb54e376de862448e617dac44da1d35d378263fabf6c39a7c30b9dc3ea973c4e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Aether Vial" src="https://i.ormos.uk/eb/54/eb54e376de862448e617dac44da1d35d378263fabf6c39a7c30b9dc3ea973c4e.jpg"></a></figure>
 
 ### Aether Vial + Coretapper
 
@@ -842,7 +842,7 @@ Many decks for Pro Tour Kobe had Genesis Chambers in the sideboard, presumably t
 
 Arcbound Crusher comes to mind. This four-mana Arcbound creature comes out tiny but has the potential to quickly grow into a real threat. When Crusher comes into play it will trigger the Chamber, and when the 1/1 Myr token comes into play, the Crusher gets another +1/+1 counter. Each time you or your opponent plays a creature your Crusher grows larger under the Chamber, and even with their bevy of chump blockers, the Crusher's trample ability lets him roll right over them.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Spawning Pit" src="https://i.ormos.uk/3b/c8/3bc8180c76361dbd368d58e97d5cc66145e256b2111488a5270b2e982cd21fb3.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spawning Pit" src="https://i.ormos.uk/3b/c8/3bc8180c76361dbd368d58e97d5cc66145e256b2111488a5270b2e982cd21fb3.jpg"></a></figure>
 
 ### Spawning Pit + Tombstone Stairwell
 
@@ -870,7 +870,7 @@ Geth's Grimoire is an incredible casual card that inspires all sorts of card adv
 
 A particularly nasty combo with Grimoire is Words of Waste. Trigger the Words when you draw a card to instead make a player discard. The discard triggers Grimoire's card-drawing effect, which you can again use to trigger the Words… basically letting you strip someone's hand of a card for each mana you wish to spend. Add Megrims for spice!
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Darksteel Forge" src="https://i.ormos.uk/45/fd/45fd599aade2bec5e9e1f3d9a67cfedbe23caa862d8397df98a56203faaab59e.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Darksteel Forge" src="https://i.ormos.uk/45/fd/45fd599aade2bec5e9e1f3d9a67cfedbe23caa862d8397df98a56203faaab59e.jpg"></a></figure>
 
 ### Darksteel Forge + Nevinyrral's Disk (+ Mycosynth Lattice)
 
@@ -898,7 +898,7 @@ With the Ravager on the board, you can go infinite during your turn and attack w
 
 I'll cap this off with a few MagicTheGathering.Combos featuring some older cards for you to chew on.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Glittering Lynx" src="https://i.ormos.uk/13/43/134316e05f1a9be38f9cb766c95e23f6adc7323011fb0084f4bf77afc8a9454d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Glittering Lynx" src="https://i.ormos.uk/13/43/134316e05f1a9be38f9cb766c95e23f6adc7323011fb0084f4bf77afc8a9454d.jpg"></a></figure>
 
 ### Damping Matrix + Glittering Lynx
 

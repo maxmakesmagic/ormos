@@ -1000,7 +1000,7 @@ When I first saw Glimpse of Nature I thought it was an enchantment and nearly fe
 
 The old Intruder Alarm Elf decks would have loved this card. Creatures coming into play untapped all creatures, so if you were also replacing each creature you played with another card, you would get a lot more mileage. Unfortunately, all the good elves will be rotating out of Standard when *Champions* rotates in, but we still have Birds of Paradise, Vine Trellis, the mana Myr, Viridian Joiner and Fyndhorn Elder.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Myojin of Life's Web" src="https://i.ormos.uk/ac/e6/ace652fd8e552f5f3c72fed924e78b783acf754a30ddc5c49ef87eaaea9ad265.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Myojin of Life's Web" src="https://i.ormos.uk/ac/e6/ace652fd8e552f5f3c72fed924e78b783acf754a30ddc5c49ef87eaaea9ad265.jpg"></a></figure>
 
 ### Myojin of Life's Web + Iname, Life Aspect
 
@@ -1040,7 +1040,7 @@ Nature's Will is an intriguing little bugger. It's a mystery wrapped in an enigm
 
 Then there's the other side of the enchantment, and that's being able to tap down your opponent's lands. While it is immediately helpful in your matchup against counterspells, why not really kick this a little harder. Why not, when you've played Nature's Will, attacked to tap your opponent and untap your lands, then cast Rising Waters? Combined with the Will and creature superiority, your opponents will likely find themselves in a world of hurt. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Tenza, Godo's Maul" src="https://i.ormos.uk/58/d1/58d1d24d556746422879f226fe328665b5066c9935c1927cfbc34d2b13f424d6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Tenza, Godo's Maul" src="https://i.ormos.uk/58/d1/58d1d24d556746422879f226fe328665b5066c9935c1927cfbc34d2b13f424d6.jpg"></a></figure>
 
 ### Tenza, Godo's Maul + Squee, Goblin Nabob
 
@@ -1058,7 +1058,7 @@ Luckily, Squee can hijack the legendary Samurai's banner and rally the goblins a
 
 I thought I'd wrap things up with a quick trip through some of the [legendary lands of Kamigawa](https://web.archive.org/web/20040927000000/http://gatherer.wizards.com/default.asp?term=legendary_land&fields=%7Ctype&format=ChampionsofKamigawa&color=All&output=summary&sort=name&first=1), the legend-boosting ones that produce colored mana. Let's pair them with the appropriate colored legend.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Eiganjo Castle" src="https://i.ormos.uk/00/b9/00b9277898141c33a0b16012c261fb7be14aaab48980de886b7f818bcc298a6f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Eiganjo Castle" src="https://i.ormos.uk/00/b9/00b9277898141c33a0b16012c261fb7be14aaab48980de886b7f818bcc298a6f.jpg"></a></figure>
 
 ### Eiganjo Castle + Isamaru, Hound of Konda
 
@@ -1086,7 +1086,7 @@ I'd like to finish things out with a decklist featuring Kodama of the South Tree
 
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Kodama of the South Tree" src="https://i.ormos.uk/fa/79/fa79ab626c02e1b90ca2d0e0264a61fefd91f80344265579b8f8d914c8aea137.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Kodama of the South Tree" src="https://i.ormos.uk/fa/79/fa79ab626c02e1b90ca2d0e0264a61fefd91f80344265579b8f8d914c8aea137.jpg"></a></figure>
 
 What I'd love to see with a Kodama of the South Tree and a Birds of Paradise out: Cast Kodama's Might and splice another Might on it, targeting the Birds with both effects and getting the Kodama trigger. Then cast the other Might in your hand, getting another Kodama trigger and attacking with your 8/9 flying trampling Bird of Paradise. Whoo-ha!
 

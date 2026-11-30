@@ -161,7 +161,7 @@ render_recovery:
 
 Chrisからのお便り：
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Barbarian Ring" src="https://i.ormos.uk/51/1f/511fd121ddfcbd56874739f83622d2a8768af49f9576342cc567a637615412cd.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Barbarian Ring" src="https://i.ormos.uk/51/1f/511fd121ddfcbd56874739f83622d2a8768af49f9576342cc567a637615412cd.jpg"></a></figure>
 
 「２週間前のスタンダードトーナメントで、私は赤緑デッキでサイカトグデッキを相手にプレイしていました。私はかなりの速攻をする事ができ、《野生の雑種犬/Wild Mongrel》と《日を浴びるルートワラ/Basking Rootwalla》で相手のライフを２まで削っていました。彼は除去をあまり引かず、《激動/Upheaval》を防御的に使わざるを得ませんでした。私が次のカードをドローすると、それは《蛮族のリング/Barbarian Ring》でした。私はほとんどのカードをフラッシュバックで使ってしまっていたので、ディスカードをした後でも私の墓地にはカードは５枚しかありませんでした。土地をプレイするかわりに、私はターンを終了しました。対戦相手は非常に面食らった様子でプレイを続けました。私はまた何もせずにターンを終了して、スレッショルドが達成されるまでそれを続けました。そして私は山を置き、（次のターンに）《蛮族のリング/Barbarian Ring》を置いてそして彼に２ダメージを与えたのです。」
 
@@ -169,7 +169,7 @@ Chrisからのお便り：
 
 Sarah Henryからのお便り：
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Delusions of Mediocrity" src="https://i.ormos.uk/3b/87/3b876b78f11bc6ec7205a3fcee7833300249c4ed3034f8b679ae8992fa38a7e1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Delusions of Mediocrity" src="https://i.ormos.uk/3b/87/3b876b78f11bc6ec7205a3fcee7833300249c4ed3034f8b679ae8992fa38a7e1.jpg"></a></figure>
 
 「Stoney Brookで行われたジュニア・スーパー・シリーズで、私は３回戦目にJoshuaとプレイしました。彼はサイカトグデッキを、私は《生ける願い/Living Wish》入りの赤緑デッキを使っていました。３試合目、彼はライフが少なくなったので《凡人の錯覚/Delusions of Mediocrity》を使い、ライフを８から18へと増やしました。その後私は攻撃で彼のライフを何点か削り、そして彼は《綿密な分析/Deep Analysis》を２回フラッシュバックしたので、彼のライフはまた８に戻りました。彼は手札にある２枚の《チェイナーの布告/Chainer’s Edict》を使えばかなりゲームをものに出来るところでしたが、その代わりに彼は一般的なサイカトグの勝ち方 --- 《激動/Upheaval》 --- を目指すことにしたのです。彼は《激動/Upheaval》を使うと《凡人の錯覚/Delusions of Mediocrity》が場から離れてライフを10点失うことになるということに気付いていませんでした。なので、彼が《激動/Upheaval》を使ったとき、彼は立ち上がって、『こりゃひどい』と叫び、そして握手のために手を差し出したのです。」
 

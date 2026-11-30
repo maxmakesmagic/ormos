@@ -695,7 +695,7 @@ What I am instead going to do is tell you about how I look at colors when I am b
 
 ### Hurry Man... Before There's Still Time!
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Time Stop" src="https://i.ormos.uk/e2/9b/e29bc1935aba917df1618632b7dc9c254bc38d94f34458fb8f6819d9e2cc8b95.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Time Stop" src="https://i.ormos.uk/e2/9b/e29bc1935aba917df1618632b7dc9c254bc38d94f34458fb8f6819d9e2cc8b95.jpg"></a></figure>
 
 eBuilding a Sealed Deck properly takes time, lots and lots of time. I know that I want to put together dozens of potential builds before I finally settle on the one that I am going to do battle with for the next umpteen rounds. If there weren't a deck building time limit at tournaments then I would be able to look at every different possible configuration before finally settling on the one that's right for me.
 
@@ -1008,7 +1008,7 @@ In order for a single card to affect your choice of colors it doesn't have to be
 
 Now let's take a look at the same card pool, but instead of Relentless Assault we have Shivan Dragon.
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Shivan Dragon" src="https://i.ormos.uk/e1/cf/e1cfa408789e96e445831ed54569c42a34758814330361ca4b7faface687aa9e.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shivan Dragon" src="https://i.ormos.uk/e1/cf/e1cfa408789e96e445831ed54569c42a34758814330361ca4b7faface687aa9e.jpg"></a></figure>
 
 Suddenly we're willing to try a lot harder to play red as a base color.
 

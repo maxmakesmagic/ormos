@@ -141,7 +141,7 @@ Or you can just read today's Arcana.
 
 ### Klattic
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Ghostway" src="https://i.ormos.uk/ce/b9/ceb93657940e164415cc28d8d004de9eb9c037078a522ca06fec2c81cff0a684.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Ghostway" src="https://i.ormos.uk/ce/b9/ceb93657940e164415cc28d8d004de9eb9c037078a522ca06fec2c81cff0a684.jpg"></a></figure>
 
 Klattic is Boros legionnaire who was first quoted spouting some on inspirational words about the Legion on *Ravnica's* Thundersong Trumpeter. In *Guildpact* he speaks on facing that wall of innocent ghosts, Souls of the Faultless, and describes the same hesitancy a player might feel about swinging into that soul-draining 0/4. Also in *Guildpact*, Klattic describes the sensation of being affected by a mid-combat Ghostway, finally answering the question "Does it hurt to get removed from the game?"
 
@@ -153,7 +153,7 @@ Klattic is Boros legionnaire who was first quoted spouting some on inspirational
 
 ### Ilromov
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Sanguine Praetor" src="https://i.ormos.uk/bf/5e/bf5e8cb6495cfad6bc141d9154faed2e9f9c76d35ea5ff391f9730229026f971.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sanguine Praetor" src="https://i.ormos.uk/bf/5e/bf5e8cb6495cfad6bc141d9154faed2e9f9c76d35ea5ff391f9730229026f971.jpg"></a></figure>
 
 Speaking up for the first time in *Guildpact*, Ilromov is a storyteller who brings tales from district to district as he travels throughout the city-covered plane. You've probably seen him comment on his experience of getting +1/+1 from a friendly Ghost Warden, an event life-changing enough for him to revise his beliefs on the nature of fate. He philosophizes on the plight of Starved Rusalka, a spirit who, like all the rusalkas, met her end tragically before her proper time. Ilromov waxes perhaps the most eloquent when describing his dire predictions for the world of Ravnica, as quoted on Sanguine Praetor.
 
@@ -165,7 +165,7 @@ Speaking up for the first time in *Guildpact*, Ilromov is a storyteller who brin
 
 ### Otak
 
-<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td>&#10;<td></td>&#10;<td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td>&#10;<td><a><img alt="Skarrgan Skybreaker" src="https://i.ormos.uk/2f/67/2f67172834482ad96ff1fb93cffe1b9c60f40f0a4e06834208c121dcc752769d.jpg"></a></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td>&#10;</tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Skarrgan Skybreaker" src="https://i.ormos.uk/2f/67/2f67172834482ad96ff1fb93cffe1b9c60f40f0a4e06834208c121dcc752769d.jpg"></a></figure>
 
 Otak, a shopkeep who plies his trade on Ravnica's famous Tin Street, joked about the accuracy of Selesnya Sagittars. He also spoke his mind about the spooky Ghosts of the Innocent. Most recently, in *Guildpact*, he shouted this quotable about Skarrgan Skybreaker, no doubt as he darted inside his shop.
 

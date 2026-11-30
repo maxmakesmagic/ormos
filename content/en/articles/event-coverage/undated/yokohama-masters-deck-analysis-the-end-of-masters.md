@@ -1409,7 +1409,7 @@ render_recovery:
 
 もともと《ゴブリンの従僕/Goblin Lackey》という存在が圧倒的な起爆剤である上に、《火花鍛冶/Sparksmith》という青緑キラーに加えて、《ゴブリンの群衆追い/Goblin Piledriver》までもが追加されては手がつけられません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Goblin Goon" src="https://i.ormos.uk/21/1e/211e200f860515aa30cdbc82c01383f9eaf9ae0bbe4fbf5f6b4f98d40fdf5180.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>turn 2 Goon?</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Goblin Goon" src="https://i.ormos.uk/21/1e/211e200f860515aa30cdbc82c01383f9eaf9ae0bbe4fbf5f6b4f98d40fdf5180.jpg"></figure><br><i>turn 2 Goon?</i></td>&#10;</tr>&#10;</tbody></table>
 
 そのラッキースライ、ここに来てレギオンから新たなゴブリンが加わりました。
 
@@ -1452,7 +1452,7 @@ render_recovery:
 
 しかし別の視点から見てみると、 8 枚投入された手札破壊に展開されたアーティファクトやエンチャントを薙ぎ払う《破滅的な行為》の組み合わせは、コンボデッキを苦しめるに十分な威力を持っています。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Haunting Echoes" src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>トップデッキも許さず</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Haunting Echoes" src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"></figure><br><i>トップデッキも許さず</i></td>&#10;</tr>&#10;</tbody></table>
 
 ここで問題になってくるのは、ダメージクロックが弱い-そのため相手を無防備にしても追いつかれやすいという欠点。
 
@@ -1498,7 +1498,7 @@ render_recovery:
 
 サイドボードまで含めれば出来ないことは無いとも言えるほど色々なエンチャントが用意されていますが、特筆すべきは《パララクスの波/Parallax Wave》と《未来予知/Future Sight》。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Future Sight" src="https://i.ormos.uk/d7/cc/d7cc0b28fd836d143dbcc219fac1e8e4593644ec1034c86d7984de4a7acfc033.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>暇なら取っとけアドバンテージ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Future Sight" src="https://i.ormos.uk/d7/cc/d7cc0b28fd836d143dbcc219fac1e8e4593644ec1034c86d7984de4a7acfc033.jpg"></figure><br><i>暇なら取っとけアドバンテージ</i></td>&#10;</tr>&#10;</tbody></table>
 
 《パララクスの波》は例えビートダウンデッキ相手でも《ファイレクシアの食屍鬼》《ナントゥーコの鞘虫》を阻む軍勢を消し去ることができ、また《未来予知》は単純にアドバンテージを稼ぎ出し続けてくれるため、これといって必要なエンチャントが無い状況下では最適な選択肢といえます。
 
@@ -1522,7 +1522,7 @@ render_recovery:
 
 また《ヤヴィマヤの女魔術師》は《生ける願い》を抜いた代わりの勝利手段であり、《気流の言葉/Words of Wind》コンボに頼らずとも勝ってしまう可能性を秘めています。　
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Yavimaya Enchantress" src="https://i.ormos.uk/48/29/482960ab3739de99265276152beb107f7cf275d7b6c6009194da2e68a67f5261.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>育つといいね</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Yavimaya Enchantress" src="https://i.ormos.uk/48/29/482960ab3739de99265276152beb107f7cf275d7b6c6009194da2e68a67f5261.jpg"></figure><br><i>育つといいね</i></td>&#10;</tr>&#10;</tbody></table>
 
 広島の結果が示しているようにエンチャントレスというデッキは決して侮ることの出来ないものなのですが、結局は使い慣れたデッキということなのか、エンチャントレスを選んだプレイヤーは Gabriel Nassif ただ一人でした。
 
@@ -1554,7 +1554,7 @@ Maher を Player of the Year の栄光に輝かせた立役者は、最後のマ
 
 他のプレイヤーがミラーマッチを特に意識した《無効/Annul》を入れているのに代わって、 Maher が選択したのは《抵抗の宝球》。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Sphere of Resistance" src="https://i.ormos.uk/78/7a/787a47c4373abf4ac69719384189db9b6ce64a7cf8c3fd0b7cda2377fa86b2eb.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>死のサイクル？何それ？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Sphere of Resistance" src="https://i.ormos.uk/78/7a/787a47c4373abf4ac69719384189db9b6ce64a7cf8c3fd0b7cda2377fa86b2eb.jpg"></figure><br><i>死のサイクル？何それ？</i></td>&#10;</tr>&#10;</tbody></table>
 
 無論これはコンボデッキ、とりわけエンチャントレスとアルーレンを警戒したものであり、人数自体は合わせて 3 人と少なかったものの、見事に読み通り決勝でエンチャントレスと対峙することになったのです。
 
@@ -1570,7 +1570,7 @@ Maher を Player of the Year の栄光に輝かせた立役者は、最後のマ
 
 内容は見ての通りです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Fluctuator" src="https://i.ormos.uk/a7/7a/a77a66aad4d509cf9274ef9d0dd9351ae014fe341321b86962ece644a9bf7777.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>無料ゴッド</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Fluctuator" src="https://i.ormos.uk/a7/7a/a77a66aad4d509cf9274ef9d0dd9351ae014fe341321b86962ece644a9bf7777.jpg"></figure><br><i>無料ゴッド</i></td>&#10;</tr>&#10;</tbody></table>
 
 《波動機》という強力なバックアップがあるとは言え、青緑マッドネスしかり現行スタンダードのカードもなかなか強いんだなーと思わせますね。
 

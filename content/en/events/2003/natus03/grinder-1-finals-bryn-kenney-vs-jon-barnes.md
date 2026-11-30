@@ -484,7 +484,7 @@ render_recovery:
   - Counterspell
   occurrences: 1
 ---
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Nantuko Shade" src="https://i.ormos.uk/ba/71/ba71d140bd2ff1b8e63e2ce5c40f104688efae4179b778581514ea04548c9951.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Nantuko Shade" src="https://i.ormos.uk/ba/71/ba71d140bd2ff1b8e63e2ce5c40f104688efae4179b778581514ea04548c9951.jpg"></a></figure>
 
 Gut-wrenching.
 
@@ -516,7 +516,7 @@ Bryn - 1 Jon - 0
 
 Jon sided in Composts and Stupefying Touches. Bryn was excited that he would be sideboarding his Stronghold Assassins for the first time—he also brought in Mutilates and two Hibernations.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Stronghold Assassin" src="https://i.ormos.uk/89/2c/892c995c1eca114c569c98630a6eee3c28dd42ec9f004e73bfd4a11cc83bc3cf.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Stronghold Assassin" src="https://i.ormos.uk/89/2c/892c995c1eca114c569c98630a6eee3c28dd42ec9f004e73bfd4a11cc83bc3cf.jpg"></a></figure>
 
 One of the unfortunate side effects of doing well in the grinders is that everyone will know what deck you are playing with. In the case of a novel design such as Bryn's, players scouting for decks to play tomorrow will sit up and take notice. "They're flocking from everywhere. This is THE deck..." Bryn suddenly remembered he still had another game to win and quickly added, "So far."
 
@@ -534,7 +534,7 @@ Jon thumped his deck in frustration looking for a two-drop but had nothing. He c
 
 Jon's next turn went pretty well. He played a Careful Study and discarded two Rootwallas into play. He also had the Wild Mongrel. "That'll teach me for overplaying," was all he could muster when Bryn had the Mutilate. He saved his Wild Mongrel by throwing three cards at it making it a 5/5.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mutilate" src="https://i.ormos.uk/0a/5c/0a5cc4e9f71125d215553e9391a5f93cd42742abac37539378ae53bd6b017736.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mutilate" src="https://i.ormos.uk/0a/5c/0a5cc4e9f71125d215553e9391a5f93cd42742abac37539378ae53bd6b017736.jpg"></a></figure>
 
 When Jon fiddled with an Island on his next turn, Bryn goaded him, "Someone has the Careful Study...and an Arrogant Wurm." Jon also had another Basking Rootwalla and his board was looking pretty solid only one turn after the Mutilate. "You are going to hate me..." teased Bryn as he showed the second Mutilate.
 

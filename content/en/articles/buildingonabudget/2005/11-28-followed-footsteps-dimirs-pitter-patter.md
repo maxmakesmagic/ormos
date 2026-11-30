@@ -1108,7 +1108,7 @@ With introductions out of the way, let's get to know my new features card...
 
 Here is how Followed Footsteps looks straight out of the booster pack. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Followed Footsteps" src="https://i.ormos.uk/6d/66/6d66fb5911eceefeef2002ec256409426f36a28e945446ffd7ff253a87fb4bd1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Followed Footsteps" src="https://i.ormos.uk/6d/66/6d66fb5911eceefeef2002ec256409426f36a28e945446ffd7ff253a87fb4bd1.jpg"></a></figure>
 
 Matt Cavotta [described](/en/articles/feature/2005/10-12-going-going-gone-hey-thats-alliteration) Followed Footsteps as the elusive “home run,” a card where the mechanic, art, card name, and flavor text all align perfectly into a tasty package of, um, tastiness. Let's look beyond the flavor, though, and head straight to its deckbuilding potential.
 
@@ -1130,7 +1130,7 @@ I know this sounds dumb, but Enchant Creature cards are a lot less effective unl
 
 *Some Creatures Are Better Followed Than Others*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Rootrunner" src="https://i.ormos.uk/9d/be/9dbed9716b1a4f9924b4e7faacc264f95f8f9dc2f04967533272a3d4b37bd518.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Rootrunner" src="https://i.ormos.uk/9d/be/9dbed9716b1a4f9924b4e7faacc264f95f8f9dc2f04967533272a3d4b37bd518.jpg"></a></figure>
 
 Let's continue with my mythical Green/Blue Followed Footsteps deck. Llanowar Elves might not be great targets, but what about Wood Elves? Carven Caryatid? Viridian Shaman? Scion of the Wild? Rootrunner? Hana Kami? You get the idea. The mental experiment is to try and imagine what sorts of creature you wish you could use more than four of in your deck. Comes-into-play and leaves-play critters are always good ideas, as are cards that benefit from having multiples in play like Zuberas.
 
@@ -1144,7 +1144,7 @@ I mentioned before that copying an opponent's legendary creature is a decent way
 
 *Other Creature Duplicants Are Good*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sakashima the Impostor" src="https://i.ormos.uk/5f/9d/5f9d8d0d1ebc25af972a7127ff755b644c948172267aa35225f1b229e864f282.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sakashima the Impostor" src="https://i.ormos.uk/5f/9d/5f9d8d0d1ebc25af972a7127ff755b644c948172267aa35225f1b229e864f282.jpg"></a></figure>
 
 One way to really hammer home the idea of Followed Footsteps as a feature card is to include other ways to mimic its effect. Creature reanimation is the obvious one, since a Zombify is almost like a one-shot, delayed Followed Footsteps for those yummy comes-into-play creatures or fatties. Try to expand beyond mere reanimation, though. Think bounce like Peel from Reality, or shapeshifters like Sakashima the Impostor. These analogues not only tighten a deck's focus, they also make a deck less anemic if it happens to not draw Followed Footsteps.
 
@@ -1180,7 +1180,7 @@ Ahhh... That's better. Again, the emphasis is on House Dimir, which I like. It's
 
 *3 Mark of Eviction*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Mark of Eviction" src="https://i.ormos.uk/f2/81/f281512a475b63312d3a2d910ddf89cea8cc37cf575eef7400fecd91940c2b11.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Mark of Eviction" src="https://i.ormos.uk/f2/81/f281512a475b63312d3a2d910ddf89cea8cc37cf575eef7400fecd91940c2b11.jpg"></a></figure>
 
 I swear, I'm listing these cards in the order that they occurred to me. I realized that I needed mana, so I added Dimir Signet and then scanned the lower cost cards available to Blue and Black. Lo and behold, there was Mark of Eviction, a card that acts as a sort of analogue to Followed Footsteps and can even help me reassign my Footsteps to another creature if needed. The defensive ability of Mark of Eviction is nice, too.
 
@@ -1217,7 +1217,7 @@ I actually wanted to include more than one since Highway Robber might be a key w
 
 *2 Surveilling Sprite*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Surveilling Sprite" src="https://i.ormos.uk/e4/91/e491bd54aac5abac49ca437f93919edffcdc4891b7716fa73306dfaea99f9da8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Surveilling Sprite" src="https://i.ormos.uk/e4/91/e491bd54aac5abac49ca437f93919edffcdc4891b7716fa73306dfaea99f9da8.jpg"></a></figure>
 
 Speaking of chaff, these guys strike me as very underwhelming. They're cheap, which I like, and they give the deck another way to draw into Followed Footsteps. It's not a card I particularly want to copy, though. I originally thought of Minamo Scrollkeeper and/or Drift of Phantasms here but I worried I would never have anything to get Ninja of the Deep Hours into play (even still I have no Turn 1 creatures for my poor Ninja).
 
@@ -1256,7 +1256,7 @@ I kept a one-land hand because it had Dimir Signet and Ravenous Rats in it and b
 
 *Game 3: Monored Aggro*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Galvanic Arc" src="https://i.ormos.uk/e9/cd/e9cd266fd23410f2ed6ae96c017223cd84800b246497ab710509efea4ee5a693.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Galvanic Arc" src="https://i.ormos.uk/e9/cd/e9cd266fd23410f2ed6ae96c017223cd84800b246497ab710509efea4ee5a693.jpg"></a></figure>
 
 Ow. He got Hearth Kami equipped with Galvanic Arc, then Sellsword Brute, Akki Avalanchers, and another Hearth Kami. The Arc killed my Bottle Gnomes, then a Shock predictably killed my Highway Robber enchanted with Followed Footsteps (my deck is going to hate playing against Red burn). Even when I tried Ravenous Rats it spawned a Guerilla Tactics at my face. The Rats blocked his second Hearth Kami, but it was a short, brutal game.
 
@@ -1290,7 +1290,7 @@ My opponent got, in order, Birds of Paradise, Fists of Ironwood, Twilight Drover
 
 *Game 10: White/Red Boros Control*
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Sunhome Enforcer" src="https://i.ormos.uk/37/99/3799ead923cd20d32e9ebafecfb0abc186acb74cbe55c535918a9f81cbe1c534.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Sunhome Enforcer" src="https://i.ormos.uk/37/99/3799ead923cd20d32e9ebafecfb0abc186acb74cbe55c535918a9f81cbe1c534.jpg"></a></figure>
 
 I got out a Ravenous Rats, which turned into Ninja of the Deep Hours. My opponent responded with a Skyknight Legionnaire, which prompted me to play Keening Banshee. My Banshee also became a Ninja, and I started to have a very good feeling about this game. My opponent played a Sunhome Enforcer and gained life for two turns while I attacked with my Ninja to draw cards. Firemane Angel then hit the table, so I played Nekrataal to kill it, then Mark of Eviction on the Nekrataal. The next turn I killed Sunhome Enforcer, and that was pretty much game. I eventually played out three Ravenous Rats to empty his hand, and my next attack killed him.
 
@@ -1310,7 +1310,7 @@ I like the three toughness, I like the colorless mana cost, and once I even mana
 
 *IN*: 1 Highway Robber
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Dimir Infiltrator" src="https://i.ormos.uk/a2/0f/a20faf461e6daf338e5fcf407446d6b34312ba2a7dc3a56f8ab319eae6738d13.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Dimir Infiltrator" src="https://i.ormos.uk/a2/0f/a20faf461e6daf338e5fcf407446d6b34312ba2a7dc3a56f8ab319eae6738d13.jpg"></a></figure>
 
 See above. Highway Robber might be my single best target for Followed Footsteps, so I need to think really carefully about potentially adding two more to the deck. The problem is that my deck is now completely log-jammed in the four-mana slot thanks to the Robber, Keening Banshee, Nekrataal, Gravedigger, Clone, and to a lesser extent Ninja of the Deep Hours. I like all of these creatures so much that I'm not quite sure what to do about a deck trying to allow them all to coexist. This is one area where I would appreciate some Message Board feedback.
 

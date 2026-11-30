@@ -214,7 +214,7 @@ It all starts with brainstorming, with Ormerod sitting at his work terminal or R
 
 Once those brainstorms have formatted themselves into decklists, they're shared with the collective, oft-times being rejected or ignored after brief surveying, but occasionally, people take notice and make suggestions that the originator may not have thought of in the first place. This kind of banter seems crucial to me; one mind is capable of a lot, but it's very easy for one person to overlook the same crucial piece of information continually.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Defender en-Vec" src="https://i.ormos.uk/1b/e0/1be04433b31259818c510e9089742cddfb9d615d7f1bb898af7c6ebfebcceeb7.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Defender en-Vec" src="https://i.ormos.uk/1b/e0/1be04433b31259818c510e9089742cddfb9d615d7f1bb898af7c6ebfebcceeb7.jpg"></a></figure>
 
 Once everyone's ideas have been assimilated, it's time to test. And test. And test. These guys are relentless, playing game after game, regardless of whether there's an opponent to be found. I find playing against myself to be very difficult, with personal biases interfering with results, but that's probably because I tried doing it so late in the game. For the English though, it seems almost effortless, with each game showing them new things and bringing with the result an understanding of what needs to be changed in accounting for the environment. This is especially important when addressing mirror matches, an English specialty. These were the only guys with Defender en-Vec in their 2000 PT-NY Rebel deck sideboards. It showed in the results.
 
@@ -230,7 +230,7 @@ I had the opportunity to draft a little with *Onslaught* during our gathering in
 
 Heading into Boston, the white portion of my *Onslaught* Limited review was all but completed when Randy Buehler told me it would be more suitable to do an eight-article series instead of the usual six- or seven-. Having drafted the set a couple of times now, I've gone back and restructured the whole thing. The first installment should be up this week. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Doubtless One" src="https://i.ormos.uk/05/47/0547322b836484f903f439df18ffc665bc0673819b5af45cb0fc449da2e7621a.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Doubtless One" src="https://i.ormos.uk/05/47/0547322b836484f903f439df18ffc665bc0673819b5af45cb0fc449da2e7621a.jpg"></a></figure>
 
 The reason for Randy's advice is pretty simple: tribal dominates. At first, I must admit I was a little worried about the power level of some of the bombs in the set, but I've come to understand that in part, the reason they're so strong is because they have to be: Tribal effects have raised the power bar to a certain level. As a result, regular old bombs would hardly make a dent in tribal hides, and that means the megaton variety was called for.
 
@@ -246,7 +246,7 @@ I still remember the first deck I ever built. It was a red-white monster, with t
 
 All that and more. Until I played my first game with it. 
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Thallid" src="https://i.ormos.uk/2b/e3/2be35a4ffe6f24c2965e15a0c8534c9ad1b23735bd490c2a9ae830ec1c25ef60.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Thallid" src="https://i.ormos.uk/2b/e3/2be35a4ffe6f24c2965e15a0c8534c9ad1b23735bd490c2a9ae830ec1c25ef60.jpg"></a></figure>
 
 I remember being challenged by this girl in my residence named Danielle, who promptly played a Forest, cast Thallid (I've been playing this game for a long time) and passed the turn. I had no chance. The lesson I learned that day was that for a deck to prove viable, in any format, it must be able to do something in the early game: if it doesn't, your opponent's early-game-capable deck will run you over. Get ready to learn that all again for the next year.
 
@@ -260,7 +260,7 @@ Mana optimization is a term that been thrown around by pros for a long time but 
 
 With the extraordinary number of high-cost creatures in *Onslaught*, the earlier columns are going to thin out, with six, seven and even eight mana creatures showing themselves to be far more regular than in past Limited environments. That's why more than ever, you have to fight the urge to draft the big creatures.
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Foothill Guide" src="https://i.ormos.uk/b6/6c/b66cf8cee515615a59e561713e22de527093f96021ddb4be6d8d22257abae9db.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Life is like a box of chocolates… you never know what you're going to block.</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><a><img alt="Foothill Guide" src="https://i.ormos.uk/b6/6c/b66cf8cee515615a59e561713e22de527093f96021ddb4be6d8d22257abae9db.jpg"></a></figure><br><i>Life is like a box of chocolates… you never know what you're going to block.</i></td>&#10;</tr>&#10;</tbody></table>
 
 There is a way around this. Draft those fatties who come with morph. Morph, which some pros are already calling the best creature ability ever, brings with it mankind's greatest fear: the unknown. Racism, ageism… any ism you can find, more often than not can be traced to the fear of the unknown, and that's embodied in these obnoxious flipped over creature cards that could say '1/1 protection from Goblins' or '4/5, flying, Gain life whenever this absolutely insane card deals damage'.
 
@@ -270,70 +270,70 @@ Morph allows you to play the fatties while maintaining some semblance of a mana 
 
 Here's a short list of the cards I've found surprisingly good thus far:
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Oblation" src="https://i.ormos.uk/32/05/3205dac2b3b8463fd0ac61fdb35b488cbe4fb163ea586398efbcc5abca06666b.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Oblation" src="https://i.ormos.uk/32/05/3205dac2b3b8463fd0ac61fdb35b488cbe4fb163ea586398efbcc5abca06666b.jpg"></a></figure>
 
 **Oblation** - I just love this card for all the tricky little things it does: return your best card to your deck when your opponent's about to remove it - or - Your opponent has that one blocker standing between you and victory; let them draw, they'll be dead. The stack tricks you can do here are great, and in times of desperation, you can use it as a pure card drawer. Not a first pick, but a wonderful utility.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Disruptive Pitmage" src="https://i.ormos.uk/e6/3f/e63f8023acdf6827c5a4ede3f01c06c9bbdbe7ac5af054d08bf5c860040693df.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Disruptive Pitmage" src="https://i.ormos.uk/e6/3f/e63f8023acdf6827c5a4ede3f01c06c9bbdbe7ac5af054d08bf5c860040693df.jpg"></a></figure>
 
 **Disruptive Pitmage** - Every time I active this guy, he counters something big with wings. In a format where players wait and wait for that last land needed to cast the bomb, the Pitmage is bound to counter something, and when it doesn't, it serves capably and faithfully as a 2/2 with a hidden agenda.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Riptide Biologist" src="https://i.ormos.uk/f9/f4/f9f43fd0b42b9bf6b066376c00eaa5f4a66c848503154c3f293a8c4409c270e8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Riptide Biologist" src="https://i.ormos.uk/f9/f4/f9f43fd0b42b9bf6b066376c00eaa5f4a66c848503154c3f293a8c4409c270e8.jpg"></a></figure>
 
 **Riptide Biologist** - In the Prerelease at Boston, this was my only nonland permanent in play, and yet my opponent couldn't attack with his two Leery Fogbeasts and one Wretched Anurid. Especially fun when you put two damage on the stack then flip it over to prevent the damage its beastly attacker/blocker would have otherwise dealt.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Shepherd of Rot" src="https://i.ormos.uk/44/b1/44b15d993a3fea1dac86a372c54b55a4f1e50ba60d5b18dd65d3639bc24af2dc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shepherd of Rot" src="https://i.ormos.uk/44/b1/44b15d993a3fea1dac86a372c54b55a4f1e50ba60d5b18dd65d3639bc24af2dc.jpg"></a></figure>
 
 **Shepherd of Rot** - Keeping in mind the aggressive bent I've suggested for your draft decks, this little guy becomes a powerhouse, hastening the race by a margin in an environment with very little creature kill.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Festering Goblin" src="https://i.ormos.uk/8c/20/8c202a4efdf1414b693773bf642908f9890fd44c76f742faac93b15f9181f8f1.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Festering Goblin" src="https://i.ormos.uk/8c/20/8c202a4efdf1414b693773bf642908f9890fd44c76f742faac93b15f9181f8f1.jpg"></a></figure>
 
 **Festering Goblin** - 12th pick, one mana and it'll trade with a morph creature, or at least make your opponent use their mana to flip it. This environment is all about outracing your opponent to zero, and time can be very valuable in that kind of game. That makes this little guy, who just might get in a couple of points of damage before being called to sacrifice himself for the good of the team, a playable card.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Shock" src="https://i.ormos.uk/fa/85/fa855dc3ad9c9522fcd7a57d94ed4968b6165c4880f9b360cfc83808e9dfa8b6.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Shock" src="https://i.ormos.uk/fa/85/fa855dc3ad9c9522fcd7a57d94ed4968b6165c4880f9b360cfc83808e9dfa8b6.jpg"></a></figure>
 
 **Shock** - Anyone who tells you Sparksmith isn't the best common in the set is hoping you'll pass the goblin to them, but I don't know how many people would call this number two. Cheap, efficient and quick, Shock kills any morphed creature assuming your opponent doesn't have the mana to flip. That makes this a very high pick, though you'll find that you'll be casting it at the speed of a sorcery far more often then you did in the past.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Crown of Fury" src="https://i.ormos.uk/d0/71/d071a22500ab5795b4515d13a3a236d05f96811825aa2e859377840c88b82c6f.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Crown of Fury" src="https://i.ormos.uk/d0/71/d071a22500ab5795b4515d13a3a236d05f96811825aa2e859377840c88b82c6f.jpg"></a></figure>
 
 **Crown of Fury**\- Again, for an aggressive deck, this is a neat little trick, generally taking a creature with it and often more, while doing extra damage at the same time. Not a high pick, but an acceptable late round utility card.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wellwisher" src="https://i.ormos.uk/3d/3e/3d3e1de2ca5f17e9bc2bebcfa991837075f5f28127efbaa80b97368565df79d8.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wellwisher" src="https://i.ormos.uk/3d/3e/3d3e1de2ca5f17e9bc2bebcfa991837075f5f28127efbaa80b97368565df79d8.jpg"></a></figure>
 
 **Wellwisher** - I've trained myself to ignore life gain most of the time in Limited, but this time you just can't ignore it. I've already been hearing triple or quadruple digit stories with regards to life totals.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Wirewood Savage" src="https://i.ormos.uk/70/ac/70acdf90fdce0248b887e64a50e504253b03e18452c46a649fb2df19f10784cc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Wirewood Savage" src="https://i.ormos.uk/70/ac/70acdf90fdce0248b887e64a50e504253b03e18452c46a649fb2df19f10784cc.jpg"></a></figure>
 
 **Wirewood Savage** - Shock may not be #2 after all. There are a lot of beasts in a lot of colors, and the card advantage starts piling on pretty quickly with this guy.
 
   
   
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Exalted Angel" src="https://i.ormos.uk/cd/5a/cd5af9d238953959c9957533acd2734e17eafb573f2a569ef661ad8e15aab897.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Exalted Angel" src="https://i.ormos.uk/cd/5a/cd5af9d238953959c9957533acd2734e17eafb573f2a569ef661ad8e15aab897.jpg"></a></figure>
 
 **Exalted Angel** - She's slow, she's cumbersome, the double white makes her difficult to cast… who'd have though she'd be any good? Turns out a 4/5 attacking, flying, Spirit Linked creatures are good on turn four. Now that's what I call 'face-smashery' (thanks Josh).
 

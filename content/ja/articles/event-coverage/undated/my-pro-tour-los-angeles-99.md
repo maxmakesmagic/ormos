@@ -113,7 +113,7 @@ render_recovery:
 
 　このPTシカゴでももちろん色の強弱ははっきりしていました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Pestilence" src="https://i.ormos.uk/a6/7d/a67d79bfcbf5377eb5cd3877dfdfc65ca78640cab8859ac2c6ae7491484b4aad.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Pestilence" src="https://i.ormos.uk/a6/7d/a67d79bfcbf5377eb5cd3877dfdfc65ca78640cab8859ac2c6ae7491484b4aad.jpg"></figure>
 
 　まず《抹殺/Expunge》《汚れ/Befoul》《黒死病/Pestilence》《堕落/Corrupt》という優秀除去と《貪欲なるスカージ/Ravenous Skirge》《走り回るスカージ/Skittering Skirge》と言った飛行クリーチャーを持つ黒が最強で、次いで赤白緑は可も無く不可も無くと言った感じにまとまっていて、相変わらず青が一歩劣ると言うような感じです。  
  　いつもならここで「じゃあ青だ！」という反応をしている私ですが珍しい事に当時は完全な黒信者でした。

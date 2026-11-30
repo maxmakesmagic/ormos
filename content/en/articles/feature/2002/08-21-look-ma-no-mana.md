@@ -628,7 +628,7 @@ Our beginning point on this voyage isn’t a card with an alternate play cost at
 
 These initial five were a huge success. Scars of the Veteran, Bounty of the Hunt, Pyrokinesis, Contagion, and Force of Will all saw considerable play, with the last becoming a staple in nearly every format in which it appeared. Suddenly each color could perform while tapped out of mana: white could save itself/its creatures, green could give size bonuses, red and black could kill creatures, and blue could play Counterspell from a particularly vulnerable board position. It was, and still is, this last card which has proved the most troublesome over the years. We’ll explore why a little later in the article, but just keep in mind for now that while all of these five were good, Force of Will might have been a little TOO good.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Spinning Darkness" src="https://i.ormos.uk/51/d9/51d9667f3b9235e4f2e13cec3164af4713ef16d273b5cc65da5577c5f0878bb4.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Spinning Darkness" src="https://i.ormos.uk/51/d9/51d9667f3b9235e4f2e13cec3164af4713ef16d273b5cc65da5577c5f0878bb4.jpg"></a></figure>
 
 ### HERE AND THERE
 
@@ -644,7 +644,7 @@ The two color hose cycles (one in *Masques* and one in *Nemesis*) finally introd
 
 A final cycle of APC cards came in *Prophecy*, the last set of the *Masques* block. This time around, each color could pitch a land appropriate to the card’s color (or in blue’s case with Foil, a island plus another card) in order to avoid paying mana for a spell.
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Force of Will" src="https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Force of Will" src="https://i.ormos.uk/02/af/02af3898eaf3df8950fe7d34bee36b0488330045a33c1f2c7bccffbd394acb4d.jpg"></a></figure>
 
 ### LOTS OF PEOPLE GOTS THE BLUES
 

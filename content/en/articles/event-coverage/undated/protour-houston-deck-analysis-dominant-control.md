@@ -1487,7 +1487,7 @@ render_recovery:
 
 昨シーズンでも《吸血の教示者/Vampiric Tutor》で《強迫》を引っ張ってくるという選択肢自体はそれ程珍しくありませんでしたが、今回のヒューストンでは定番の《強迫》に加えて《陰謀団式療法/Cabal Therapy》というやり手が投入されたのです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>これほど強力だったとは・・・・</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Cabal Therapy" src="https://i.ormos.uk/23/82/2382bf902a26608a42d78578c78d79925508c57723a9cfd7b01c57d326e0c011.jpg"></figure><br><i>これほど強力だったとは・・・・</i></td>&#10;</tr>&#10;</tbody></table>
 
 そう OBC でも使われ、スタンダードでも多少は使われるもののあまり注目されてはいないこの手札破壊が、よりにもよってカードプールがより広いエクステンデッドで活躍すると誰が予想できたでしょうか？
 
@@ -1498,7 +1498,7 @@ render_recovery:
 
 もちろんコントロールには出てしまったパーマネントに対応することも要求されているわけで、《剣を鋤に》が無くなった今その役目は《悪魔の布告/Diabolic Edict》が担うことになりました。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Diabolic Edict" src="https://i.ormos.uk/5a/29/5a29e9c475b8b5d860e92a3749dfeaff0e0b7590e98ac03339029b3ce1d46624.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《剣を鋤に》の後釜</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Diabolic Edict" src="https://i.ormos.uk/5a/29/5a29e9c475b8b5d860e92a3749dfeaff0e0b7590e98ac03339029b3ce1d46624.jpg"></figure><br><i>《剣を鋤に》の後釜</i></td>&#10;</tr>&#10;</tbody></table>
 
 以前の《剣を鋤に》も問答無用の除去でしたが、この《悪魔の布告》もほとんどの意味で同義語です。  
  たとえ《戦慄をなす者ヴィザラ/Visara the Dreadful》だろうが巨大な《縫合グール/Sutured Ghoul》であろうが・・・・たどる末路は皆同じということになります。  
@@ -1525,7 +1525,7 @@ Malka-Death というデッキは旧環境から失われたカードが少な�
 
 この Remie のデッキは特に前環境の形を色濃く引き継いでいるもので、《花の壁》《スパイクの飼育係/Spike Feeder》や 4 枚の《魂売り/Spiritmonger》、緑に寄せたマナベースなどはその最たるものでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Spike Feeder" src="https://i.ormos.uk/3f/dd/3fdd7866727185b32118a28aba79c23ddfa87fb0356a4c66315e51e5f5924ac1.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>本当に必要？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Spike Feeder" src="https://i.ormos.uk/3f/dd/3fdd7866727185b32118a28aba79c23ddfa87fb0356a4c66315e51e5f5924ac1.jpg"></figure><br><i>本当に必要？</i></td>&#10;</tr>&#10;</tbody></table>
 
 ただ確かに《陰謀団式療法》《生ける願い/Living Wish》といった最新の Malka-Death に必要なパーツは投入されていますが、《悪魔の布告》不在というのは疑問が残ります。  
  《スパイクの飼育係》が入っているとはいえ、 Benzo のリアニメイトを受け流すには《チェイナーの布告/Chainer's Edict》のみでは無理がありそうです。
@@ -1541,7 +1541,7 @@ Malka-Death というデッキは旧環境から失われたカードが少な�
 序盤の手札破壊を意識して黒マナ供給を安定させてあり、フィニッシャーとなる《魂売り》を減らしてまで目一杯入っている《吸血の教示者》。  
  この《吸血の教示者》は早いターンの《陰謀団式療法》、困ったときの《破滅的な行為》、《悪魔の布告》からフィニッシャーの《魂売り》まで、そのディスアドバンテージを考えてもフルに搭載する価値があるといえます。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Vampiric Tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>汎用性に勝るもの無し</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Vampiric Tutor" src="https://i.ormos.uk/d4/29/d42901b391d1b76fcb695091b546de96207915eadc3dcee0534e61b5063df658.jpg"></figure><br><i>汎用性に勝るもの無し</i></td>&#10;</tr>&#10;</tbody></table>
 
 もはやいじるところが限られてしまっているようにも見えるレシピですが、あえて変更するとしたら《ラノワールのエルフ》を《陰謀団式療法》のフラッシュバックに適した《花の壁》にするくらいでしょうか？ この辺りは好みが分かれるところだと思うので、どちらか手に馴染んだ方を使うといいと思います。 また状況によっては《吸血の教示者》より効果の高い《生ける願い》を増やすことも考慮してもいいかもしれません。
 
@@ -1561,7 +1561,7 @@ Malka-Death というデッキは旧環境から失われたカードが少な�
 
 以前は《火炎破/Fireblast》《発展の代価/Price of Progress》などのバーンが魅力的かつ脅威とされていたということで、その一部が失われても生き残れるかはやや疑問でしたが、なかなかに個性的なチューンによって踏みとどりました。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Gilded Drake" src="https://i.ormos.uk/47/25/4725f0a533e8bbdf861a4598461b6a0c04888064abbd4db29841964a6b8b26e9.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>これが赤単から飛び出てくるとは予想外</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Gilded Drake" src="https://i.ormos.uk/47/25/4725f0a533e8bbdf861a4598461b6a0c04888064abbd4db29841964a6b8b26e9.jpg"></figure><br><i>これが赤単から飛び出てくるとは予想外</i></td>&#10;</tr>&#10;</tbody></table>
 
 あえて《破滅的な行為》に弱い点に目をつぶりつつも《ゴブリンの群衆追い/Goblin Piledriver》《無謀なる突進/Reckless Charge》で攻撃力を上げた点はともかくとして、《不毛の大地/Wasteland》を諦めて青を追加するといった変更は驚きです。
 
@@ -1585,7 +1585,7 @@ Malka-Death というデッキは旧環境から失われたカードが少な�
 Malka-Death も結局のところコントロールデッキなので《ファイレクシアの抹殺者》のデメリットはあまり問題にならず、致命的な《破滅的な行為》も手札破壊の前にはトップデッキを余儀なくされます。  
  ましてや《吸血の教示者》が少ない構成であれば、黒い軍勢に飲み込まれてしまうに違いありません。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Phyrexian Negator" src="https://i.ormos.uk/cf/ac/cfacd63a626da4b47b958dc616a15d7ab28175164d3268957cbd0afd137f18fd.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>コントロールに対する一つの回答</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Phyrexian Negator" src="https://i.ormos.uk/cf/ac/cfacd63a626da4b47b958dc616a15d7ab28175164d3268957cbd0afd137f18fd.jpg"></figure><br><i>コントロールに対する一つの回答</i></td>&#10;</tr>&#10;</tbody></table>
 
 このデッキがあまり目立っていない理由は、ひとえに使用者が少なかったということがあります（ 実際 14 位にも入っている）。  
  また黒の宿命として赤単に致命的に弱いということもあって、メタゲームの割り切りが必要なのも難しいところです。
@@ -1602,7 +1602,7 @@ Gabriel Nassif といえばとにかく多色デッキを使っているよう�
 
 スタンダードでも目立った活躍の無い Budde こと《非凡な虚空魔道士/Voidmage Prodigy》、それにフィンケル：《影魔道士の浸透者/Shadowmage Infiltrator》-と昨年の Finkula （《影魔道士の浸透者》《翻弄する魔道士/Meddling Mage》が同居していたことに由来している）を思い出させるような構成です。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Voidmage Prodigy" src="https://i.ormos.uk/27/93/27930fb483ca2e57f964deb561f5847400b585ccca1aa49ecd88f0d2f525b357.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>Budde ってどうよ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Voidmage Prodigy" src="https://i.ormos.uk/27/93/27930fb483ca2e57f964deb561f5847400b585ccca1aa49ecd88f0d2f525b357.jpg"></figure><br><i>Budde ってどうよ</i></td>&#10;</tr>&#10;</tbody></table>
 
 それにしても見た目はあまりにも弱すぎますね。
 
@@ -1647,7 +1647,7 @@ OBC からスタンダードへ。
  昔ながらの《直観》《蓄積した知識/Accumulated Knowledge》エンジン、スタンダードから失われつつもいまだエクステンデッドでは健在の《嘘か真か/Fact or Fiction》などを駆使すれば、あっという間に《サイカトグ/Psychatog》は暴力的なサイズへと変貌します。  
  どちらにせよ《悪魔の布告》で死ぬのなら、より軽い《サイカトグ》が選択されたというのも頷けるところでしょう。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>3 マナクリーチャー 1 体で人が死ぬのって不合理だ</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Psychatog" src="https://i.ormos.uk/b4/49/b4491f4f5673413053bdb270413d19a14060f2e60d3c05ed9b0e6f731dfb54ba.jpg"></figure><br><i>3 マナクリーチャー 1 体で人が死ぬのって不合理だ</i></td>&#10;</tr>&#10;</tbody></table>
 
 さて実際にレシピを見てみると、意外なまでにクリーチャー除去が入っていません。  
  確かに《魔力の乱れ》は 4 枚用意されているものの、《火薬樽/Powder Keg》《破滅的な行為》などの一掃スペルが無いために、ほとんどのクリーチャーデッキに対しては苦戦はまぬがれません。  
@@ -1665,7 +1665,7 @@ OBC からスタンダードへ。
  実のところたった 2 マナのカードで、これだけクリーチャーデッキを使っているプレイヤーを苦しめるものは他に例がありません。  
  そしてその力は《ガイアの祝福/Gaea's Blessing》を失った程度では衰えなかった・・・・という事実はヒューストンの結果から見ても間違いないようです。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>この 1 枚で実に多くの事が解決してしまう</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Oath of Druids" src="https://i.ormos.uk/8d/96/8d96b3bfdf6b0eb6f3ecdf3d7da73b059182c0663c82595a8bb82668ff3af9ef.jpg"></figure><br><i>この 1 枚で実に多くの事が解決してしまう</i></td>&#10;</tr>&#10;</tbody></table>
 
 とはいったものの、当然ながら《ガイアの祝福》というエンジンの喪失はオースに少なからぬ影響を与えました。  
  無限に循環させることはできなくなってしまったため、《スパイクの飼育係》《スパイクの織り手/Spike Weaver》での長期戦は望めなくなってしまいましたし、場合によっては《ドルイドの誓い》起動後にライブラリーがほとんど無くなってしまうので悠長なことはできない・・・
@@ -1684,7 +1684,7 @@ OBC からスタンダードへ。
 
 一方こちらは変り種のオース。
 
-<table><tbody><tr><td><table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Battlefield Scrounger" src="https://i.ormos.uk/75/bd/75bd8d4654ada6933f7248713e94718553e47c466825efe0e0ef95506969a3d0.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table><br><i>《ガイアの祝福/Gaea's Blessing》の代わりになる？</i></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><figure class="card-frame"><img alt="Battlefield Scrounger" src="https://i.ormos.uk/75/bd/75bd8d4654ada6933f7248713e94718553e47c466825efe0e0ef95506969a3d0.jpg"></figure><br><i>《ガイアの祝福/Gaea's Blessing》の代わりになる？</i></td>&#10;</tr>&#10;</tbody></table>
 
 《戦場のたかり屋/Battlefield Scrounger》という循環をテーマに置いての構築で、それ以外にもリアニメイトを主眼に置いた《排撃/Repulse》、《狡猾な願い/Cunning Wish》からの《消灯/Curfew》《不断の霞/Constant Mists》など珍しいカード選択です。
 

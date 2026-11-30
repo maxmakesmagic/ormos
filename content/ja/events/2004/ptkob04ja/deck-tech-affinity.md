@@ -337,7 +337,7 @@ render_recovery:
 ---
 Translated By 森 慶太
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Scale of Chiss-Goria" src="https://i.ormos.uk/78/8b/788b679a180985672dd15b34df220fad82192b52c8f599ffddc12bbd30304afc.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Scale of Chiss-Goria" src="https://i.ormos.uk/78/8b/788b679a180985672dd15b34df220fad82192b52c8f599ffddc12bbd30304afc.jpg"></a></figure>
 
 「![Tap](https://i.ormos.uk/bb/31/bb31ab0400c6bc497a5dfa0b4f8a1ccfb035016915dd04c1d5289fbc423245e5.gif):対象のクリーチャーはターン終了時まで +0/+1 の修正を得る」
 
@@ -367,7 +367,7 @@ Translated By 森 慶太
 
 サイドボードとして考えるすべての選択肢に言及するのはちょっと荷が重いですが、色にかかわらず有効なカードは使われるだろうということは断言してしまっても問題なさそうです。《空僻地/Glimmervoid》がメインデッキであり（アーティファクト除去満載の相手との対戦ではサイドから土地を足すというのもありそうです）、実質的にサイドボードの可能性は無限大に近いでしょう。ちょっと例を出してみると、《起源室/Genesis Chamber》、《恐怖/Terror》、《ゴブリンの修繕屋スロバッド/Slobad, Goblin Tinkerer》、《酸化/Oxidize》、それに《炉のドラゴン/Furnace Dragon》といったようなカードたちをプレイヤーは 15 枚のカードパッケージの中につめこんでいるようです。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><a><img alt="Slobad, Goblin Tinkerer" src="https://i.ormos.uk/48/c3/48c3a418eee1ffa3feb9bde49a9e559ec60ed0f3a384b0ae4187cd00071a15b0.jpg"></a></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><a><img alt="Slobad, Goblin Tinkerer" src="https://i.ormos.uk/48/c3/48c3a418eee1ffa3feb9bde49a9e559ec60ed0f3a384b0ae4187cd00071a15b0.jpg"></a></figure>
 
 「The Obvious Deck」。すなわちメタの中心に定められる運命の「間違いなく存在するデッキ」である以上、いかにこの親和デッキが優れていようとも、それが今大会で最良のチョイス足りうるとはいえません。なぜなら、誰もが狙いをつけ、対抗手段を満載してくるに決まっているからです。事実、親和以外のデッキをプレイするプレイヤーたちは《酸化/Oxidize》、《粉砕/Shatter》、《爆破/Detonate》、《解体/Deconstruct》、《ヴィリジアンの盲信者/Viridian Zealot》、それに《残響する破滅/Echoing Ruin》といったカードを実際にメインデッキに投入しています。こういったヘイトカードの山々を親和デッキのパワーとスピードは果たして克服できるものでしょうか？
 

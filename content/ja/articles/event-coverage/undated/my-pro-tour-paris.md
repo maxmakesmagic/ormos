@@ -228,7 +228,7 @@ render_recovery:
 
 　「参加者総計三百人での上位二人通過」という相変わらず狭い狭い門な当時のPTQなのですがこのPTQパリは日本で唯一行われたヴィンテージフォーマット（タイプ１の事っすね）のPTQなのです。　…とご大層な事を言ってはいますがモックスやらなにやらを使ったわけでも何でもなく便宜上該当するのがヴィンテージだったと言うだけの旧環境スタンダード（通称ダラス・フォーマット）だっただけなのですが、何でこんなややこしいレギュレーションでPTQを開催したのかは今となっては知る由も有りません。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Balance" src="https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Balance" src="https://i.ormos.uk/cd/e6/cde68f21f19dd707b0c9132a54a964f67481f3d62ca2d38be249b1cbe081e49f.jpg"></figure>
 
 　この《Zuran Orb》やら《天秤/Balance》やら《Land Tax/土地税》やらがまだまだ使用可能だった駄目予選を勝ち手が《Control Magic/支配魔法》4枚と《Kjeldoran Outpost 》2枚だけという後ろ向度100％なデッキで見事優勝したわけなのですが、すでに過去ニ回もの渡米によって貯金も親の脛も底を尽きまさに首が回らない事この上ない状況、さらには始業式の翌日出発という親から見れば卒倒ものの日程もあって正直かなりプロツアー参加は難しい状態でした。
 
@@ -268,7 +268,7 @@ render_recovery:
 
 　当時はレジストレーションの後にプレイヤーミーティングがあって、その後微妙に飯が振舞われたりと今では考えられない催し物があったのですが、そのミーティングの時にルールに関する質問会がありました。
 
-<table><tbody><tr><td><img alt="" src="https://i.ormos.uk/65/b4/65b44cec90bda938bbb278a79acba1f455a38a19b714807bea68c253b77de30d.jpg"></td><td></td><td><img alt="" src="https://i.ormos.uk/dd/0a/dd0a617788694ee0e82eed58b0746ab9dbdbdb6e709ee5390dcfb32556a6990e.jpg"></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/96/f5/96f5d53e3ef958055c4fdf5bf835be99797bd18449a68a882c96ab3801bae612.jpg"></td><td><img alt="Natural Balance" src="https://i.ormos.uk/f9/f5/f9f50b3e906f0c60134d66ea72c4b0dafa37a94c25fc2d21b3d9d9aad417567b.jpg"></td><td></td></tr>&#10;<tr><td><img alt="" src="https://i.ormos.uk/a0/a9/a0a91e69ef087e17e689f758224146196f0a29fad934eb2639d2fb73d4cf3c75.jpg"></td><td><img alt="" src="https://i.ormos.uk/c0/e2/c0e24bff2fa206011911cb4b5cb20b4559cb82301a77e757b6e86de3c1ae659a.jpg"></td><td><img alt="" src="https://i.ormos.uk/fa/ab/faab219b94a5d6a8405ff77aefe6f815ba2bba52fc447652a633eec85e227836.jpg"></td></tr>&#10;</tbody></table>
+<figure class="card-frame"><img alt="Natural Balance" src="https://i.ormos.uk/f9/f5/f9f50b3e906f0c60134d66ea72c4b0dafa37a94c25fc2d21b3d9d9aad417567b.jpg"></figure>
 
 　始めは「側面攻撃」や「フェイジング」に関するどうでもいいような初歩的なルール説明だったのですが途中から「《花盛りの夏/Summer Bloom》のセットランドは《硫黄の噴気孔/Solfatara》で妨害できるのか？」とか「《自然の均衡/Natural Balance》の場合はどうなんだ？」と言った奇怪な質問が飛び交うようになりました。  
  　ここで何かを読み取れれば私達にも少しは未来があったのかもしれませんが、そんな中で私達は「フランス人は細かいルールが好きなんだなあ、ははは」という確かに当たってはいるんですが、この時点では頓珍漢もはなはだしいような事を考えていて、この時会場を取り巻いていた微妙な雰囲気の変化なんかには微塵も気付いたりはしませんでした。
